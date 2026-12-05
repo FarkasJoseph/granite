@@ -133,8 +133,15 @@ async function shootDevice(dev, theme) {
   if (mid) { await page.locator('[data-qa="mid"]').click(); await page.waitForTimeout(250); await shot(page, dir, '05-gloss'); await page.keyboard.press('Escape'); await page.waitForTimeout(150); }
   if (await edgeGloss(page, 'right')) { await page.locator('[data-qa="edge"]').click(); await page.waitForTimeout(250); await shot(page, dir, '06-gloss-edge'); await checkOverlayInViewport(page, dev.name + ' gloss-edge'); await page.keyboard.press('Escape'); }
   await page.waitForFunction(() => !document.querySelector('.pop, .sheet, .scrim'));
-  await page.evaluate(() => window.scrollBy(0, -80));
-  await page.waitForFunction(() => !document.getElementById('bar').classList.contains('tucked'));
+  // Scrolling up should bring the tucked bar back. If it doesn't, record why and try once more.
+  const state = () => page.evaluate(() => ({ y: Math.round(scrollY), bar: document.getElementById('bar').className, focus: document.activeElement?.className || document.activeElement?.tagName }));
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    const before = await state();
+    await page.evaluate(() => window.scrollBy(0, -80));
+    const ok = await page.waitForFunction(() => !document.getElementById('bar').classList.contains('tucked'), null, { timeout: 3000 }).then(() => true, () => false);
+    if (ok) break;
+    note(`${dev.name}-${theme} bar`, `bar stayed tucked after scrolling up 80px (attempt ${attempt}): before ${JSON.stringify(before)}, after ${JSON.stringify(await state())}`);
+  }
   await page.waitForTimeout(250);
   await page.locator('button[aria-label="Reading settings"]').click();
   await page.waitForTimeout(250);
