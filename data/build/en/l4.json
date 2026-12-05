@@ -1,0 +1,204 @@
+{
+  "section": "l4",
+  "sentences": [
+    {"id": "l4.001", "en": "At present Worpswede, near Bremen, 16 July 1903", "glosses": [
+      {"text": "z. Z.", "lemma": "zurzeit", "pos": "adv", "meaning": "at present", "note": "Short for zur Zeit, today written zurzeit."}
+    ]},
+    {"id": "l4.002", "en": "About ten days ago I left Paris, quite ailing and tired, and traveled into a great northern plain whose expanse and stillness and sky are meant to make me well again.", "glosses": [
+      {"text": "recht", "lemma": "recht", "pos": "adv", "meaning": "quite, rather", "note": "Before an adjective recht means ‘quite’, not ‘right’."},
+      {"text": "Ebene", "lemma": "Ebene", "pos": "noun", "gender": "f", "plural": "Ebenen", "meaning": "plain, flat land"}
+    ]},
+    {"id": "l4.003", "en": "But I traveled into a long rain, which only today is starting to clear a little over the restless, windblown land; and I am using this first moment of brightness to greet you, dear Sir.", "glosses": [
+      {"text": "fuhr … hinein", "lemma": "hineinfahren", "pos": "verb", "meaning": "traveled into", "note": "Separable: in etwas hineinfahren = drive or travel into something."},
+      {"text": "lichten", "lemma": "sich lichten", "pos": "verb", "meaning": "clear, thin out", "note": "Of rain, fog or a forest: grow lighter. sich … lichten will = shows signs of clearing."},
+      {"text": "Helle", "lemma": "Helle", "pos": "noun", "gender": "f", "plural": "-", "meaning": "brightness, light", "note": "Augenblick Helle is built like ein Glas Wasser, with no von: ‘a moment of brightness’."}
+    ]},
+    {"id": "l4.004", "en": "Very dear Mr. Kappus: I have left a letter of yours without an answer for a long time, not that I had forgotten it – on the contrary: it was of the kind one reads again on finding it among one’s letters, and I recognized you in it as if from very near.", "glosses": [
+      {"text": "nicht daß", "lemma": "nicht dass", "pos": "conj", "meaning": "not that", "note": "Old spelling of nicht dass (before 1996, ß also came after a short vowel). Takes the subjunctive: nicht daß ich … vergessen hätte."},
+      {"text": "derer", "lemma": "der", "pos": "pron", "meaning": "of those", "note": "Genitive plural of the demonstrative: von der Art derer, die … = of the kind of those which …"}
+    ]},
+    {"id": "l4.005", "en": "It was the letter of the second of May, and you surely remember it.", "glosses": [
+      {"text": "erinnern sich seiner", "lemma": "sich einer Sache erinnern", "pos": "phrase", "meaning": "remember it", "note": "Old genitive object (seiner = of it); today sich an etwas erinnern."},
+      {"text": "gewiß", "lemma": "gewiss", "pos": "adv", "meaning": "surely, certainly", "note": "Old spelling of gewiss."}
+    ]},
+    {"id": "l4.006", "en": "When I read it, as now, in the great stillness of these distances, then your beautiful concern about life moves me, even more than I already felt it in Paris, where everything strikes a different note and dies away because of the overwhelming noise that makes things tremble.", "glosses": [
+      {"text": "Fernen", "lemma": "Ferne", "pos": "noun", "gender": "f", "plural": "Fernen", "meaning": "distances, far-off spaces", "note": "Poetic plural of die Ferne."},
+      {"text": "anklingt", "lemma": "anklingen", "pos": "verb", "meaning": "sounds, strikes a note", "note": "Unusual use: anders anklingen = sound different, strike another note."},
+      {"text": "verhallt", "lemma": "verhallen", "pos": "verb", "meaning": "dies away (of a sound)"}
+    ]},
+    {"id": "l4.007", "en": "Here, where a mighty land is around me, over which the winds pass from the seas, here I feel that to those questions and feelings, which have a life of their own in their depths, no one anywhere can give you an answer; for even the best go astray in words when they are meant to signify what is quietest and almost unutterable.", "glosses": [
+      {"text": "es irren", "lemma": "irren", "pos": "verb", "meaning": "go astray, err", "note": "es only fills the first slot; the real subject is die Besten. irren without sich = go astray."},
+      {"text": "Leisestes", "lemma": "Leiseste", "pos": "noun", "gender": "n", "plural": "-", "meaning": "what is quietest, most delicate", "note": "Superlative of leise used as a noun, without article."},
+      {"text": "Unsägliches", "lemma": "Unsägliche", "pos": "noun", "gender": "n", "plural": "-", "meaning": "what cannot be put into words", "note": "unsäglich: unspeakable, unutterable."}
+    ]},
+    {"id": "l4.008", "en": "But I believe all the same that you need not remain without a resolution if you hold to things that are like those in which my eyes now find rest.", "glosses": [
+      {"text": "nicht … müssen", "lemma": "nicht müssen", "pos": "phrase", "meaning": "need not", "note": "nicht müssen = not have to. ‘Must not’ would be nicht dürfen."},
+      {"text": "sich an Dinge halten", "lemma": "sich an etwas halten", "pos": "phrase", "meaning": "hold to things, rely on them"},
+      {"text": "sich erholen", "lemma": "sich erholen", "pos": "verb", "meaning": "rest, recover", "note": "an welchen … meine Augen sich erholen = in which my eyes find rest."}
+    ]},
+    {"id": "l4.009", "en": "If you hold to nature, to what is simple in it, to what is small, which hardly anyone sees and which can so unexpectedly become great and immeasurable; if you have this love for what is lowly and, quite simply, as one who serves, try to win the trust of what seems poor: then everything will become easier for you, more unified and somehow more reconciling, not in the intellect perhaps, which stays behind in astonishment, but in your innermost consciousness, wakefulness and knowing.", "glosses": [
+      {"text": "unversehens", "lemma": "unversehens", "pos": "adv", "meaning": "unexpectedly, before one knows it", "note": "A somewhat literary word."},
+      {"text": "Dienender", "lemma": "Dienende", "pos": "noun", "gender": "m", "plural": "Dienenden", "meaning": "one who serves", "note": "Present participle of dienen used as a noun."},
+      {"text": "Wach-sein", "lemma": "Wachsein", "pos": "noun", "gender": "n", "plural": "-", "meaning": "being awake, wakefulness", "note": "Rilke hyphenates it to stress both parts: wach + sein."}
+    ]},
+    {"id": "l4.010", "en": "You are so young, so before any beginning, and I would like to ask you, as well as I can, dear Sir, to have patience with everything unresolved in your heart and to try to hold the questions themselves dear, like rooms that are locked and like books that are written in a very foreign language.", "glosses": [
+      {"text": "vor allem Anfang", "lemma": "vor allem Anfang", "pos": "phrase", "meaning": "before any beginning", "note": "Not the idiom vor allem (above all): here vor + dative, ‘before all beginning’."},
+      {"text": "liebzuhaben", "lemma": "liebhaben", "pos": "verb", "meaning": "to hold dear, be fond of", "note": "zu sits inside the separable verb (today lieb zu haben). Warmer, more intimate than lieben."},
+      {"text": "Stuben", "lemma": "Stube", "pos": "noun", "gender": "f", "plural": "Stuben", "meaning": "rooms", "note": "Old-fashioned, homely word for a room or parlor."}
+    ]},
+    {"id": "l4.011", "en": "Do not search now for the answers that cannot be given to you, because you could not live them.", "glosses": [
+      {"text": "Forschen … nach", "lemma": "nach etwas forschen", "pos": "verb", "meaning": "search for, inquire after"}
+    ]},
+    {"id": "l4.012", "en": "And it is a matter of living everything.", "glosses": [
+      {"text": "es handelt sich darum", "lemma": "sich um etwas handeln", "pos": "phrase", "meaning": "it is a matter of, the point is", "note": "darum points ahead to the zu-clause: alles zu leben."}
+    ]},
+    {"id": "l4.013", "en": "Live the questions now.", "glosses": [
+      {"text": "Leben", "lemma": "leben", "pos": "verb", "meaning": "live (out), live through", "note": "Used with a direct object, etwas leben: Rilke’s bold use."}
+    ]},
+    {"id": "l4.014", "en": "Perhaps then, gradually, without noticing it, you will one distant day live into the answer.", "glosses": [
+      {"text": "eines fernen Tages", "lemma": "eines Tages", "pos": "phrase", "meaning": "one distant day", "note": "Genitive of time, like eines Tages (one day)."},
+      {"text": "leben … hinein", "lemma": "hineinleben", "pos": "verb", "meaning": "live your way into", "note": "Separable verb hineinleben (hinein = into): grow into something by living it."}
+    ]},
+    {"id": "l4.015", "en": "Perhaps you do carry within you the possibility of shaping and forming, as an especially blissful and pure kind of life; train yourself for it – but accept what comes in great trust, and as long as it comes from your will, from some need of your inner being, take it upon yourself and hate nothing.", "glosses": [
+      {"text": "nehmen … hin", "lemma": "hinnehmen", "pos": "verb", "meaning": "accept", "note": "Separable: accept something as it comes, without resisting."},
+      {"text": "Not", "lemma": "Not", "pos": "noun", "gender": "f", "plural": "Nöte", "meaning": "need, inner necessity", "note": "Not English ‘not’: die Not = need, distress."}
+    ]},
+    {"id": "l4.016", "en": "Sex is difficult; yes.", "glosses": [
+      {"text": "Geschlecht", "lemma": "Geschlecht", "pos": "noun", "gender": "n", "plural": "Geschlechter", "meaning": "sex, sexuality", "note": "Can also mean gender, kind or family line; here sexuality."}
+    ]},
+    {"id": "l4.017", "en": "But it is something difficult that has been entrusted to us; almost everything serious is difficult, and everything is serious.", "glosses": [
+      {"text": "Schweres", "lemma": "Schwere", "pos": "noun", "gender": "n", "plural": "-", "meaning": "something difficult", "note": "schwer used as a noun, without article (das Schwere, not die Schwere ‘weight’). A key idea for Rilke."},
+      {"text": "aufgetragen", "lemma": "auftragen", "pos": "verb", "meaning": "assigned, given as a task", "note": "jemandem etwas auftragen = charge someone with something."}
+    ]},
+    {"id": "l4.018", "en": "If you only recognize this and come so far as to win, out of yourself, out of your disposition and nature, out of your experience and childhood and strength, a relationship to sex that is entirely your own (not influenced by convention and custom), then you no longer have to fear losing yourself and becoming unworthy of your best possession.", "glosses": [
+      {"text": "Anlage", "lemma": "Anlage", "pos": "noun", "gender": "f", "plural": "Anlagen", "meaning": "disposition, natural gifts", "note": "Inborn temperament or talent here, not a facility or a park."},
+      {"text": "unwürdig zu werden Ihres besten Besitzes", "lemma": "einer Sache unwürdig werden", "pos": "phrase", "meaning": "to become unworthy of your best possession", "note": "unwürdig takes the genitive; here the genitive comes last, an older word order."}
+    ]},
+    {"id": "l4.019", "en": "Physical delight is an experience of the senses, no different from pure seeing or the pure feeling with which a beautiful fruit fills the tongue; it is a great, infinite experience that is given to us, a knowledge of the world, the fullness and the radiance of all knowledge.", "glosses": [
+      {"text": "Wollust", "lemma": "Wollust", "pos": "noun", "gender": "f", "plural": "Wollüste", "meaning": "sensual delight, voluptuous pleasure", "note": "Strong sensual or sexual pleasure. Rilke uses it without blame."},
+      {"text": "alles Wissens", "lemma": "alles Wissen", "pos": "phrase", "meaning": "of all knowledge", "note": "Older genitive form; today allen Wissens."}
+    ]},
+    {"id": "l4.020", "en": "And that we receive it is not what is bad; what is bad is that almost everyone misuses and squanders this experience and sets it as a stimulant at the tired places of their lives, and as a distraction instead of as a gathering toward high points.", "glosses": [
+      {"text": "vergeuden", "lemma": "vergeuden", "pos": "verb", "meaning": "squander, waste"},
+      {"text": "Zerstreuung", "lemma": "Zerstreuung", "pos": "noun", "gender": "f", "plural": "Zerstreuungen", "meaning": "distraction (literally, scattering)", "note": "Set against Sammlung (gathering, concentration): scattered versus collected."}
+    ]},
+    {"id": "l4.021", "en": "People have, after all, made eating into something else too: want on the one side, excess on the other, have clouded the clarity of this need, and all the deep, simple necessities in which life renews itself have become similarly clouded.", "glosses": [
+      {"text": "Notdürfte", "lemma": "Notdurft", "pos": "noun", "gender": "f", "plural": "Notdürfte", "meaning": "basic needs, necessities", "note": "Archaic; the plural is rare. Today Notdurft mostly means bodily needs."},
+      {"text": "erneuet", "lemma": "erneuern", "pos": "verb", "meaning": "renews", "note": "Old poetic form of erneuert."}
+    ]},
+    {"id": "l4.022", "en": "But the individual can clarify them for himself and live them clearly (and if not the individual, who is too dependent, then at least the solitary one).", "glosses": [
+      {"text": "einzelne", "lemma": "Einzelne", "pos": "noun", "gender": "m", "plural": "Einzelnen", "meaning": "the individual", "note": "Old spelling in lower case; today der Einzelne."},
+      {"text": "so doch", "lemma": "wenn nicht …, so doch …", "pos": "phrase", "meaning": "then at least", "note": "wenn nicht X, so doch Y = if not X, then at least Y."},
+      {"text": "Einsame", "lemma": "Einsame", "pos": "noun", "gender": "m", "plural": "Einsamen", "meaning": "the solitary one", "note": "Adjective einsam used as a noun."}
+    ]},
+    {"id": "l4.023", "en": "He can remember that all beauty in animals and plants is a still, lasting form of love and longing, and he can see the animal as he sees the plant, patiently and willingly uniting and multiplying and growing, not out of physical pleasure, not out of physical pain, bowing to necessities that are greater than pleasure and pain and mightier than will and resistance.", "glosses": [
+      {"text": "Notwendigkeiten sich neigend", "lemma": "sich einer Sache neigen", "pos": "phrase", "meaning": "bowing to necessities", "note": "Dative object put first; sich neigen = bow, yield."},
+      {"text": "denn", "lemma": "denn", "pos": "conj", "meaning": "than", "note": "Older use after a comparative: gewaltiger denn = mightier than (today als)."}
+    ]},
+    {"id": "l4.024", "en": "Oh, that people would receive this mystery, of which the earth is full down to its smallest things, more humbly, and carry it more seriously, endure it and feel how terribly heavy it is, instead of taking it lightly.", "glosses": [
+      {"text": "O daß", "lemma": "o dass", "pos": "phrase", "meaning": "oh, if only", "note": "A wish; the verbs that follow are subjunctive II: empfinge, trüge, ertrüge, fühlte."},
+      {"text": "dessen … voll", "lemma": "einer Sache voll sein", "pos": "phrase", "meaning": "of which … full", "note": "voll can take the genitive: dessen die Erde voll ist = of which the earth is full."},
+      {"text": "ertrüge", "lemma": "ertragen", "pos": "verb", "meaning": "would endure, bear", "note": "Wordplay with trüge (would carry) just before it."}
+    ]},
+    {"id": "l4.025", "en": "That they would be reverent toward their fertility, which is only one, whether it seems spiritual or physical; for spiritual creating, too, stems from the physical, is of one nature with it and only like a quieter, more enraptured and more eternal repetition of bodily delight.", "glosses": [
+      {"text": "ehrfürchtig", "lemma": "ehrfürchtig", "pos": "adj", "meaning": "reverent", "note": "From Ehrfurcht (awe, reverence). ehrfürchtig gegen = reverent toward."},
+      {"text": "geistig", "lemma": "geistig", "pos": "adj", "meaning": "spiritual, of the mind", "note": "Geist covers both mind and spirit."},
+      {"text": "stammt … her", "lemma": "herstammen", "pos": "verb", "meaning": "comes from, derives from"},
+      {"text": "eines Wesens", "lemma": "eines Wesens sein mit", "pos": "phrase", "meaning": "of one nature", "note": "Genitive of quality: eines Wesens mit ihm = of the same nature as it."}
+    ]},
+    {"id": "l4.026", "en": "“The thought of being a creator, of begetting, of shaping” is nothing without its continual, great confirmation and realization in the world, nothing without the thousandfold assent from things and animals – and its enjoyment is so indescribably beautiful and rich only because it is full of inherited memories of the begetting and bearing of millions.", "glosses": [
+      {"text": "zeugen", "lemma": "zeugen", "pos": "verb", "meaning": "beget, father (a child)", "note": "Not ‘testify’ here. Zeugen later in the sentence is the noun: begetting."},
+      {"text": "ererbter", "lemma": "ererbt", "pos": "adj", "meaning": "inherited"}
+    ]},
+    {"id": "l4.027", "en": "In a creator’s thought a thousand forgotten nights of love come alive again and fill it with majesty and height.", "glosses": [
+      {"text": "leben … auf", "lemma": "aufleben", "pos": "verb", "meaning": "come alive again, revive"},
+      {"text": "Hoheit", "lemma": "Hoheit", "pos": "noun", "gender": "f", "plural": "Hoheiten", "meaning": "majesty, loftiness", "note": "Paired with Höhe (height): Hoheit und Höhe."}
+    ]},
+    {"id": "l4.028", "en": "And those who come together in the nights and are entwined in rocking delight do serious work and gather sweetness, depth and strength for the song of some poet to come, who will rise to utter unutterable raptures.", "glosses": [
+      {"text": "die", "lemma": "die", "pos": "pron", "meaning": "those who", "note": "Relative pronoun with no noun before it: die … = those who …"},
+      {"text": "wiegender", "lemma": "wiegend", "pos": "adj", "meaning": "rocking, cradling", "note": "From wiegen = rock (as a cradle), not weigh."},
+      {"text": "Süßigkeiten", "lemma": "Süßigkeit", "pos": "noun", "gender": "f", "plural": "Süßigkeiten", "meaning": "sweetness", "note": "Today the plural means sweets, candy; here an older sense."},
+      {"text": "Wonnen", "lemma": "Wonne", "pos": "noun", "gender": "f", "plural": "Wonnen", "meaning": "raptures, bliss", "note": "unsägliche Wonnen zu sagen: a paradox, to say the unsayable."}
+    ]},
+    {"id": "l4.029", "en": "And they call the future forth; and even if they go astray and embrace blindly, the future comes nevertheless, a new human being rises, and at the bottom of the chance that seems to be enacted here, the law awakens by which a hardy, strong seed pushes its way through to the egg cell that moves openly to meet it.", "glosses": [
+      {"text": "rufen … herbei", "lemma": "herbeirufen", "pos": "verb", "meaning": "call forth, summon"},
+      {"text": "auf dem Grunde", "lemma": "auf dem Grund", "pos": "phrase", "meaning": "at the bottom of, beneath", "note": "Grunde: old dative -e."},
+      {"text": "sich durchdrängt", "lemma": "sich durchdrängen", "pos": "verb", "meaning": "forces its way through", "note": "Separable (drängt sich durch), written as one word at the end of the clause."}
+    ]},
+    {"id": "l4.030", "en": "Do not let yourself be misled by the surfaces; in the depths everything becomes law.", "glosses": [
+      {"text": "beirren", "lemma": "beirren", "pos": "verb", "meaning": "mislead, throw off", "note": "sich nicht beirren lassen = not let oneself be thrown off course."}
+    ]},
+    {"id": "l4.031", "en": "And those who live the mystery falsely and badly (and there are very many of them) lose it only for themselves and yet pass it on, like a sealed letter, without knowing it.", "glosses": [
+      {"text": "geben … weiter", "lemma": "weitergeben", "pos": "verb", "meaning": "pass on"}
+    ]},
+    {"id": "l4.032", "en": "And do not become confused by the multiplicity of names and by the complexity of cases.", "glosses": [
+      {"text": "werden Sie nicht irre an", "lemma": "an etwas irre werden", "pos": "phrase", "meaning": "do not lose your bearings over", "note": "irre werden an = be confused by, lose faith in."}
+    ]},
+    {"id": "l4.033", "en": "Perhaps over everything there is a great motherhood, as a shared longing.", "glosses": []},
+    {"id": "l4.034", "en": "The beauty of the virgin, a being “that (as you so beautifully say) has not yet achieved anything”, is motherhood that senses itself and prepares itself, is anxious and longs.", "glosses": [
+      {"text": "geleistet", "lemma": "leisten", "pos": "verb", "meaning": "achieved, accomplished"},
+      {"text": "ahnt", "lemma": "sich ahnen", "pos": "verb", "meaning": "senses itself (in advance)", "note": "Rare reflexive use of ahnen (have a presentiment). All four verbs share the one sich."}
+    ]},
+    {"id": "l4.035", "en": "And the mother’s beauty is serving motherhood, and in the old woman there is a great memory.", "glosses": [
+      {"text": "der Mutter Schönheit", "lemma": "die Schönheit der Mutter", "pos": "phrase", "meaning": "the mother’s beauty", "note": "Genitive placed before the noun, an older, poetic order."},
+      {"text": "Greisin", "lemma": "Greisin", "pos": "noun", "gender": "f", "plural": "Greisinnen", "meaning": "old woman"}
+    ]},
+    {"id": "l4.036", "en": "And in the man, too, there is motherhood, it seems to me, bodily and spiritual; his begetting is also a kind of giving birth, and it is giving birth when he creates out of innermost fullness.", "glosses": [
+      {"text": "leibliche", "lemma": "leiblich", "pos": "adj", "meaning": "bodily", "note": "From Leib, an older word for body."},
+      {"text": "schafft", "lemma": "schaffen", "pos": "verb", "meaning": "creates", "note": "schaffen, schuf, geschaffen = create (schaffte = managed)."}
+    ]},
+    {"id": "l4.037", "en": "And perhaps the sexes are more closely related than one thinks, and the great renewal of the world will perhaps consist in this, that man and girl, freed from all false feelings and aversions, will seek each other not as opposites but as siblings and neighbors, and will join together as human beings in order to bear in common, simply, seriously and patiently, the heavy sexuality that has been laid upon them.", "glosses": [
+      {"text": "Irrgefühlen", "lemma": "Irrgefühl", "pos": "noun", "gender": "n", "plural": "Irrgefühle", "meaning": "false, misleading feelings", "note": "Rilke’s compound: irr- (astray) + Gefühl."},
+      {"text": "Unlüsten", "lemma": "Unlust", "pos": "noun", "gender": "f", "plural": "Unlüste", "meaning": "aversions, reluctances", "note": "Unlust = lack of desire, displeasure; the plural is unusual."},
+      {"text": "auferlegt", "lemma": "auferlegen", "pos": "verb", "meaning": "laid upon, imposed"}
+    ]},
+    {"id": "l4.038", "en": "But everything that will perhaps one day be possible for many, the solitary one can already prepare and build now with his hands, which err less.", "glosses": [
+      {"text": "einmal", "lemma": "einmal", "pos": "adv", "meaning": "one day, someday", "note": "With the future, einmal means ‘someday’, not ‘once’."}
+    ]},
+    {"id": "l4.039", "en": "Therefore, dear Sir, love your solitude, and bear the pain that it causes you with beautiful-sounding lament.", "glosses": [
+      {"text": "Klage", "lemma": "Klage", "pos": "noun", "gender": "f", "plural": "Klagen", "meaning": "lament", "note": "Also complaint or lawsuit; here a lament, as in poetry."}
+    ]},
+    {"id": "l4.040", "en": "For those who are near you are far, you say, and that shows that it is beginning to grow vast around you.", "glosses": [
+      {"text": "die Ihnen nahe sind", "lemma": "jemandem nahe sein", "pos": "phrase", "meaning": "those who are near you", "note": "die = those who; nahe takes the dative (Ihnen)."},
+      {"text": "weit", "lemma": "weit", "pos": "adj", "meaning": "wide, vast", "note": "es wird weit um Sie: space opens around you."}
+    ]},
+    {"id": "l4.041", "en": "And if your nearness is far, then your expanse is already among the stars and very large; rejoice in your growth, into which, after all, you can take no one with you, and be good to those who stay behind, and be secure and calm before them, and do not torment them with your doubts and do not frighten them with your confidence or joy, which they could not comprehend.", "glosses": [
+      {"text": "freuen Sie sich Ihres Wachstums", "lemma": "sich einer Sache freuen", "pos": "phrase", "meaning": "rejoice in your growth", "note": "Older genitive object; today sich über etwas freuen."},
+      {"text": "erschrecken", "lemma": "erschrecken", "pos": "verb", "meaning": "frighten", "note": "Transitive here (erschreckte): to frighten someone."},
+      {"text": "Zuversicht", "lemma": "Zuversicht", "pos": "noun", "gender": "f", "plural": "-", "meaning": "confidence, hopeful trust"}
+    ]},
+    {"id": "l4.042", "en": "Seek with them some simple and faithful togetherness that need not necessarily change when you yourself become different and different again; love in them life in a strange form, and be forbearing toward the aging people, who fear the aloneness that you trust.", "glosses": [
+      {"text": "Gemeinsamkeit", "lemma": "Gemeinsamkeit", "pos": "noun", "gender": "f", "plural": "Gemeinsamkeiten", "meaning": "togetherness, common ground", "note": "The opposite of Einsamkeit. Today it usually means ‘something in common’."},
+      {"text": "Nachsicht", "lemma": "Nachsicht", "pos": "noun", "gender": "f", "plural": "-", "meaning": "forbearance, indulgence", "note": "Nachsicht haben gegen/mit = be lenient with."},
+      {"text": "Alleinsein", "lemma": "Alleinsein", "pos": "noun", "gender": "n", "plural": "-", "meaning": "being alone, aloneness"}
+    ]},
+    {"id": "l4.043", "en": "Avoid feeding material to that drama which is always strung between parents and children; it uses up much of the children’s strength and consumes the love of the old, which works and warms even when it does not comprehend.", "glosses": [
+      {"text": "Stoff zuzuführen", "lemma": "einer Sache Stoff zuführen", "pos": "phrase", "meaning": "to feed material to", "note": "jenem Drama (dative) receives it; Stoff = material, fuel."},
+      {"text": "zehrt … auf", "lemma": "aufzehren", "pos": "verb", "meaning": "consumes, wears away"}
+    ]},
+    {"id": "l4.044", "en": "Ask no advice of them and count on no understanding; but believe in a love that is kept for you like an inheritance, and trust that in this love there is a strength and a blessing out of which you do not have to go in order to go very far!", "glosses": [
+      {"text": "Erbschaft", "lemma": "Erbschaft", "pos": "noun", "gender": "f", "plural": "Erbschaften", "meaning": "inheritance"}
+    ]},
+    {"id": "l4.045", "en": "It is good that for now you are flowing into a profession that makes you independent and puts you entirely on your own, in every sense.", "glosses": [
+      {"text": "münden", "lemma": "münden", "pos": "verb", "meaning": "flow into", "note": "Normally of rivers: in etwas münden = flow into it."},
+      {"text": "selbständig", "lemma": "selbstständig", "pos": "adj", "meaning": "independent", "note": "Both selbständig and selbstständig are correct today."},
+      {"text": "auf sich selbst stellt", "lemma": "jemanden auf sich selbst stellen", "pos": "phrase", "meaning": "puts (you) on your own", "note": "Makes someone rely only on themselves."}
+    ]},
+    {"id": "l4.046", "en": "Wait patiently to see whether your innermost life feels confined by the form of this profession.", "glosses": [
+      {"text": "Warten … ab", "lemma": "abwarten", "pos": "verb", "meaning": "wait and see"},
+      {"text": "beschränkt", "lemma": "beschränken", "pos": "verb", "meaning": "confined, restricted"}
+    ]},
+    {"id": "l4.047", "en": "I consider it very difficult and very demanding, since it is weighed down by great conventions and leaves almost no room for a personal conception of its tasks.", "glosses": [
+      {"text": "halte ihn für", "lemma": "jemanden für etwas halten", "pos": "phrase", "meaning": "consider it (to be)"},
+      {"text": "Auffassung", "lemma": "Auffassung", "pos": "noun", "gender": "f", "plural": "Auffassungen", "meaning": "conception, interpretation"}
+    ]},
+    {"id": "l4.048", "en": "But your solitude will be a hold and a home for you even amid very unfamiliar circumstances, and out of it you will find all your ways.", "glosses": [
+      {"text": "inmitten", "lemma": "inmitten", "pos": "prep", "meaning": "in the midst of", "note": "Takes the genitive: inmitten sehr fremder Verhältnisse."},
+      {"text": "Verhältnisse", "lemma": "Verhältnis", "pos": "noun", "gender": "n", "plural": "Verhältnisse", "meaning": "circumstances, conditions", "note": "In the plural: circumstances. The singular Verhältnis (relationship) came earlier in this letter."},
+      {"text": "Halt", "lemma": "Halt", "pos": "noun", "gender": "m", "plural": "-", "meaning": "hold, support", "note": "Something to hold on to. Halt und Heimat: alliteration."}
+    ]},
+    {"id": "l4.049", "en": "All my wishes are ready to accompany you, and my trust is with you.", "glosses": []},
+    {"id": "l4.050", "en": "Yours,", "glosses": []},
+    {"id": "l4.051", "en": "Rainer Maria Rilke", "glosses": []}
+  ]
+}

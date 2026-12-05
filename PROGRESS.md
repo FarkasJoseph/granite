@@ -6,6 +6,6 @@
 - [x] Split into 440 sentences (intro + 10 letters + Kappus's sonnet), join check passes.
 - [x] UX research notes in `docs/ux-notes.md`.
 - [ ] Translation + glosses (running: translate, then accuracy / gloss / English reviews, then consistency)
-- [ ] App build
-- [ ] Device QA
+- [x] App build: library, contents, reader with three modes, glosses, saved words with Anki export, read aloud, offline service worker. Lighthouse: accessibility 100, best practices 100, layout shift 0.
+- [ ] Device QA (in progress; issues and fixes logged in `qa/ux-log.md`)
 - [ ] Deploy

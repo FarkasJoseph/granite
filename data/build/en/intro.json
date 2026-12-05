@@ -1,0 +1,448 @@
+{
+  "section": "intro",
+  "sentences": [
+    {
+      "id": "intro.001",
+      "en": "It was in the late autumn of 1902 – I was sitting in the park of the Military Academy in Wiener-Neustadt under ancient chestnut trees, reading a book.",
+      "glosses": [
+        {
+          "text": "uralten",
+          "lemma": "uralt",
+          "pos": "adj",
+          "meaning": "ancient, age-old",
+          "note": "ur- intensifies: alt = old, uralt = very old."
+        },
+        {
+          "text": "Kastanien",
+          "lemma": "Kastanie",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Kastanien",
+          "meaning": "chestnut trees"
+        }
+      ]
+    },
+    {
+      "id": "intro.002",
+      "en": "So deeply was I absorbed in my reading that I hardly noticed when the only non-officer among our professors, the learned and kindly academy chaplain Horaček, came over to join me.",
+      "glosses": [
+        {
+          "text": "Lektüre",
+          "lemma": "Lektüre",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Lektüren",
+          "meaning": "reading (what one is reading)",
+          "note": "False friend: not ‘lecture’ (that is Vorlesung)."
+        },
+        {
+          "text": "daß",
+          "lemma": "dass",
+          "pos": "conj",
+          "meaning": "that",
+          "note": "Old spelling of dass. Before the 1996 spelling reform ß was also written after a short vowel: muß = muss, wußte = wusste."
+        },
+        {
+          "text": "sich zu mir gesellte",
+          "lemma": "sich gesellen zu",
+          "pos": "verb",
+          "meaning": "came to join me",
+          "note": "Literary. The verb sits at the end of the wie-clause."
+        }
+      ]
+    },
+    {
+      "id": "intro.003",
+      "en": "He took the volume out of my hand, looked at the cover and shook his head.",
+      "glosses": [
+        {
+          "text": "Band",
+          "lemma": "Band",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Bände",
+          "meaning": "volume, book",
+          "note": "der Band = volume; das Band = ribbon, bond."
+        },
+        {
+          "text": "Umschlag",
+          "lemma": "Umschlag",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Umschläge",
+          "meaning": "cover (of a book)",
+          "note": "Also ‘envelope’, as later in this introduction."
+        }
+      ]
+    },
+    {
+      "id": "intro.004",
+      "en": "“Poems by Rainer Maria Rilke?” he asked thoughtfully.",
+      "glosses": []
+    },
+    {
+      "id": "intro.005",
+      "en": "He then opened the book here and there, skimmed a few verses, gazed musingly into the distance and finally nodded.",
+      "glosses": [
+        {
+          "text": "blätterte … auf",
+          "lemma": "aufblättern",
+          "pos": "verb",
+          "meaning": "opened (a book) at a page",
+          "note": "Separable verb, split into blätterte … auf."
+        },
+        {
+          "text": "sinnend",
+          "lemma": "sinnen",
+          "pos": "adv",
+          "meaning": "musingly, lost in thought",
+          "note": "Present participle of the literary verb sinnen, to muse."
+        },
+        {
+          "text": "ins Weite",
+          "lemma": "ins Weite",
+          "pos": "phrase",
+          "meaning": "into the distance"
+        }
+      ]
+    },
+    {
+      "id": "intro.006",
+      "en": "“So the pupil René Rilke has become a poet, then.”",
+      "glosses": [
+        {
+          "text": "aus … geworden",
+          "lemma": "aus jemandem werden",
+          "pos": "phrase",
+          "meaning": "(someone) has become",
+          "note": "aus X ist Y geworden = X has turned into Y."
+        },
+        {
+          "text": "Zögling",
+          "lemma": "Zögling",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Zöglinge",
+          "meaning": "pupil at a boarding school",
+          "note": "Dated: a young person placed in an institution to be brought up."
+        },
+        {
+          "text": "also",
+          "lemma": "also",
+          "pos": "particle",
+          "meaning": "so, then (drawing a conclusion)",
+          "note": "False friend: not English ‘also’ (that is auch)."
+        }
+      ]
+    },
+    {
+      "id": "intro.007",
+      "en": "And I heard about the slender, pale boy whom his parents had placed, more than fifteen years before, in the military junior school in Sankt-Pölten, so that he would later become an officer.",
+      "glosses": [
+        {
+          "text": "Knaben",
+          "lemma": "Knabe",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Knaben",
+          "meaning": "boy",
+          "note": "Literary, dated word for Junge."
+        },
+        {
+          "text": "Militär-Unterrealschule",
+          "lemma": "Militär-Unterrealschule",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Militär-Unterrealschulen",
+          "meaning": "military junior school (cadet school)",
+          "note": "A Realschule taught modern subjects rather than Latin and Greek; Unter- = the lower years."
+        },
+        {
+          "text": "werde",
+          "lemma": "werden",
+          "pos": "verb",
+          "meaning": "would become",
+          "note": "Subjunctive I after damit: formal and dated. Today usually damit er … wird."
+        }
+      ]
+    },
+    {
+      "id": "intro.008",
+      "en": "At that time Horaček had served there as the institution’s chaplain, and he still remembered the former pupil clearly.",
+      "glosses": [
+        {
+          "text": "Anstaltsgeistlicher",
+          "lemma": "Anstaltsgeistliche",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Anstaltsgeistlichen",
+          "meaning": "chaplain of the institution",
+          "note": "Adjective used as a noun (der Geistliche, ein Geistlicher = clergyman), so its ending changes."
+        },
+        {
+          "text": "gewirkt",
+          "lemma": "wirken",
+          "pos": "verb",
+          "meaning": "served, worked (in a post)",
+          "note": "Here wirken = be active somewhere in a post, not ‘seem’."
+        },
+        {
+          "text": "entsann sich",
+          "lemma": "sich entsinnen",
+          "pos": "verb",
+          "meaning": "remembered",
+          "note": "Literary; takes the genitive: sich des Zöglings entsinnen."
+        }
+      ]
+    },
+    {
+      "id": "intro.009",
+      "en": "He described him as a quiet, serious, highly gifted boy who liked to keep to himself, patiently bore the constraint of boarding-school life and after the fourth year moved up with the others to the military upper school, which was in Mährisch-Weißkirchen.",
+      "glosses": [
+        {
+          "text": "sich gerne abseits hielt",
+          "lemma": "sich abseits halten",
+          "pos": "phrase",
+          "meaning": "liked to keep to himself",
+          "note": "abseits = apart, off to the side."
+        }
+      ]
+    },
+    {
+      "id": "intro.010",
+      "en": "There, however, his constitution proved not robust enough, which is why his parents took him out of the institution and let him continue his studies at home in Prague.",
+      "glosses": [
+        {
+          "text": "freilich",
+          "lemma": "freilich",
+          "pos": "adv",
+          "meaning": "however, to be sure",
+          "note": "Concedes a point; a little old-fashioned."
+        },
+        {
+          "text": "erwies sich … als",
+          "lemma": "sich erweisen als",
+          "pos": "verb",
+          "meaning": "proved to be"
+        }
+      ]
+    },
+    {
+      "id": "intro.011",
+      "en": "How the outward course of his life had taken shape after that, Horaček could tell no more.",
+      "glosses": [
+        {
+          "text": "sich … gestaltet",
+          "lemma": "sich gestalten",
+          "pos": "verb",
+          "meaning": "taken shape, turned out"
+        },
+        {
+          "text": "wußte … zu berichten",
+          "lemma": "zu berichten wissen",
+          "pos": "phrase",
+          "meaning": "was able to tell",
+          "note": "wissen + zu + infinitive = know how to, be able to. wußte: old spelling of wusste."
+        }
+      ]
+    },
+    {
+      "id": "intro.012",
+      "en": "After all this it is surely understandable that I decided that very same hour to send my attempts at poetry to Rainer Maria Rilke and to ask him for his judgment.",
+      "glosses": [
+        {
+          "text": "noch in derselben Stunde",
+          "lemma": "noch in derselben Stunde",
+          "pos": "phrase",
+          "meaning": "that very same hour"
+        },
+        {
+          "text": "beschloß",
+          "lemma": "beschließen",
+          "pos": "verb",
+          "meaning": "decided",
+          "note": "Old spelling of beschloss."
+        }
+      ]
+    },
+    {
+      "id": "intro.013",
+      "en": "Not yet twenty, and barely on the threshold of a profession that I felt to be the very opposite of my inclinations, I hoped, if with anyone at all, then with the poet of the book “Mir zur Feier”, to find understanding.",
+      "glosses": [
+        {
+          "text": "Neigungen",
+          "lemma": "Neigung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Neigungen",
+          "meaning": "inclinations, leanings"
+        },
+        {
+          "text": "entgegengesetzt",
+          "lemma": "entgegengesetzt",
+          "pos": "adj",
+          "meaning": "opposite, contrary (to)",
+          "note": "Takes the dative: meinen Neigungen entgegengesetzt = opposed to my inclinations."
+        },
+        {
+          "text": "wenn überhaupt",
+          "lemma": "wenn überhaupt",
+          "pos": "phrase",
+          "meaning": "if at all",
+          "note": "wenn überhaupt bei jemandem, so bei … = if with anyone at all, then with …"
+        },
+        {
+          "text": "Mir zur Feier",
+          "lemma": "Mir zur Feier",
+          "pos": "phrase",
+          "meaning": "title: ‘In Celebration of Me’",
+          "note": "An early collection of Rilke’s poems (1899)."
+        }
+      ]
+    },
+    {
+      "id": "intro.014",
+      "en": "And without my really having meant to, a covering letter came into being to go with my verses, one in which I revealed myself to another human being more unreservedly than ever before or ever after.",
+      "glosses": [
+        {
+          "text": "rückhaltlos",
+          "lemma": "rückhaltlos",
+          "pos": "adj",
+          "meaning": "without reserve"
+        },
+        {
+          "text": "offenbarte",
+          "lemma": "sich offenbaren",
+          "pos": "verb",
+          "meaning": "revealed (myself)",
+          "note": "sich jemandem offenbaren (dative) = open one’s heart to someone."
+        }
+      ]
+    },
+    {
+      "id": "intro.015",
+      "en": "Many weeks passed before an answer came.",
+      "glosses": []
+    },
+    {
+      "id": "intro.016",
+      "en": "The blue-sealed letter showed the postmark of Paris, weighed heavy in the hand and displayed on the envelope the same clear, beautiful and sure handwriting in which the text had been set down from the first line to the last.",
+      "glosses": [
+        {
+          "text": "Schreiben",
+          "lemma": "Schreiben",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Schreiben",
+          "meaning": "letter",
+          "note": "Formal noun made from the verb schreiben."
+        },
+        {
+          "text": "wies",
+          "lemma": "weisen",
+          "pos": "verb",
+          "meaning": "showed, bore",
+          "note": "Older use of weisen = show; today aufweisen or zeigen."
+        },
+        {
+          "text": "Züge",
+          "lemma": "Zug",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Züge",
+          "meaning": "strokes of handwriting, hand",
+          "note": "Short for Schriftzüge."
+        }
+      ]
+    },
+    {
+      "id": "intro.017",
+      "en": "With this began my regular correspondence with Rainer Maria Rilke, which lasted until 1908 and then gradually trickled away, because life carried me off into the very regions from which the poet’s warm, tender and touching care had wanted to protect me.",
+      "glosses": [
+        {
+          "text": "hob … an",
+          "lemma": "anheben",
+          "pos": "verb",
+          "meaning": "began",
+          "note": "Literary sense of anheben; separable verb split into hob … an."
+        },
+        {
+          "text": "währte",
+          "lemma": "währen",
+          "pos": "verb",
+          "meaning": "lasted",
+          "note": "Literary for dauern."
+        },
+        {
+          "text": "versickerte",
+          "lemma": "versickern",
+          "pos": "verb",
+          "meaning": "trickled away",
+          "note": "Like water seeping into the ground."
+        },
+        {
+          "text": "vor denen … bewahren",
+          "lemma": "bewahren vor",
+          "pos": "verb",
+          "meaning": "protect from (which)",
+          "note": "jemanden vor etwas bewahren = protect someone from something. hatte bewahren wollen = had wanted to protect."
+        }
+      ]
+    },
+    {
+      "id": "intro.018",
+      "en": "But that is not important.",
+      "glosses": []
+    },
+    {
+      "id": "intro.019",
+      "en": "Only the ten letters that follow here are important, important for an understanding of the world in which Rainer Maria Rilke lived and created, and important too for many who are growing and becoming, today and tomorrow.",
+      "glosses": [
+        {
+          "text": "Allein",
+          "lemma": "allein",
+          "pos": "adv",
+          "meaning": "only, alone",
+          "note": "Here ‘only’; as a conjunction allein can also mean ‘but’."
+        },
+        {
+          "text": "Wachsende und Werdende",
+          "lemma": "der Wachsende, der Werdende",
+          "pos": "phrase",
+          "meaning": "people who are growing and becoming",
+          "note": "Present participles used as nouns."
+        }
+      ]
+    },
+    {
+      "id": "intro.020",
+      "en": "And where someone great and unique speaks, the small must keep silent.",
+      "glosses": [
+        {
+          "text": "Einmaliger",
+          "lemma": "einmalig",
+          "pos": "adj",
+          "meaning": "unique (person)",
+          "note": "Adjective used as a noun: ein Großer und Einmaliger = someone great and unique."
+        },
+        {
+          "text": "haben … zu schweigen",
+          "lemma": "zu schweigen haben",
+          "pos": "phrase",
+          "meaning": "must keep silent",
+          "note": "haben + zu + infinitive = must, have to."
+        }
+      ]
+    },
+    {
+      "id": "intro.021",
+      "en": "Berlin, June 1929",
+      "glosses": []
+    },
+    {
+      "id": "intro.022",
+      "en": "Franz Xaver Kappus",
+      "glosses": []
+    }
+  ]
+}

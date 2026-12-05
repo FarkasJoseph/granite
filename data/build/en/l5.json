@@ -1,0 +1,87 @@
+{
+  "section": "l5",
+  "sentences": [
+    {"id": "l5.001", "en": "Rome, 29 October 1903", "glosses": []},
+    {"id": "l5.002", "en": "Dear Sir,", "glosses": []},
+    {"id": "l5.003", "en": "I received your letter of 29 August in Florence, and now – only after two months – I am telling you of it.", "glosses": [
+      {"text": "empfing", "lemma": "empfangen", "pos": "verb", "meaning": "received", "note": "Strong verb: empfangen, empfing, empfangen."},
+      {"text": "erst", "lemma": "erst", "pos": "adv", "meaning": "only, not until", "note": "nach zwei Monaten erst: only after two months, later than it should have been."}
+    ]},
+    {"id": "l5.004", "en": "Do forgive this tardiness – but I do not like writing letters while traveling, because for writing letters I need more than the most essential tools: some stillness and solitude and an hour that is not too foreign.", "glosses": [
+      {"text": "Säumigkeit", "lemma": "Säumigkeit", "pos": "noun", "gender": "f", "plural": "-", "meaning": "tardiness, delay", "note": "From säumig (late, behind with something). Formal and rare today."},
+      {"text": "allernötigste", "lemma": "nötig", "pos": "adj", "meaning": "most essential of all", "note": "aller- in front of a superlative makes it stronger: the very most necessary."}
+    ]},
+    {"id": "l5.005", "en": "We arrived in Rome about six weeks ago, at a time when it was still the empty, the hot, the fever-notorious Rome, and this circumstance, together with other practical difficulties in settling in, contributed to the fact that the unrest around us would not come to an end and that the foreignness lay upon us with the burden of homelessness.", "glosses": [
+      {"text": "trafen … ein", "lemma": "eintreffen", "pos": "verb", "meaning": "arrived", "note": "Separable verb in the past tense, split across the clause."},
+      {"text": "fieberverrufene", "lemma": "fieberverrufen", "pos": "adj", "meaning": "notorious for fever", "note": "Rilke’s compound: Fieber + verrufen (of bad repute). Rome was known for malaria in late summer."},
+      {"text": "trug … bei", "lemma": "beitragen", "pos": "verb", "meaning": "contributed", "note": "Separable verb split across the clause: dazu beitragen, daß … = contribute to the fact that …"},
+      {"text": "Fremde", "lemma": "Fremde", "pos": "noun", "gender": "f", "plural": "-", "meaning": "being abroad, foreignness", "note": "die Fremde = foreign parts, life away from home. Not ‘the stranger’ here."}
+    ]},
+    {"id": "l5.006", "en": "To this must also be added that Rome (when one does not know it yet) seems crushingly sad in the first days: through the lifeless and gloomy museum atmosphere that it breathes out, through the abundance of its unearthed and laboriously maintained pasts (on which a small present feeds), through the nameless overestimation, supported by scholars and philologists and imitated by the habitual travelers to Italy, of all these disfigured and spoiled things, which are after all, at bottom, nothing more than chance remnants of another time and of a life that is not ours and is not meant to be ours.", "glosses": [
+      {"text": "Dazu ist noch zu rechnen", "lemma": "dazu rechnen", "pos": "phrase", "meaning": "to this must be added", "note": "sein + zu + infinitive = must be done. Literally ‘to this is still to be counted’."},
+      {"text": "wirkt", "lemma": "wirken", "pos": "verb", "meaning": "seems, comes across as", "note": "wirken + adjective: give an impression, e.g. traurig wirken = seem sad."},
+      {"text": "hervorgeholten", "lemma": "hervorholen", "pos": "verb", "meaning": "brought out, dug up", "note": "Past participle used as an adjective."}
+    ]},
+    {"id": "l5.007", "en": "Finally, after weeks of daily resistance, one finds one’s way, though still a little confused, back to oneself, and one says to oneself: no, there is no more beauty here than elsewhere, and all these objects, admired on and on by generations, which hired hands have mended and added to, mean nothing, are nothing, and have no heart and no value – but there is much beauty here, because everywhere there is much beauty.", "glosses": [
+      {"text": "Abwehr", "lemma": "Abwehr", "pos": "noun", "gender": "f", "plural": "-", "meaning": "resistance, warding off"},
+      {"text": "findet … zurück", "lemma": "zurückfinden", "pos": "verb", "meaning": "finds one’s way back", "note": "Separable. sich zu sich selber zurückfinden = find one’s way back to oneself."},
+      {"text": "Handlangerhände", "lemma": "Handlangerhand", "pos": "noun", "gender": "f", "plural": "Handlangerhände", "meaning": "hands of hired laborers", "note": "Handlanger = unskilled helper; scornful here, like ‘hack’. Rilke’s compound."}
+    ]},
+    {"id": "l5.008", "en": "Waters infinitely full of life go over the old aqueducts into the great city and dance in the many squares over white stone basins and spread out in wide, spacious pools and rush by day and raise their rushing to the night, which here is great and starry and soft with winds.", "glosses": [
+      {"text": "Schalen", "lemma": "Schale", "pos": "noun", "gender": "f", "plural": "Schalen", "meaning": "basins, bowls (of fountains)"},
+      {"text": "rauschen", "lemma": "rauschen", "pos": "verb", "meaning": "rush, make a rushing sound", "note": "The sound of moving water or wind. das Rauschen = that sound."},
+      {"text": "gestirnt", "lemma": "gestirnt", "pos": "adj", "meaning": "starry", "note": "Literary, from Gestirn (star, heavenly body)."}
+    ]},
+    {"id": "l5.009", "en": "And there are gardens here, unforgettable avenues and stairways, stairways devised by Michelangelo, stairways built on the model of downward-gliding waters – broad in their descent, giving birth to step from step like wave from wave.", "glosses": [
+      {"text": "Alleen", "lemma": "Allee", "pos": "noun", "gender": "f", "plural": "Alleen", "meaning": "tree-lined avenues", "note": "False friend: an Allee is a road lined with trees, not an alley."},
+      {"text": "ersonnen", "lemma": "ersinnen", "pos": "verb", "meaning": "devised, conceived", "note": "Literary. Past participle of ersinnen."},
+      {"text": "Gefäll", "lemma": "Gefälle", "pos": "noun", "gender": "n", "plural": "Gefälle", "meaning": "slope, descent", "note": "Gefäll is an older short form of Gefälle."},
+      {"text": "gebärend", "lemma": "gebären", "pos": "verb", "meaning": "giving birth to", "note": "Present participle: Stufe aus Stufe gebärend = bringing forth step from step."}
+    ]},
+    {"id": "l5.010", "en": "Through such impressions one collects oneself, wins oneself back from the demanding multitude that speaks and chatters there (and how talkative it is!), and slowly learns to recognize the very few things in which there endures something eternal that one can love, and something solitary in which one can quietly take part.", "glosses": [
+      {"text": "sammelt man sich", "lemma": "sich sammeln", "pos": "phrase", "meaning": "one collects oneself", "note": "sich sammeln: grow calm and composed again."},
+      {"text": "anspruchsvollen Vielen", "lemma": "das anspruchsvolle Viele", "pos": "phrase", "meaning": "the demanding multitude (of things)", "note": "das Viele = ‘the many’, the mass of things. anspruchsvoll = demanding, pretentious."},
+      {"text": "Ewiges", "lemma": "Ewige", "pos": "noun", "gender": "n", "plural": "-", "meaning": "something eternal", "note": "Adjective used as a noun without article. Einsames later in the sentence works the same way."},
+      {"text": "daran", "lemma": "daran", "pos": "adv", "meaning": "in which", "note": "Older relative use: daran = an dem, as in teilnehmen an (take part in)."}
+    ]},
+    {"id": "l5.011", "en": "I am still living in the city, on the Capitol, not far from the most beautiful equestrian statue that has been preserved for us from Roman art – that of Marcus Aurelius; but in a few weeks I will move into a quiet, simple room, an old loggia that lies lost deep within a large park, hidden from the city, its noise and chance.", "glosses": [
+      {"text": "Reiterbilde", "lemma": "Reiterbild", "pos": "noun", "gender": "n", "plural": "Reiterbilder", "meaning": "equestrian statue", "note": "Old dative ending -e (today: dem Reiterbild)."},
+      {"text": "beziehen", "lemma": "beziehen", "pos": "verb", "meaning": "move into", "note": "Not ‘relate’ here: eine Wohnung beziehen = move into a home."},
+      {"text": "Altan", "lemma": "Altan", "pos": "noun", "gender": "m", "plural": "Altane", "meaning": "loggia, open raised balcony", "note": "Old-fashioned word for a balcony or terrace built on supports."},
+      {"text": "verborgen", "lemma": "verbergen", "pos": "verb", "meaning": "hidden (from)", "note": "Past participle. verborgen + dative = hidden from: der Stadt, ihrem Geräusch und Zufall."}
+    ]},
+    {"id": "l5.012", "en": "There I will live the whole winter and delight in the great stillness, from which I expect the gift of good and industrious hours ...", "glosses": [
+      {"text": "freuen an", "lemma": "sich an etwas freuen", "pos": "phrase", "meaning": "delight in", "note": "sich freuen an + dative: enjoy something present. sich freuen auf = look forward to."},
+      {"text": "tüchtiger", "lemma": "tüchtig", "pos": "adj", "meaning": "industrious, capable", "note": "Hours in which good work gets done."}
+    ]},
+    {"id": "l5.013", "en": "From there, where I will be more at home, I will write you a longer letter, in which there will also be talk of your letter.", "glosses": [
+      {"text": "darin", "lemma": "darin", "pos": "adv", "meaning": "in which", "note": "Older use as a relative word. Today: in dem."},
+      {"text": "Schreiben", "lemma": "Schreiben", "pos": "noun", "gender": "n", "plural": "Schreiben", "meaning": "letter", "note": "das Schreiben: a formal word for a letter, not ‘writing’ here."},
+      {"text": "die Rede sein", "lemma": "von etwas die Rede sein", "pos": "phrase", "meaning": "be talked about", "note": "von etwas ist die Rede = something is discussed."}
+    ]},
+    {"id": "l5.014", "en": "Today I must only tell you (and perhaps it is wrong that I have not done this sooner) that the book announced in your letter (which was to contain work of yours) has not arrived here.", "glosses": [
+      {"text": "daß", "lemma": "dass", "pos": "conj", "meaning": "that", "note": "Old spelling of dass. Before the 1996 spelling reform ß was also written after a short vowel: muß = muss, wußte = wusste."},
+      {"text": "angekündigte", "lemma": "ankündigen", "pos": "verb", "meaning": "announced", "note": "Extended participle: das in Ihrem Briefe angekündigte Buch = the book announced in your letter."}
+    ]},
+    {"id": "l5.015", "en": "Has it gone back to you, perhaps from Worpswede?", "glosses": [
+      {"text": "Worpswede", "lemma": "Worpswede", "pos": "noun", "gender": "n", "plural": "-", "meaning": "Worpswede (village)", "note": "Artists’ colony near Bremen where Rilke had lived."}
+    ]},
+    {"id": "l5.016", "en": "(For one is not allowed to forward parcels abroad.)", "glosses": [
+      {"text": "nachsenden", "lemma": "nachsenden", "pos": "verb", "meaning": "forward (mail)", "note": "Send on to someone’s new address."}
+    ]},
+    {"id": "l5.017", "en": "This possibility is the most favorable one, and I would be glad to have it confirmed.", "glosses": [
+      {"text": "bestätigt wüßte", "lemma": "bestätigt wissen", "pos": "phrase", "meaning": "would know (it) confirmed", "note": "wüßte: subjunctive II of wissen ; old spelling of wüsste. A polite wish."}
+    ]},
+    {"id": "l5.018", "en": "Hopefully it is not a case of loss – which, given Italian postal conditions, is after all no exception – unfortunately.", "glosses": [
+      {"text": "handelt es sich … um", "lemma": "sich um etwas handeln", "pos": "phrase", "meaning": "be a matter of", "note": "es handelt sich um = it is a question of."},
+      {"text": "ja", "lemma": "ja", "pos": "particle", "meaning": "after all, as is well known", "note": "Unstressed ja points to something both writer and reader know."}
+    ]},
+    {"id": "l5.019", "en": "I would gladly have received this book too (like everything that gives some sign of you); and verses that have come into being in the meantime I will always (if you entrust them to me) read and read again and experience, as well and as warmly as I can.", "glosses": [
+      {"text": "hätte … gern empfangen", "lemma": "gern empfangen haben", "pos": "phrase", "meaning": "would gladly have received", "note": "Subjunctive II of the past: a wish about something that did not happen."},
+      {"text": "anvertrauen", "lemma": "anvertrauen", "pos": "verb", "meaning": "entrust", "note": "jemandem etwas anvertrauen. Note the order mir sie; today usually sie mir."}
+    ]},
+    {"id": "l5.020", "en": "With wishes and greetings", "glosses": []},
+    {"id": "l5.021", "en": "Yours,", "glosses": []},
+    {"id": "l5.022", "en": "Rainer Maria Rilke", "glosses": []}
+  ]
+}

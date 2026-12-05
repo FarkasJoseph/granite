@@ -21,7 +21,7 @@ export function save(key, value) {
 const DEFAULT_SETTINGS = {
   theme: 'auto',      // auto | light | sepia | dark
   size: 0,            // step index, see SIZE_STEPS
-  face: 'source',     // source | garamond
+  face: 'garamond',   // garamond | source
   mode: 'reveal',     // reveal | interleaved | parallel
   glossMarks: true,
   sidebar: true,

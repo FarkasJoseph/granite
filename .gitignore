@@ -6,3 +6,5 @@ sources/rilke-de/
 qa/screenshots/
 qa/contact-sheet.html
 qa/last-run.txt
+qa/demo/
+.claude/

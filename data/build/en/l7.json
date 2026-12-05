@@ -1,0 +1,225 @@
+{"section": "l7", "sentences": [
+{"id": "l7.001", "en": "Rome, 14 May 1904", "glosses": []},
+{"id": "l7.002", "en": "My dear Mr. Kappus,", "glosses": []},
+{"id": "l7.003", "en": "a great deal of time has gone by since I received your last letter.", "glosses": [
+  {"text": "hingegangen", "lemma": "hingehen", "pos": "verb", "meaning": "gone by, passed", "note": "Of time: a literary alternative to vergangen."}
+]},
+{"id": "l7.004", "en": "Do not hold that against me; first it was work, then disruption and finally poor health that kept me again and again from this answer, which (that was how I wanted it) was to come to you out of calm and good days.", "glosses": [
+  {"text": "Tragen … nach", "lemma": "nachtragen", "pos": "verb", "meaning": "hold (it) against (me)", "note": "jemandem etwas nachtragen: bear someone a grudge. Separable, split by the imperative."},
+  {"text": "abhielt", "lemma": "abhalten", "pos": "verb", "meaning": "kept (me) from", "note": "abhalten von: keep someone from something. In a subordinate clause the prefix stays attached."}
+]},
+{"id": "l7.005", "en": "Now I feel somewhat better again (the beginning of spring, with its nasty, moody transitions, made itself badly felt here too) and am getting around to greeting you, dear Mr. Kappus, and telling you (which I do so very gladly) this and that in reply to your letter, as well as I know how.", "glosses": [
+  {"text": "arg", "lemma": "arg", "pos": "adv", "meaning": "badly, severely", "note": "Old-fashioned or southern German for sehr, schlimm."},
+  {"text": "komme dazu", "lemma": "dazu kommen", "pos": "phrase", "meaning": "get around to (doing)", "note": "dazu kommen, etwas zu tun: finally find the time to do something."}
+]},
+{"id": "l7.006", "en": "You see: I have copied out your sonnet, because I found that it is beautiful and simple and born in the form in which it walks with such quiet poise.", "glosses": [
+  {"text": "daß", "lemma": "dass", "pos": "conj", "meaning": "that", "note": "Old spelling of dass. Before the 1996 spelling reform ß was also written after a short vowel: muß = muss, wußte = wusste."},
+  {"text": "Anstand", "lemma": "Anstand", "pos": "noun", "gender": "m", "plural": "-", "meaning": "poise, dignity, good bearing"}
+]},
+{"id": "l7.007", "en": "These are the best of the verses by you that I have been allowed to read.", "glosses": []},
+{"id": "l7.008", "en": "And now I give you that copy, because I know that it is important and full of new experience to find a work of one’s own again in someone else’s handwriting.", "glosses": [
+  {"text": "Abschrift", "lemma": "Abschrift", "pos": "noun", "gender": "f", "plural": "Abschriften", "meaning": "(handwritten) copy"},
+  {"text": "fremder Niederschrift", "lemma": "fremde Niederschrift", "pos": "phrase", "meaning": "someone else’s handwriting", "note": "fremd here means belonging to another, not ‘foreign’. Niederschrift: something written down."}
+]},
+{"id": "l7.009", "en": "Read the verses as if they were someone else’s, and you will feel in your innermost self how much they are yours. –", "glosses": [
+  {"text": "die Ihrigen", "lemma": "der Ihrige", "pos": "pron", "meaning": "yours, your own", "note": "Formal, old-fashioned for Ihre."}
+]},
+{"id": "l7.010", "en": "It was a joy for me to read this sonnet and your letter often; I thank you for both.", "glosses": []},
+{"id": "l7.011", "en": "And you must not let yourself be unsettled in your solitude by the fact that there is something in you that wishes itself out of it.", "glosses": [
+  {"text": "beirren", "lemma": "beirren", "pos": "verb", "meaning": "unsettle, throw off course", "note": "sich nicht beirren lassen: not let oneself be put off."},
+  {"text": "dadurch, daß", "lemma": "dadurch, dass", "pos": "conj", "meaning": "by the fact that"},
+  {"text": "herauswünscht", "lemma": "sich herauswünschen", "pos": "verb", "meaning": "wishes (itself) out", "note": "sich herauswünschen aus: wish to be out of something. Separable, but kept together in a subordinate clause."}
+]},
+{"id": "l7.012", "en": "This very wish, if you use it calmly and with mastery and like a tool, will help you spread your solitude out over wide land.", "glosses": [
+  {"text": "Gerade", "lemma": "gerade", "pos": "particle", "meaning": "this very, precisely", "note": "Stresses exactly this one. Not ‘straight’ or ‘just now’ here."},
+  {"text": "überlegen", "lemma": "überlegen", "pos": "adj", "meaning": "with mastery, in command", "note": "The adjective ‘superior’, not the verb überlegen (to consider)."},
+  {"text": "ausbreiten helfen", "lemma": "ausbreiten", "pos": "phrase", "meaning": "help (you) spread out", "note": "helfen takes a bare infinitive. über weites Land is moved after the verbs, a free word order Rilke likes."}
+]},
+{"id": "l7.013", "en": "People have (with the help of conventions) resolved everything in the direction of what is easy, and toward the easiest side of what is easy; but it is clear that we must hold to what is difficult; everything living holds to it, everything in nature grows and defends itself in its own way and is something of its own, out of itself, tries to be so at any price and against all resistance.", "glosses": [
+  {"text": "nach dem Leichten hin", "lemma": "das Leichte", "pos": "phrase", "meaning": "toward what is easy", "note": "nach … hin: in the direction of. das Leichte is the opposite of das Schwere."},
+  {"text": "nach des Leichten leichtester Seite", "lemma": "die leichteste Seite des Leichten", "pos": "phrase", "meaning": "toward the easiest side of the easy", "note": "Genitive placed before its noun, an old literary order."},
+  {"text": "ein Eigenes", "lemma": "das Eigene", "pos": "phrase", "meaning": "something of its own, an individual thing"}
+]},
+{"id": "l7.014", "en": "We know little, but that we must hold to difficult things is a certainty that will not leave us; it is good to be solitary, for solitude is difficult; that something is difficult must be one more reason for us to do it.", "glosses": [
+  {"text": "uns zu Schwerem halten", "lemma": "sich zu etwas halten", "pos": "phrase", "meaning": "hold to difficult things", "note": "Schwerem: adjective used as a noun, with no article, dative after zu."},
+  {"text": "Sicherheit", "lemma": "Sicherheit", "pos": "noun", "gender": "f", "plural": "Sicherheiten", "meaning": "certainty", "note": "Here certainty, not safety."}
+]},
+{"id": "l7.015", "en": "To love, too, is good: for love is difficult.", "glosses": []},
+{"id": "l7.016", "en": "Loving, person to person: that is perhaps the most difficult thing assigned to us, the utmost, the final test and trial, the work for which all other work is only preparation.", "glosses": [
+  {"text": "Liebhaben", "lemma": "Liebhaben", "pos": "noun", "gender": "n", "plural": "-", "meaning": "loving, holding dear", "note": "Noun from liebhaben, warmer and more everyday than lieben."},
+  {"text": "aufgegeben", "lemma": "aufgeben", "pos": "verb", "meaning": "assigned (as a task)", "note": "Here ‘set as a task’ (compare Aufgabe), not ‘given up’."}
+]},
+{"id": "l7.017", "en": "That is why young people, who are beginners in everything, do not yet know how to love: they must learn it.", "glosses": [
+  {"text": "können … noch nicht", "lemma": "können", "pos": "verb", "meaning": "do not yet know how (to do it)", "note": "können with a noun object means ‘know how to do’, as in Sie kann Deutsch."}
+]},
+{"id": "l7.018", "en": "With their whole being, with all their strength, gathered around their solitary, anxious, upward-beating heart, they must learn to love.", "glosses": [
+  {"text": "Wesen", "lemma": "Wesen", "pos": "noun", "gender": "n", "plural": "Wesen", "meaning": "being, nature"},
+  {"text": "banges", "lemma": "bang", "pos": "adj", "meaning": "anxious, fearful", "note": "Literary."}
+]},
+{"id": "l7.019", "en": "But a time of learning is always a long, secluded time, and so, for a long time to come and far into life, loving is –: solitude, heightened and deepened aloneness for the one who loves.", "glosses": [
+  {"text": "abgeschlossene", "lemma": "abgeschlossen", "pos": "adj", "meaning": "closed off, secluded", "note": "Here ‘shut away’, not ‘finished’."},
+  {"text": "für lange hinaus", "lemma": "für lange hinaus", "pos": "phrase", "meaning": "for a long time to come"},
+  {"text": "Alleinsein", "lemma": "Alleinsein", "pos": "noun", "gender": "n", "plural": "-", "meaning": "being alone, aloneness", "note": "Distinct from Einsamkeit (solitude)."}
+]},
+{"id": "l7.020", "en": "Loving is, at first, nothing that means merging, giving oneself up and uniting with a second person (for what would a union of the unclarified and unfinished, the still subordinate, be –?); it is a lofty occasion for the individual to ripen, to become something in himself, to become world, to become world for himself for the sake of another; it is a great, immodest claim upon him, something that singles him out and calls him to what is vast.", "glosses": [
+  {"text": "aufgehen", "lemma": "aufgehen", "pos": "verb", "meaning": "merge, be absorbed (in another)", "note": "aufgehen in: dissolve into. Not ‘rise’ or ‘open’ here."},
+  {"text": "hingeben", "lemma": "hingeben", "pos": "verb", "meaning": "give (oneself) up", "note": "Usually sich hingeben: surrender or devote oneself."},
+  {"text": "erhabener Anlaß", "lemma": "erhabener Anlass", "pos": "phrase", "meaning": "lofty occasion", "note": "erhaben: lofty, sublime. Anlaß: old spelling of Anlass (occasion)."},
+  {"text": "um eines anderen willen", "lemma": "um … willen", "pos": "phrase", "meaning": "for the sake of another", "note": "um … willen wraps around a genitive."}
+]},
+{"id": "l7.021", "en": "Only in this sense, as a task to work on themselves (“to listen and to hammer day and night”), would young people be entitled to use the love that is given to them.", "glosses": [
+  {"text": "an sich zu arbeiten", "lemma": "an sich arbeiten", "pos": "phrase", "meaning": "to work on oneself"},
+  {"text": "horchen", "lemma": "horchen", "pos": "verb", "meaning": "listen closely, listen hard"},
+  {"text": "dürften", "lemma": "dürfen", "pos": "verb", "meaning": "would be allowed to", "note": "Subjunctive II: permission granted only on a condition."}
+]},
+{"id": "l7.022", "en": "The merging and the giving of oneself and every kind of togetherness is not for them (who must still save and gather for a long, long time), is the final thing, is perhaps the thing for which human lives as yet scarcely suffice.", "glosses": [
+  {"text": "Gemeinsamkeit", "lemma": "Gemeinsamkeit", "pos": "noun", "gender": "f", "plural": "Gemeinsamkeiten", "meaning": "togetherness, shared life", "note": "Today usually ‘something in common’; here living as one."},
+  {"text": "das Endliche", "lemma": "Endliche", "pos": "noun", "gender": "n", "plural": "-", "meaning": "the final thing, the end stage", "note": "Normally ‘the finite’; here what comes at the end."}
+]},
+{"id": "l7.023", "en": "But in this, young people err so often and so gravely: that they (whose nature it is to have no patience) throw themselves at one another when love comes over them, scatter themselves, just as they are, in all their untidiness, disorder, confusion...: But what is to happen then?", "glosses": [
+  {"text": "irren", "lemma": "irren", "pos": "verb", "meaning": "err, go wrong", "note": "Here without sich. Everyday German says sich irren (be mistaken)."},
+  {"text": "hinwerfen", "lemma": "hinwerfen", "pos": "verb", "meaning": "fling, throw down", "note": "sich einander hinwerfen: throw themselves at each other."},
+  {"text": "Unaufgeräumtheit", "lemma": "Unaufgeräumtheit", "pos": "noun", "gender": "f", "plural": "-", "meaning": "untidiness", "note": "A rare noun from unaufgeräumt (untidy, not tidied up)."},
+  {"text": "Wirrnis", "lemma": "Wirrnis", "pos": "noun", "gender": "f", "plural": "Wirrnisse", "meaning": "confusion, tangle", "note": "Literary."}
+]},
+{"id": "l7.024", "en": "What is life to do with this heap of half-shattered things, which they call their togetherness and which they would like to call their happiness, if that were possible, and their future?", "glosses": [
+  {"text": "Halbzerschlagenem", "lemma": "Halbzerschlagene", "pos": "noun", "gender": "n", "plural": "-", "meaning": "half-shattered things", "note": "Participle used as a noun (das Halbzerschlagene); strong dative ending -em because there is no article after von."},
+  {"text": "heißen", "lemma": "heißen", "pos": "verb", "meaning": "call, name", "note": "Older use: heißen + two accusatives = call something something."},
+  {"text": "ginge es an", "lemma": "angehen", "pos": "phrase", "meaning": "if that were possible", "note": "angehen = be acceptable, be possible. Subjunctive II with the verb first instead of wenn."}
+]},
+{"id": "l7.025", "en": "Then each one loses himself for the sake of the other and loses the other and many others who still wanted to come.", "glosses": []},
+{"id": "l7.026", "en": "And loses the expanses and possibilities, exchanges the approaching and fleeing of quiet things full of presentiment for a barren perplexity from which nothing more can come; nothing but a little disgust, disappointment and poverty, and escape into one of the many conventions that, like public shelter huts, have been put up in great numbers along this most dangerous of paths.", "glosses": [
+  {"text": "Nahen", "lemma": "Nahen", "pos": "noun", "gender": "n", "plural": "-", "meaning": "approaching, coming near", "note": "Noun from the literary verb nahen (approach)."},
+  {"text": "ahnungsvoller", "lemma": "ahnungsvoll", "pos": "adj", "meaning": "full of presentiment, foreboding"},
+  {"text": "Ratlosigkeit", "lemma": "Ratlosigkeit", "pos": "noun", "gender": "f", "plural": "-", "meaning": "perplexity, not knowing what to do"}
+]},
+{"id": "l7.027", "en": "No area of human experience is so furnished with conventions as this one; life belts of the most varied invention, boats and swimming floats are at hand; society’s view has managed to create refuges of every kind, for, since it was inclined to take the life of love as an amusement, it also had to shape it as something easy, cheap, free of danger and safe, as public amusements are.", "glosses": [
+  {"text": "versehen", "lemma": "versehen", "pos": "verb", "meaning": "furnished, supplied (with)", "note": "mit etwas versehen sein: be provided with something."},
+  {"text": "Schwimmblasen", "lemma": "Schwimmblase", "pos": "noun", "gender": "f", "plural": "Schwimmblasen", "meaning": "swimming floats", "note": "Literally a fish’s swim bladder; here inflated bladders used to keep a swimmer afloat."},
+  {"text": "gewußt", "lemma": "wissen", "pos": "verb", "meaning": "managed (to), known how (to)", "note": "wissen + zu-infinitive = know how to. Old spelling of gewusst."}
+]},
+{"id": "l7.028", "en": "It is true that many young people who love wrongly, that is, simply in self-surrender and unsolitarily (the average will of course always stick with that –), feel the oppressive weight of a misstep and want, too, to make the state they have got into viable and fruitful in their own, personal way –; for their nature tells them that the questions of love can, even less than anything else that is important, be settled publicly and according to this or that agreement; that they are questions, close questions from person to person, which in every case need a new, particular, purely personal answer –: but how could they, who have already thrown themselves together and no longer set themselves apart and keep themselves distinct, who therefore no longer possess anything of their own, find a way out of themselves, out of the depth of the already buried solitude?", "glosses": [
+  {"text": "uneinsam", "lemma": "uneinsam", "pos": "adj", "meaning": "unsolitarily, not alone", "note": "A rare word: un- + einsam, the opposite of einsam."},
+  {"text": "Verfehlung", "lemma": "Verfehlung", "pos": "noun", "gender": "f", "plural": "Verfehlungen", "meaning": "misstep, lapse", "note": "From verfehlen, to miss (a target)."},
+  {"text": "bedürfen", "lemma": "bedürfen", "pos": "verb", "meaning": "need, require", "note": "Formal; takes a genitive object: einer … Antwort."},
+  {"text": "verschütteten", "lemma": "verschütten", "pos": "verb", "meaning": "buried (as under rubble)", "note": "Past participle used as an adjective."}
+]},
+{"id": "l7.029", "en": "They act out of shared helplessness, and if they then, with the best of intentions, want to avoid the convention that catches their eye (marriage, for instance), they fall into the tentacles of a less loud but equally deadly conventional solution; for then everything there, far and wide around them, is – convention; where action comes out of a murky togetherness that flowed together early, every action is conventional: every relationship to which such confusion leads has its convention, however uncustomary (that is, in the ordinary sense immoral) it may be; indeed, even separation would be a conventional step there, an impersonal chance decision without strength and without fruit.", "glosses": [
+  {"text": "besten Willens", "lemma": "besten Willens", "pos": "phrase", "meaning": "with the best of intentions", "note": "A genitive used as an adverb, an old-fashioned turn: = mit dem besten Willen."},
+  {"text": "Fangarme", "lemma": "Fangarm", "pos": "noun", "gender": "m", "plural": "Fangarme", "meaning": "tentacles"},
+  {"text": "mag es auch noch so", "lemma": "mag … noch so", "pos": "phrase", "meaning": "however (unusual) it may be", "note": "Concessive: mögen + auch noch so + adjective."},
+  {"text": "Zufallsentschluß", "lemma": "Zufallsentschluss", "pos": "noun", "gender": "m", "plural": "Zufallsentschlüsse", "meaning": "chance decision", "note": "Old spelling of Zufallsentschluss (Entschluss = decision)."}
+]},
+{"id": "l7.030", "en": "Whoever looks seriously finds that, as for death, which is difficult, so for difficult love too, no explanation, no solution, neither hint nor path has yet been discerned; and for these two tasks, which we carry veiled and pass on without opening them, no common rule resting on agreement will be discoverable.", "glosses": [
+  {"text": "Wink", "lemma": "Wink", "pos": "noun", "gender": "m", "plural": "Winke", "meaning": "hint, sign"},
+  {"text": "aufzutun", "lemma": "auftun", "pos": "verb", "meaning": "to open (up)", "note": "Literary for öffnen; zu sits inside the separable verb."},
+  {"text": "sich erforschen lassen", "lemma": "sich lassen", "pos": "phrase", "meaning": "can be discovered", "note": "sich lassen + infinitive: can be done. The subject is Regel."}
+]},
+{"id": "l7.031", "en": "But to the same degree that we begin, as individuals, to attempt life, these great things will meet us, the individuals, in greater nearness.", "glosses": [
+  {"text": "in demselben Maße", "lemma": "in demselben Maß", "pos": "phrase", "meaning": "to the same degree", "note": "Maße: old dative ending -e."}
+]},
+{"id": "l7.032", "en": "The demands that the difficult work of love makes on our development are larger than life, and we, as beginners, are not equal to them.", "glosses": [
+  {"text": "überlebensgroß", "lemma": "überlebensgroß", "pos": "adj", "meaning": "larger than life", "note": "A sculptor’s word: bigger than life-size."},
+  {"text": "gewachsen", "lemma": "gewachsen", "pos": "adj", "meaning": "equal to", "note": "einer Sache gewachsen sein + dative. Not ‘grown’ here."}
+]},
+{"id": "l7.033", "en": "But if we nevertheless hold out and take this love upon ourselves as burden and apprenticeship, instead of losing ourselves to all the light and frivolous play behind which people have hidden from the most serious seriousness of their existence – then a little progress and a relief will perhaps be perceptible to those who come long after us; that would be a great deal.", "glosses": [
+  {"text": "leichtsinnige", "lemma": "leichtsinnig", "pos": "adj", "meaning": "frivolous, reckless", "note": "Plays on leicht (light) just before it."}
+]},
+{"id": "l7.034", "en": "We are, after all, only just now coming to look at the relationship of one individual person to a second individual without prejudice and objectively, and our attempts to live such a relationship have no model before them.", "glosses": [
+  {"text": "eben erst", "lemma": "eben erst", "pos": "phrase", "meaning": "only just now"},
+  {"text": "Vorbild", "lemma": "Vorbild", "pos": "noun", "gender": "n", "plural": "Vorbilder", "meaning": "model, example"}
+]},
+{"id": "l7.035", "en": "And yet in the changing of the times there is already a good deal that wants to help our timid state as beginners.", "glosses": [
+  {"text": "zaghaften", "lemma": "zaghaft", "pos": "adj", "meaning": "timid, hesitant"},
+  {"text": "Anfängerschaft", "lemma": "Anfängerschaft", "pos": "noun", "gender": "f", "plural": "-", "meaning": "being a beginner", "note": "A rare noun: the state of beginners."}
+]},
+{"id": "l7.036", "en": "The girl and the woman, in their own new unfolding, will only temporarily be imitators of male misbehavior and behavior and repeaters of male professions.", "glosses": [
+  {"text": "Entfaltung", "lemma": "Entfaltung", "pos": "noun", "gender": "f", "plural": "Entfaltungen", "meaning": "unfolding, development"},
+  {"text": "Nachahmer", "lemma": "Nachahmer", "pos": "noun", "gender": "m", "plural": "Nachahmer", "meaning": "imitator"},
+  {"text": "Unart und Art", "lemma": "Unart, Art", "pos": "phrase", "meaning": "bad ways and ways", "note": "Wordplay: Unart = bad behavior, Art = manner, nature."}
+]},
+{"id": "l7.037", "en": "After the uncertainty of such transitions it will become clear that women have gone through the abundance and the changes of those (often ridiculous) disguises only in order to cleanse their very own nature of the distorting influences of the other sex.", "glosses": [
+  {"text": "eigenstes", "lemma": "eigen", "pos": "adj", "meaning": "very own, innermost", "note": "Superlative of eigen, used for emphasis."},
+  {"text": "entstellenden", "lemma": "entstellen", "pos": "verb", "meaning": "distorting, disfiguring", "note": "Present participle used as an adjective."},
+  {"text": "Geschlechtes", "lemma": "Geschlecht", "pos": "noun", "gender": "n", "plural": "Geschlechter", "meaning": "sex", "note": "Here sex (it can also mean gender, family or generation). Geschlechtes is the fuller genitive of Geschlechts."}
+]},
+{"id": "l7.038", "en": "Women, in whom life lingers and dwells more immediately, more fruitfully and more trustingly, must surely at bottom have become riper human beings, more human human beings, than the light man, whom the weight of no bodily fruit pulls down beneath the surface of life, and who, conceited and hasty, underestimates what he thinks he loves.", "glosses": [
+  {"text": "verweilt", "lemma": "verweilen", "pos": "verb", "meaning": "lingers, stays", "note": "Literary: stay for a while."},
+  {"text": "Schwere", "lemma": "Schwere", "pos": "noun", "gender": "f", "plural": "-", "meaning": "weight, heaviness", "note": "Physical weight, playing on der leichte Mann."},
+  {"text": "herabgezogene", "lemma": "herabziehen", "pos": "verb", "meaning": "pulled down", "note": "Ends a long phrase placed before the noun: der leichte, durch … herabgezogene Mann."},
+  {"text": "dünkelhaft", "lemma": "dünkelhaft", "pos": "adj", "meaning": "conceited, arrogant"}
+]},
+{"id": "l7.039", "en": "This humanity of woman, carried to term in pain and humiliation, will then, when she has stripped off the conventions of mere womanliness in the transformations of her outward station, come to light, and the men who today do not yet feel it coming will be surprised and beaten by it.", "glosses": [
+  {"text": "ausgetragene", "lemma": "austragen", "pos": "verb", "meaning": "carried to term", "note": "Pregnancy image: ein Kind austragen."},
+  {"text": "Menschentum", "lemma": "Menschentum", "pos": "noun", "gender": "n", "plural": "-", "meaning": "humanity, being human"},
+  {"text": "zutage treten", "lemma": "zutage treten", "pos": "phrase", "meaning": "come to light, emerge"}
+]},
+{"id": "l7.040", "en": "One day (for which reliable signs are already speaking and shining now, especially in the Nordic countries), one day the girl will be here, and the woman, whose name will no longer mean only an opposite of the male, but something in its own right, something that brings to mind no complement and no limit, only life and existence, –: the female human being.", "glosses": [
+  {"text": "wofür … sprechen", "lemma": "für etwas sprechen", "pos": "verb", "meaning": "for which … speak", "note": "für etwas sprechen: be evidence for something."},
+  {"text": "zumal", "lemma": "zumal", "pos": "adv", "meaning": "especially"},
+  {"text": "der weibliche Mensch", "lemma": "der weibliche Mensch", "pos": "phrase", "meaning": "the female human being", "note": "Mensch (human being), not Frau: the stress is on her full humanity."}
+]},
+{"id": "l7.041", "en": "This progress will transform the experience of love, which is now full of error (very much against the will of the overtaken men, at first), change it from the ground up, reshape it into a relationship that is meant from person to person, no longer from man to woman.", "glosses": [
+  {"text": "Irrung", "lemma": "Irrung", "pos": "noun", "gender": "f", "plural": "Irrungen", "meaning": "error, going astray", "note": "Literary."},
+  {"text": "überholten", "lemma": "überholt", "pos": "adj", "meaning": "overtaken; outdated", "note": "Both senses: passed by others, and out of date."},
+  {"text": "Weib", "lemma": "Weib", "pos": "noun", "gender": "n", "plural": "Weiber", "meaning": "woman", "note": "Neutral in older usage, paired with Mann; now pejorative."}
+]},
+{"id": "l7.042", "en": "And this more human love (which will take place, infinitely considerate and quiet, and good and clear, in binding and releasing) will resemble the one we are struggling and laboring to prepare, the love that consists in this, that two solitudes shelter, border and greet one another.", "glosses": [
+  {"text": "in Binden und Lösen", "lemma": "Binden und Lösen", "pos": "phrase", "meaning": "in binding and releasing", "note": "Verbs used as nouns: making ties and loosening them."},
+  {"text": "ringend", "lemma": "ringen", "pos": "verb", "meaning": "struggling, wrestling", "note": "Present participle used as an adverb."},
+  {"text": "grenzen", "lemma": "grenzen", "pos": "verb", "meaning": "border, mark the bounds of", "note": "Normally grenzen an (border on); here each solitude gives the other its edge."}
+]},
+{"id": "l7.043", "en": "And this too: do not believe that that great love which was once laid upon you as a boy was lost; can you say whether great and good wishes did not ripen in you at that time, and resolutions that you still live on today?", "glosses": [
+  {"text": "auferlegt", "lemma": "auferlegen", "pos": "verb", "meaning": "imposed, laid upon"},
+  {"text": "Knaben", "lemma": "Knabe", "pos": "noun", "gender": "m", "plural": "Knaben", "meaning": "boy", "note": "Literary for Junge; a weak noun (dem Knaben)."},
+  {"text": "Vorsätze", "lemma": "Vorsatz", "pos": "noun", "gender": "m", "plural": "Vorsätze", "meaning": "resolutions, intentions"}
+]},
+{"id": "l7.044", "en": "I believe that that love remains so strong and powerful in your memory because it was your first deep aloneness and the first inner work that you did on your life. –", "glosses": []},
+{"id": "l7.045", "en": "All good wishes to you, dear Mr. Kappus!", "glosses": []},
+{"id": "l7.046", "en": "Yours,", "glosses": []},
+{"id": "l7.047", "en": "Rainer Maria Rilke", "glosses": []},
+{"id": "l7.048", "en": "Sonnet", "glosses": []},
+{"id": "l7.049", "en": "Through my life there trembles without complaint,", "glosses": [
+  {"text": "Klage", "lemma": "Klage", "pos": "noun", "gender": "f", "plural": "Klagen", "meaning": "complaint, lament"}
+]},
+{"id": "l7.050", "en": "without a sigh, a deep-dark ache.", "glosses": [
+  {"text": "Seufzer", "lemma": "Seufzer", "pos": "noun", "gender": "m", "plural": "Seufzer", "meaning": "sigh"},
+  {"text": "Weh", "lemma": "Weh", "pos": "noun", "gender": "n", "plural": "-", "meaning": "ache, pain", "note": "Poetic; compare weh tun (to hurt)."}
+]},
+{"id": "l7.051", "en": "My dreams’ pure snow of blossoms", "glosses": [
+  {"text": "Meiner Träume", "lemma": "Traum", "pos": "phrase", "meaning": "of my dreams", "note": "Genitive placed first (poetic): = der reine Blütenschnee meiner Träume."},
+  {"text": "Blütenschnee", "lemma": "Blütenschnee", "pos": "noun", "gender": "m", "plural": "-", "meaning": "snow of blossoms", "note": "Falling white petals, like snow."}
+]},
+{"id": "l7.052", "en": "is the consecration of my stillest days.", "glosses": [
+  {"text": "Weihe", "lemma": "Weihe", "pos": "noun", "gender": "f", "plural": "Weihen", "meaning": "consecration, blessing"}
+]},
+{"id": "l7.053", "en": "But more often the great question crosses", "glosses": []},
+{"id": "l7.054", "en": "my path. I grow small and go", "glosses": [
+  {"text": "geh", "lemma": "gehen", "pos": "verb", "meaning": "go", "note": "Shortened from gehe for rhyme and metre. Completed by vorüber in the next line."}
+]},
+{"id": "l7.055", "en": "coldly past, as past a lake", "glosses": [
+  {"text": "vorüber", "lemma": "vorüber", "pos": "adv", "meaning": "past", "note": "Completes geh … vorüber from the line before: vorübergehen = walk past."}
+]},
+{"id": "l7.056", "en": "whose waters I do not dare to measure.", "glosses": [
+  {"text": "Flut", "lemma": "Flut", "pos": "noun", "gender": "f", "plural": "Fluten", "meaning": "waters, flood"}
+]},
+{"id": "l7.057", "en": "And then a sorrow sinks on me, as dim", "glosses": [
+  {"text": "Leid", "lemma": "Leid", "pos": "noun", "gender": "n", "plural": "-", "meaning": "sorrow, grief"},
+  {"text": "trübe", "lemma": "trüb(e)", "pos": "adj", "meaning": "dim, gloomy"}
+]},
+{"id": "l7.058", "en": "as the gray of lusterless summer nights", "glosses": [
+  {"text": "glanzarmer", "lemma": "glanzarm", "pos": "adj", "meaning": "lusterless, dim", "note": "-arm means ‘poor in, lacking’."}
+]},
+{"id": "l7.059", "en": "that a star flickers through – now and then –:", "glosses": [
+  {"text": "durchflimmert", "lemma": "durchflimmern", "pos": "verb", "meaning": "flickers through", "note": "Inseparable here, with the nights as object."},
+  {"text": "dann und wann", "lemma": "dann und wann", "pos": "phrase", "meaning": "now and then"}
+]},
+{"id": "l7.060", "en": "My hands then grope for love,", "glosses": [
+  {"text": "tasten", "lemma": "tasten", "pos": "verb", "meaning": "grope, feel (for)", "note": "tasten nach: reach for blindly."}
+]},
+{"id": "l7.061", "en": "because I would gladly pray sounds", "glosses": [
+  {"text": "Laute", "lemma": "Laut", "pos": "noun", "gender": "m", "plural": "Laute", "meaning": "sounds", "note": "Plural of der Laut (sound), not die Laute (lute). Laute beten (pray sounds) is an odd, poetic pairing."}
+]},
+{"id": "l7.062", "en": "that my hot mouth cannot find...", "glosses": []},
+{"id": "l7.063", "en": "(Franz Kappus)", "glosses": []}
+]}

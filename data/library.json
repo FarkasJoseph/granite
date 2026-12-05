@@ -1,0 +1,26 @@
+[
+ {
+  "id": "rilke-briefe",
+  "title": "Briefe an einen jungen Dichter",
+  "titleEn": "Letters to a Young Poet",
+  "author": "Rainer Maria Rilke",
+  "lang": "de",
+  "authorShort": "Rilke",
+  "year": 1929,
+  "blurb": "Kappus’s introduction and ten letters",
+  "sections": 11,
+  "sectionLabels": {
+   "intro": "Introduction",
+   "l1": "Letter I",
+   "l2": "Letter II",
+   "l3": "Letter III",
+   "l4": "Letter IV",
+   "l5": "Letter V",
+   "l6": "Letter VI",
+   "l7": "Letter VII",
+   "l8": "Letter VIII",
+   "l9": "Letter IX",
+   "l10": "Letter X"
+  }
+ }
+]

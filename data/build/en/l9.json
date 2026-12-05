@@ -1,0 +1,86 @@
+{"section": "l9", "sentences": [
+{"id": "l9.001", "en": "Furuborg, Jonsered, in Sweden, 4 November 1904", "glosses": []},
+{"id": "l9.002", "en": "My dear Mr. Kappus,", "glosses": []},
+{"id": "l9.003", "en": "during this time, which has passed without a letter, I was partly traveling, partly so busy that I could not write.", "glosses": [
+  {"text": "teils … teils", "lemma": "teils … teils", "pos": "conj", "meaning": "partly … partly"},
+  {"text": "daß", "lemma": "dass", "pos": "conj", "meaning": "that", "note": "Old spelling of dass. Before the 1996 spelling reform ß was also written after a short vowel: muß = muss, wußte = wusste."}
+]},
+{"id": "l9.004", "en": "And today too, writing is hard for me, because I have already had to write many letters, so that my hand is tired.", "glosses": [
+  {"text": "fällt … schwer", "lemma": "schwerfallen", "pos": "verb", "meaning": "is hard (for me)", "note": "jemandem schwerfallen: be difficult for someone. Separable, so the parts split around the subject."}
+]},
+{"id": "l9.005", "en": "If I could dictate, I would tell you a great deal; as it is, though, accept only a few words for your long letter.", "glosses": [
+  {"text": "Könnte ich diktieren", "lemma": "können", "pos": "phrase", "meaning": "if I could dictate", "note": "An if-clause without wenn: the verb (Subjunctive II) comes first."},
+  {"text": "so aber", "lemma": "so aber", "pos": "phrase", "meaning": "as it is, however", "note": "Contrasts the real situation with the wished-for one."}
+]},
+{"id": "l9.006", "en": "I think of you, dear Mr. Kappus, often and with such concentrated wishes that this really ought to help you somehow.", "glosses": [
+  {"text": "denke … an", "lemma": "denken an", "pos": "verb", "meaning": "think of", "note": "denken an + accusative; an Sie comes only after the long run of adverbs."},
+  {"text": "müßte", "lemma": "müssen", "pos": "verb", "meaning": "ought to, would have to", "note": "Subjunctive II of müssen; old spelling of müsste."}
+]},
+{"id": "l9.007", "en": "Whether my letters can really be a help, I often doubt.", "glosses": [
+  {"text": "daran zweifle", "lemma": "zweifeln an", "pos": "phrase", "meaning": "doubt (that)", "note": "zweifeln an + dative; daran points back to the ob-clause at the start."}
+]},
+{"id": "l9.008", "en": "Do not say: yes, they are.", "glosses": []},
+{"id": "l9.009", "en": "Receive them calmly and without much thanks, and let us wait and see what wants to come.", "glosses": [
+  {"text": "Nehmen … auf", "lemma": "aufnehmen", "pos": "verb", "meaning": "take in, receive", "note": "Separable verb, split by the imperative."},
+  {"text": "ruhig", "lemma": "ruhig", "pos": "adv", "meaning": "calmly; feel free to", "note": "Also a softening particle in commands: ‘just go ahead and’."}
+]},
+{"id": "l9.010", "en": "It is perhaps of no use for me now to go into your particular words; for what I could say about your tendency to doubt, or about your inability to bring the outer and inner life into harmony, or about everything else that presses on you –: it is always what I have already said: always the wish that you may find patience enough in yourself to endure, and simplicity enough to believe; that you may gain more and more trust in what is difficult, and in your solitude among the others.", "glosses": [
+  {"text": "eingehe", "lemma": "eingehen", "pos": "verb", "meaning": "go into, respond to in detail", "note": "eingehen auf + accusative."},
+  {"text": "Unvermögen", "lemma": "Unvermögen", "pos": "noun", "gender": "n", "plural": "-", "meaning": "inability"},
+  {"text": "möchten", "lemma": "mögen", "pos": "verb", "meaning": "may (that you may)", "note": "Subjunctive after der Wunsch: a wish, ‘that you may’, not ‘you would like’. Same in Sie möchten mehr und mehr."},
+  {"text": "Einfalt", "lemma": "Einfalt", "pos": "noun", "gender": "f", "plural": "-", "meaning": "simplicity, guilelessness", "note": "Positive here, not ‘foolishness’ (compare einfältig, simple-minded)."}
+]},
+{"id": "l9.011", "en": "And for the rest, let life happen to you.", "glosses": [
+  {"text": "im übrigen", "lemma": "im Übrigen", "pos": "phrase", "meaning": "for the rest, otherwise", "note": "Old spelling of im Übrigen."},
+  {"text": "lassen … geschehen", "lemma": "geschehen lassen", "pos": "verb", "meaning": "let (it) happen", "note": "sich etwas geschehen lassen: let something happen to you."}
+]},
+{"id": "l9.012", "en": "Believe me: life is right, in every case.", "glosses": [
+  {"text": "hat recht", "lemma": "recht haben", "pos": "phrase", "meaning": "is right", "note": "Modern spelling also Recht haben."},
+  {"text": "auf alle Fälle", "lemma": "auf alle Fälle", "pos": "phrase", "meaning": "in every case, at any rate"}
+]},
+{"id": "l9.013", "en": "And about feelings: pure are all feelings that gather you together and lift you up; impure is the feeling that grips only one side of your being and so distorts you.", "glosses": [
+  {"text": "zusammenfassen", "lemma": "zusammenfassen", "pos": "verb", "meaning": "gather together, collect", "note": "Usually ‘summarize’; here it holds the whole person together."},
+  {"text": "aufheben", "lemma": "aufheben", "pos": "verb", "meaning": "lift up; keep safe", "note": "Can mean raise, preserve or cancel; here raise and keep."},
+  {"text": "erfaßt", "lemma": "erfassen", "pos": "verb", "meaning": "grips, takes hold of", "note": "Old spelling of erfasst."}
+]},
+{"id": "l9.014", "en": "Everything you can think in view of your childhood is good.", "glosses": [
+  {"text": "angesichts", "lemma": "angesichts", "pos": "prep", "meaning": "in view of, in the face of", "note": "Takes the genitive: angesichts Ihrer Kindheit."}
+]},
+{"id": "l9.015", "en": "Everything that makes more of you than you have been until now in your best hours is right.", "glosses": []},
+{"id": "l9.016", "en": "Every heightening is good if it is in your whole blood, if it is not intoxication, not murkiness, but joy that one can see to the bottom of.", "glosses": [
+  {"text": "Steigerung", "lemma": "Steigerung", "pos": "noun", "gender": "f", "plural": "Steigerungen", "meaning": "heightening, intensification"},
+  {"text": "Rausch", "lemma": "Rausch", "pos": "noun", "gender": "m", "plural": "Räusche", "meaning": "intoxication, heady frenzy"},
+  {"text": "Trübe", "lemma": "Trübe", "pos": "noun", "gender": "f", "plural": "-", "meaning": "cloudiness, murkiness", "note": "From trüb (cloudy, dim), as of water."},
+  {"text": "der man auf den Grund sieht", "lemma": "auf den Grund sehen", "pos": "phrase", "meaning": "that one can see to the bottom of", "note": "Like clear water; der is dative, referring to Freude."}
+]},
+{"id": "l9.017", "en": "Do you understand what I mean?", "glosses": []},
+{"id": "l9.018", "en": "And your doubt can become a good quality if you educate it.", "glosses": [
+  {"text": "erziehen", "lemma": "erziehen", "pos": "verb", "meaning": "educate, bring up", "note": "Used of raising children; doubt is treated like a child to be trained."}
+]},
+{"id": "l9.019", "en": "It must become knowing, it must become critique.", "glosses": [
+  {"text": "Kritik", "lemma": "Kritik", "pos": "noun", "gender": "f", "plural": "Kritiken", "meaning": "critique, critical judgment", "note": "The faculty of judging, not just finding fault."}
+]},
+{"id": "l9.020", "en": "Ask it, whenever it wants to spoil something for you, why something is ugly, demand proof from it, test it, and you will find it perhaps at a loss and embarrassed, perhaps also rebellious.", "glosses": [
+  {"text": "sooft", "lemma": "sooft", "pos": "conj", "meaning": "whenever, as often as"},
+  {"text": "verlegen", "lemma": "verlegen", "pos": "adj", "meaning": "embarrassed, at a loss", "note": "Not the verb verlegen (to misplace)."},
+  {"text": "aufbegehrend", "lemma": "aufbegehren", "pos": "verb", "meaning": "rebelling, protesting", "note": "Present participle used as an adjective."}
+]},
+{"id": "l9.021", "en": "But do not give in, call for arguments, and act like this, attentively and consistently, every single time, and the day will come when it turns from a destroyer into one of your best workers – perhaps the cleverest of all who are building your life.", "glosses": [
+  {"text": "geben … nach", "lemma": "nachgeben", "pos": "verb", "meaning": "give in, yield"},
+  {"text": "konsequent", "lemma": "konsequent", "pos": "adj", "meaning": "consistent(ly)", "note": "False friend: consistent, not ‘consequent’."},
+  {"text": "da", "lemma": "da", "pos": "conj", "meaning": "when", "note": "After der Tag it means ‘on which, when’, not ‘there’ or ‘since’."}
+]},
+{"id": "l9.022", "en": "That is all, dear Mr. Kappus, that I am able to tell you today.", "glosses": [
+  {"text": "vermag", "lemma": "vermögen", "pos": "verb", "meaning": "am able (to)", "note": "Formal: vermögen + zu-infinitive = be able to."}
+]},
+{"id": "l9.023", "en": "But at the same time I am sending you the offprint of a small poetic work that has now appeared in the Prague “Deutsche Arbeit”.", "glosses": [
+  {"text": "Separatdruck", "lemma": "Separatdruck", "pos": "noun", "gender": "m", "plural": "Separatdrucke", "meaning": "offprint", "note": "A separate printing of one piece from a journal."},
+  {"text": "Dichtung", "lemma": "Dichtung", "pos": "noun", "gender": "f", "plural": "Dichtungen", "meaning": "poetic work, poem"},
+  {"text": "Deutschen Arbeit", "lemma": "Deutsche Arbeit", "pos": "phrase", "meaning": "‘German Work’, a Prague journal", "note": "Title of a periodical, inflected here after in der."}
+]},
+{"id": "l9.024", "en": "There I go on speaking to you of life and of death and of how both are great and glorious.", "glosses": [
+  {"text": "Tode", "lemma": "Tod", "pos": "noun", "gender": "m", "plural": "Tode", "meaning": "death", "note": "Old dative ending -e: vom Tode = vom Tod."}
+]},
+{"id": "l9.025", "en": "Yours,", "glosses": []},
+{"id": "l9.026", "en": "Rainer Maria Rilke", "glosses": []}
+]}

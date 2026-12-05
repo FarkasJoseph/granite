@@ -1,0 +1,1005 @@
+{
+  "section": "l1",
+  "sentences": [
+    {
+      "id": "l1.001",
+      "en": "Paris, 17 February 1903",
+      "glosses": []
+    },
+    {
+      "id": "l1.002",
+      "en": "Dear Sir,",
+      "glosses": []
+    },
+    {
+      "id": "l1.003",
+      "en": "Your letter reached me only a few days ago.",
+      "glosses": [
+        {
+          "text": "erst",
+          "lemma": "erst",
+          "pos": "adv",
+          "meaning": "only (and not until)",
+          "note": "erst stresses lateness: erst vor einigen Tagen = only a few days ago."
+        }
+      ]
+    },
+    {
+      "id": "l1.004",
+      "en": "I want to thank you for its great and kind trust.",
+      "glosses": [
+        {
+          "text": "sein",
+          "lemma": "sein",
+          "pos": "pron",
+          "meaning": "its (the letter’s)",
+          "note": "Refers back to der Brief in the previous sentence."
+        }
+      ]
+    },
+    {
+      "id": "l1.005",
+      "en": "I can hardly do more.",
+      "glosses": []
+    },
+    {
+      "id": "l1.006",
+      "en": "I cannot go into the manner of your verses; for any critical intention is too remote from me.",
+      "glosses": [
+        {
+          "text": "auf … eingehen",
+          "lemma": "eingehen auf",
+          "pos": "verb",
+          "meaning": "go into, discuss"
+        },
+        {
+          "text": "liegt … fern",
+          "lemma": "fernliegen",
+          "pos": "verb",
+          "meaning": "is far from, is foreign to",
+          "note": "Takes the dative: mir liegt etwas fern = it is far from my mind."
+        }
+      ]
+    },
+    {
+      "id": "l1.007",
+      "en": "With nothing can one touch a work of art so little as with critical words: it always ends in more or less fortunate misunderstandings.",
+      "glosses": [
+        {
+          "text": "so wenig … als",
+          "lemma": "so wenig wie",
+          "pos": "phrase",
+          "meaning": "as little as",
+          "note": "Older German often uses als where today wie is standard."
+        },
+        {
+          "text": "kommt … auf … heraus",
+          "lemma": "auf etwas herauskommen",
+          "pos": "phrase",
+          "meaning": "comes down to, ends in"
+        },
+        {
+          "text": "minder",
+          "lemma": "minder",
+          "pos": "adv",
+          "meaning": "less",
+          "note": "Literary for weniger; mehr oder minder = more or less."
+        }
+      ]
+    },
+    {
+      "id": "l1.008",
+      "en": "Things, all of them, are not as graspable and sayable as people would mostly like us to believe; most events are unsayable, take place in a space that no word has ever stepped into, and more unsayable than anything are works of art, mysterious existences whose life endures beside ours, which passes away.",
+      "glosses": [
+        {
+          "text": "faßbar",
+          "lemma": "fassbar",
+          "pos": "adj",
+          "meaning": "graspable, comprehensible",
+          "note": "Old spelling of fassbar; from fassen, to grasp."
+        },
+        {
+          "text": "glauben machen möchte",
+          "lemma": "jemanden etwas glauben machen",
+          "pos": "phrase",
+          "meaning": "would have (us) believe",
+          "note": "machen + infinitive: make someone believe something."
+        },
+        {
+          "text": "vollziehen sich",
+          "lemma": "sich vollziehen",
+          "pos": "verb",
+          "meaning": "take place, happen"
+        },
+        {
+          "text": "dem unseren",
+          "lemma": "unser",
+          "pos": "pron",
+          "meaning": "ours (our life)",
+          "note": "Stands for unserem Leben; ‘das vergeht’ refers to it. dauert ends the whole clause."
+        }
+      ]
+    },
+    {
+      "id": "l1.009",
+      "en": "Having put this remark first, I may only go on to tell you that your verses have no manner of their own, though they do have quiet and hidden beginnings of something personal.",
+      "glosses": [
+        {
+          "text": "vorausschicke",
+          "lemma": "vorausschicken",
+          "pos": "verb",
+          "meaning": "say first, preface with",
+          "note": "Literally ‘send ahead’."
+        },
+        {
+          "text": "daß",
+          "lemma": "dass",
+          "pos": "conj",
+          "meaning": "that",
+          "note": "Old spelling of dass. Before the 1996 spelling reform ß was also written after a short vowel: muß = muss, wußte = wusste."
+        },
+        {
+          "text": "wohl aber",
+          "lemma": "wohl aber",
+          "pos": "phrase",
+          "meaning": "but certainly, but indeed",
+          "note": "After a negative: not X, wohl aber Y = not X, but certainly Y."
+        },
+        {
+          "text": "Ansätze",
+          "lemma": "Ansatz",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Ansätze",
+          "meaning": "beginnings, first signs"
+        }
+      ]
+    },
+    {
+      "id": "l1.010",
+      "en": "I feel this most clearly in the last poem, “My Soul”.",
+      "glosses": []
+    },
+    {
+      "id": "l1.011",
+      "en": "There, something of your own wants to come into word and melody.",
+      "glosses": [
+        {
+          "text": "zu Wort und Weise kommen",
+          "lemma": "zu Wort kommen",
+          "pos": "phrase",
+          "meaning": "find expression in words and melody",
+          "note": "Plays on zu Wort kommen (get a chance to speak); Weise here = tune, melody."
+        }
+      ]
+    },
+    {
+      "id": "l1.012",
+      "en": "And in the beautiful poem “To Leopardi” a kind of kinship with this great, solitary man is perhaps growing up.",
+      "glosses": [
+        {
+          "text": "An Leopardi",
+          "lemma": "An Leopardi",
+          "pos": "phrase",
+          "meaning": "title: ‘To Leopardi’",
+          "note": "Giacomo Leopardi (1798–1837), Italian poet."
+        },
+        {
+          "text": "wächst … auf",
+          "lemma": "aufwachsen",
+          "pos": "verb",
+          "meaning": "grows up, develops"
+        },
+        {
+          "text": "Verwandtschaft",
+          "lemma": "Verwandtschaft",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Verwandtschaften",
+          "meaning": "kinship, affinity"
+        }
+      ]
+    },
+    {
+      "id": "l1.013",
+      "en": "Nevertheless the poems are as yet nothing in their own right, nothing independent, not even the last one and the one to Leopardi.",
+      "glosses": [
+        {
+          "text": "für sich",
+          "lemma": "für sich",
+          "pos": "phrase",
+          "meaning": "in their own right"
+        },
+        {
+          "text": "auch … nicht",
+          "lemma": "auch nicht",
+          "pos": "phrase",
+          "meaning": "not even"
+        }
+      ]
+    },
+    {
+      "id": "l1.014",
+      "en": "Your kind letter, which accompanied them, does not fail to explain to me many a shortcoming that I felt in reading your verses, without, however, being able to name it specifically.",
+      "glosses": [
+        {
+          "text": "verfehlt nicht",
+          "lemma": "verfehlen",
+          "pos": "verb",
+          "meaning": "does not fail (to)"
+        },
+        {
+          "text": "Mangel",
+          "lemma": "Mangel",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Mängel",
+          "meaning": "shortcoming, flaw",
+          "note": "manchen Mangel = many a flaw."
+        },
+        {
+          "text": "indessen",
+          "lemma": "indessen",
+          "pos": "adv",
+          "meaning": "however",
+          "note": "Literary."
+        }
+      ]
+    },
+    {
+      "id": "l1.015",
+      "en": "You ask whether your verses are good.",
+      "glosses": []
+    },
+    {
+      "id": "l1.016",
+      "en": "You ask me.",
+      "glosses": []
+    },
+    {
+      "id": "l1.017",
+      "en": "You have asked others before.",
+      "glosses": []
+    },
+    {
+      "id": "l1.018",
+      "en": "You send them to magazines.",
+      "glosses": []
+    },
+    {
+      "id": "l1.019",
+      "en": "You compare them with other poems, and you are troubled when certain editors reject your attempts.",
+      "glosses": [
+        {
+          "text": "Redaktionen",
+          "lemma": "Redaktion",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Redaktionen",
+          "meaning": "editors, editorial offices"
+        }
+      ]
+    },
+    {
+      "id": "l1.020",
+      "en": "Now (since you have allowed me to advise you) I ask you to give all that up.",
+      "glosses": [
+        {
+          "text": "da",
+          "lemma": "da",
+          "pos": "conj",
+          "meaning": "since, because",
+          "note": "As a conjunction da gives a reason; not ‘there’."
+        }
+      ]
+    },
+    {
+      "id": "l1.021",
+      "en": "You are looking outward, and that above all you ought not to do now.",
+      "glosses": [
+        {
+          "text": "dürften",
+          "lemma": "dürfen",
+          "pos": "verb",
+          "meaning": "ought (not) to",
+          "note": "Subjunctive II of dürfen; with nicht = you really should not."
+        }
+      ]
+    },
+    {
+      "id": "l1.022",
+      "en": "No one can advise and help you, no one.",
+      "glosses": [
+        {
+          "text": "raten",
+          "lemma": "raten",
+          "pos": "verb",
+          "meaning": "advise",
+          "note": "jemandem raten (dative) = advise someone. raten also means ‘guess’."
+        }
+      ]
+    },
+    {
+      "id": "l1.023",
+      "en": "There is only one single means.",
+      "glosses": [
+        {
+          "text": "Mittel",
+          "lemma": "Mittel",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Mittel",
+          "meaning": "means, remedy"
+        }
+      ]
+    },
+    {
+      "id": "l1.024",
+      "en": "Go into yourself.",
+      "glosses": [
+        {
+          "text": "Gehen Sie in sich",
+          "lemma": "in sich gehen",
+          "pos": "phrase",
+          "meaning": "go into yourself, look inward",
+          "note": "Idiom: to reflect seriously, examine oneself."
+        }
+      ]
+    },
+    {
+      "id": "l1.025",
+      "en": "Explore the reason that tells you to write; test whether it stretches its roots out in the deepest place of your heart, admit to yourself whether you would have to die if writing were denied to you.",
+      "glosses": [
+        {
+          "text": "heißt",
+          "lemma": "heißen",
+          "pos": "verb",
+          "meaning": "tells (you) to, bids",
+          "note": "Older sense: heißen + infinitive = order someone to do something. Not ‘is called’."
+        },
+        {
+          "text": "gestehen Sie sich ein",
+          "lemma": "sich eingestehen",
+          "pos": "verb",
+          "meaning": "admit to yourself",
+          "note": "Separable verb eingestehen, split around Sie sich."
+        },
+        {
+          "text": "müßten",
+          "lemma": "müssen",
+          "pos": "verb",
+          "meaning": "would have to",
+          "note": "Subjunctive II of müssen; old spelling of müssten (likewise muß = muss)."
+        },
+        {
+          "text": "versagt",
+          "lemma": "versagen",
+          "pos": "verb",
+          "meaning": "denied, refused",
+          "note": "Here transitive: jemandem etwas versagen = deny someone something. versagt würde = subjunctive passive."
+        }
+      ]
+    },
+    {
+      "id": "l1.026",
+      "en": "This above all: ask yourself in the stillest hour of your night: must I write?",
+      "glosses": []
+    },
+    {
+      "id": "l1.027",
+      "en": "Dig inside yourself for a deep answer.",
+      "glosses": []
+    },
+    {
+      "id": "l1.028",
+      "en": "And if it should be affirmative, if you may face this serious question with a strong and simple “I must”, then build your life by this necessity; your life, right into its most indifferent and slightest hour, must become a sign and witness to this urge.",
+      "glosses": [
+        {
+          "text": "zustimmend lauten",
+          "lemma": "zustimmend lauten",
+          "pos": "phrase",
+          "meaning": "be affirmative, be a yes",
+          "note": "lauten = to read, to go (of words or an answer)."
+        },
+        {
+          "text": "begegnen",
+          "lemma": "begegnen",
+          "pos": "verb",
+          "meaning": "meet, face",
+          "note": "Takes the dative: dieser ernsten Frage begegnen."
+        },
+        {
+          "text": "Zeugnis",
+          "lemma": "Zeugnis",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Zeugnisse",
+          "meaning": "testimony, witness",
+          "note": "Everyday meaning: a school report or a reference."
+        },
+        {
+          "text": "Drange",
+          "lemma": "Drang",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "urge, inner drive",
+          "note": "Old dative -e. Dative object placed after the verb (werden diesem Drange): poetic order."
+        }
+      ]
+    },
+    {
+      "id": "l1.029",
+      "en": "Then draw near to nature.",
+      "glosses": [
+        {
+          "text": "nähern Sie sich",
+          "lemma": "sich nähern",
+          "pos": "verb",
+          "meaning": "draw near, approach",
+          "note": "Takes the dative: sich der Natur nähern."
+        }
+      ]
+    },
+    {
+      "id": "l1.030",
+      "en": "Then try, like a first human being, to say what you see and experience and love and lose.",
+      "glosses": []
+    },
+    {
+      "id": "l1.031",
+      "en": "Do not write love poems; at first steer clear of those forms that are too familiar and ordinary: they are the hardest, for it takes a great, fully ripened strength to give something of your own where good traditions, some of them brilliant, present themselves in abundance.",
+      "glosses": [
+        {
+          "text": "weichen … aus",
+          "lemma": "ausweichen",
+          "pos": "verb",
+          "meaning": "avoid, steer clear of",
+          "note": "Takes the dative: denjenigen Formen ausweichen."
+        },
+        {
+          "text": "es gehört … dazu",
+          "lemma": "es gehört etwas dazu",
+          "pos": "phrase",
+          "meaning": "it takes, it requires",
+          "note": "es gehört viel dazu, etwas zu tun = it takes a lot to do something."
+        },
+        {
+          "text": "sich … einstellen",
+          "lemma": "sich einstellen",
+          "pos": "verb",
+          "meaning": "turn up, present themselves",
+          "note": "Not the everyday einstellen (hire, adjust)."
+        },
+        {
+          "text": "Überlieferungen",
+          "lemma": "Überlieferung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Überlieferungen",
+          "meaning": "traditions, what has been handed down"
+        }
+      ]
+    },
+    {
+      "id": "l1.032",
+      "en": "So take refuge from the general themes in those that your own everyday life offers you; describe your sadnesses and desires, the passing thoughts and the belief in some beauty – describe all this with heartfelt, quiet, humble sincerity, and use, to express yourself, the things of your surroundings, the images of your dreams and the objects of your memory.",
+      "glosses": [
+        {
+          "text": "retten Sie sich vor",
+          "lemma": "sich retten vor … zu",
+          "pos": "verb",
+          "meaning": "escape from (to), take refuge from (in)"
+        },
+        {
+          "text": "Motiven",
+          "lemma": "Motiv",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Motive",
+          "meaning": "themes, subjects",
+          "note": "False friend: in art Motiv = subject or theme, not ‘motive’."
+        },
+        {
+          "text": "inniger",
+          "lemma": "innig",
+          "pos": "adj",
+          "meaning": "heartfelt, intimate",
+          "note": "Literary: deep and warm, coming from within."
+        }
+      ]
+    },
+    {
+      "id": "l1.033",
+      "en": "If your everyday life seems poor to you, do not accuse it; accuse yourself, tell yourself that you are not poet enough to summon up its riches; for the creator there is no poverty and no poor, indifferent place.",
+      "glosses": [
+        {
+          "text": "klagen … an",
+          "lemma": "anklagen",
+          "pos": "verb",
+          "meaning": "accuse, blame",
+          "note": "Separable verb; repeated as klagen Sie sich an."
+        },
+        {
+          "text": "Schaffenden",
+          "lemma": "Schaffende",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schaffenden",
+          "meaning": "the creator, the one who creates",
+          "note": "Present participle of schaffen (create) used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "l1.034",
+      "en": "And even if you were in a prison whose walls let none of the noises of the world through to your senses – would you then not still have your childhood, this exquisite, royal wealth, this treasure house of memories?",
+      "glosses": [
+        {
+          "text": "selbst",
+          "lemma": "selbst",
+          "pos": "adv",
+          "meaning": "even",
+          "note": "wenn … selbst = even if; not ‘self’ here."
+        },
+        {
+          "text": "köstlichen",
+          "lemma": "köstlich",
+          "pos": "adj",
+          "meaning": "exquisite, precious",
+          "note": "Usually ‘delicious’."
+        },
+        {
+          "text": "Schatzhaus",
+          "lemma": "Schatzhaus",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Schatzhäuser",
+          "meaning": "treasure house"
+        }
+      ]
+    },
+    {
+      "id": "l1.035",
+      "en": "Turn your attention there.",
+      "glosses": []
+    },
+    {
+      "id": "l1.036",
+      "en": "Try to raise up the sunken sensations of that distant past; your personality will grow steadier, your solitude will expand and will become a twilit dwelling, which the noise of others passes by in the distance. –",
+      "glosses": [
+        {
+          "text": "Sensationen",
+          "lemma": "Sensation",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Sensationen",
+          "meaning": "sensations, sense impressions",
+          "note": "Older sense, as in French: sense impressions. In everyday German eine Sensation is a stir or a sensational event."
+        },
+        {
+          "text": "heben",
+          "lemma": "heben",
+          "pos": "verb",
+          "meaning": "raise, bring up",
+          "note": "As one raises a sunken ship or treasure."
+        },
+        {
+          "text": "dämmernde",
+          "lemma": "dämmern",
+          "pos": "verb",
+          "meaning": "twilit, dim",
+          "note": "Present participle used as an adjective; die Dämmerung = twilight."
+        },
+        {
+          "text": "daran … vorübergeht",
+          "lemma": "an etwas vorübergehen",
+          "pos": "phrase",
+          "meaning": "(which) passes by",
+          "note": "daran = an der (Wohnung): an older way of starting a relative clause."
+        }
+      ]
+    },
+    {
+      "id": "l1.037",
+      "en": "And if out of this turning inward, out of this immersion in your own world, verses come, then you will not think of asking anyone whether they are good verses.",
+      "glosses": [
+        {
+          "text": "Wendung",
+          "lemma": "Wendung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Wendungen",
+          "meaning": "turn, turning",
+          "note": "Wendung nach innen = turning inward."
+        },
+        {
+          "text": "Versenkung",
+          "lemma": "Versenkung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Versenkungen",
+          "meaning": "immersion, absorption",
+          "note": "From sich versenken in, to sink oneself into."
+        }
+      ]
+    },
+    {
+      "id": "l1.038",
+      "en": "Nor will you make any attempt to interest magazines in these works: for you will see in them your dear, natural possession, a piece and a voice of your life.",
+      "glosses": [
+        {
+          "text": "für … zu interessieren",
+          "lemma": "jemanden für etwas interessieren",
+          "pos": "phrase",
+          "meaning": "to interest (someone) in"
+        }
+      ]
+    },
+    {
+      "id": "l1.039",
+      "en": "A work of art is good if it came into being out of necessity.",
+      "glosses": [
+        {
+          "text": "entstand",
+          "lemma": "entstehen",
+          "pos": "verb",
+          "meaning": "came into being, arose"
+        }
+      ]
+    },
+    {
+      "id": "l1.040",
+      "en": "In this kind of origin lies its judgment: there is no other.",
+      "glosses": [
+        {
+          "text": "Ursprungs",
+          "lemma": "Ursprung",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Ursprünge",
+          "meaning": "origin"
+        }
+      ]
+    },
+    {
+      "id": "l1.041",
+      "en": "That is why, dear Sir, I knew of no advice for you but this: to go into yourself and to examine the depths in which your life rises; at its source you will find the answer to the question of whether you must create.",
+      "glosses": [
+        {
+          "text": "wußte ich Ihnen keinen Rat",
+          "lemma": "keinen Rat wissen",
+          "pos": "phrase",
+          "meaning": "I knew no advice to give you",
+          "note": "wußte: old spelling of wusste."
+        },
+        {
+          "text": "als diesen",
+          "lemma": "als",
+          "pos": "phrase",
+          "meaning": "but this, except this",
+          "note": "After a negative, als = except."
+        },
+        {
+          "text": "entspringt",
+          "lemma": "entspringen",
+          "pos": "verb",
+          "meaning": "rises, has its source",
+          "note": "Used of rivers: der Fluss entspringt = the river rises."
+        }
+      ]
+    },
+    {
+      "id": "l1.042",
+      "en": "Accept it as it sounds, without interpreting it.",
+      "glosses": [
+        {
+          "text": "Nehmen … an",
+          "lemma": "annehmen",
+          "pos": "verb",
+          "meaning": "accept",
+          "note": "Separable verb, split around sie, wie sie klingt."
+        },
+        {
+          "text": "daran zu deuten",
+          "lemma": "an etwas deuten",
+          "pos": "phrase",
+          "meaning": "to interpret it, read things into it"
+        }
+      ]
+    },
+    {
+      "id": "l1.043",
+      "en": "Perhaps it will turn out that you are called to be an artist.",
+      "glosses": [
+        {
+          "text": "erweist es sich",
+          "lemma": "sich erweisen",
+          "pos": "verb",
+          "meaning": "it turns out, proves"
+        },
+        {
+          "text": "berufen",
+          "lemma": "berufen",
+          "pos": "adj",
+          "meaning": "called (to a vocation)",
+          "note": "Related to der Beruf, profession, originally ‘calling’."
+        }
+      ]
+    },
+    {
+      "id": "l1.044",
+      "en": "Then take that lot upon yourself, and carry it, its burden and its greatness, without ever asking about the reward that might come from outside.",
+      "glosses": [
+        {
+          "text": "nehmen … auf sich",
+          "lemma": "auf sich nehmen",
+          "pos": "phrase",
+          "meaning": "take upon oneself"
+        },
+        {
+          "text": "Los",
+          "lemma": "Los",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Lose",
+          "meaning": "lot, fate"
+        },
+        {
+          "text": "Lohne",
+          "lemma": "Lohn",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Löhne",
+          "meaning": "reward",
+          "note": "Old dative -e. Usually ‘wages’."
+        }
+      ]
+    },
+    {
+      "id": "l1.045",
+      "en": "For the creator must be a world of his own and find everything in himself and in nature, to which he has joined himself.",
+      "glosses": [
+        {
+          "text": "angeschlossen",
+          "lemma": "sich anschließen an",
+          "pos": "verb",
+          "meaning": "joined, attached (himself to)",
+          "note": "an die … = to which (die Natur)."
+        }
+      ]
+    },
+    {
+      "id": "l1.046",
+      "en": "But perhaps, even after this descent into yourself and into what is solitary in you, you must give up becoming a poet; (it is enough, as I said, to feel that one could live without writing, for one not to be permitted to write at all.)",
+      "glosses": [
+        {
+          "text": "Einsames",
+          "lemma": "einsam",
+          "pos": "adj",
+          "meaning": "what is solitary (in you)",
+          "note": "Adjective used as a neuter noun: Ihr Einsames."
+        },
+        {
+          "text": "darauf verzichten",
+          "lemma": "verzichten auf",
+          "pos": "phrase",
+          "meaning": "give up, renounce",
+          "note": "darauf points ahead to the zu-infinitive: ein Dichter zu werden."
+        },
+        {
+          "text": "um es überhaupt nicht zu dürfen",
+          "lemma": "um … zu",
+          "pos": "phrase",
+          "meaning": "for one not to be allowed to (write) at all",
+          "note": "um … zu here marks a consequence, not a purpose."
+        }
+      ]
+    },
+    {
+      "id": "l1.047",
+      "en": "But even then this turning within, which I ask of you, will not have been in vain.",
+      "glosses": [
+        {
+          "text": "Einkehr",
+          "lemma": "Einkehr",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "turning within, self-examination",
+          "note": "Einkehr halten = to reflect on oneself; also ‘a stop at an inn’."
+        },
+        {
+          "text": "vergebens",
+          "lemma": "vergebens",
+          "pos": "adv",
+          "meaning": "in vain"
+        }
+      ]
+    },
+    {
+      "id": "l1.048",
+      "en": "Your life will in any case find its own ways from then on, and that they may be good, rich and wide ones, that is what I wish for you, more than I can say.",
+      "glosses": [
+        {
+          "text": "von da ab",
+          "lemma": "von da ab",
+          "pos": "phrase",
+          "meaning": "from then on"
+        },
+        {
+          "text": "mögen",
+          "lemma": "mögen",
+          "pos": "verb",
+          "meaning": "may",
+          "note": "Subjunctive of wish: daß es gute … sein mögen = that they may be good."
+        }
+      ]
+    },
+    {
+      "id": "l1.049",
+      "en": "What more should I tell you?",
+      "glosses": []
+    },
+    {
+      "id": "l1.050",
+      "en": "Everything seems to me emphasized as it deserves; and in the end I really only wanted to advise you to grow quietly and seriously through your development; you cannot disturb it more violently than by looking outward and expecting from outside an answer to questions that only your innermost feeling in your quietest hour can perhaps answer.",
+      "glosses": [
+        {
+          "text": "betont nach seinem Recht",
+          "lemma": "nach seinem Recht",
+          "pos": "phrase",
+          "meaning": "stressed as it deserves",
+          "note": "nach seinem Recht = according to its due."
+        },
+        {
+          "text": "durchzuwachsen",
+          "lemma": "durchwachsen",
+          "pos": "verb",
+          "meaning": "to grow through",
+          "note": "Rilke’s image: development as something you grow through, like a plant."
+        },
+        {
+          "text": "heftiger",
+          "lemma": "heftig",
+          "pos": "adj",
+          "meaning": "more violently, more severely"
+        }
+      ]
+    },
+    {
+      "id": "l1.051",
+      "en": "It was a joy to me to find the name of Professor Horaček in your letter; I keep for this amiable scholar a great reverence and a gratitude that has lasted through the years.",
+      "glosses": [
+        {
+          "text": "Schreiben",
+          "lemma": "Schreiben",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Schreiben",
+          "meaning": "letter",
+          "note": "Formal noun made from the verb schreiben."
+        },
+        {
+          "text": "bewahre",
+          "lemma": "bewahren",
+          "pos": "verb",
+          "meaning": "keep, preserve",
+          "note": "jemandem etwas bewahren (dative) = keep something for someone."
+        },
+        {
+          "text": "Gelehrten",
+          "lemma": "Gelehrte",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Gelehrten",
+          "meaning": "scholar",
+          "note": "Adjective used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "l1.052",
+      "en": "Would you please tell him of this feeling of mine; it is very kind of him still to remember me, and I appreciate it.",
+      "glosses": [
+        {
+          "text": "Wollen Sie",
+          "lemma": "wollen",
+          "pos": "verb",
+          "meaning": "would you (please)",
+          "note": "A polite request here, not ‘do you want to’."
+        },
+        {
+          "text": "Empfindung",
+          "lemma": "Empfindung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Empfindungen",
+          "meaning": "feeling, sentiment",
+          "note": "dieser meiner Empfindung = this feeling of mine, an old formal construction."
+        },
+        {
+          "text": "meiner noch gedenkt",
+          "lemma": "gedenken",
+          "pos": "verb",
+          "meaning": "still remembers me",
+          "note": "gedenken takes the genitive; meiner = genitive of ich."
+        },
+        {
+          "text": "weiß es zu schätzen",
+          "lemma": "zu schätzen wissen",
+          "pos": "phrase",
+          "meaning": "appreciate it"
+        }
+      ]
+    },
+    {
+      "id": "l1.053",
+      "en": "The verses which you kindly entrusted to me I am returning to you at the same time.",
+      "glosses": [
+        {
+          "text": "vertrauen kamen",
+          "lemma": "kommen + infinitive",
+          "pos": "phrase",
+          "meaning": "entrusted (literally ‘came to entrust’)",
+          "note": "Unusual construction: kommen + infinitive, ‘came (in order) to’."
+        }
+      ]
+    },
+    {
+      "id": "l1.054",
+      "en": "And I thank you once more for the greatness and warmth of your trust, of which I have tried, through this sincere answer given to the best of my knowledge, to make myself a little more worthy than I, as a stranger, really am.",
+      "glosses": [
+        {
+          "text": "dessen … würdiger",
+          "lemma": "würdig",
+          "pos": "adj",
+          "meaning": "more worthy of which",
+          "note": "würdig takes the genitive; dessen refers to Vertrauen."
+        },
+        {
+          "text": "nach bestem Wissen",
+          "lemma": "nach bestem Wissen",
+          "pos": "phrase",
+          "meaning": "to the best of my knowledge"
+        },
+        {
+          "text": "suchte",
+          "lemma": "suchen",
+          "pos": "verb",
+          "meaning": "tried, sought (to)",
+          "note": "suchen + zu-infinitive = try to; literary."
+        }
+      ]
+    },
+    {
+      "id": "l1.055",
+      "en": "With all devotion and fellow feeling,",
+      "glosses": [
+        {
+          "text": "Ergebenheit",
+          "lemma": "Ergebenheit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "devotion, respectful loyalty",
+          "note": "Formal letter closing; compare Ihr ergebener = yours faithfully."
+        },
+        {
+          "text": "Teilnahme",
+          "lemma": "Teilnahme",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "sympathy, fellow feeling",
+          "note": "Also ‘participation’; here sharing in someone’s concerns."
+        }
+      ]
+    },
+    {
+      "id": "l1.056",
+      "en": "Rainer Maria Rilke",
+      "glosses": []
+    }
+  ]
+}

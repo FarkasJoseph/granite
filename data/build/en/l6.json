@@ -1,0 +1,159 @@
+{
+  "section": "l6",
+  "sentences": [
+    {"id": "l6.001", "en": "Rome, 23 December 1903", "glosses": []},
+    {"id": "l6.002", "en": "My dear Mr. Kappus,", "glosses": []},
+    {"id": "l6.003", "en": "You shall not be without a greeting from me when Christmas comes, and when you, in the midst of the festivities, bear your solitude more heavily than at other times.", "glosses": [
+      {"text": "inmitten", "lemma": "inmitten", "pos": "prep", "meaning": "in the midst of", "note": "Takes the genitive: inmitten des Festes."}
+    ]},
+    {"id": "l6.004", "en": "But if you then notice that it is great, be glad of it; for what (ask yourself) would a solitude be that had no greatness; there is only one solitude, and it is great and is not easy to bear, and for almost everyone the hours come when they would gladly exchange it for any togetherness, however banal and cheap, for the semblance of some slight accord with the first person who comes along, with the most unworthy ...", "glosses": [
+      {"text": "freuen Sie sich dessen", "lemma": "sich einer Sache freuen", "pos": "phrase", "meaning": "be glad of it", "note": "Older construction with the genitive (dessen = of it). Today: freuen Sie sich darüber."},
+      {"text": "vertauschen … gegen", "lemma": "vertauschen gegen", "pos": "verb", "meaning": "exchange for"},
+      {"text": "Gemeinsamkeit", "lemma": "Gemeinsamkeit", "pos": "noun", "gender": "f", "plural": "Gemeinsamkeiten", "meaning": "togetherness, fellowship", "note": "The opposite of Einsamkeit here: having something in common with others."},
+      {"text": "Nächstbesten", "lemma": "Nächstbeste", "pos": "noun", "gender": "m", "plural": "Nächstbesten", "meaning": "the first person who comes along", "note": "Literally ‘the next best’: anyone at all."}
+    ]},
+    {"id": "l6.005", "en": "But perhaps those are precisely the hours when solitude grows; for its growing is painful like the growing of boys and sad like the beginning of springs.", "glosses": [
+      {"text": "Knaben", "lemma": "Knabe", "pos": "noun", "gender": "m", "plural": "Knaben", "meaning": "boys", "note": "Literary or old-fashioned for Jungen."},
+      {"text": "Frühlinge", "lemma": "Frühling", "pos": "noun", "gender": "m", "plural": "Frühlinge", "meaning": "springs", "note": "The plural is unusual: each spring, every new spring."}
+    ]},
+    {"id": "l6.006", "en": "But that must not confuse you.", "glosses": [
+      {"text": "irremachen", "lemma": "irremachen", "pos": "verb", "meaning": "confuse, unsettle", "note": "Dated: jemanden irremachen = make someone unsure. Today usually beirren or verunsichern. darf nicht = must not."}
+    ]},
+    {"id": "l6.007", "en": "What is needed, after all, is only this: solitude, great inner solitude.", "glosses": [
+      {"text": "not tut", "lemma": "nottun", "pos": "phrase", "meaning": "is needed", "note": "Dated: not tun = be needed (from die Not, need). was not tut = what is needed."}
+    ]},
+    {"id": "l6.008", "en": "Going into oneself and meeting no one for hours – that is what one must be able to achieve.", "glosses": [
+      {"text": "In-sich-Gehen", "lemma": "In-sich-Gehen", "pos": "noun", "gender": "n", "plural": "-", "meaning": "going into oneself", "note": "The phrase in sich gehen turned into a noun."}
+    ]},
+    {"id": "l6.009", "en": "Being solitary, as one was solitary as a child, when the grown-ups went about, entangled in things that seemed important and big, because the big people looked so busy and because one understood nothing of their doings.", "glosses": [
+      {"text": "verflochten", "lemma": "verflechten", "pos": "verb", "meaning": "entangled, interwoven", "note": "Past participle of verflechten."},
+      {"text": "Großen", "lemma": "Große", "pos": "noun", "gender": "m", "plural": "Großen", "meaning": "the grown-ups, ‘the big people’", "note": "A child’s word for adults. Rilke plays on groß (‘important and big’) just before."},
+      {"text": "begriff", "lemma": "begreifen", "pos": "verb", "meaning": "understood", "note": "Strong verb: begreifen, begriff, begriffen. Not the noun Begriff (concept)."}
+    ]},
+    {"id": "l6.010", "en": "And when one day one realizes that their occupations are paltry, their professions rigid and no longer connected with life, why not then go on looking at them like a child, as at something foreign, out of the depth of one’s own world, out of the expanse of one’s own solitude, which is itself work and rank and profession?", "glosses": [
+      {"text": "armselig", "lemma": "armselig", "pos": "adj", "meaning": "paltry, pitiful"},
+      {"text": "erstarrt", "lemma": "erstarren", "pos": "verb", "meaning": "rigid, stiffened", "note": "Past participle used like an adjective: frozen stiff, no longer alive."},
+      {"text": "ein Fremdes", "lemma": "das Fremde", "pos": "phrase", "meaning": "something foreign", "note": "Adjective used as a neuter noun: something strange, not one’s own."}
+    ]},
+    {"id": "l6.011", "en": "Why want to exchange a child’s wise not-understanding for resistance and contempt, since not-understanding is, after all, aloneness, while resistance and contempt are participation in that from which one wants to separate oneself by these means?", "glosses": [
+      {"text": "Nicht-Verstehen", "lemma": "Nicht-Verstehen", "pos": "noun", "gender": "n", "plural": "-", "meaning": "not-understanding", "note": "Rilke’s hyphenated noun from nicht verstehen."},
+      {"text": "da doch", "lemma": "da doch", "pos": "conj", "meaning": "since, after all", "note": "da = since (a reason); doch adds ‘as you surely see’."},
+      {"text": "scheiden", "lemma": "sich scheiden von", "pos": "verb", "meaning": "separate oneself", "note": "wovon man sich ... scheiden will = from which one wants to separate oneself."}
+    ]},
+    {"id": "l6.012", "en": "Think, dear Sir, of the world that you carry within you, and call this thinking what you like; whether it be memory of your own childhood or longing toward your own future – only be attentive to what rises up in you, and set it above everything you notice around you.", "glosses": [
+      {"text": "mag es … sein", "lemma": "mögen", "pos": "phrase", "meaning": "whether it be, let it be", "note": "mögen here concedes: it may be this or that, it doesn’t matter."},
+      {"text": "aufmerksam gegen", "lemma": "aufmerksam sein gegen", "pos": "phrase", "meaning": "attentive to", "note": "Older usage; today aufmerksam auf."},
+      {"text": "aufsteht", "lemma": "aufstehen", "pos": "verb", "meaning": "rises up, stirs", "note": "Usually ‘get up’; here what rises up inside you."}
+    ]},
+    {"id": "l6.013", "en": "Your innermost happening is worth all your love; on it you must somehow work, and not lose too much time and too much courage in clarifying your position toward people.", "glosses": [
+      {"text": "Geschehen", "lemma": "Geschehen", "pos": "noun", "gender": "n", "plural": "-", "meaning": "happening, what goes on", "note": "das Geschehen: events, what is happening. Comes back later in this letter."},
+      {"text": "Ihrer ganzen Liebe wert", "lemma": "einer Sache wert sein", "pos": "phrase", "meaning": "worth all your love", "note": "wert takes the genitive here."}
+    ]},
+    {"id": "l6.014", "en": "Who tells you, then, that you have one at all? –", "glosses": [
+      {"text": "daß", "lemma": "dass", "pos": "conj", "meaning": "that", "note": "Old spelling of dass. Before the 1996 spelling reform ß was also written after a short vowel: muß = muss, wußte = wusste."},
+      {"text": "eine", "lemma": "einer / eine / eines", "pos": "pron", "meaning": "one (a position)", "note": "Pronoun standing for eine Stellung from the sentence before."}
+    ]},
+    {"id": "l6.015", "en": "I know your profession is hard and full of opposition to you, and I foresaw your complaint and knew that it would come.", "glosses": [
+      {"text": "sah … voraus", "lemma": "voraussehen", "pos": "verb", "meaning": "foresaw", "note": "Separable verb in the past tense."}
+    ]},
+    {"id": "l6.016", "en": "Now that it has come, I cannot calm it; I can only advise you to consider whether all professions are not like this, full of demands, full of hostility toward the individual, soaked through, as it were, with the hatred of those who have mutely and sullenly resigned themselves to sober duty.", "glosses": [
+      {"text": "vollgesogen", "lemma": "vollsaugen", "pos": "verb", "meaning": "soaked through, saturated", "note": "Past participle of sich vollsaugen (soak up until full)."},
+      {"text": "gleichsam", "lemma": "gleichsam", "pos": "adv", "meaning": "as it were, so to speak", "note": "Literary; Rilke uses it often."},
+      {"text": "sich … in … gefunden", "lemma": "sich in etwas finden", "pos": "phrase", "meaning": "resigned themselves to", "note": "sich in etwas finden: come to accept something, however unwillingly."},
+      {"text": "derer", "lemma": "der", "pos": "pron", "meaning": "of those", "note": "Genitive plural of the demonstrative der: dem Haß derer, die … = the hatred of those who …"}
+    ]},
+    {"id": "l6.017", "en": "The station in which you must now live is no more heavily burdened with conventions, prejudices and errors than all the other stations, and if there are some that make a show of greater freedom, there is still none that is in itself wide and spacious and connected with the great things of which real life consists.", "glosses": [
+      {"text": "Stand", "lemma": "Stand", "pos": "noun", "gender": "m", "plural": "Stände", "meaning": "station, social class", "note": "One’s place in society or a profession; here Kappus’s life as an officer."},
+      {"text": "zur Schau tragen", "lemma": "zur Schau tragen", "pos": "phrase", "meaning": "make a show of, display"},
+      {"text": "in Beziehung ist", "lemma": "mit etwas in Beziehung sein", "pos": "phrase", "meaning": "is connected (with)", "note": "The mit-phrase comes long before: mit den großen Dingen … in Beziehung ist."}
+    ]},
+    {"id": "l6.018", "en": "Only the individual who is solitary is placed, like a thing, under the deep laws, and when someone goes out into the morning that is beginning, or looks out into the evening that is full of event, and when he feels what is happening there, then all station falls away from him, as from a dead man, although he stands in the midst of sheer life.", "glosses": [
+      {"text": "Einzelne", "lemma": "Einzelne", "pos": "noun", "gender": "m", "plural": "Einzelnen", "meaning": "the individual", "note": "Adjective used as a noun: the single person."},
+      {"text": "anhebt", "lemma": "anheben", "pos": "verb", "meaning": "begins", "note": "Literary: anheben = begin. Not ‘lift’ here."},
+      {"text": "fällt … ab", "lemma": "abfallen", "pos": "verb", "meaning": "falls away", "note": "Separable: abfallen von = fall away from."},
+      {"text": "lauter", "lemma": "lauter", "pos": "particle", "meaning": "nothing but, sheer", "note": "Not ‘louder’: lauter Leben = nothing but life."}
+    ]},
+    {"id": "l6.019", "en": "What you, dear Mr. Kappus, must now go through as an officer, you would have felt in a similar way in any of the existing professions; indeed, even if you, outside any position, had sought light and independent contact with society alone, this constricting feeling would not have been spared you. –", "glosses": [
+      {"text": "erfahren", "lemma": "erfahren", "pos": "verb", "meaning": "go through, undergo", "note": "Here not ‘find out’ but ‘experience, live through’."},
+      {"text": "beengende", "lemma": "beengen", "pos": "verb", "meaning": "constricting, confining", "note": "Present participle used as an adjective."},
+      {"text": "erspart geblieben sein", "lemma": "erspart bleiben", "pos": "phrase", "meaning": "have been spared", "note": "etwas bleibt jemandem erspart = someone is spared something. würde … geblieben sein: past subjunctive, today usually wäre … geblieben."}
+    ]},
+    {"id": "l6.020", "en": "It is like this everywhere; but that is no reason for fear or sadness; if there is no togetherness between people and you, try to be close to things, which will not abandon you; the nights are still there, and the winds that go through the trees and over many lands; among things and with the animals everything is still full of happening, in which you may take part; and children are still the way you were as a child, so sad and happy – and when you think of your childhood, then you live among them again, among the solitary children, and the grown-ups are nothing, and their dignity has no value.", "glosses": [
+      {"text": "daran", "lemma": "daran", "pos": "adv", "meaning": "in which", "note": "Older relative use: daran = an dem (teilnehmen an = take part in)."},
+      {"text": "Würde", "lemma": "Würde", "pos": "noun", "gender": "f", "plural": "Würden", "meaning": "dignity", "note": "Not würde (would): die Würde = dignity."}
+    ]},
+    {"id": "l6.021", "en": "And if it is frightening and tormenting for you to think of childhood and of what is simple and still, which is connected with it, because you can no longer believe in God, who appears everywhere in it, then ask yourself, dear Mr. Kappus, whether you have really lost God.", "glosses": [
+      {"text": "bang", "lemma": "bang", "pos": "adj", "meaning": "anxious, afraid", "note": "es ist mir bang = I feel afraid. Literary."}
+    ]},
+    {"id": "l6.022", "en": "Is it not rather the case that you have never yet possessed him?", "glosses": [
+      {"text": "besessen", "lemma": "besitzen", "pos": "verb", "meaning": "possessed", "note": "Past participle of besitzen. The same form also means ‘obsessed’, but not here."}
+    ]},
+    {"id": "l6.023", "en": "For when would that have been?", "glosses": [
+      {"text": "sollte … gewesen sein", "lemma": "sollen", "pos": "phrase", "meaning": "would have been", "note": "sollen in the subjunctive expresses doubt: when could that possibly have been?"}
+    ]},
+    {"id": "l6.024", "en": "Do you believe a child can hold him, him whom men carry only with effort and whose weight crushes the old?", "glosses": [
+      {"text": "den", "lemma": "der", "pos": "pron", "meaning": "whom", "note": "Relative pronoun (accusative, for ihn), not an article: den Männer … tragen = whom men carry."},
+      {"text": "Greise", "lemma": "Greis", "pos": "noun", "gender": "m", "plural": "Greise", "meaning": "old men, the aged"}
+    ]},
+    {"id": "l6.025", "en": "Do you believe that whoever really has him could lose him like a small stone, or do you not also think that whoever had him could only be lost by him? –", "glosses": [
+      {"text": "wer", "lemma": "wer", "pos": "pron", "meaning": "whoever", "note": "wer ihn wirklich hat = whoever really has him. This clause is the real subject of könnte; es only fills the first slot."},
+      {"text": "nur noch", "lemma": "nur noch", "pos": "phrase", "meaning": "only (from then on)", "note": "nur noch = only, and nothing else any more."}
+    ]},
+    {"id": "l6.026", "en": "But if you recognize that he was not in your childhood, and not before, if you sense that Christ was deceived by his longing and Muhammad betrayed by his pride – and if you feel with terror that even now he is not, in this hour when we speak of him – what then entitles you to miss and seek him, who never was, like one who is past, as if he were lost?", "glosses": [
+      {"text": "ahnen", "lemma": "ahnen", "pos": "verb", "meaning": "sense, suspect"},
+      {"text": "da", "lemma": "da", "pos": "conj", "meaning": "when", "note": "Older relative use: in dieser Stunde, da = in this hour in which."},
+      {"text": "Vergangenen", "lemma": "Vergangene", "pos": "noun", "gender": "m", "plural": "Vergangenen", "meaning": "one who is past", "note": "Adjective used as a noun. Contrast der Kommende in the next sentence."}
+    ]},
+    {"id": "l6.027", "en": "Why do you not think that he is the one who is coming, who has been imminent from all eternity, the future one, the final fruit of a tree whose leaves we are?", "glosses": [
+      {"text": "Kommende", "lemma": "Kommende", "pos": "noun", "gender": "m", "plural": "Kommenden", "meaning": "the one who is coming", "note": "Present participle of kommen used as a noun."},
+      {"text": "bevorsteht", "lemma": "bevorstehen", "pos": "verb", "meaning": "is imminent, lies ahead"},
+      {"text": "endliche", "lemma": "endlich", "pos": "adj", "meaning": "final, eventual", "note": "Not ‘finite’, and not the adverb ‘finally’: the fruit that comes in the end."}
+    ]},
+    {"id": "l6.028", "en": "What keeps you from throwing his birth out into the times that are in the making, and living your life like a painful and beautiful day in the history of a great pregnancy?", "glosses": [
+      {"text": "hält … ab", "lemma": "abhalten", "pos": "verb", "meaning": "keeps (you) from", "note": "jemanden von etwas abhalten = keep someone from doing something."},
+      {"text": "hinauszuwerfen", "lemma": "hinauswerfen", "pos": "verb", "meaning": "throw out (ahead)", "note": "zu sits inside the separable verb: hinaus-zu-werfen."},
+      {"text": "werdenden", "lemma": "werdend", "pos": "adj", "meaning": "in the making, coming into being", "note": "Present participle of werden."}
+    ]},
+    {"id": "l6.029", "en": "Do you not see how everything that happens is again and again a beginning, and could it not be His beginning, since beginning in itself is, after all, always so beautiful?", "glosses": [
+      {"text": "Sein", "lemma": "sein", "pos": "pron", "meaning": "His", "note": "Capitalized because it refers to God. Rilke does this only some of the time."}
+    ]},
+    {"id": "l6.030", "en": "If he is the most perfect, must there not be something lesser before him, so that he can choose himself out of fullness and abundance? –", "glosses": [
+      {"text": "Geringeres", "lemma": "gering", "pos": "adj", "meaning": "something lesser", "note": "Comparative of gering used as a noun without article."},
+      {"text": "sich auswählen", "lemma": "sich auswählen", "pos": "verb", "meaning": "choose himself", "note": "auswählen = select; reflexive here: pick himself out."},
+      {"text": "Überfluß", "lemma": "Überfluss", "pos": "noun", "gender": "m", "plural": "-", "meaning": "abundance, overflow", "note": "Old spelling of Überfluss."}
+    ]},
+    {"id": "l6.031", "en": "Must he not be the last, in order to encompass everything within himself, and what meaning would we have if he for whom we long had already been?", "glosses": [
+      {"text": "nach … verlangen", "lemma": "verlangen nach", "pos": "phrase", "meaning": "long for", "note": "verlangen nach + dative = long for; verlangen alone = demand."}
+    ]},
+    {"id": "l6.032", "en": "As the bees gather honey, so we draw the sweetest out of everything and build Him.", "glosses": [
+      {"text": "Süßeste", "lemma": "Süßeste", "pos": "noun", "gender": "n", "plural": "-", "meaning": "the sweetest", "note": "Superlative of süß used as a noun."}
+    ]},
+    {"id": "l6.033", "en": "Even with what is slight, with what is inconspicuous (if only it happens out of love), we start, with work and with the resting afterward, with a silence or with a small solitary joy, with everything that we do alone, without participants and followers, we begin him whom we will not live to see, any more than our ancestors could live to see us.", "glosses": [
+      {"text": "Unscheinbaren", "lemma": "unscheinbar", "pos": "adj", "meaning": "inconspicuous", "note": "das Unscheinbare: what does not draw attention."},
+      {"text": "hernach", "lemma": "hernach", "pos": "adv", "meaning": "afterward", "note": "Old-fashioned for danach."},
+      {"text": "erleben", "lemma": "erleben", "pos": "verb", "meaning": "live to see", "note": "erleben usually = experience; here: be alive when something happens."},
+      {"text": "sowenig", "lemma": "so wenig", "pos": "conj", "meaning": "any more than", "note": "Old spelling of so wenig. Literally ‘as little as’."}
+    ]},
+    {"id": "l6.034", "en": "And yet they are, these long-departed, in us, as a predisposition, as a burden on our destiny, as blood that rushes, and as a gesture that rises up out of the depths of time.", "glosses": [
+      {"text": "Langevergangenen", "lemma": "Langevergangene", "pos": "noun", "gender": "m", "plural": "Langevergangenen", "meaning": "the long-departed", "note": "Rilke’s compound of lange + vergangen, used as a noun."},
+      {"text": "Anlage", "lemma": "Anlage", "pos": "noun", "gender": "f", "plural": "Anlagen", "meaning": "inborn disposition", "note": "What we are born with, inherited tendencies."},
+      {"text": "Gebärde", "lemma": "Gebärde", "pos": "noun", "gender": "f", "plural": "Gebärden", "meaning": "gesture", "note": "Literary for Geste."}
+    ]},
+    {"id": "l6.035", "en": "Is there anything that can take from you the hope of being thus, one day, in him, in the farthest, the outermost?", "glosses": [
+      {"text": "einstens", "lemma": "einstens", "pos": "adv", "meaning": "one day, someday", "note": "Archaic; can also mean ‘once, long ago’."},
+      {"text": "Äußersten", "lemma": "äußerst", "pos": "adj", "meaning": "the outermost, the utmost", "note": "Superlative used as a noun, like dem Fernsten just before."}
+    ]},
+    {"id": "l6.036", "en": "Celebrate Christmas, dear Mr. Kappus, in this devout feeling that perhaps He needs precisely this fear of life from you in order to begin; precisely these days of your transition are perhaps the time when everything in you is working on him, as you once before, as a child, worked on him breathlessly.", "glosses": [
+      {"text": "frommen", "lemma": "fromm", "pos": "adj", "meaning": "devout, pious"}
+    ]},
+    {"id": "l6.037", "en": "Be patient and without resentment, and think that the least we can do is to make his becoming no harder than the earth makes it for the spring when it wants to come.", "glosses": [
+      {"text": "Unwillen", "lemma": "Unwille", "pos": "noun", "gender": "m", "plural": "-", "meaning": "resentment, displeasure", "note": "der Unwille(n): both forms are used."},
+      {"text": "Werden", "lemma": "Werden", "pos": "noun", "gender": "n", "plural": "-", "meaning": "becoming, coming into being", "note": "The verb werden used as a noun."}
+    ]},
+    {"id": "l6.038", "en": "And be glad and confident.", "glosses": [
+      {"text": "getrost", "lemma": "getrost", "pos": "adj", "meaning": "confident, comforted", "note": "Calm and trusting that things will turn out well."}
+    ]},
+    {"id": "l6.039", "en": "Yours,", "glosses": []},
+    {"id": "l6.040", "en": "Rainer Maria Rilke", "glosses": []}
+  ]
+}

@@ -70,7 +70,8 @@ export function showOverlay(content, { anchor, label, onClose, kind = 'auto', pa
   const scrim = h('div', { class: 'scrim' + (asPopover ? ' clear' : '') });
   const close = iconButton('close', 'Close', { class: 'ib x' });
   close.addEventListener('click', () => closeOverlay());
-  const el = h('div', { class: asPopover ? 'pop' : 'sheet', role: 'dialog', 'aria-label': label || 'Details', 'aria-modal': 'true', tabindex: '-1' }, close, content);
+  const body = asPopover ? h('div', { class: 'pop-body' }, content) : content;
+  const el = h('div', { class: asPopover ? 'pop' : 'sheet', role: 'dialog', 'aria-label': label || 'Details', 'aria-modal': 'true', tabindex: '-1' }, close, body);
   if (!asPopover && kind !== 'sheet-tall') el.style.maxHeight = 'min(82dvh, 82vh)';
   scrim.addEventListener('click', e => {
     // A tap outside closes; if it landed on something that opens its own overlay (another gloss word), pass it on.
@@ -98,18 +99,27 @@ function anchorRect(anchor) {
   return rects.length ? rects[0] : anchor.getBoundingClientRect();
 }
 
-function reposition() {
+function reposition(e) {
   if (!cur || !cur.asPopover || !cur.anchor) return;
   const { el, anchor } = cur;
+  if (e && e.target instanceof Node && el.contains(e.target)) return; // scrolling inside the card
   const r = anchorRect(anchor);
   const vw = document.documentElement.clientWidth;
   const vh = window.innerHeight;
   const w = el.offsetWidth;
-  const ht = el.offsetHeight;
   const gap = 12;
   const minTop = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--bar-h')) || 56;
-  let below = r.bottom + gap + ht <= vh - 12 || r.top - gap - ht < minTop;
-  const top = below ? r.bottom + gap : r.top - gap - ht;
+  // Put the card on the side where it fits; if neither side fits (short landscape phones), use the roomier
+  // side and let the card's contents scroll.
+  const body = el.querySelector('.pop-body');
+  const chrome = el.offsetHeight - body.clientHeight;
+  const ht = chrome + body.scrollHeight;
+  const roomBelow = vh - 12 - (r.bottom + gap);
+  const roomAbove = r.top - gap - minTop;
+  const below = ht <= roomBelow || (ht > roomAbove && roomBelow >= roomAbove);
+  const room = Math.max(below ? roomBelow : roomAbove, 120);
+  body.style.maxHeight = ht > room ? `${room - chrome}px` : '';
+  const top = below ? r.bottom + gap : r.top - gap - Math.min(ht, room);
   const left = Math.min(Math.max(12, r.left + r.width / 2 - w / 2), vw - w - 12);
   el.style.top = `${Math.round(top)}px`;
   el.style.left = `${Math.round(left)}px`;

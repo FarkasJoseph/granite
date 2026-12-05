@@ -1,0 +1,448 @@
+{
+  "section": "l2",
+  "sentences": [
+    {
+      "id": "l2.001",
+      "en": "Viareggio, near Pisa (Italy), 5 April 1903",
+      "glosses": []
+    },
+    {
+      "id": "l2.002",
+      "en": "You must forgive me, dear Sir, for only today acknowledging your letter of 24 February with gratitude: I was unwell the whole time, not exactly ill, but weighed down by an influenza-like weariness that made me incapable of anything.",
+      "glosses": [
+        {
+          "text": "daß",
+          "lemma": "dass",
+          "pos": "conj",
+          "meaning": "that",
+          "note": "Old spelling of dass. Before the 1996 spelling reform ß was also written after a short vowel: muß = muss, wußte = wusste."
+        },
+        {
+          "text": "Ihres Briefes … gedenke",
+          "lemma": "gedenken",
+          "pos": "verb",
+          "meaning": "think of, remember (your letter)",
+          "note": "gedenken takes the genitive: Ihres Briefes. Here it means to acknowledge it."
+        },
+        {
+          "text": "Mattigkeit",
+          "lemma": "Mattigkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "weariness, lassitude",
+          "note": "From matt = weak, dull."
+        }
+      ]
+    },
+    {
+      "id": "l2.003",
+      "en": "And finally, when it simply would not change, I traveled to this southern sea, whose kindly effect has helped me once before.",
+      "glosses": [
+        {
+          "text": "anders werden wollte",
+          "lemma": "anders werden wollen",
+          "pos": "phrase",
+          "meaning": "(would not) change",
+          "note": "wollen with a thing as subject: it simply would not change."
+        },
+        {
+          "text": "Wohltun",
+          "lemma": "Wohltun",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "kindly effect, benefit",
+          "note": "Verb used as a noun; compare wohltuend = soothing."
+        }
+      ]
+    },
+    {
+      "id": "l2.004",
+      "en": "But I am not well yet, writing is hard for me, and so you must take these few lines for more.",
+      "glosses": []
+    },
+    {
+      "id": "l2.005",
+      "en": "Of course you must know that you will always give me joy with every letter, and must only be lenient with the answer, which will perhaps often leave you empty-handed; for at bottom, and precisely in the deepest and most important things, we are namelessly alone, and for one to be able to advise or even help another, much must happen, much must go well, a whole constellation of things must come about for it to succeed even once.",
+      "glosses": [
+        {
+          "text": "nachsichtig",
+          "lemma": "nachsichtig",
+          "pos": "adj",
+          "meaning": "lenient, forbearing",
+          "note": "nachsichtig sein gegen = be lenient toward."
+        },
+        {
+          "text": "im Grunde",
+          "lemma": "im Grunde",
+          "pos": "phrase",
+          "meaning": "at bottom, basically"
+        },
+        {
+          "text": "namenlos",
+          "lemma": "namenlos",
+          "pos": "adj",
+          "meaning": "namelessly, beyond words",
+          "note": "Literally ‘nameless’: so alone there is no name for it."
+        }
+      ]
+    },
+    {
+      "id": "l2.006",
+      "en": "Today I only wanted to tell you two more things: Irony:",
+      "glosses": []
+    },
+    {
+      "id": "l2.007",
+      "en": "Do not let yourself be ruled by it, especially not in uncreative moments.",
+      "glosses": [
+        {
+          "text": "beherrschen",
+          "lemma": "beherrschen",
+          "pos": "verb",
+          "meaning": "rule, dominate",
+          "note": "sich von etwas beherrschen lassen = let oneself be ruled by something."
+        }
+      ]
+    },
+    {
+      "id": "l2.008",
+      "en": "In creative ones, try to make use of it, as one more means of grasping life.",
+      "glosses": [
+        {
+          "text": "schöpferischen",
+          "lemma": "schöpferisch",
+          "pos": "adj",
+          "meaning": "creative (moments)",
+          "note": "The noun Momenten is understood from the previous sentence."
+        },
+        {
+          "text": "sich ihrer zu bedienen",
+          "lemma": "sich bedienen",
+          "pos": "verb",
+          "meaning": "to make use of it",
+          "note": "sich bedienen takes the genitive: ihrer = of it (die Ironie)."
+        },
+        {
+          "text": "als eines Mittels mehr",
+          "lemma": "Mittel",
+          "pos": "phrase",
+          "meaning": "as one more means",
+          "note": "Genitive to match ihrer."
+        }
+      ]
+    },
+    {
+      "id": "l2.009",
+      "en": "Used purely, it too is pure, and one need not be ashamed of it; and if you feel too familiar with it, if you fear the growing intimacy with it, then turn to great and serious subjects, before which it becomes small and helpless.",
+      "glosses": [
+        {
+          "text": "muß sich ihrer nicht schämen",
+          "lemma": "sich schämen",
+          "pos": "phrase",
+          "meaning": "need not be ashamed of it",
+          "note": "sich schämen takes the genitive here. muss nicht = need not, not ‘must not’."
+        },
+        {
+          "text": "fühlen Sie sich",
+          "lemma": "sich fühlen",
+          "pos": "verb",
+          "meaning": "if you feel",
+          "note": "Verb first with no wenn makes an if-clause."
+        },
+        {
+          "text": "Vertraulichkeit",
+          "lemma": "Vertraulichkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Vertraulichkeiten",
+          "meaning": "familiarity, intimacy"
+        }
+      ]
+    },
+    {
+      "id": "l2.010",
+      "en": "Seek the depth of things: irony never descends there – and if you lead it in this way to the edge of what is great, test at the same time whether this way of seeing springs from a necessity of your being.",
+      "glosses": [
+        {
+          "text": "steigt … hinab",
+          "lemma": "hinabsteigen",
+          "pos": "verb",
+          "meaning": "descends, climbs down"
+        },
+        {
+          "text": "Auffassungsart",
+          "lemma": "Auffassungsart",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Auffassungsarten",
+          "meaning": "way of seeing, way of taking things"
+        }
+      ]
+    },
+    {
+      "id": "l2.011",
+      "en": "For under the influence of serious things it will either fall away from you (if it is something accidental), or else it will (if it truly belongs to you as something inborn) grow strong into a serious tool and take its place among the means with which you will have to shape your art.",
+      "glosses": [
+        {
+          "text": "so",
+          "lemma": "so",
+          "pos": "conj",
+          "meaning": "if",
+          "note": "Old literary use of so as ‘if’."
+        },
+        {
+          "text": "eingeboren",
+          "lemma": "eingeboren",
+          "pos": "adj",
+          "meaning": "inborn, innate",
+          "note": "Today usually ‘native’; here = part of your nature from birth."
+        },
+        {
+          "text": "erstarken",
+          "lemma": "erstarken",
+          "pos": "verb",
+          "meaning": "grow strong",
+          "note": "From stark; erstarken zu = grow strong into."
+        },
+        {
+          "text": "werden bilden müssen",
+          "lemma": "bilden müssen",
+          "pos": "phrase",
+          "meaning": "will have to shape",
+          "note": "Future with a modal: in a subordinate clause werden comes before both infinitives."
+        }
+      ]
+    },
+    {
+      "id": "l2.012",
+      "en": "And the second thing that I wanted to tell you today is this:",
+      "glosses": []
+    },
+    {
+      "id": "l2.013",
+      "en": "Of all my books only a few are indispensable to me, and two, in fact, are always among my things, wherever I am.",
+      "glosses": [
+        {
+          "text": "unentbehrlich",
+          "lemma": "unentbehrlich",
+          "pos": "adj",
+          "meaning": "indispensable"
+        },
+        {
+          "text": "wo ich auch bin",
+          "lemma": "wo … auch",
+          "pos": "phrase",
+          "meaning": "wherever I am",
+          "note": "wo … auch = wherever; compare wie … auch = however."
+        }
+      ]
+    },
+    {
+      "id": "l2.014",
+      "en": "They are here around me too: the Bible, and the books of the great Danish poet Jens Peter Jacobsen.",
+      "glosses": [
+        {
+          "text": "Jens Peter Jacobsen",
+          "lemma": "Jens Peter Jacobsen",
+          "pos": "phrase",
+          "meaning": "Danish novelist and poet (1847–1885)"
+        }
+      ]
+    },
+    {
+      "id": "l2.015",
+      "en": "It occurs to me to wonder whether you know his works.",
+      "glosses": [
+        {
+          "text": "fällt mir ein",
+          "lemma": "einfallen",
+          "pos": "verb",
+          "meaning": "occurs to me",
+          "note": "Takes the dative: es fällt mir ein = it occurs to me."
+        }
+      ]
+    },
+    {
+      "id": "l2.016",
+      "en": "You can easily obtain them, for some of them have appeared in Reclam’s Universal-Bibliothek in very good translation.",
+      "glosses": [
+        {
+          "text": "dieselben",
+          "lemma": "derselbe",
+          "pos": "pron",
+          "meaning": "them",
+          "note": "Old formal use of dieselben / derselben as plain ‘them / of them’."
+        },
+        {
+          "text": "verschaffen",
+          "lemma": "sich etwas verschaffen",
+          "pos": "verb",
+          "meaning": "obtain, get hold of",
+          "note": "Reflexive dative: sich (for yourself) etwas verschaffen. Used again in the next sentence."
+        },
+        {
+          "text": "Reclams Universal-Bibliothek",
+          "lemma": "Reclams Universal-Bibliothek",
+          "pos": "phrase",
+          "meaning": "Reclam’s Universal Library",
+          "note": "A cheap paperback series from the publisher Reclam, started in 1867."
+        },
+        {
+          "text": "Übertragung",
+          "lemma": "Übertragung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Übertragungen",
+          "meaning": "translation",
+          "note": "Literary word for Übersetzung."
+        }
+      ]
+    },
+    {
+      "id": "l2.017",
+      "en": "Get hold of the little volume “Sechs Novellen” by J. P. Jacobsen and his novel “Niels Lyhne”, and begin with the first little volume’s first story, which is called “Mogens”.",
+      "glosses": [
+        {
+          "text": "Bändchen",
+          "lemma": "Bändchen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Bändchen",
+          "meaning": "little volume",
+          "note": "Diminutive of der Band (volume); -chen nouns are neuter."
+        },
+        {
+          "text": "Sechs Novellen",
+          "lemma": "Sechs Novellen",
+          "pos": "phrase",
+          "meaning": "title: ‘Six Stories’",
+          "note": "Novelle = novella, long short story; a novel is a Roman."
+        },
+        {
+          "text": "des ersten Bändchens erste Novelle",
+          "lemma": "Novelle",
+          "pos": "phrase",
+          "meaning": "the first story of the first little volume",
+          "note": "Genitive placed before its noun: an old, literary order."
+        }
+      ]
+    },
+    {
+      "id": "l2.018",
+      "en": "A world will come upon you, the happiness, the wealth, the inconceivable greatness of a world.",
+      "glosses": [
+        {
+          "text": "unbegreifliche",
+          "lemma": "unbegreiflich",
+          "pos": "adj",
+          "meaning": "inconceivable, beyond understanding"
+        }
+      ]
+    },
+    {
+      "id": "l2.019",
+      "en": "Live for a while in these books, learn from them what seems to you worth learning, but above all love them.",
+      "glosses": [
+        {
+          "text": "lernenswert",
+          "lemma": "lernenswert",
+          "pos": "adj",
+          "meaning": "worth learning",
+          "note": "-wert = worth: lesenswert, sehenswert."
+        }
+      ]
+    },
+    {
+      "id": "l2.020",
+      "en": "This love will be returned to you thousands and thousands of times over, and, however your life may turn out – it will, I am sure of this, pass through the fabric of your becoming as one of the most important threads among all the threads of your experiences, disappointments and joys.",
+      "glosses": [
+        {
+          "text": "vergolten",
+          "lemma": "vergelten",
+          "pos": "verb",
+          "meaning": "repaid, returned",
+          "note": "Strong verb: vergelten, vergalt, vergolten."
+        },
+        {
+          "text": "dessen gewiß",
+          "lemma": "gewiss",
+          "pos": "adj",
+          "meaning": "sure (of it)",
+          "note": "Old spelling of gewiss. einer Sache gewiss sein takes the genitive: dessen = of it."
+        },
+        {
+          "text": "Gewebe",
+          "lemma": "Gewebe",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Gewebe",
+          "meaning": "fabric, weave",
+          "note": "From weben, to weave."
+        },
+        {
+          "text": "Werdens",
+          "lemma": "Werden",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "becoming, growth",
+          "note": "The verb werden used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "l2.021",
+      "en": "If I am to say from whom I learned something about the nature of creating, about its depth and eternity, then there are only two names I can give: that of Jacobsen, the great, great poet, and that of Auguste Rodin, the sculptor, who has no equal among all the artists living today. –",
+      "glosses": [
+        {
+          "text": "Wesen",
+          "lemma": "Wesen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Wesen",
+          "meaning": "nature, essence"
+        },
+        {
+          "text": "den Jacobsens",
+          "lemma": "den (Namen) Jacobsens",
+          "pos": "phrase",
+          "meaning": "that of Jacobsen",
+          "note": "den = den Namen; Jacobsens is genitive. Same pattern in den Auguste Rodins."
+        },
+        {
+          "text": "seinesgleichen",
+          "lemma": "seinesgleichen",
+          "pos": "pron",
+          "meaning": "his equal, his like"
+        }
+      ]
+    },
+    {
+      "id": "l2.022",
+      "en": "And all success upon your paths!",
+      "glosses": [
+        {
+          "text": "Gelingen",
+          "lemma": "Gelingen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "success, things turning out well",
+          "note": "The verb gelingen used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "l2.023",
+      "en": "Yours,",
+      "glosses": []
+    },
+    {
+      "id": "l2.024",
+      "en": "Rainer Maria Rilke",
+      "glosses": []
+    }
+  ]
+}

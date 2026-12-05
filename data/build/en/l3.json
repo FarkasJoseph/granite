@@ -1,0 +1,173 @@
+{
+  "section": "l3",
+  "sentences": [
+    {"id": "l3.001", "en": "Viareggio, near Pisa (Italy), 23 April 1903", "glosses": []},
+    {"id": "l3.002", "en": "You have given me, dear Sir, much joy with your Easter letter; for it said many good things of you, and the way you spoke about Jacobsen’s great and dear art showed me that I was not mistaken when I led your life and its many questions to this fullness.", "glosses": [
+      {"text": "österlichen Briefe", "lemma": "österlicher Brief", "pos": "phrase", "meaning": "Easter letter", "note": "Briefe is an old dative ending in -e; today mit Ihrem Brief."},
+      {"text": "daß", "lemma": "dass", "pos": "conj", "meaning": "that", "note": "Old spelling of dass. Before the 1996 spelling reform ß was also written after a short vowel: muß = muss, wußte = wusste."},
+      {"text": "geirrt", "lemma": "irren", "pos": "verb", "meaning": "been mistaken", "note": "Literary; everyday German says sich irren."},
+      {"text": "Fülle", "lemma": "Fülle", "pos": "noun", "gender": "f", "plural": "-", "meaning": "fullness, richness (of Jacobsen’s work)"}
+    ]},
+    {"id": "l3.003", "en": "Now “Niels Lyhne” will open itself to you, a book of splendors and of depths; the more often one reads it: everything seems to be in it, from life’s very faintest fragrance to the full, great taste of its heaviest fruits.", "glosses": [
+      {"text": "sich … auftun", "lemma": "sich auftun", "pos": "verb", "meaning": "open up (to someone)", "note": "Literary. sich comes early and the verb comes last."},
+      {"text": "je öfter", "lemma": "je … desto", "pos": "conj", "meaning": "the more often", "note": "The desto half never comes; a colon breaks the sentence instead."},
+      {"text": "des Lebens allerleisestem Dufte", "lemma": "der allerleiseste Duft des Lebens", "pos": "phrase", "meaning": "life’s very faintest fragrance", "note": "Genitive placed first (poetic). aller- + superlative = ‘of all’. Dufte: old dative -e."}
+    ]},
+    {"id": "l3.004", "en": "There is nothing there that has not been understood, grasped, experienced and recognized in the trembling echo of remembering; no experience has been too slight, and the smallest happening unfolds like a destiny, and destiny itself is like a wonderful, wide fabric in which every thread is guided by an infinitely tender hand and laid beside another and held and carried by a hundred others.", "glosses": [
+      {"text": "Nachklingen", "lemma": "Nachklingen", "pos": "noun", "gender": "n", "plural": "-", "meaning": "echo, lingering resonance", "note": "The verb nachklingen (go on sounding) used as a noun. des Erinnerns: of remembering."},
+      {"text": "worden wäre", "lemma": "werden", "pos": "verb", "meaning": "has been (understood, grasped …)", "note": "Subjunctive II passive. After nichts, was nicht … German often uses the subjunctive; English does not."},
+      {"text": "darin", "lemma": "darin", "pos": "adv", "meaning": "in which", "note": "Older use as a relative; today in dem."}
+    ]},
+    {"id": "l3.005", "en": "You will experience the great happiness of reading this book for the first time, and you will go through its countless surprises as if in a new dream.", "glosses": [
+      {"text": "erfahren", "lemma": "erfahren", "pos": "verb", "meaning": "experience", "note": "Here ‘experience’, not the everyday ‘find out’."}
+    ]},
+    {"id": "l3.006", "en": "But I can tell you that even later one goes through these books again and again, just as astonished, and that they lose nothing of the wonderful power and give up nothing of the fairy-tale enchantment with which they shower the reader the first time.", "glosses": [
+      {"text": "Staunende", "lemma": "Staunende", "pos": "noun", "gender": "m", "plural": "Staunenden", "meaning": "one who marvels", "note": "Participle of staunen used as a noun: als derselbe Staunende = just as astonished as before."},
+      {"text": "Märchenhaftigkeit", "lemma": "Märchenhaftigkeit", "pos": "noun", "gender": "f", "plural": "-", "meaning": "fairy-tale enchantment", "note": "From märchenhaft, like a fairy tale (Märchen)."},
+      {"text": "überschütten", "lemma": "überschütten", "pos": "verb", "meaning": "shower, pour over", "note": "jemanden mit etwas überschütten = shower someone with something. Its object here is den Lesenden, the reader."}
+    ]},
+    {"id": "l3.007", "en": "One only grows ever more appreciative of them, ever more grateful, and somehow better and simpler in one’s seeing, deeper in one’s belief in life, and in life more blissful and greater. –", "glosses": [
+      {"text": "genießender", "lemma": "genießend", "pos": "adj", "meaning": "more appreciative, enjoying more", "note": "Rilke’s own comparative of the participle of genießen (enjoy)."},
+      {"text": "seliger", "lemma": "selig", "pos": "adj", "meaning": "more blissful", "note": "selig: blissful, blessed."}
+    ]},
+    {"id": "l3.008", "en": "And later you must read the wonderful book of the destiny and longing of “Marie Grubbe” and Jacobsen’s letters and diary pages and fragments and finally his verses, which (even if they are only passably translated) live in endless resonance.", "glosses": [
+      {"text": "wenn sie auch", "lemma": "wenn auch", "pos": "conj", "meaning": "even if", "note": "wenn … auch = even if, although."},
+      {"text": "übertragen", "lemma": "übertragen", "pos": "verb", "meaning": "translated", "note": "Here = übersetzen."}
+    ]},
+    {"id": "l3.009", "en": "(For this I would advise you to buy, at some point, the beautiful complete edition of Jacobsen’s works – which contains all of that.", "glosses": [
+      {"text": "gelegentlich", "lemma": "gelegentlich", "pos": "adv", "meaning": "at some point, when you have the chance", "note": "Not ‘occasionally’ here."},
+      {"text": "Gesamtausgabe", "lemma": "Gesamtausgabe", "pos": "noun", "gender": "f", "plural": "Gesamtausgaben", "meaning": "complete edition"}
+    ]},
+    {"id": "l3.010", "en": "It appeared in three volumes, and well translated, from Eugen Diederichs in Leipzig and costs, I believe, only 5 or 6 marks per volume.)", "glosses": [
+      {"text": "erschien", "lemma": "erscheinen", "pos": "verb", "meaning": "came out, was published", "note": "Of books: appear. bei + publisher = published by."},
+      {"text": "Bänden", "lemma": "Band", "pos": "noun", "gender": "m", "plural": "Bände", "meaning": "volumes", "note": "der Band = volume; das Band = ribbon."},
+      {"text": "soviel ich glaube", "lemma": "soviel ich glaube", "pos": "phrase", "meaning": "I believe, as far as I can tell", "note": "A hedge, like soviel ich weiß."}
+    ]},
+    {"id": "l3.011", "en": "In your opinion of “Hier sollten Rosen stehen ...” (this work of such incomparable delicacy and form) you are of course, as against the man who wrote the introduction, quite, quite unassailably right.", "glosses": [
+      {"text": "Hier sollten Rosen stehen", "lemma": "Hier sollten Rosen stehen", "pos": "phrase", "meaning": "‘Roses should be here’, a story by Jacobsen", "note": "German title of a short story; kept in German in the English."},
+      {"text": "haben … recht", "lemma": "recht haben", "pos": "phrase", "meaning": "are right", "note": "mit etwas recht haben = be right about something."},
+      {"text": "unantastbar", "lemma": "unantastbar", "pos": "adv", "meaning": "unassailably, beyond dispute", "note": "Literally ‘untouchably’ (antasten = touch, call into question)."}
+    ]},
+    {"id": "l3.012", "en": "And let the request be made here at once: read as few aesthetic-critical things as possible – they are either partisan views, grown petrified and meaningless in their lifeless hardened state, or they are clever plays on words, in which today this view wins and tomorrow the opposite one.", "glosses": [
+      {"text": "es sei hier gleich die Bitte gesagt", "lemma": "es sei gesagt", "pos": "phrase", "meaning": "let the request be made here at once", "note": "Subjunctive I (sei) as a wish or polite command."},
+      {"text": "möglichst wenig", "lemma": "möglichst wenig", "pos": "phrase", "meaning": "as few as possible", "note": "möglichst + adjective = as … as possible."},
+      {"text": "Verhärtetsein", "lemma": "Verhärtetsein", "pos": "noun", "gender": "n", "plural": "-", "meaning": "hardened state", "note": "Rilke’s coinage: verhärtet sein (be hardened) made into a noun."},
+      {"text": "geschickte", "lemma": "geschickt", "pos": "adj", "meaning": "clever, skillful", "note": "Here not ‘sent’ (from schicken)."}
+    ]},
+    {"id": "l3.013", "en": "Works of art are of an infinite solitude and can be reached by nothing so little as by criticism.", "glosses": [
+      {"text": "Kunst-Werke", "lemma": "Kunstwerk", "pos": "noun", "gender": "n", "plural": "Kunstwerke", "meaning": "works of art", "note": "Rilke hyphenates to stress both Kunst and Werk."},
+      {"text": "als", "lemma": "als", "pos": "conj", "meaning": "as", "note": "Older so … als; today so wenig … wie."}
+    ]},
+    {"id": "l3.014", "en": "Only love can grasp them and hold them and can be just toward them. –", "glosses": [
+      {"text": "gerecht sein gegen", "lemma": "gerecht sein gegen", "pos": "phrase", "meaning": "be just toward", "note": "gegen = toward; today usually gerecht gegenüber."}
+    ]},
+    {"id": "l3.015", "en": "Each time, grant that you and your feeling are right, as against every such analysis, review or introduction; should you be wrong after all, then the natural growth of your inner life will slowly and with time lead you to other insights.", "glosses": [
+      {"text": "Geben … recht", "lemma": "jemandem recht geben", "pos": "phrase", "meaning": "agree that (someone) is right", "note": "sich und Ihrem Gefühl (dative) recht geben = side with yourself and your feeling."},
+      {"text": "Auseinandersetzung", "lemma": "Auseinandersetzung", "pos": "noun", "gender": "f", "plural": "Auseinandersetzungen", "meaning": "critical analysis, discussion", "note": "Here a critical essay, not a quarrel. gegenüber (as against) comes after these dative nouns."},
+      {"text": "sollten Sie doch unrecht haben", "lemma": "unrecht haben", "pos": "phrase", "meaning": "should you be wrong after all", "note": "An if-clause without wenn: the verb comes first. doch = after all."}
+    ]},
+    {"id": "l3.016", "en": "Allow your judgments their own quiet, undisturbed development, which, like any progress, must come from deep within and cannot be forced or hurried by anything.", "glosses": [
+      {"text": "Lassen", "lemma": "lassen", "pos": "verb", "meaning": "allow (to keep)", "note": "jemandem etwas lassen = let someone keep something. Ihren Urteilen is dative: your judgments."},
+      {"text": "aus innen", "lemma": "von innen", "pos": "phrase", "meaning": "from within", "note": "Unusual; standard German says von innen."}
+    ]},
+    {"id": "l3.017", "en": "Everything is carrying to term and then giving birth.", "glosses": [
+      {"text": "austragen", "lemma": "austragen", "pos": "verb", "meaning": "carry (a child) to term", "note": "Pregnancy image. The bare infinitives work like nouns here."},
+      {"text": "gebären", "lemma": "gebären", "pos": "verb", "meaning": "give birth", "note": "Irregular: gebar, geboren."}
+    ]},
+    {"id": "l3.018", "en": "To let every impression and every germ of a feeling come to completion wholly within oneself, in the dark, in the unsayable, the unconscious, in what is unreachable by one’s own intellect, and to wait with deep humility and patience for the hour of the birth of a new clarity: that alone means living artistically: in understanding as in creating.", "glosses": [
+      {"text": "Unsagbaren", "lemma": "Unsagbare", "pos": "noun", "gender": "n", "plural": "-", "meaning": "what cannot be said", "note": "Adjective unsagbar used as a noun."},
+      {"text": "Verstande", "lemma": "Verstand", "pos": "noun", "gender": "m", "plural": "-", "meaning": "intellect, reason", "note": "Old dative -e. dem eigenen Verstande Unerreichbaren = what one’s own intellect cannot reach."},
+      {"text": "Niederkunft", "lemma": "Niederkunft", "pos": "noun", "gender": "f", "plural": "Niederkünfte", "meaning": "childbirth, delivery", "note": "Old-fashioned, formal word for giving birth."}
+    ]},
+    {"id": "l3.019", "en": "Here there is no measuring by time, here no year counts, and ten years are nothing.", "glosses": [
+      {"text": "gilt", "lemma": "gelten", "pos": "verb", "meaning": "counts, matters"}
+    ]},
+    {"id": "l3.020", "en": "Being an artist means: not calculating and counting; ripening like the tree that does not force its sap and stands untroubled in the storms of spring, without the fear that no summer could come after them.", "glosses": [
+      {"text": "Säfte", "lemma": "Saft", "pos": "noun", "gender": "m", "plural": "Säfte", "meaning": "sap", "note": "Saft is juice; in a tree, sap."},
+      {"text": "getrost", "lemma": "getrost", "pos": "adv", "meaning": "untroubled, confidently", "note": "Old-fashioned: calmly, without worry."}
+    ]},
+    {"id": "l3.021", "en": "It comes all the same.", "glosses": [
+      {"text": "doch", "lemma": "doch", "pos": "particle", "meaning": "all the same, after all", "note": "Stressed doch contradicts the fear just named."}
+    ]},
+    {"id": "l3.022", "en": "But it comes only to the patient, who are there as if eternity lay before them, so carefree, still and wide.", "glosses": [
+      {"text": "läge", "lemma": "liegen", "pos": "verb", "meaning": "lay, were lying", "note": "Subjunctive II after als ob."}
+    ]},
+    {"id": "l3.023", "en": "I learn it daily, learn it amid pains for which I am thankful: patience is everything!", "glosses": [
+      {"text": "unter Schmerzen", "lemma": "unter Schmerzen", "pos": "phrase", "meaning": "amid pain, in pain", "note": "denen ich dankbar bin: dankbar takes the dative."}
+    ]},
+    {"id": "l3.024", "en": "Richard Dehmel: with his books (and, incidentally, also with the person, whom I know slightly) it is like this for me: when I have found one of his beautiful pages, I am always afraid of the next one, which can destroy everything again and turn what is lovable into something unworthy.", "glosses": [
+      {"text": "Mir geht es … so", "lemma": "es geht jemandem mit etwas so", "pos": "phrase", "meaning": "my experience is (that)", "note": "es geht mir mit X so, daß … = my experience with X is that …"},
+      {"text": "flüchtig", "lemma": "flüchtig", "pos": "adv", "meaning": "slightly, in passing", "note": "flüchtig kennen = know only superficially."},
+      {"text": "verkehren", "lemma": "verkehren", "pos": "verb", "meaning": "turn, twist (into)", "note": "etwas in etwas verkehren = turn something into its opposite."}
+    ]},
+    {"id": "l3.025", "en": "You have characterized him quite well with the phrase: “to live and write poetry in rut”. –", "glosses": [
+      {"text": "brünstig", "lemma": "brünstig", "pos": "adj", "meaning": "in rut, in heat", "note": "Said of animals in the mating season; a deliberately crude word."},
+      {"text": "dichten", "lemma": "dichten", "pos": "verb", "meaning": "write poetry"}
+    ]},
+    {"id": "l3.026", "en": "And indeed artistic experience lies so incredibly close to sexual experience, to its pain and its pleasure, that the two phenomena are really only different forms of one and the same longing and bliss.", "glosses": [
+      {"text": "geschlechtlichen", "lemma": "geschlechtlich", "pos": "adj", "meaning": "sexual", "note": "Erleben is understood: am geschlechtlichen (Erleben)."},
+      {"text": "Weh", "lemma": "Weh", "pos": "noun", "gender": "n", "plural": "-", "meaning": "pain, sorrow", "note": "Literary."}
+    ]},
+    {"id": "l3.027", "en": "And if, instead of rut, one were allowed to say – sex, sex in the great, wide, pure sense, made suspect by no error of the Church, then his art would be very great and infinitely important.", "glosses": [
+      {"text": "Brunst", "lemma": "Brunst", "pos": "noun", "gender": "f", "plural": "Brünste", "meaning": "rut, animal heat", "note": "The mating urge of animals."},
+      {"text": "Geschlecht", "lemma": "Geschlecht", "pos": "noun", "gender": "n", "plural": "Geschlechter", "meaning": "sex, sexuality", "note": "Can also mean gender, kind or family line; here sexuality."},
+      {"text": "dürfte", "lemma": "dürfen", "pos": "verb", "meaning": "were allowed to", "note": "Subjunctive II of dürfen. It often means ‘probably’; here, after wenn, ‘if one were allowed’."}
+    ]},
+    {"id": "l3.028", "en": "His poetic power is great and strong as a primal drive; it has its own ruthless rhythms in it and breaks out of him as if out of mountains.", "glosses": [
+      {"text": "Urtrieb", "lemma": "Urtrieb", "pos": "noun", "gender": "m", "plural": "Urtriebe", "meaning": "primal drive, instinct", "note": "Ur- = original, primal."},
+      {"text": "bricht wie aus Bergen aus ihm aus", "lemma": "ausbrechen", "pos": "phrase", "meaning": "breaks out of him as if out of mountains", "note": "Separable ausbrechen: bricht … aus. The two aus in the middle are prepositions."}
+    ]},
+    {"id": "l3.029", "en": "But it seems that this power is not always entirely sincere and without pose.", "glosses": [
+      {"text": "aufrichtig", "lemma": "aufrichtig", "pos": "adj", "meaning": "sincere"}
+    ]},
+    {"id": "l3.030", "en": "(But that is indeed also one of the hardest tests put to the creator: he must always remain unconscious, unsuspecting, of his best virtues, if he does not want to take from them their unselfconsciousness and their untouched state!)", "glosses": [
+      {"text": "Schaffenden", "lemma": "Schaffende", "pos": "noun", "gender": "m", "plural": "Schaffenden", "meaning": "the creator", "note": "Participle of schaffen (create) used as a noun. an dem Schaffenden = put to the creator."},
+      {"text": "Ahnungslose", "lemma": "Ahnungslose", "pos": "noun", "gender": "m", "plural": "Ahnungslosen", "meaning": "one who has no inkling", "note": "ahnungslos: unsuspecting. der Ahnungslose seiner Tugenden = unaware of his virtues."},
+      {"text": "Unbefangenheit", "lemma": "Unbefangenheit", "pos": "noun", "gender": "f", "plural": "-", "meaning": "naturalness, unselfconsciousness", "note": "From unbefangen (natural, at ease). diesen … nehmen = take from them (the virtues)."}
+    ]},
+    {"id": "l3.031", "en": "And then, where it, rushing through his being, comes to the sexual, there it finds no human being quite as pure as it would need.", "glosses": [
+      {"text": "Wesen", "lemma": "Wesen", "pos": "noun", "gender": "n", "plural": "Wesen", "meaning": "being, nature", "note": "His whole nature here, not ‘creature’."},
+      {"text": "brauchte", "lemma": "brauchen", "pos": "verb", "meaning": "would need", "note": "Subjunctive II, same form as the past tense."}
+    ]},
+    {"id": "l3.032", "en": "There is no wholly ripe and pure world of sex there, but one that is not human enough, that is only male, is rut, intoxication and restlessness, and burdened with the old prejudices and arrogances with which the male has disfigured and burdened love.", "glosses": [
+      {"text": "Rausch", "lemma": "Rausch", "pos": "noun", "gender": "m", "plural": "Räusche", "meaning": "intoxication, frenzy"},
+      {"text": "Hoffarten", "lemma": "Hoffart", "pos": "noun", "gender": "f", "plural": "Hoffarten", "meaning": "arrogance, haughty pride", "note": "Old-fashioned word; the plural is Rilke’s."}
+    ]},
+    {"id": "l3.033", "en": "It is because he loves only as a man, not as a human being, that there is in his sexual feeling something narrow, seemingly wild, spiteful, temporal, un-eternal, which diminishes his art and makes it ambiguous and doubtful.", "glosses": [
+      {"text": "Gehässiges", "lemma": "Gehässige", "pos": "noun", "gender": "n", "plural": "-", "meaning": "something spiteful", "note": "gehässig (spiteful) used as a noun, like the other words in the list."},
+      {"text": "Unewiges", "lemma": "Unewige", "pos": "noun", "gender": "n", "plural": "-", "meaning": "something not eternal", "note": "Rilke’s coinage: un- + ewig (eternal)."}
+    ]},
+    {"id": "l3.034", "en": "It is not without blemish, it is marked by time and by passion, and little of it will last and endure.", "glosses": [
+      {"text": "Makel", "lemma": "Makel", "pos": "noun", "gender": "m", "plural": "Makel", "meaning": "blemish, flaw"},
+      {"text": "gezeichnet", "lemma": "zeichnen", "pos": "verb", "meaning": "marked", "note": "zeichnen here = mark, not draw."},
+      {"text": "bestehen", "lemma": "bestehen", "pos": "verb", "meaning": "endure, hold out", "note": "Here ‘last’, like dauern. Not bestehen aus (consist of)."}
+    ]},
+    {"id": "l3.035", "en": "(But most art is like that!)", "glosses": []},
+    {"id": "l3.036", "en": "But even so, one can take deep joy in what is great in it, and one must simply not lose oneself in it and become a follower of that Dehmel world which is so infinitely anxious, full of adultery and confusion, and far from the real destinies, which make one suffer more than these temporal troubles but also give more opportunity for greatness and more courage for eternity.", "glosses": [
+      {"text": "sich an … freuen", "lemma": "sich an etwas freuen", "pos": "phrase", "meaning": "take joy in", "note": "an + dative: enjoy something that is there (sich auf etwas freuen = look forward to)."},
+      {"text": "verlorengehen", "lemma": "verloren gehen", "pos": "verb", "meaning": "get lost, be lost", "note": "Today usually written verloren gehen. daran verlorengehen = lose oneself in it."},
+      {"text": "Trübnisse", "lemma": "Trübnis", "pos": "noun", "gender": "f", "plural": "Trübnisse", "meaning": "troubles, glooms", "note": "Rare, literary; from trüb (cloudy, gloomy)."}
+    ]},
+    {"id": "l3.037", "en": "Finally, as for my books, I would most like to send you all those that could give you any pleasure.", "glosses": [
+      {"text": "Was endlich meine Bücher anlangt", "lemma": "was … anlangt", "pos": "phrase", "meaning": "finally, as for my books", "note": "Old-fashioned for was … angeht or betrifft."},
+      {"text": "irgend", "lemma": "irgend", "pos": "adv", "meaning": "in any way", "note": "Older use of irgend alone, = irgendwie."}
+    ]},
+    {"id": "l3.038", "en": "But I am very poor, and my books, once they have appeared, no longer belong to me.", "glosses": []},
+    {"id": "l3.039", "en": "I cannot buy them myself – and, as I so often would like to, give them to those who would show them kindness.", "glosses": [
+      {"text": "Liebes erweisen", "lemma": "jemandem Liebes erweisen", "pos": "phrase", "meaning": "show kindness to", "note": "erweisen = show, render; Liebes = something kind."}
+    ]},
+    {"id": "l3.040", "en": "That is why I am writing down for you on a slip of paper the titles (and publishers) of my most recently published books (the newest; in all I have probably published 12 or 13) and must leave it to you, dear Sir, to order some of them for yourself sometime.", "glosses": [
+      {"text": "schreibe", "lemma": "aufschreiben", "pos": "verb", "meaning": "write down", "note": "Separable: its auf comes near the end, after the brackets."},
+      {"text": "jüngsterschienenen", "lemma": "jüngsterschienen", "pos": "adj", "meaning": "most recently published", "note": "jüngst (lately) + erschienen, written as one word."},
+      {"text": "überlassen", "lemma": "überlassen", "pos": "verb", "meaning": "leave (it) to", "note": "es jemandem überlassen, etwas zu tun = leave it to someone to do something."}
+    ]},
+    {"id": "l3.041", "en": "I like to know that my books are with you.", "glosses": [
+      {"text": "weiß meine Bücher gerne bei Ihnen", "lemma": "etwas bei jemandem wissen", "pos": "phrase", "meaning": "like to know my books are with you", "note": "wissen + object + place: know that something is somewhere."}
+    ]},
+    {"id": "l3.042", "en": "Farewell", "glosses": [
+      {"text": "Leben Sie wohl", "lemma": "leben Sie wohl", "pos": "phrase", "meaning": "farewell", "note": "Formal goodbye; literally ‘live well’."}
+    ]},
+    {"id": "l3.043", "en": "Yours,", "glosses": []},
+    {"id": "l3.044", "en": "Rainer Maria Rilke", "glosses": []}
+  ]
+}
