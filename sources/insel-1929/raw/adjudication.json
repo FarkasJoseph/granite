@@ -1,0 +1,2223 @@
+{
+ "adj": [
+  {
+   "sec": "1",
+   "who": "A",
+   "results": [
+    {
+     "index": 0,
+     "printed": "alles",
+     "matches": "1",
+     "page": "page-008",
+     "note": "\"unsagbarer als alles sind die Kunst-Werke\""
+    },
+    {
+     "index": 1,
+     "printed": "erklären,",
+     "matches": "1",
+     "page": "page-009",
+     "note": "\"mir manchen Mangel zu erklären, den ich im Lesen\""
+    },
+    {
+     "index": 2,
+     "printed": "\"Ich muß\"",
+     "matches": "1",
+     "page": "page-009",
+     "note": "Capital I, in quotes, letterspaced for emphasis (Sperrsatz)"
+    },
+    {
+     "index": 3,
+     "printed": "Ihrer",
+     "matches": "1",
+     "page": "page-010",
+     "note": "Capital I: \"die Gegenstände Ihrer Erinnerung\""
+    },
+    {
+     "index": 4,
+     "printed": "armen",
+     "matches": "1",
+     "page": "page-010",
+     "note": "No comma: \"keinen armen gleichgültigen Ort.\" (checked in close crop)"
+    },
+    {
+     "index": 5,
+     "printed": "vorübergeht. -",
+     "matches": "1",
+     "page": "page-010",
+     "note": "One word, period followed by a dash before \"Und wenn\""
+    },
+    {
+     "index": 6,
+     "printed": "Rat,",
+     "matches": "1",
+     "page": "page-011",
+     "note": "\"keinen Rat, als diesen:\""
+    },
+    {
+     "index": 7,
+     "printed": "in",
+     "matches": "1",
+     "page": "page-011",
+     "note": "\"nach diesem Abstieg in sich und in Ihr Einsames\""
+    },
+    {
+     "index": 8,
+     "printed": "werden;",
+     "matches": "1",
+     "page": "page-011",
+     "note": "Semicolon before the opening parenthesis: \"werden; (es genügt\""
+    },
+    {
+     "index": 9,
+     "printed": "dürfen.)",
+     "matches": "1",
+     "page": "page-011",
+     "note": "Period inside the closing parenthesis (checked in close crop)"
+    },
+    {
+     "index": 10,
+     "printed": "Horaček",
+     "matches": "1",
+     "page": "page-012",
+     "note": "Clear hacek over the c"
+    },
+    {
+     "index": 11,
+     "printed": "Antwort,",
+     "matches": "1",
+     "page": "page-012",
+     "note": "\"gegebene Antwort, ein wenig würdiger\""
+    }
+   ]
+  },
+  {
+   "sec": "1",
+   "who": "B",
+   "results": [
+    {
+     "index": 0,
+     "printed": "alles",
+     "matches": "1",
+     "page": "page-008",
+     "note": "Printed p. 9: 'unsagbarer als alles sind die Kunst-Werke'. Confirmed on a zoomed crop."
+    },
+    {
+     "index": 1,
+     "printed": "erklären,",
+     "matches": "1",
+     "page": "page-009",
+     "note": "'mir manchen Mangel zu erklären, den ich im Lesen'"
+    },
+    {
+     "index": 2,
+     "printed": "\"Ich muß\"",
+     "matches": "1",
+     "page": "page-009",
+     "note": "Capital I, letterspaced (gesperrt), in German low-high quotes."
+    },
+    {
+     "index": 3,
+     "printed": "Ihrer",
+     "matches": "1",
+     "page": "page-010",
+     "note": "'die Gegenstände Ihrer Erinnerung', capitalized"
+    },
+    {
+     "index": 4,
+     "printed": "armen",
+     "matches": "1",
+     "page": "page-010",
+     "note": "'keinen armen gleichgültigen Ort', no comma"
+    },
+    {
+     "index": 5,
+     "printed": "vorübergeht. -",
+     "matches": "1",
+     "page": "page-010",
+     "note": "One word, followed by a dash before 'Und wenn'"
+    },
+    {
+     "index": 6,
+     "printed": "Rat,",
+     "matches": "1",
+     "page": "page-011",
+     "note": "'keinen Rat, als diesen:'"
+    },
+    {
+     "index": 7,
+     "printed": "in",
+     "matches": "1",
+     "page": "page-011",
+     "note": "'Abstieg in sich und in Ihr Einsames'"
+    },
+    {
+     "index": 8,
+     "printed": "werden;",
+     "matches": "1",
+     "page": "page-011",
+     "note": "'werden; (es genügt', semicolon before the parenthesis"
+    },
+    {
+     "index": 9,
+     "printed": "dürfen.)",
+     "matches": "1",
+     "page": "page-011",
+     "note": "Period inside the closing parenthesis"
+    },
+    {
+     "index": 10,
+     "printed": "Horaček",
+     "matches": "1",
+     "page": "page-012",
+     "note": "Clear háček over the c (confirmed on zoomed crop)"
+    },
+    {
+     "index": 11,
+     "printed": "Antwort,",
+     "matches": "1",
+     "page": "page-012",
+     "note": "'gegebene Antwort, ein wenig würdiger'"
+    }
+   ]
+  },
+  {
+   "sec": "2",
+   "who": "A",
+   "results": [
+    {
+     "index": 0,
+     "printed": "Dingen",
+     "matches": "1",
+     "page": "page-013",
+     "note": "No comma: 'tigsten Dingen sind wir namenlos allein'"
+    },
+    {
+     "index": 1,
+     "printed": "beherrschen,",
+     "matches": "1",
+     "page": "page-013",
+     "note": "Clear comma, not semicolon"
+    },
+    {
+     "index": 2,
+     "printed": "",
+     "matches": "1",
+     "page": "page-014",
+     "note": "Printed 'ist auch sie rein': nothing between 'ist' and 'auch'"
+    },
+    {
+     "index": 3,
+     "printed": "sie",
+     "matches": "1",
+     "page": "page-014",
+     "note": "Printed 'ist auch sie rein'"
+    },
+    {
+     "index": 4,
+     "printed": "v.",
+     "matches": "1",
+     "page": "page-014",
+     "note": "Abbreviated: 'Sechs Novellen\" v. J. P. Jacobsen'"
+    },
+    {
+     "index": 5,
+     "printed": "Roman:",
+     "matches": "1",
+     "page": "page-014",
+     "note": "Colon at line end before '\"Niels Lyhne\"'"
+    },
+    {
+     "index": 6,
+     "printed": "unbegreifliche",
+     "matches": "1",
+     "page": "page-014",
+     "note": "Correctly spelled; reading 2 is an OCR error. The comma after 'Glück' looks slightly malformed but is a comma."
+    },
+    {
+     "index": 7,
+     "printed": "werden und,",
+     "matches": "1",
+     "page": "page-015",
+     "note": "Comma after 'und': 'vergolten werden und, wie Ihr Leben'"
+    }
+   ]
+  },
+  {
+   "sec": "2",
+   "who": "B",
+   "results": [
+    {
+     "index": 0,
+     "printed": "Dingen",
+     "matches": "1",
+     "page": "page-013",
+     "note": "No comma: 'wich-/tigsten Dingen sind wir namenlos allein'."
+    },
+    {
+     "index": 1,
+     "printed": "beherrschen,",
+     "matches": "1",
+     "page": "page-013",
+     "note": "Clear comma, not a semicolon."
+    },
+    {
+     "index": 2,
+     "printed": "",
+     "matches": "1",
+     "page": "page-014",
+     "note": "Printed 'ist auch sie rein'; nothing between 'ist' and 'auch'."
+    },
+    {
+     "index": 3,
+     "printed": "sie",
+     "matches": "1",
+     "page": "page-014",
+     "note": "Printed 'ist auch sie rein'."
+    },
+    {
+     "index": 4,
+     "printed": "v.",
+     "matches": "1",
+     "page": "page-014",
+     "note": "Abbreviated: '\"Sechs Novellen\" v. J. P. Jacobsen'."
+    },
+    {
+     "index": 5,
+     "printed": "Roman:",
+     "matches": "1",
+     "page": "page-014",
+     "note": "Colon at line end before '\"Niels Lyhne\"' on the next line."
+    },
+    {
+     "index": 6,
+     "printed": "unbegreifliche",
+     "matches": "1",
+     "page": "page-014",
+     "note": "Clean print; reading 2 has a typo."
+    },
+    {
+     "index": 7,
+     "printed": "werden und,",
+     "matches": "1",
+     "page": "page-015",
+     "note": "Comma follows 'und': 'vergolten werden und, wie Ihr Leben auch wer-/den mag'."
+    }
+   ]
+  },
+  {
+   "sec": "3",
+   "who": "A",
+   "results": [
+    {
+     "index": 0,
+     "printed": "erstemal",
+     "matches": "1",
+     "page": "page-017",
+     "note": "Split across the line as \"erste-/mal\" (printed p. 18). Joined, it is one word."
+    },
+    {
+     "index": 1,
+     "printed": "\"Marie Grubbe\"",
+     "matches": "1",
+     "page": "page-017",
+     "note": "Printed with German quotes „Marie Grubbe“."
+    },
+    {
+     "index": 2,
+     "printed": "5",
+     "matches": "1",
+     "page": "page-017",
+     "note": "Printed as a numeral: \"nur 5 oder 6 Mark\"."
+    },
+    {
+     "index": 3,
+     "printed": "6",
+     "matches": "1",
+     "page": "page-017",
+     "note": "Printed as a numeral."
+    },
+    {
+     "index": 4,
+     "printed": "über:",
+     "matches": "1",
+     "page": "page-017",
+     "note": "The colon is clearly printed before „Hier sollten Rosen stehen ...“."
+    },
+    {
+     "index": 5,
+     "printed": "ästhetischkritische",
+     "matches": "1",
+     "page": "page-017",
+     "note": "Printed as \"ästhetisch-/kritische\" with the hyphen at the line end. Under the joining rule that gives \"ästhetischkritische\". The scan cannot show whether the hyphen was meant as a real compound hyphen, so reading 2 is also a plausible reconstruction."
+    },
+    {
+     "index": 6,
+     "printed": "solchen",
+     "matches": "1",
+     "page": "page-018",
+     "note": "Printed \"jeder solchen Auseinandersetzung\"."
+    },
+    {
+     "index": 7,
+     "printed": "inneren",
+     "matches": "1",
+     "page": "page-018",
+     "note": "Printed \"inneren\". The final n is slightly broken but legible."
+    },
+    {
+     "index": 8,
+     "printed": "stille",
+     "matches": "1",
+     "page": "page-018",
+     "note": "No comma: \"die eigene stille ungestörte Entwicklung\"."
+    },
+    {
+     "index": 9,
+     "printed": "nichts.",
+     "matches": "1",
+     "page": "page-018",
+     "note": "There is a period here, and the next sentence starts with a capital: \"nichts. Künstler sein heißt\"."
+    },
+    {
+     "index": 10,
+     "printed": "daß",
+     "matches": "1",
+     "page": "page-018",
+     "note": "No comma after daß: \"so, daß wenn ich\"."
+    },
+    {
+     "index": 11,
+     "printed": "verdächtigten",
+     "matches": "1",
+     "page": "page-019",
+     "note": "Split across the line as \"ver-/dächtigten\" (printed p. 20)."
+    },
+    {
+     "index": 12,
+     "printed": "wohl",
+     "matches": "1",
+     "page": "page-020",
+     "note": "The closing reads \"Leben Sie wohl\" with no exclamation mark (printed p. 21)."
+    }
+   ]
+  },
+  {
+   "sec": "3",
+   "who": "B",
+   "results": [
+    {
+     "index": 0,
+     "printed": "erstemal",
+     "matches": "1",
+     "page": "page-017",
+     "note": "Broken at line end as \"erste-/mal\"; joined gives erstemal (printed p. 18)."
+    },
+    {
+     "index": 1,
+     "printed": "\"Marie Grubbe\"",
+     "matches": "1",
+     "page": "page-017",
+     "note": "Printed with German low-high quotes around the title (printed p. 18)."
+    },
+    {
+     "index": 2,
+     "printed": "5",
+     "matches": "1",
+     "page": "page-017",
+     "note": "Old-style figure 5 (printed p. 18)."
+    },
+    {
+     "index": 3,
+     "printed": "6",
+     "matches": "1",
+     "page": "page-017",
+     "note": "Printed as the figure 6 (printed p. 18)."
+    },
+    {
+     "index": 4,
+     "printed": "über:",
+     "matches": "1",
+     "page": "page-017",
+     "note": "Colon is clearly printed, followed by the opening quote of \"Hier sollten Rosen stehen...\" (printed p. 18)."
+    },
+    {
+     "index": 5,
+     "printed": "ästhetischkritische",
+     "matches": "1",
+     "page": "page-017",
+     "note": "The hyphen falls exactly at the line end (\"ästhetisch-/kritische\"), so the scan cannot show whether it is a real compound hyphen or just a line-break hyphen. Under the stated joining rule it reads ästhetischkritische (printed p. 18)."
+    },
+    {
+     "index": 6,
+     "printed": "solchen",
+     "matches": "1",
+     "page": "page-018",
+     "note": "\"jeder solchen Auseinandersetzung\" (printed p. 19)."
+    },
+    {
+     "index": 7,
+     "printed": "inneren",
+     "matches": "1",
+     "page": "page-018",
+     "note": "The final n is slightly broken or faint in the scan, but the word is clearly inneren, not innern (printed p. 19)."
+    },
+    {
+     "index": 8,
+     "printed": "stille",
+     "matches": "1",
+     "page": "page-018",
+     "note": "No comma: \"die eigene stille ungestörte Entwicklung\" (printed p. 19)."
+    },
+    {
+     "index": 9,
+     "printed": "nichts.",
+     "matches": "1",
+     "page": "page-018",
+     "note": "Full stop, then a new sentence beginning \"Künstler sein heißt\" (printed p. 19)."
+    },
+    {
+     "index": 10,
+     "printed": "daß",
+     "matches": "1",
+     "page": "page-018",
+     "note": "No comma after daß: \"so, daß wenn ich\" (printed p. 19)."
+    },
+    {
+     "index": 11,
+     "printed": "verdächtigten",
+     "matches": "1",
+     "page": "page-019",
+     "note": "Broken at line end as \"ver-/dächtigten\" (printed p. 20)."
+    },
+    {
+     "index": 12,
+     "printed": "wohl",
+     "matches": "1",
+     "page": "page-020",
+     "note": "\"Leben Sie wohl\" with no punctuation, followed by \"Ihr:\" on the next line (printed p. 21)."
+    }
+   ]
+  },
+  {
+   "sec": "4",
+   "who": "A",
+   "results": [
+    {
+     "index": 0,
+     "printed": "Z.",
+     "matches": "1",
+     "page": "page-021",
+     "note": "Italic dateline 'z. Z. Worpswede bei Bremen, am 16. Juli 1903'; no 't'."
+    },
+    {
+     "index": 1,
+     "printed": "wehenden",
+     "matches": "1",
+     "page": "page-021"
+    },
+    {
+     "index": 2,
+     "printed": "Fernen",
+     "matches": "1",
+     "page": "page-021"
+    },
+    {
+     "index": 3,
+     "printed": "Anlage und Art, aus Ihrer",
+     "matches": "1",
+     "page": "page-023",
+     "note": "Both 'Ihrer' are letterspaced for emphasis; full line: 'aus Ihrer Anlage und Art, aus Ihrer Erfahrung und Kindheit und Kraft'."
+    },
+    {
+     "index": 4,
+     "printed": "",
+     "matches": "1",
+     "page": "page-023",
+     "note": "Page reads '(von Konvention und Sitte nicht beeinflußtes)'; nothing extra after 'Konvention'. 'Sitte nicht' is letterspaced. 'und Kindheit' only appears on the previous line, after 'Erfahrung'."
+    },
+    {
+     "index": 5,
+     "printed": "große",
+     "matches": "1",
+     "page": "page-023",
+     "note": "'eine große un-/endliche', no comma."
+    },
+    {
+     "index": 6,
+     "printed": "erneuet.",
+     "matches": "1",
+     "page": "page-023",
+     "note": "Clearly 'erneuet' with no r."
+    },
+    {
+     "index": 7,
+     "printed": "leben,",
+     "matches": "1",
+     "page": "page-023",
+     "note": "'klar leben, (und wenn'"
+    },
+    {
+     "index": 8,
+     "printed": "Einsame.)",
+     "matches": "1",
+     "page": "page-023",
+     "note": "Period inside the parenthesis."
+    },
+    {
+     "index": 9,
+     "printed": "bilden\"",
+     "matches": "1",
+     "page": "page-024",
+     "note": "'zu bilden\" ist nichts', no comma after the closing quote."
+    },
+    {
+     "index": 10,
+     "printed": "Oberflächen;",
+     "matches": "1",
+     "page": "page-024",
+     "note": "Hyphenated 'Ober-/flächen;'"
+    },
+    {
+     "index": 11,
+     "printed": "Wesens",
+     "matches": "1",
+     "page": "page-025",
+     "note": "'eines Wesens \"das (wie Sie so schön sagen)', no comma before the opening quote."
+    },
+    {
+     "index": 12,
+     "printed": "Vielen",
+     "matches": "1",
+     "page": "page-025",
+     "note": "Capital V."
+    },
+    {
+     "index": 13,
+     "printed": "verursacht",
+     "matches": "1",
+     "page": "page-025",
+     "note": "'verursacht mit schönklingender Klage', no comma."
+    },
+    {
+     "index": 14,
+     "printed": "anfängt",
+     "matches": "1",
+     "page": "page-025",
+     "note": "'daß es anfängt weit um Sie zu werden', no comma."
+    },
+    {
+     "index": 15,
+     "printed": "Ihnen.",
+     "matches": "1",
+     "page": "page-026",
+     "note": "Last line of the letter: 'Ihnen.' then a gap and 'Ihr:', with RAINER MARIA RILKE below."
+    }
+   ]
+  },
+  {
+   "sec": "4",
+   "who": "B",
+   "results": [
+    {
+     "index": 0,
+     "printed": "Z.",
+     "matches": "1",
+     "page": "page-021",
+     "note": "Italic place line reads 'z.Z. Worpswede bei Bremen, am 16. Juli 1903'; no 't' after Z (printed p. 22)."
+    },
+    {
+     "index": 1,
+     "printed": "wehenden",
+     "matches": "1",
+     "page": "page-021",
+     "note": "'über dem unruhig wehenden Land;' clear (printed p. 22)."
+    },
+    {
+     "index": 2,
+     "printed": "Fernen",
+     "matches": "1",
+     "page": "page-021",
+     "note": "'in der großen Stille dieser Fernen lese' (printed p. 22)."
+    },
+    {
+     "index": 3,
+     "printed": "Anlage und Art, aus Ihrer",
+     "matches": "1",
+     "page": "page-023",
+     "note": "'aus sich, aus Ihrer Anlage und Art, aus Ihrer Erfahrung und Kindheit und Kraft heraus'; 'Ihrer' is letterspaced both times (printed p. 24)."
+    },
+    {
+     "index": 4,
+     "printed": "",
+     "matches": "1",
+     "page": "page-023",
+     "note": "Printed '(von Konvention und Sitte nicht beeinflußtes)'. Nothing extra follows 'Konvention' before 'und Sitte'. 'Kindheit' only appears earlier in 'Erfahrung und Kindheit und Kraft'. 'Sitte nicht' is letterspaced (printed p. 24)."
+    },
+    {
+     "index": 5,
+     "printed": "große",
+     "matches": "1",
+     "page": "page-023",
+     "note": "'sie ist eine große un-/endliche Erfahrung'; no comma after große (checked at zoom)."
+    },
+    {
+     "index": 6,
+     "printed": "erneuet.",
+     "matches": "1",
+     "page": "page-023",
+     "note": "Clearly 'erneuet.' with no r. An older form, not a smudge (checked at zoom)."
+    },
+    {
+     "index": 7,
+     "printed": "leben,",
+     "matches": "1",
+     "page": "page-023",
+     "note": "'klar leben, (und wenn'; comma before the parenthesis (checked at zoom)."
+    },
+    {
+     "index": 8,
+     "printed": "Einsame.)",
+     "matches": "1",
+     "page": "page-023",
+     "note": "The period is inside the parenthesis: 'der Einsame.) Er kann' (checked at zoom)."
+    },
+    {
+     "index": 9,
+     "printed": "bilden\"",
+     "matches": "1",
+     "page": "page-024",
+     "note": "'zu bilden\" ist nichts'; no comma after the closing quote (checked at zoom; printed p. 25)."
+    },
+    {
+     "index": 10,
+     "printed": "Oberflächen;",
+     "matches": "1",
+     "page": "page-024",
+     "note": "Hyphenated 'Ober-/flächen;' (plural) (printed p. 25)."
+    },
+    {
+     "index": 11,
+     "printed": "Wesens",
+     "matches": "1",
+     "page": "page-025",
+     "note": "'eines Wesens \"das (wie Sie so schön sagen)'; no comma before the opening quote (checked at zoom; printed p. 26)."
+    },
+    {
+     "index": 12,
+     "printed": "Vielen",
+     "matches": "1",
+     "page": "page-025",
+     "note": "Capital V: 'was vielleicht einmal Vielen möglich sein wird' (printed p. 26)."
+    },
+    {
+     "index": 13,
+     "printed": "verursacht",
+     "matches": "1",
+     "page": "page-025",
+     "note": "'den sie Ihnen verursacht mit schönklingender Klage'; no comma (checked at zoom)."
+    },
+    {
+     "index": 14,
+     "printed": "anfängt",
+     "matches": "1",
+     "page": "page-025",
+     "note": "'daß es anfängt weit um Sie zu werden'; no comma (checked at zoom)."
+    },
+    {
+     "index": 15,
+     "printed": "Ihnen.",
+     "matches": "1",
+     "page": "page-026",
+     "note": "'mein Vertrauen ist mit Ihnen.' then the closing 'Ihr:' / 'RAINER MARIA RILKE' (printed p. 27)."
+    }
+   ]
+  },
+  {
+   "sec": "5",
+   "who": "A",
+   "results": [
+    {
+     "index": 0,
+     "printed": "29.",
+     "matches": "1",
+     "page": "page-027",
+     "note": "Clear period: 'vom 29. August'"
+    },
+    {
+     "index": 1,
+     "printed": "",
+     "matches": "1",
+     "page": "page-027",
+     "note": "Printed order is 'empfing ich in Florenz'"
+    },
+    {
+     "index": 2,
+     "printed": "in",
+     "matches": "1",
+     "page": "page-027",
+     "note": "'empfing ich in Florenz'"
+    },
+    {
+     "index": 3,
+     "printed": "etwa",
+     "matches": "1",
+     "page": "page-027",
+     "note": "'vor etwa sechs Wochen'"
+    },
+    {
+     "index": 4,
+     "printed": "Rom,",
+     "matches": "1",
+     "page": "page-027",
+     "note": "Comma right before the parenthesis with no space: 'Rom,(wenn'"
+    },
+    {
+     "index": 5,
+     "printed": "nein,",
+     "matches": "1",
+     "page": "page-028",
+     "note": "Lowercase n after colon"
+    },
+    {
+     "index": 6,
+     "printed": "weiten",
+     "matches": "1",
+     "page": "page-028",
+     "note": "'in weiten geräumigen Becken', no comma"
+    },
+    {
+     "index": 7,
+     "printed": "Treppen",
+     "matches": "1",
+     "page": "page-028",
+     "note": "'Treppen,Treppen von Michelangelo': no comma after the second Treppen (comma after the first has no following space)"
+    },
+    {
+     "index": 8,
+     "printed": "Man",
+     "matches": "1",
+     "page": "page-029",
+     "note": "Capital M: '(Denn: Man darf'"
+    },
+    {
+     "index": 9,
+     "printed": "gerne",
+     "matches": "1",
+     "page": "page-029",
+     "note": ""
+    },
+    {
+     "index": 10,
+     "printed": "handelt",
+     "matches": "1",
+     "page": "page-029",
+     "note": "Clearly 'handelt'; 'hadelt' is a transcription error"
+    },
+    {
+     "index": 11,
+     "printed": "Ihr",
+     "matches": "1",
+     "page": "page-029",
+     "note": "No colon after Ihr"
+    }
+   ]
+  },
+  {
+   "sec": "5",
+   "who": "B",
+   "results": [
+    {
+     "index": 0,
+     "printed": "29.",
+     "matches": "1",
+     "page": "page-027",
+     "note": "\"vom 29. August\", period after 29"
+    },
+    {
+     "index": 1,
+     "printed": "",
+     "matches": "1",
+     "page": "page-027",
+     "note": "Printed \"empfing ich in Florenz\"; nothing between empfing and ich"
+    },
+    {
+     "index": 2,
+     "printed": "in",
+     "matches": "1",
+     "page": "page-027",
+     "note": "\"empfing ich in Florenz\""
+    },
+    {
+     "index": 3,
+     "printed": "etwa",
+     "matches": "1",
+     "page": "page-027",
+     "note": "\"vor etwa sechs Wochen\""
+    },
+    {
+     "index": 4,
+     "printed": "Rom,",
+     "matches": "1",
+     "page": "page-027",
+     "note": "Printed \"daß Rom,(wenn man es noch nicht kennt)\": comma right before the opening parenthesis, no space"
+    },
+    {
+     "index": 5,
+     "printed": "nein,",
+     "matches": "1",
+     "page": "page-028",
+     "note": "lowercase after colon: \"sagt sich: nein, es ist\""
+    },
+    {
+     "index": 6,
+     "printed": "weiten",
+     "matches": "1",
+     "page": "page-028",
+     "note": "\"in weiten geräumigen Becken\", no comma"
+    },
+    {
+     "index": 7,
+     "printed": "Treppen",
+     "matches": "1",
+     "page": "page-028",
+     "note": "\"Alleen und Treppen,Treppen von Michelangelo\": no comma after the second Treppen"
+    },
+    {
+     "index": 8,
+     "printed": "Man",
+     "matches": "1",
+     "page": "page-029",
+     "note": "capital M: \"(Denn: Man darf Pakete\""
+    },
+    {
+     "index": 9,
+     "printed": "gerne",
+     "matches": "1",
+     "page": "page-029",
+     "note": "\"die ich gerne bestätigt wüßte\""
+    },
+    {
+     "index": 10,
+     "printed": "handelt",
+     "matches": "1",
+     "page": "page-029",
+     "note": "\"Hoffentlich handelt es sich\": clearly printed, so hadelt is a transcription error"
+    },
+    {
+     "index": 11,
+     "printed": "Ihr",
+     "matches": "1",
+     "page": "page-029",
+     "note": "Closing \"Ihr\" on its own line, no colon"
+    }
+   ]
+  },
+  {
+   "sec": "6",
+   "who": "A",
+   "results": [
+    {
+     "index": 0,
+     "printed": "wird,",
+     "matches": "1",
+     "page": "page-030",
+     "note": "Comma clearly printed: \"Weihnachten wird, und wenn Sie\""
+    },
+    {
+     "index": 1,
+     "printed": "sie",
+     "matches": "1",
+     "page": "page-030",
+     "note": "Lowercase: \"da sie sie gerne vertauschen\"; first sie looks slightly heavier inked but is lowercase"
+    },
+    {
+     "index": 2,
+     "printed": "In-sich-Gehen",
+     "matches": "1",
+     "page": "page-030",
+     "note": "Printed \"In-sich-Ge-/hen\" across the line break; hyphen after In is clear"
+    },
+    {
+     "index": 3,
+     "printed": "geschäftig",
+     "matches": "1",
+     "page": "page-030",
+     "note": "\"so geschäftig aussahen\""
+    },
+    {
+     "index": 4,
+     "printed": "eigne",
+     "matches": "1",
+     "page": "page-031",
+     "note": "\"an die eigne Kindheit\"; the next line has \"eigenen Zukunft\""
+    },
+    {
+     "index": 5,
+     "printed": "sie",
+     "matches": "1",
+     "page": "page-031",
+     "note": "\"kann ich sie nicht beruhigen\", lowercase"
+    },
+    {
+     "index": 6,
+     "printed": "überlegen,",
+     "matches": "1",
+     "page": "page-031",
+     "note": "\"zu überlegen, ob nicht alle Berufe\""
+    },
+    {
+     "index": 7,
+     "printed": "Einzelnen,",
+     "matches": "1",
+     "page": "page-031",
+     "note": "Capital E"
+    },
+    {
+     "index": 8,
+     "printed": "Einzelne,",
+     "matches": "1",
+     "page": "page-032",
+     "note": "\"Nur der Einzelne, der einsam ist\", capital E"
+    },
+    {
+     "index": 9,
+     "printed": "Ihnen",
+     "matches": "1",
+     "page": "page-032",
+     "note": "Starts a line but is the formal pronoun, capital I: \"würde / Ihnen dieses beengende Gefühl\""
+    },
+    {
+     "index": 10,
+     "printed": "Gefühl",
+     "matches": "1",
+     "page": "page-032",
+     "note": "No trailing t"
+    },
+    {
+     "index": 11,
+     "printed": "können,",
+     "matches": "1",
+     "page": "page-032",
+     "note": "Printed \"kön-/nen, der überall\" with comma"
+    },
+    {
+     "index": 12,
+     "printed": "haben?",
+     "matches": "1",
+     "page": "page-033",
+     "note": "Question mark clearly printed at end of first line"
+    },
+    {
+     "index": 13,
+     "printed": "ihn,",
+     "matches": "1",
+     "page": "page-033",
+     "note": "\"halten, ihn, den Männer\", comma present"
+    },
+    {
+     "index": 14,
+     "printed": "Muhamed",
+     "matches": "1",
+     "page": "page-033",
+     "note": "Single m"
+    },
+    {
+     "index": 15,
+     "printed": "Stunde,",
+     "matches": "1",
+     "page": "page-033",
+     "note": "\"in dieser Stunde, da wir\""
+    },
+    {
+     "index": 16,
+     "printed": "verloren",
+     "matches": "1",
+     "page": "page-033",
+     "note": "No umlaut on o: \"als ob er verloren wäre?\""
+    },
+    {
+     "index": 17,
+     "printed": "Beginnen",
+     "matches": "1",
+     "page": "page-033",
+     "note": "\"da doch Beginnen an sich\""
+    },
+    {
+     "index": 18,
+     "printed": "ihn,",
+     "matches": "1",
+     "page": "page-034",
+     "note": "Lowercase here, though the same page has capital \"bauen Ihn.\" and \"daß Er\""
+    },
+    {
+     "index": 19,
+     "printed": "Langevergangenen,",
+     "matches": "1",
+     "page": "page-034",
+     "note": "Printed with e: \"diese Langevergangenen, in uns\""
+    },
+    {
+     "index": 20,
+     "printed": "ihm,",
+     "matches": "1",
+     "page": "page-034",
+     "note": "Lowercase: \"einstens in ihm, in dem Fernsten\""
+    },
+    {
+     "index": 21,
+     "printed": "ihm",
+     "matches": "1",
+     "page": "page-034",
+     "note": "Lowercase: \"Ihnen an ihm arbeitet\""
+    },
+    {
+     "index": 22,
+     "printed": "ihm",
+     "matches": "1",
+     "page": "page-034",
+     "note": "Lowercase: \"atemlos an ihm gearbeitet\""
+    },
+    {
+     "index": 23,
+     "printed": "ihm",
+     "matches": "1",
+     "page": "page-034",
+     "note": "Lowercase: \"ist, ihm das Werden\"; the r of the next word \"schwerer\" is faintly printed but legible"
+    }
+   ]
+  },
+  {
+   "sec": "6",
+   "who": "B",
+   "results": [
+    {
+     "index": 0,
+     "printed": "wird,",
+     "matches": "1",
+     "page": "page-030",
+     "note": "\"Weihnachten wird, und wenn Sie\""
+    },
+    {
+     "index": 1,
+     "printed": "sie",
+     "matches": "1",
+     "page": "page-030",
+     "note": "\"da sie sie gerne vertauschen\", both lowercase"
+    },
+    {
+     "index": 2,
+     "printed": "In-sich-Gehen",
+     "matches": "1",
+     "page": "page-030",
+     "note": "printed \"In-sich-Ge-/hen\" across a line break; hyphens after In and sich are clearly in the body of the line"
+    },
+    {
+     "index": 3,
+     "printed": "geschäftig",
+     "matches": "1",
+     "page": "page-030"
+    },
+    {
+     "index": 4,
+     "printed": "eigne",
+     "matches": "1",
+     "page": "page-031",
+     "note": "\"Erinnerung an die eigne Kindheit\"; next line has \"eigenen Zukunft\""
+    },
+    {
+     "index": 5,
+     "printed": "sie",
+     "matches": "1",
+     "page": "page-031",
+     "note": "\"kann ich sie nicht beruhigen\""
+    },
+    {
+     "index": 6,
+     "printed": "überlegen,",
+     "matches": "1",
+     "page": "page-031"
+    },
+    {
+     "index": 7,
+     "printed": "Einzelnen,",
+     "matches": "1",
+     "page": "page-031"
+    },
+    {
+     "index": 8,
+     "printed": "Einzelne,",
+     "matches": "1",
+     "page": "page-032"
+    },
+    {
+     "index": 9,
+     "printed": "Ihnen",
+     "matches": "1",
+     "page": "page-032",
+     "note": "starts the line, capital I"
+    },
+    {
+     "index": 10,
+     "printed": "Gefühl",
+     "matches": "1",
+     "page": "page-032"
+    },
+    {
+     "index": 11,
+     "printed": "können,",
+     "matches": "1",
+     "page": "page-032",
+     "note": "printed \"kön-/nen,\" across a line break"
+    },
+    {
+     "index": 12,
+     "printed": "haben?",
+     "matches": "1",
+     "page": "page-033",
+     "note": "top line of page; the ? glyph in this typeface sits high and is easy to misread"
+    },
+    {
+     "index": 13,
+     "printed": "ihn,",
+     "matches": "1",
+     "page": "page-033",
+     "note": "\"halten, ihn, den Männer\""
+    },
+    {
+     "index": 14,
+     "printed": "Muhamed",
+     "matches": "1",
+     "page": "page-033",
+     "note": "single m"
+    },
+    {
+     "index": 15,
+     "printed": "Stunde,",
+     "matches": "1",
+     "page": "page-033",
+     "note": "\"in dieser Stunde, da wir\""
+    },
+    {
+     "index": 16,
+     "printed": "verloren",
+     "matches": "1",
+     "page": "page-033",
+     "note": "no umlaut: \"als ob er verloren wäre?\""
+    },
+    {
+     "index": 17,
+     "printed": "Beginnen",
+     "matches": "1",
+     "page": "page-033",
+     "note": "same passage has capitalized \"Sein Anfang\" (letterspaced)"
+    },
+    {
+     "index": 18,
+     "printed": "ihn,",
+     "matches": "1",
+     "page": "page-034",
+     "note": "lowercase here, although two sentences earlier the page prints \"bauen Ihn.\" with a capital"
+    },
+    {
+     "index": 19,
+     "printed": "Langevergangenen,",
+     "matches": "1",
+     "page": "page-034"
+    },
+    {
+     "index": 20,
+     "printed": "ihm,",
+     "matches": "1",
+     "page": "page-034",
+     "note": "\"so einstens in ihm, in dem Fernsten\""
+    },
+    {
+     "index": 21,
+     "printed": "ihm",
+     "matches": "1",
+     "page": "page-034"
+    },
+    {
+     "index": 22,
+     "printed": "ihm",
+     "matches": "1",
+     "page": "page-034"
+    },
+    {
+     "index": 23,
+     "printed": "ihm",
+     "matches": "1",
+     "page": "page-034",
+     "note": "\"ist, ihm das Werden\"; the scan shows \"schwerer\" damaged right after, not a disputed spot"
+    }
+   ]
+  },
+  {
+   "sec": "7",
+   "who": "A",
+   "results": [
+    {
+     "index": 0,
+     "printed": "Sie",
+     "matches": "1",
+     "page": "page-036 (printed p. 37)",
+     "note": "First word of p. 37: \"Und Sie dürfen sich nicht beirren lassen\""
+    },
+    {
+     "index": 1,
+     "printed": "lieben,",
+     "matches": "1",
+     "page": "page-036 (printed p. 37)",
+     "note": "\"Auch zu lieben, ist gut:\""
+    },
+    {
+     "index": 2,
+     "printed": "Untergeordnetem",
+     "matches": "1",
+     "page": "page-037 (printed p. 38)",
+     "note": "Verified on zoom: \"noch Untergeordnetem -?)\""
+    },
+    {
+     "index": 3,
+     "printed": "Einzelnen,",
+     "matches": "1",
+     "page": "page-037 (printed p. 38)",
+     "note": "Capital E; no space after comma: \"Einzelnen,zu reifen\""
+    },
+    {
+     "index": 4,
+     "printed": "großer",
+     "matches": "1",
+     "page": "page-037 (printed p. 38)",
+     "note": "No comma: \"ein großer unbescheidener Anspruch\""
+    },
+    {
+     "index": 5,
+     "printed": "Aufgabe",
+     "matches": "1",
+     "page": "page-037 (printed p. 38)",
+     "note": "No comma: \"als Aufgabe an sich zu arbeiten\""
+    },
+    {
+     "index": 6,
+     "printed": "Nacht\")",
+     "matches": "1",
+     "page": "page-037 (printed p. 38)",
+     "note": "No comma after the parenthesis: \"Nacht\") dürften junge Menschen\""
+    },
+    {
+     "index": 7,
+     "printed": "Enttäuschtheit",
+     "matches": "1",
+     "page": "page-037 (printed p. 38)",
+     "note": ""
+    },
+    {
+     "index": 8,
+     "printed": "dieses;",
+     "matches": "1",
+     "page": "page-037 (printed p. 38)",
+     "note": "Semicolon at line end, verified on zoom"
+    },
+    {
+     "index": 9,
+     "printed": "denn,",
+     "matches": "1",
+     "page": "page-038 (printed p. 39)",
+     "note": "\"gewußt, denn, da sie\""
+    },
+    {
+     "index": 10,
+     "printed": "jungen",
+     "matches": "1",
+     "page": "page-038 (printed p. 39)",
+     "note": "\"viele jungen Menschen\" as printed (weak inflection after viele)"
+    },
+    {
+     "index": 11,
+     "printed": "aber,",
+     "matches": "1",
+     "page": "page-038 (printed p. 39)",
+     "note": "\"bedürfen -: aber, wie sollten sie\""
+    },
+    {
+     "index": 12,
+     "printed": "Frucht.",
+     "matches": "1",
+     "page": "page-039 (printed p. 40)",
+     "note": ""
+    },
+    {
+     "index": 13,
+     "printed": "beginnen",
+     "matches": "1",
+     "page": "page-039 (printed p. 40)",
+     "note": "No comma: \"in dem wir beginnen als\""
+    },
+    {
+     "index": 14,
+     "printed": "Einzelne",
+     "matches": "1",
+     "page": "page-039 (printed p. 40)",
+     "note": "Capital E at line start"
+    },
+    {
+     "index": 15,
+     "printed": "Einzelnen,",
+     "matches": "1",
+     "page": "page-039 (printed p. 40)",
+     "note": "Capital E; \"Einzelnen,in\" with no space"
+    },
+    {
+     "index": 16,
+     "printed": "Entwickelung",
+     "matches": "1",
+     "page": "page-039 (printed p. 40)",
+     "note": "Tightly set line: \"Entwickelungstellt,sind\""
+    },
+    {
+     "index": 17,
+     "printed": "Einzelnen",
+     "matches": "1",
+     "page": "page-039 (printed p. 40)",
+     "note": "Capital E"
+    },
+    {
+     "index": 18,
+     "printed": "Entfaltung,",
+     "matches": "1",
+     "page": "page-039 (printed p. 40)",
+     "note": "Hyphenated across lines \"Ent-/faltung,\""
+    },
+    {
+     "index": 19,
+     "printed": "Geschlechtes",
+     "matches": "1",
+     "page": "page-040 (printed p. 41)",
+     "note": ""
+    },
+    {
+     "index": 20,
+     "printed": "Menschen,",
+     "matches": "1",
+     "page": "page-040 (printed p. 41)",
+     "note": "\"menschlichere Menschen, als der leichte\""
+    },
+    {
+     "index": 21,
+     "printed": "an",
+     "matches": "1",
+     "page": "page-040 (printed p. 41)",
+     "note": "\"wobei man an keine Ergänzung\""
+    },
+    {
+     "index": 22,
+     "printed": "Dasein,",
+     "matches": "1",
+     "page": "page-040 (printed p. 41)",
+     "note": "Printed \"Dasein,-:\" (comma, dash, colon)"
+    },
+    {
+     "index": 23,
+     "printed": "glauben",
+     "matches": "1",
+     "page": "page-041 (printed p. 42)",
+     "note": "Lowercase after colon"
+    },
+    {
+     "index": 24,
+     "printed": "ist",
+     "matches": "1",
+     "page": "page-041 (printed p. 42)",
+     "note": "Sonnet lines start lowercase unless a new sentence"
+    },
+    {
+     "index": 25,
+     "printed": "meinen",
+     "matches": "1",
+     "page": "page-041 (printed p. 42)",
+     "note": "Lowercase at start of verse line"
+    },
+    {
+     "index": 26,
+     "printed": "kalt",
+     "matches": "1",
+     "page": "page-041 (printed p. 42)",
+     "note": "Lowercase at start of verse line"
+    },
+    {
+     "index": 27,
+     "printed": "wie",
+     "matches": "1",
+     "page": "page-041 (printed p. 42)",
+     "note": "Lowercase at start of verse line"
+    },
+    {
+     "index": 28,
+     "printed": "",
+     "matches": "1",
+     "page": "page-041 (printed p. 42)",
+     "note": "Attribution is printed \"(Franz Kappus)\" with no \"Xaver\""
+    }
+   ]
+  },
+  {
+   "sec": "7",
+   "who": "B",
+   "results": [
+    {
+     "index": 0,
+     "printed": "Sie",
+     "matches": "1",
+     "page": "page-036",
+     "note": "first word line 1 of printed p.37: \"Und Sie dürfen\""
+    },
+    {
+     "index": 1,
+     "printed": "lieben,",
+     "matches": "1",
+     "page": "page-036",
+     "note": "\"Auch zu lieben, ist gut:\""
+    },
+    {
+     "index": 2,
+     "printed": "Untergeordnetem",
+     "matches": "1",
+     "page": "page-037",
+     "note": "\"noch Untergeordnetem -?)\" at top of printed p.38"
+    },
+    {
+     "index": 3,
+     "printed": "Einzelnen,",
+     "matches": "1",
+     "page": "page-037",
+     "note": "capital E, no space after comma"
+    },
+    {
+     "index": 4,
+     "printed": "großer",
+     "matches": "1",
+     "page": "page-037",
+     "note": "zoomed: no comma before \"unbescheidener\""
+    },
+    {
+     "index": 5,
+     "printed": "Aufgabe",
+     "matches": "1",
+     "page": "page-037",
+     "note": "zoomed: no comma before \"an sich zu arbeiten\""
+    },
+    {
+     "index": 6,
+     "printed": "Nacht\")",
+     "matches": "1",
+     "page": "page-037",
+     "note": "zoomed: no comma after the closing paren, followed by \"dürften\""
+    },
+    {
+     "index": 7,
+     "printed": "Enttäuschtheit",
+     "matches": "1",
+     "page": "page-037",
+     "note": ""
+    },
+    {
+     "index": 8,
+     "printed": "dieses;",
+     "matches": "1",
+     "page": "page-037",
+     "note": "zoomed: semicolon at line end, last line of printed p.38"
+    },
+    {
+     "index": 9,
+     "printed": "denn,",
+     "matches": "1",
+     "page": "page-038",
+     "note": "\"gewußt, denn, da sie\""
+    },
+    {
+     "index": 10,
+     "printed": "jungen",
+     "matches": "1",
+     "page": "page-038",
+     "note": "\"viele jungen Menschen\" as printed"
+    },
+    {
+     "index": 11,
+     "printed": "aber,",
+     "matches": "1",
+     "page": "page-038",
+     "note": "\"bedürfen -: aber, wie sollten\""
+    },
+    {
+     "index": 12,
+     "printed": "Frucht.",
+     "matches": "1",
+     "page": "page-039",
+     "note": ""
+    },
+    {
+     "index": 13,
+     "printed": "beginnen",
+     "matches": "1",
+     "page": "page-039",
+     "note": "no comma, \"beginnen als\" at line end"
+    },
+    {
+     "index": 14,
+     "printed": "Einzelne",
+     "matches": "1",
+     "page": "page-039",
+     "note": "capital E at start of line"
+    },
+    {
+     "index": 15,
+     "printed": "Einzelnen,",
+     "matches": "1",
+     "page": "page-039",
+     "note": "capital E"
+    },
+    {
+     "index": 16,
+     "printed": "Entwickelung",
+     "matches": "1",
+     "page": "page-039",
+     "note": "old spelling, set tight as \"Entwickelungstellt\" but clearly Entwickelung"
+    },
+    {
+     "index": 17,
+     "printed": "Einzelnen",
+     "matches": "1",
+     "page": "page-039",
+     "note": "capital E"
+    },
+    {
+     "index": 18,
+     "printed": "Entfaltung,",
+     "matches": "1",
+     "page": "page-039",
+     "note": "hyphenated \"Ent-/faltung,\""
+    },
+    {
+     "index": 19,
+     "printed": "Geschlechtes",
+     "matches": "1",
+     "page": "page-040",
+     "note": ""
+    },
+    {
+     "index": 20,
+     "printed": "Menschen,",
+     "matches": "1",
+     "page": "page-040",
+     "note": "\"menschlichere Menschen, als der leichte\""
+    },
+    {
+     "index": 21,
+     "printed": "an",
+     "matches": "1",
+     "page": "page-040",
+     "note": "\"wobei man an keine Ergänzung\""
+    },
+    {
+     "index": 22,
+     "printed": "Dasein,",
+     "matches": "1",
+     "page": "page-040",
+     "note": "printed \"Dasein,-:\""
+    },
+    {
+     "index": 23,
+     "printed": "glauben",
+     "matches": "1",
+     "page": "page-041",
+     "note": "lowercase after colon"
+    },
+    {
+     "index": 24,
+     "printed": "ist",
+     "matches": "1",
+     "page": "page-041",
+     "note": "sonnet line starts lowercase"
+    },
+    {
+     "index": 25,
+     "printed": "meinen",
+     "matches": "1",
+     "page": "page-041",
+     "note": "sonnet line starts lowercase"
+    },
+    {
+     "index": 26,
+     "printed": "kalt",
+     "matches": "1",
+     "page": "page-041",
+     "note": "sonnet line starts lowercase"
+    },
+    {
+     "index": 27,
+     "printed": "wie",
+     "matches": "1",
+     "page": "page-041",
+     "note": "sonnet line starts lowercase"
+    },
+    {
+     "index": 28,
+     "printed": "",
+     "matches": "1",
+     "page": "page-041",
+     "note": "attribution printed as \"(Franz Kappus)\", no Xaver"
+    }
+   ]
+  },
+  {
+   "sec": "8",
+   "who": "A",
+   "results": [
+    {
+     "index": 0,
+     "printed": "",
+     "matches": "1",
+     "page": "page-042",
+     "note": "Letter of 12 August 1904 has no salutation line; text opens 'Ich will wieder eine Weile zu Ihnen reden, lieber Herr Kappus'. 'Mein lieber Herr Kappus,' belongs to the next letter (4 November 1904, page-050)."
+    },
+    {
+     "index": 1,
+     "printed": "sind;",
+     "matches": "1",
+     "page": "page-043",
+     "note": "'Fremden' just before has a smudged e."
+    },
+    {
+     "index": 2,
+     "printed": "steht,",
+     "matches": "1",
+     "page": "page-043",
+     "note": "Comma is set tight against the t, but it is there on the zoomed crop."
+    },
+    {
+     "index": 3,
+     "printed": "Entwickelung",
+     "matches": "1",
+     "page": "page-044"
+    },
+    {
+     "index": 4,
+     "printed": "ungeheuere",
+     "matches": "1",
+     "page": "page-045"
+    },
+    {
+     "index": 5,
+     "printed": "sich und,",
+     "matches": "1",
+     "page": "page-045",
+     "note": "'vor sich und, wie bei jenem Mann'"
+    },
+    {
+     "index": 6,
+     "printed": "Berggipfel,",
+     "matches": "1",
+     "page": "page-045"
+    },
+    {
+     "index": 7,
+     "printed": "Einzelnen",
+     "matches": "1",
+     "page": "page-045"
+    },
+    {
+     "index": 8,
+     "printed": "Rätselhafteste, nicht",
+     "matches": "1",
+     "page": "page-046"
+    },
+    {
+     "index": 9,
+     "printed": "anderen",
+     "matches": "1",
+     "page": "page-046"
+    },
+    {
+     "index": 10,
+     "printed": "Einzelnen",
+     "matches": "1",
+     "page": "page-046"
+    },
+    {
+     "index": 11,
+     "printed": "Grundsatze",
+     "matches": "1",
+     "page": "page-046"
+    },
+    {
+     "index": 12,
+     "printed": "stehen;",
+     "matches": "1",
+     "page": "page-047"
+    },
+    {
+     "index": 13,
+     "printed": "Beunruhigung, irgendein Weh, irgendeine",
+     "matches": "1",
+     "page": "page-047"
+    },
+    {
+     "index": 14,
+     "printed": "wissen,",
+     "matches": "1",
+     "page": "page-047",
+     "note": "Comma confirmed on zoomed crop."
+    },
+    {
+     "index": 15,
+     "printed": "Sie",
+     "matches": "1",
+     "page": "page-047",
+     "note": "Capital S, but it begins a new line, so the case comes from the type and not from line position."
+    },
+    {
+     "index": 16,
+     "printed": "",
+     "matches": "1",
+     "page": "page-047",
+     "note": "'Sie in Übergängen' with no 'den'."
+    },
+    {
+     "index": 17,
+     "printed": "sind",
+     "matches": "1",
+     "page": "page-047",
+     "note": "No comma: 'sind und nichts so sehr wünschten'."
+    },
+    {
+     "index": 18,
+     "printed": "Tage,",
+     "matches": "1",
+     "page": "page-048"
+    },
+    {
+     "index": 19,
+     "printed": "weiters",
+     "matches": "1",
+     "page": "page-048",
+     "note": "'ohne weiters' (old Austrian form)."
+    },
+    {
+     "index": 20,
+     "printed": "bestimmte",
+     "matches": "1",
+     "page": "page-048"
+    },
+    {
+     "index": 21,
+     "printed": "Sieg",
+     "matches": "1",
+     "page": "page-048",
+     "note": "Starts the line: 'Sieg nur eine moralische Reaktion'."
+    },
+    {
+     "index": 22,
+     "printed": "den",
+     "matches": "1",
+     "page": "page-049",
+     "note": "'nach den \"Großen\" gesehnt hat?'"
+    },
+    {
+     "index": 23,
+     "printed": "auf",
+     "matches": "1",
+     "page": "page-049",
+     "note": "No comma: 'Darum hört es nicht auf schwer zu sein,'"
+    }
+   ]
+  },
+  {
+   "sec": "8",
+   "who": "B",
+   "results": [
+    {
+     "index": 0,
+     "printed": "",
+     "matches": "1",
+     "page": "page-042",
+     "note": "No salutation line in this letter; text runs straight from the date line into 'Ich will wieder eine Weile zu Ihnen reden, lieber Herr Kappus,'."
+    },
+    {
+     "index": 1,
+     "printed": "sind;",
+     "matches": "1",
+     "page": "page-043",
+     "note": "Clear semicolon at line end (checked enlarged)."
+    },
+    {
+     "index": 2,
+     "printed": "steht,",
+     "matches": "1",
+     "page": "page-043",
+     "note": "Comma sits tight against the t, slightly smudged, but it is a comma (checked enlarged)."
+    },
+    {
+     "index": 3,
+     "printed": "Entwickelung",
+     "matches": "1",
+     "page": "page-044"
+    },
+    {
+     "index": 4,
+     "printed": "ungeheuere",
+     "matches": "1",
+     "page": "page-045"
+    },
+    {
+     "index": 5,
+     "printed": "sich und,",
+     "matches": "1",
+     "page": "page-045",
+     "note": "Line reads 'vor sich und, wie bei jenem Mann...' (checked enlarged)."
+    },
+    {
+     "index": 6,
+     "printed": "Berggipfel,",
+     "matches": "1",
+     "page": "page-045",
+     "note": "'Berggipfel, ent-' at line end."
+    },
+    {
+     "index": 7,
+     "printed": "Einzelnen",
+     "matches": "1",
+     "page": "page-045",
+     "note": "Capital E."
+    },
+    {
+     "index": 8,
+     "printed": "Rätselhafteste, nicht",
+     "matches": "1",
+     "page": "page-046",
+     "note": "Checked enlarged: comma after Rätselhafteste, none after nicht."
+    },
+    {
+     "index": 9,
+     "printed": "anderen",
+     "matches": "1",
+     "page": "page-046"
+    },
+    {
+     "index": 10,
+     "printed": "Einzelnen",
+     "matches": "1",
+     "page": "page-046",
+     "note": "Capital E."
+    },
+    {
+     "index": 11,
+     "printed": "Grundsatze",
+     "matches": "1",
+     "page": "page-046"
+    },
+    {
+     "index": 12,
+     "printed": "stehen;",
+     "matches": "1",
+     "page": "page-047",
+     "note": "'stehen;' at start of line after 'aller Völker'."
+    },
+    {
+     "index": 13,
+     "printed": "Beunruhigung, irgendein Weh, irgendeine",
+     "matches": "1",
+     "page": "page-047",
+     "note": "Full phrase printed: 'Sie irgendeine Beunruhigung, irgendein Weh, irgendeine Schwermut'."
+    },
+    {
+     "index": 14,
+     "printed": "wissen,",
+     "matches": "1",
+     "page": "page-047",
+     "note": "Comma tight against 'daß' but present (checked enlarged)."
+    },
+    {
+     "index": 15,
+     "printed": "Sie",
+     "matches": "1",
+     "page": "page-047",
+     "note": "Capital S at start of line."
+    },
+    {
+     "index": 16,
+     "printed": "",
+     "matches": "1",
+     "page": "page-047",
+     "note": "Printed 'Sie in Übergängen', no 'den'."
+    },
+    {
+     "index": 17,
+     "printed": "sind",
+     "matches": "1",
+     "page": "page-047",
+     "note": "'sind und nichts', no comma (checked enlarged)."
+    },
+    {
+     "index": 18,
+     "printed": "Tage,",
+     "matches": "1",
+     "page": "page-048"
+    },
+    {
+     "index": 19,
+     "printed": "weiters",
+     "matches": "1",
+     "page": "page-048",
+     "note": "'ohne weiters' (old Austrian form)."
+    },
+    {
+     "index": 20,
+     "printed": "bestimmte",
+     "matches": "1",
+     "page": "page-048",
+     "note": "Slightly wide spacing in 'bestimm te' but it is bestimmte."
+    },
+    {
+     "index": 21,
+     "printed": "Sieg",
+     "matches": "1",
+     "page": "page-048",
+     "note": "'Ihr' ends one line, 'Sieg' starts the next."
+    },
+    {
+     "index": 22,
+     "printed": "den",
+     "matches": "1",
+     "page": "page-049",
+     "note": "'nach den \"Großen\"'."
+    },
+    {
+     "index": 23,
+     "printed": "auf",
+     "matches": "2",
+     "page": "page-049",
+     "note": "'hört es nicht auf schwer zu sein,' with no comma after auf (checked enlarged)."
+    }
+   ]
+  },
+  {
+   "sec": "9",
+   "who": "A",
+   "results": [
+    {
+     "index": 0,
+     "printed": "Schweden,",
+     "matches": "1",
+     "page": "page-050",
+     "note": "Italic dateline: 'Furuborg, Jonsered, in Schweden, am 4. November 1904'. The comma after Schweden is clearly printed."
+    },
+    {
+     "index": 1,
+     "printed": "ja,",
+     "matches": "1",
+     "page": "page-050",
+     "note": "Lowercase 'ja' after the colon: 'Sagen Sie nicht: ja, sie sind es.'"
+    },
+    {
+     "index": 2,
+     "printed": "Das",
+     "matches": "1",
+     "page": "page-051",
+     "note": "Capital D after the colon: 'Glauben Sie mir: Das Leben hat recht, auf alle Fälle.'"
+    },
+    {
+     "index": 3,
+     "printed": "rein",
+     "matches": "1",
+     "page": "page-051",
+     "note": "Lowercase 'rein' after the colon: 'Und von den Gefühlen: rein sind alle Gefühle'"
+    },
+    {
+     "index": 4,
+     "printed": "ihn,",
+     "matches": "1",
+     "page": "page-051",
+     "note": "Clearly 'Fragen Sie ihn, sooft er Ihnen etwas verderben will'. 'ich' is a transcription error."
+    }
+   ]
+  },
+  {
+   "sec": "9",
+   "who": "B",
+   "results": [
+    {
+     "index": 0,
+     "printed": "Schweden,",
+     "matches": "1",
+     "page": "page-050",
+     "note": "Italic dateline: 'Furuborg, Jonsered, in Schweden, am 4. November 1904'. The comma after Schweden is clearly visible when zoomed."
+    },
+    {
+     "index": 1,
+     "printed": "ja,",
+     "matches": "1",
+     "page": "page-050",
+     "note": "'Sagen Sie nicht: ja, sie sind es.' The ja is lowercase."
+    },
+    {
+     "index": 2,
+     "printed": "Das",
+     "matches": "1",
+     "page": "page-051",
+     "note": "'Glauben Sie mir: Das Leben hat recht' has a capital D, confirmed by zooming in."
+    },
+    {
+     "index": 3,
+     "printed": "rein",
+     "matches": "1",
+     "page": "page-051",
+     "note": "'Und von den Gefühlen: rein sind alle Gefühle' has a lowercase r, confirmed by zooming in."
+    },
+    {
+     "index": 4,
+     "printed": "ihn,",
+     "matches": "1",
+     "page": "page-051",
+     "note": "'Fragen Sie ihn, sooft er Ihnen etwas verderben will' is clearly printed. The reading 'ich,' is a transcription error."
+    }
+   ]
+  },
+  {
+   "sec": "10",
+   "who": "A",
+   "results": [
+    {
+     "index": 0,
+     "printed": "und,",
+     "matches": "1",
+     "page": "page-052",
+     "note": "Line reads 'scheinen mir gut, und, je länger ichs bedachte,' (comma after 'und' is clear in enlarged crop)."
+    },
+    {
+     "index": 1,
+     "printed": "diesen",
+     "matches": "1",
+     "page": "page-052",
+     "note": "'in diesen Festtagen'."
+    },
+    {
+     "index": 2,
+     "printed": "sie",
+     "matches": "1",
+     "page": "page-052",
+     "note": "Both words lowercase: 'als wollten sie sie in großen'."
+    },
+    {
+     "index": 3,
+     "printed": "entfernten",
+     "matches": "1",
+     "page": "page-052",
+     "note": "'des entfernten Meeres Gegenwart'."
+    },
+    {
+     "index": 4,
+     "printed": "feste",
+     "matches": "1",
+     "page": "page-053",
+     "note": "No comma: 'diese feste sagbare Existenz'."
+    },
+    {
+     "index": 5,
+     "printed": "freu",
+     "matches": "1",
+     "page": "page-053",
+     "note": "'Ich freu mich,' (apocopated form, no e)."
+    },
+    {
+     "index": 6,
+     "printed": "geraten,",
+     "matches": "1",
+     "page": "page-053",
+     "note": "'dahinein zu geraten,'."
+    },
+    {
+     "index": 7,
+     "printed": "Ihr R. M.",
+     "matches": "1",
+     "page": "page-053",
+     "note": "Closing set as 'Immer' and 'Ihr' on one line, then 'R. M. RILKE' (small caps) on the next line, right-aligned."
+    }
+   ]
+  },
+  {
+   "sec": "10",
+   "who": "B",
+   "results": [
+    {
+     "index": 0,
+     "printed": "und,",
+     "matches": "1",
+     "page": "page-052",
+     "note": "Printed p. 53: \"gut, und, je länger ichs bedachte,\" with a clear comma after und."
+    },
+    {
+     "index": 1,
+     "printed": "diesen",
+     "matches": "1",
+     "page": "page-052",
+     "note": "\"in diesen Festtagen\""
+    },
+    {
+     "index": 2,
+     "printed": "sie",
+     "matches": "1",
+     "page": "page-052",
+     "note": "\"als wollten sie sie in großen\": both are lowercase."
+    },
+    {
+     "index": 3,
+     "printed": "entfernten",
+     "matches": "1",
+     "page": "page-052",
+     "note": "\"des entfernten Meeres Gegenwart\""
+    },
+    {
+     "index": 4,
+     "printed": "feste",
+     "matches": "1",
+     "page": "page-053",
+     "note": "Printed p. 54: \"diese feste sagbare Existenz\" with no comma after feste."
+    },
+    {
+     "index": 5,
+     "printed": "freu",
+     "matches": "1",
+     "page": "page-053",
+     "note": "\"Ich freu mich,\" with no final e. Earlier on the same page it prints \"Ja: ich freue mich\"."
+    },
+    {
+     "index": 6,
+     "printed": "geraten,",
+     "matches": "1",
+     "page": "page-053",
+     "note": "\"dahinein zu geraten,\""
+    },
+    {
+     "index": 7,
+     "printed": "Ihr R. M.",
+     "matches": "1",
+     "page": "page-053",
+     "note": "The closing is laid out as \"Immer\" and then \"Ihr\" on one line, with \"R. M. RILKE\" in small caps on the line below. The span ends at R. M., and RILKE follows it."
+    }
+   ]
+  }
+ ],
+ "proof": [
+  {
+   "problems": [],
+   "paragraph_breaks_ok": true,
+   "paragraph_note": "The scan has five body paragraphs (no indents; each ends on a short line): ends at 'ein Dichter geworden.“' (p.5), 'wußte Horaček nicht mehr zu berichten.' (p.6), 'her einem zweiten Menschen.' (p.6), 'bewahren wollen.' (p.6), 'haben die Kleinen zu schweigen.' (p.7). These match the five [p] lines. The dateline 'Berlin, im Juni 1929' and the small-caps signature 'FRANZ XAVER KAPPUS' on p.7 also match. page-007.jpg is a blank verso and page-008.jpg is the start of Letter I, so both were ignored. I checked word by word at higher zoom, including ß/daß/wußte/beschloß, the umlauts, Horaček with its caron, René with its acute, the „…“ quotes, the spaced en dash after 'war es', and the line-end hyphens rejoined in Ka-stanien, Lek-türe, be-fand, ge-siegelte, nach-her, ent-stand and Anstalts-geistlicher. I found no differences. The kept hyphens in Nicht-Offizier and Militär-Unterrealschule fall at line ends in the scan. They are plausibly real compound hyphens, since Militär-Oberrealschule has a mid-line hyphen, but the scan alone can't confirm it."
+  },
+  {
+   "problems": [],
+   "paragraph_breaks_ok": true,
+   "paragraph_note": "I checked the five paragraphs word by word against scan pages 5-7 (files page-004 to page-006), using zoomed crops, and found no differences. That covers punctuation, ß/ss, umlauts, the háček in Horaček, the accent in René, and the „…“ quotes. The line-end hyphens were joined correctly: Ka-stanien, Lek-türe, Anstalts-geistlicher, Oberreal-schule, be-fand, ent-stand, nach-her and ge-siegelte. Three hyphens that fall at a line end were kept as real compounds: Nicht-Offizier, Militär-Unterrealschule and Militär-Oberrealschule. Militär-Oberrealschule also appears with its hyphen in mid-line, so keeping it is consistent. Each new paragraph begins right after a short line: after \"geworden.“\", \"berichten.\", \"Menschen.\" and \"wollen.\". The printing uses no indents. The dateline is \"Berlin, im Juni 1929\", and the closing FRANZ XAVER KAPPUS (small caps) matches. page-007 is blank and page-008 is the start of Letter I, so I ignored both."
+  }
+ ]
+}

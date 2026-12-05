@@ -1,0 +1,8 @@
+node_modules/
+qa/tmp/
+__pycache__/
+CLAUDE.md
+sources/rilke-de/
+qa/screenshots/
+qa/contact-sheet.html
+qa/last-run.txt

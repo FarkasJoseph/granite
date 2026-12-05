@@ -1,0 +1,29 @@
+# l5  V  Rom, 29 October 1903
+# id | block type | German
+l5.001 | dateline | Rom, am 29. Oktober 1903
+l5.002 | salutation | Lieber und geehrter Herr,
+## paragraph 1
+l5.003 | p | Ihren Brief vom 29. August empfing ich in Florenz, und nun – nach zwei Monaten erst – sage ich Ihnen davon.
+l5.004 | p | Verzeihen Sie nur diese Säumigkeit, – aber ich schreibe unterwegs ungern Briefe, weil ich zum Briefschreiben mehr brauche als das allernötigste Gerät: etwas Stille und Einsamkeit und eine nicht allzu fremde Stunde.
+## paragraph 2
+l5.005 | p | In Rom trafen wir vor etwa sechs Wochen ein, zu einer Zeit, da es noch das leere, das heiße, das fieberverrufene Rom war, und dieser Umstand trug mit anderen praktischen Einrichtungsschwierigkeiten dazu bei, daß die Unruhe um uns kein Ende nehmen wollte und die Fremde mit der Last der Heimatlosigkeit auf uns lag.
+l5.006 | p | Dazu ist noch zu rechnen, daß Rom, (wenn man es noch nicht kennt) in den ersten Tagen erdrückend traurig wirkt: durch die unlebendige und trübe Museumsstimmung, die es ausatmet, durch die Fülle seiner hervorgeholten und mühsam aufrechterhaltenen Vergangenheiten (von denen eine kleine Gegenwart sich ernährt), durch die namenlose, von Gelehrten und Philologen unterstützte und von den gewohnheitsmäßigen Italienreisenden nachgeahmte Überschätzung aller dieser entstellten und verdorbenen Dinge, die doch im Grunde nicht mehr sind als zufällige Reste einer anderen Zeit und eines Lebens, das nicht unseres ist und unseres nicht sein soll.
+l5.007 | p | Schließlich, nach Wochen täglicher Abwehr, findet man sich, obwohl noch ein wenig verwirrt, zu sich selber zurück, und man sagt sich: nein, es ist hier nicht mehr Schönheit als anderswo, und alle diese von Generationen immer weiterbewunderten Gegenstände, an denen Handlangerhände gebessert und ergänzt haben, bedeuten nichts, sind nichts und haben kein Herz und keinen Wert; – aber es ist viel Schönheit hier, weil überall viel Schönheit ist.
+l5.008 | p | Unendlich lebensvolle Wasser gehen über die alten Aquädukte in die große Stadt und tanzen auf den vielen Plätzen über steinernen weißen Schalen und breiten sich aus in weiten geräumigen Becken und rauschen bei Tag und erheben ihr Rauschen zur Nacht, die hier groß und gestirnt ist und weich von Winden.
+l5.009 | p | Und Gärten sind hier, unvergeßliche Alleen und Treppen, Treppen von Michelangelo ersonnen, Treppen, die nach dem Vorbild abwärts gleitender Wasser erbaut sind, – breit im Gefäll Stufe aus Stufe gebärend wie Welle aus Welle.
+l5.010 | p | Durch solche Eindrücke sammelt man sich, gewinnt sich zurück aus dem anspruchsvollen Vielen, das da spricht und schwätzt (und wie gesprächig ist es!), und lernt langsam die sehr wenigen Dinge erkennen, in denen Ewiges dauert, das man lieben, und Einsames, daran man leise teilnehmen kann.
+## paragraph 3
+l5.011 | p | Noch wohne ich in der Stadt auf dem Kapitol, nicht weit von dem schönsten Reiterbilde, das uns aus römischer Kunst erhalten geblieben ist, – dem des Marc Aurel; aber in einigen Wochen werde ich einen stillen schlichten Raum beziehen, einen alten Altan, der ganz tief in einem großen Park verloren liegt, der Stadt, ihrem Geräusch und Zufall verborgen.
+l5.012 | p | Dort werde ich den ganzen Winter wohnen und mich freuen an der großen Stille, von der ich das Geschenk guter und tüchtiger Stunden erwarte ...
+## paragraph 4
+l5.013 | p | Von dort aus, wo ich mehr zu Hause sein werde, schreibe ich Ihnen einen größeren Brief, darin auch noch von Ihrem Schreiben die Rede sein wird.
+l5.014 | p | Heute muß ich Ihnen nur sagen (und vielleicht ist es unrecht, daß ich dies nicht schon früher getan habe), daß das in Ihrem Briefe angekündigte Buch (welches Arbeiten von Ihnen enthalten sollte) nicht hier eingetroffen ist.
+l5.015 | p | Ist es an Sie zurückgegangen, vielleicht von Worpswede aus?
+l5.016 | p | (Denn: Man darf Pakete ins Ausland nicht nachsenden.)
+l5.017 | p | Diese Möglichkeit ist die günstigste, die ich gerne bestätigt wüßte.
+l5.018 | p | Hoffentlich handelt es sich nicht um einen Verlust, – der ja bei italienischen Postverhältnissen nicht zu den Ausnahmen gehört – leider.
+## paragraph 5
+l5.019 | p | Ich hätte auch dieses Buch (wie alles, was ein Zeichen von Ihnen gibt) gern empfangen; und Verse, die inzwischen entstanden sind, werde ich immer (wenn Sie mir sie anvertrauen) lesen und wieder lesen und erleben, so gut und so herzlich ich kann.
+l5.020 | p | Mit Wünschen und Grüßen
+l5.021 | closing | Ihr
+l5.022 | closing | Rainer Maria Rilke

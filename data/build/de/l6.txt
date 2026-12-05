@@ -1,0 +1,51 @@
+# l6  VI  Rom, 23 December 1903
+# id | block type | German
+l6.001 | dateline | Rom, am 23. Dezember 1903
+l6.002 | salutation | Mein lieber Herr Kappus,
+## paragraph 1
+l6.003 | p | Sie sollen nicht ohne einen Gruß von mir sein, wenn es Weihnachten wird, und wenn Sie, inmitten des Festes, Ihre Einsamkeit schwerer tragen als sonst.
+l6.004 | p | Aber wenn Sie dann merken, daß sie groß ist, so freuen Sie sich dessen; denn was (so fragen Sie sich) wäre eine Einsamkeit, welche nicht Größe hätte; es gibt nur eine Einsamkeit, und die ist groß und ist nicht leicht zu tragen, und es kommen fast allen die Stunden, da sie sie gerne vertauschen möchten gegen irgendeine noch so banale und billige Gemeinsamkeit, gegen den Schein einer geringen Übereinstimmung mit dem Nächstbesten, mit dem Unwürdigsten ...
+l6.005 | p | Aber vielleicht sind das gerade die Stunden, wo die Einsamkeit wächst; denn ihr Wachsen ist schmerzhaft wie das Wachsen der Knaben und traurig wie der Anfang der Frühlinge.
+l6.006 | p | Aber das darf Sie nicht irremachen.
+l6.007 | p | Was not tut, ist doch nur dieses: Einsamkeit, große innere Einsamkeit.
+l6.008 | p | In-sich-Gehen und stundenlang niemandem begegnen, – das muß man erreichen können.
+l6.009 | p | Einsamsein, wie man als Kind einsam war, als die Erwachsenen umhergingen, mit Dingen verflochten, die wichtig und groß schienen, weil die Großen so geschäftig aussahen und weil man von ihrem Tun nichts begriff.
+## paragraph 2
+l6.010 | p | Und wenn man eines Tages einsieht, daß ihre Beschäftigungen armselig, ihre Berufe erstarrt und mit dem Leben nicht mehr verbunden sind, warum dann nicht weiter wie ein Kind darauf hinsehen als auf ein Fremdes, aus der Tiefe der eigenen Welt heraus, aus der Weite der eigenen Einsamkeit, die selber Arbeit ist und Rang und Beruf?
+l6.011 | p | Warum eines Kindes weises Nicht-Verstehen vertauschen wollen gegen Abwehr und Verachtung, da doch Nicht-Verstehen Alleinsein ist, Abwehr und Verachtung aber Teilnahme an dem, wovon man sich mit diesen Mitteln scheiden will.
+## paragraph 3
+l6.012 | p | Denken Sie, lieber Herr, an die Welt, die Sie in sich tragen, und nennen Sie dieses Denken, wie Sie wollen; mag es Erinnerung an die eigne Kindheit sein oder Sehnsucht zur eigenen Zukunft hin, – nur seien Sie aufmerksam gegen das, was in Ihnen aufsteht, und stellen Sie es über alles, was Sie um sich bemerken.
+l6.013 | p | Ihr innerstes Geschehen ist Ihrer ganzen Liebe wert, an ihm müssen Sie irgendwie arbeiten und nicht zu viel Zeit und zu viel Mut damit verlieren, Ihre Stellung zu den Menschen aufzuklären.
+l6.014 | p | Wer sagt Ihnen denn, daß Sie überhaupt eine haben? –
+l6.015 | p | Ich weiß, Ihr Beruf ist hart und voll Widerspruch gegen Sie, und ich sah Ihre Klage voraus und wußte, daß sie kommen würde.
+l6.016 | p | Nun sie gekommen ist, kann ich sie nicht beruhigen, ich kann Ihnen nur raten, zu überlegen, ob nicht alle Berufe so sind, voll von Ansprüchen, voll Feindschaft gegen den Einzelnen, vollgesogen gleichsam mit dem Haß derer, die sich stumm und mürrisch in die nüchterne Pflicht gefunden haben.
+l6.017 | p | Der Stand, in dem Sie jetzt leben müssen, ist nicht schwerer mit Konventionen, Vorurteilen und Irrtümern belastet als alle die anderen Stände, und wenn es welche gibt, die eine größere Freiheit zur Schau tragen, so gibt es doch keinen, der in sich weit und geräumig und mit den großen Dingen, aus denen das wirkliche Leben besteht, in Beziehung ist.
+l6.018 | p | Nur der Einzelne, der einsam ist, ist wie ein Ding unter die tiefen Gesetze gestellt, und wenn einer hinausgeht in den Morgen, der anhebt, oder hinaus in den Abend schaut, der voll Ereignis ist, und wenn er fühlt, was da geschieht, so fällt aller Stand von ihm ab, wie von einem Toten, obwohl er mitten in lauter Leben steht.
+l6.019 | p | Was Sie, lieber Herr Kappus, jetzt als Offizier erfahren müssen, Sie hätten es ähnlich in jedem der bestehenden Berufe gefühlt, ja sogar wenn Sie, außerhalb jeder Stellung, mit der Gesellschaft allein leichte und selbständige Berührung gesucht hätten, würde Ihnen dieses beengende Gefühl nicht erspart geblieben sein. –
+l6.020 | p | Es ist überall so; aber das ist kein Grund zu Angst oder Traurigkeit; wenn keine Gemeinsamkeit zwischen den Menschen ist und Ihnen, versuchen Sie es, den Dingen nahe zu sein, die Sie nicht verlassen werden; noch sind die Nächte da und die Winde, die durch die Bäume gehen und über viele Länder; noch ist unter den Dingen und bei den Tieren alles voll Geschehen, daran Sie teilnehmen dürfen; und die Kinder sind noch so, wie Sie gewesen sind als Kind, so traurig und glücklich, – und wenn Sie an Ihre Kindheit denken, dann leben Sie wieder unter ihnen, unter den einsamen Kindern, und die Erwachsenen sind nichts, und ihre Würde hat keinen Wert.
+## paragraph 4
+l6.021 | p | Und wenn es Ihnen bang und quälend ist, an die Kindheit zu denken und an das Einfache und Stille, das mit ihr zusammenhängt, weil Sie an Gott nicht mehr glauben können, der überall darin vorkommt, dann fragen Sie sich, lieber Herr Kappus, ob Sie Gott denn wirklich verloren haben?
+l6.022 | p | Ist es nicht vielmehr so, daß Sie ihn noch nie besessen haben?
+l6.023 | p | Denn wann sollte das gewesen sein?
+l6.024 | p | Glauben Sie, ein Kind kann ihn halten, ihn, den Männer nur mit Mühe tragen und dessen Gewicht die Greise zusammendrückt?
+l6.025 | p | Glauben Sie, es könnte, wer ihn wirklich hat, ihn verlieren wie einen kleinen Stein, oder meinen Sie nicht auch, wer ihn hätte, könnte nur noch von ihm verloren werden? –
+l6.026 | p | Wenn Sie aber erkennen, daß er in Ihrer Kindheit nicht war, und nicht vorher, wenn Sie ahnen, daß Christus getäuscht worden ist von seiner Sehnsucht und Muhamed betrogen von seinem Stolze, – und wenn Sie mit Schrecken fühlen, daß er auch jetzt nicht ist, in dieser Stunde, da wir von ihm reden, – was berechtigt Sie dann, ihn, welcher niemals war, wie einen Vergangenen zu vermissen und zu suchen, als ob er verloren wäre?
+## paragraph 5
+l6.027 | p | Warum denken Sie nicht, daß er der Kommende ist, der von Ewigkeit her bevorsteht, der Zukünftige, die endliche Frucht eines Baumes, dessen Blätter wir sind?
+l6.028 | p | Was hält Sie ab, seine Geburt hinauszuwerfen in die werdenden Zeiten und Ihr Leben zu leben wie einen schmerzhaften und schönen Tag in der Geschichte einer großen Schwangerschaft?
+l6.029 | p | Sehen Sie denn nicht, wie alles, was geschieht, immer wieder Anfang ist, und könnte es nicht Sein Anfang sein, da doch Beginnen an sich immer so schön ist?
+l6.030 | p | Wenn er der Vollkommenste ist, muß nicht Geringeres vor ihm sein, damit er sich auswählen kann aus Fülle und Überfluß? –
+l6.031 | p | Muß er nicht der Letzte sein, um alles in sich zu umfassen, und welchen Sinn hätten wir, wenn der, nach dem wir verlangen, schon gewesen wäre?
+## paragraph 6
+l6.032 | p | Wie die Bienen den Honig zusammentragen, so holen wir das Süßeste aus allem und bauen Ihn.
+l6.033 | p | Mit dem Geringen sogar, mit dem Unscheinbaren (wenn es nur aus Liebe geschieht) fangen wir an, mit der Arbeit und mit dem Ruhen hernach, mit einem Schweigen oder mit einer kleinen einsamen Freude, mit allem, was wir allein, ohne Teilnehmer und Anhänger tun, beginnen wir ihn, den wir nicht erleben werden, sowenig unsere Vorfahren uns erleben konnten.
+l6.034 | p | Und doch sind sie, diese Langevergangenen, in uns, als Anlage, als Last auf unserem Schicksal, als Blut, das rauscht, und als Gebärde, die aufsteigt aus den Tiefen der Zeit.
+## paragraph 7
+l6.035 | p | Gibt es etwas, was Ihnen die Hoffnung nehmen kann, so einstens in ihm, in dem Fernsten, Äußersten zu sein?
+## paragraph 8
+l6.036 | p | Feiern Sie, lieber Herr Kappus, Weihnachten in diesem frommen Gefühl, daß Er vielleicht gerade diese Lebensangst von Ihnen braucht, um zu beginnen; gerade diese Tage Ihres Überganges sind vielleicht die Zeit, da alles in Ihnen an ihm arbeitet, wie Sie schon einmal, als Kind, atemlos an ihm gearbeitet haben.
+l6.037 | p | Seien Sie geduldig und ohne Unwillen und denken Sie, daß das wenigste, was wir tun können, ist, ihm das Werden nicht schwerer zu machen, als die Erde es dem Frühling macht, wenn er kommen will.
+## paragraph 9
+l6.038 | p | Und seien Sie froh und getrost.
+l6.039 | closing | Ihr:
+l6.040 | closing | Rainer Maria Rilke

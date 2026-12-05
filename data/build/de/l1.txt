@@ -1,0 +1,65 @@
+# l1  I  Paris, 17 February 1903
+# id | block type | German
+l1.001 | dateline | Paris, am 17. Februar 1903
+l1.002 | salutation | Sehr geehrter Herr,
+## paragraph 1
+l1.003 | p | Ihr Brief hat mich erst vor einigen Tagen erreicht.
+l1.004 | p | Ich will Ihnen danken für sein großes und liebes Vertrauen.
+l1.005 | p | Ich kann kaum mehr.
+l1.006 | p | Ich kann nicht auf die Art Ihrer Verse eingehen; denn mir liegt jede kritische Absicht zu fern.
+l1.007 | p | Mit nichts kann man ein Kunst-Werk so wenig berühren als mit kritischen Worten: es kommt dabei immer auf mehr oder minder glückliche Mißverständnisse heraus.
+l1.008 | p | Die Dinge sind alle nicht so faßbar und sagbar, als man uns meistens glauben machen möchte; die meisten Ereignisse sind unsagbar, vollziehen sich in einem Raume, den nie ein Wort betreten hat, und unsagbarer als alles sind die Kunst-Werke, geheimnisvolle Existenzen, deren Leben neben dem unseren, das vergeht, dauert.
+## paragraph 2
+l1.009 | p | Wenn ich diese Notiz vorausschicke, darf ich Ihnen nur noch sagen, daß Ihre Verse keine eigene Art haben, wohl aber stille und verdeckte Ansätze zu Persönlichem.
+l1.010 | p | Am deutlichsten fühle ich das in dem letzten Gedicht „Meine Seele“.
+l1.011 | p | Da will etwas Eigenes zu Wort und Weise kommen.
+l1.012 | p | Und in dem schönen Gedicht „An Leopardi“ wächst vielleicht eine Art Verwandtschaft mit diesem Großen, Einsamen auf.
+l1.013 | p | Trotzdem sind die Gedichte noch nichts für sich, nichts Selbständiges, auch das letzte und das an Leopardi nicht.
+l1.014 | p | Ihr gütiger Brief, der sie begleitet hat, verfehlt nicht, mir manchen Mangel zu erklären, den ich im Lesen Ihrer Verse fühlte, ohne ihn indessen namentlich nennen zu können.
+## paragraph 3
+l1.015 | p | Sie fragen, ob Ihre Verse gut sind.
+l1.016 | p | Sie fragen mich.
+l1.017 | p | Sie haben vorher andere gefragt.
+l1.018 | p | Sie senden sie an Zeitschriften.
+l1.019 | p | Sie vergleichen sie mit anderen Gedichten, und Sie beunruhigen sich, wenn gewisse Redaktionen Ihre Versuche ablehnen.
+l1.020 | p | Nun (da Sie mir gestattet haben, Ihnen zu raten) bitte ich Sie, das alles aufzugeben.
+l1.021 | p | Sie sehen nach außen, und das vor allem dürften Sie jetzt nicht tun.
+l1.022 | p | Niemand kann Ihnen raten und helfen, niemand.
+l1.023 | p | Es gibt nur ein einziges Mittel.
+l1.024 | p | Gehen Sie in sich.
+l1.025 | p | Erforschen Sie den Grund, der Sie schreiben heißt; prüfen Sie, ob er in der tiefsten Stelle Ihres Herzens seine Wurzeln ausstreckt, gestehen Sie sich ein, ob Sie sterben müßten, wenn es Ihnen versagt würde zu schreiben.
+l1.026 | p | Dieses vor allem: fragen Sie sich in der stillsten Stunde Ihrer Nacht: muß ich schreiben?
+l1.027 | p | Graben Sie in sich nach einer tiefen Antwort.
+l1.028 | p | Und wenn diese zustimmend lauten sollte, wenn Sie mit einem starken und einfachen „Ich muß“ dieser ernsten Frage begegnen dürfen, dann bauen Sie Ihr Leben nach dieser Notwendigkeit; Ihr Leben bis hinein in seine gleichgültigste und geringste Stunde muß ein Zeichen und Zeugnis werden diesem Drange.
+l1.029 | p | Dann nähern Sie sich der Natur.
+l1.030 | p | Dann versuchen Sie, wie ein erster Mensch, zu sagen, was Sie sehen und erleben und lieben und verlieren.
+l1.031 | p | Schreiben Sie nicht Liebesgedichte; weichen Sie zuerst denjenigen Formen aus, die zu geläufig und gewöhnlich sind: sie sind die schwersten, denn es gehört eine große, ausgereifte Kraft dazu, Eigenes zu geben, wo sich gute und zum Teil glänzende Überlieferungen in Menge einstellen.
+l1.032 | p | Darum retten Sie sich vor den allgemeinen Motiven zu denen, die Ihnen Ihr eigener Alltag bietet; schildern Sie Ihre Traurigkeiten und Wünsche, die vorübergehenden Gedanken und den Glauben an irgendeine Schönheit – schildern Sie das alles mit inniger, stiller, demütiger Aufrichtigkeit und gebrauchen Sie, um sich auszudrücken, die Dinge Ihrer Umgebung, die Bilder Ihrer Träume und die Gegenstände Ihrer Erinnerung.
+l1.033 | p | Wenn Ihr Alltag Ihnen arm scheint, klagen Sie ihn nicht an; klagen Sie sich an, sagen Sie sich, daß Sie nicht Dichter genug sind, seine Reichtümer zu rufen; denn für den Schaffenden gibt es keine Armut und keinen armen gleichgültigen Ort.
+l1.034 | p | Und wenn Sie selbst in einem Gefängnis wären, dessen Wände keines von den Geräuschen der Welt zu Ihren Sinnen kommen ließen – hätten Sie dann nicht immer noch Ihre Kindheit, diesen köstlichen, königlichen Reichtum, dieses Schatzhaus der Erinnerungen?
+l1.035 | p | Wenden Sie dorthin Ihre Aufmerksamkeit.
+l1.036 | p | Versuchen Sie die versunkenen Sensationen dieser weiten Vergangenheit zu heben; Ihre Persönlichkeit wird sich festigen, Ihre Einsamkeit wird sich erweitern und wird eine dämmernde Wohnung werden, daran der Lärm der anderen fern vorübergeht. –
+l1.037 | p | Und wenn aus dieser Wendung nach innen, aus dieser Versenkung in die eigene Welt Verse kommen, dann werden Sie nicht daran denken, jemanden zu fragen, ob es gute Verse sind.
+l1.038 | p | Sie werden auch nicht den Versuch machen, Zeitschriften für diese Arbeiten zu interessieren: denn Sie werden in ihnen Ihren lieben natürlichen Besitz, ein Stück und eine Stimme Ihres Lebens sehen.
+l1.039 | p | Ein Kunstwerk ist gut, wenn es aus Notwendigkeit entstand.
+l1.040 | p | In dieser Art seines Ursprungs liegt sein Urteil: es gibt kein anderes.
+l1.041 | p | Darum, sehr geehrter Herr, wußte ich Ihnen keinen Rat, als diesen: in sich zu gehen und die Tiefen zu prüfen, in denen Ihr Leben entspringt; an seiner Quelle werden Sie die Antwort auf die Frage finden, ob Sie schaffen müssen.
+l1.042 | p | Nehmen Sie sie, wie sie klingt, an, ohne daran zu deuten.
+l1.043 | p | Vielleicht erweist es sich, daß Sie berufen sind, Künstler zu sein.
+l1.044 | p | Dann nehmen Sie das Los auf sich, und tragen Sie es, seine Last und seine Größe, ohne je nach dem Lohne zu fragen, der von außen kommen könnte.
+l1.045 | p | Denn der Schaffende muß eine Welt für sich sein und alles in sich finden und in der Natur, an die er sich angeschlossen hat.
+## paragraph 4
+l1.046 | p | Vielleicht aber müssen Sie auch nach diesem Abstieg in sich und in Ihr Einsames darauf verzichten, ein Dichter zu werden; (es genügt, wie gesagt, zu fühlen, daß man, ohne zu schreiben, leben könnte, um es überhaupt nicht zu dürfen.)
+l1.047 | p | Aber auch dann ist diese Einkehr, um die ich Sie bitte, nicht vergebens gewesen.
+l1.048 | p | Ihr Leben wird auf jeden Fall von da ab eigene Wege finden, und daß es gute, reiche und weite sein mögen, das wünsche ich Ihnen mehr, als ich sagen kann.
+## paragraph 5
+l1.049 | p | Was soll ich Ihnen noch sagen?
+l1.050 | p | Mir scheint alles betont nach seinem Recht; und schließlich wollte ich Ihnen ja auch nur raten, still und ernst durch Ihre Entwicklung durchzuwachsen; Sie können sie gar nicht heftiger stören, als wenn Sie nach außen sehen und von außen Antwort erwarten auf Fragen, die nur Ihr innerstes Gefühl in Ihrer leisesten Stunde vielleicht beantworten kann.
+## paragraph 6
+l1.051 | p | Es war mir eine Freude, in Ihrem Schreiben den Namen des Herrn Professor Horaček zu finden; ich bewahre diesem liebenswürdigen Gelehrten eine große Verehrung und eine durch die Jahre dauernde Dankbarkeit.
+l1.052 | p | Wollen Sie ihm, bitte, von dieser meiner Empfindung sagen; es ist sehr gütig, daß er meiner noch gedenkt, und ich weiß es zu schätzen.
+## paragraph 7
+l1.053 | p | Die Verse, welche Sie mir freundlich vertrauen kamen, gebe ich Ihnen gleichzeitig wieder zurück.
+l1.054 | p | Und ich danke Ihnen nochmals für die Größe und Herzlichkeit Ihres Vertrauens, dessen ich mich durch diese aufrichtige, nach bestem Wissen gegebene Antwort, ein wenig würdiger zu machen suchte, als ich es, als ein Fremder, wirklich bin.
+l1.055 | closing | Mit aller Ergebenheit und Teilnahme:
+l1.056 | closing | Rainer Maria Rilke

@@ -1,0 +1,57 @@
+# l3  III  Viareggio bei Pisa, 23 April 1903
+# id | block type | German
+l3.001 | dateline | Viareggio bei Pisa (Italien), am 23. April 1903
+## paragraph 1
+l3.002 | p | Sie haben mir, lieber und geehrter Herr, mit Ihrem österlichen Briefe viel Freude gemacht; denn er sagte viel Gutes von Ihnen, und die Art, wie Sie über Jacobsens große und liebe Kunst sprachen, zeigte mir, daß ich nicht geirrt habe, als ich Ihr Leben und seine vielen Fragen an diese Fülle führte.
+## paragraph 2
+l3.003 | p | Nun wird sich Ihnen „Niels Lyhne“ auftun, ein Buch der Herrlichkeiten und der Tiefen; je öfter man es liest: es scheint alles darin zu sein von des Lebens allerleisestem Dufte bis zu dem vollen, großen Geschmack seiner schwersten Früchte.
+l3.004 | p | Da ist nichts, was nicht verstanden, erfaßt, erfahren und in des Erinnerns zitterndem Nachklingen erkannt worden wäre; kein Erleben ist zu gering gewesen, und das kleinste Geschehen entfaltet sich wie ein Schicksal, und das Schicksal selbst ist wie ein wunderbares, weites Gewebe, darin jeder Faden von einer unendlich zärtlichen Hand geführt und neben einen anderen gelegt und von hundert anderen gehalten und getragen wird.
+l3.005 | p | Sie werden das große Glück erfahren, dieses Buch zum ersten Male zu lesen, und werden durch seine unzähligen Überraschungen gehen wie in einem neuen Traum.
+l3.006 | p | Aber ich kann Ihnen sagen, daß man auch später immer wieder als derselbe Staunende durch diese Bücher geht und daß sie nichts von der wunderbaren Macht verlieren und nichts von der Märchenhaftigkeit aufgeben, mit der sie den Lesenden das erstemal überschütten.
+## paragraph 3
+l3.007 | p | Man wird nur immer genießender an ihnen, immer dankbarer, und irgendwie besser und einfacher im Schauen, tiefer im Glauben an das Leben und im Leben seliger und größer. –
+## paragraph 4
+l3.008 | p | Und später müssen Sie das wunderbare Buch vom Schicksal und Sehnen der „Marie Grubbe“ lesen und Jacobsens Briefe und Tagebuchblätter und Fragmente und endlich seine Verse, die (wenn sie auch nur mäßig übertragen sind) in unendlichem Klingen leben.
+l3.009 | p | (Dazu würde ich Ihnen raten, gelegentlich die schöne Gesamtausgabe von Jacobsens Werken – die alles das enthält – zu kaufen.
+l3.010 | p | Sie erschien in drei Bänden und gut übertragen bei Eugen Diederichs in Leipzig und kostet, soviel ich glaube, nur 5 oder 6 Mark pro Band.)
+## paragraph 5
+l3.011 | p | Mit Ihrer Meinung über: „Hier sollten Rosen stehen ...“ (dieses Werk von so unvergleichlicher Feinheit und Form) haben Sie natürlich gegen den, der die Einleitung geschrieben hat, ganz, ganz unantastbar recht.
+l3.012 | p | Und es sei hier gleich die Bitte gesagt: Lesen Sie möglichst wenig ästhetisch-kritische Dinge, – es sind entweder Parteiansichten, versteinert und sinnlos geworden in ihrem leblosen Verhärtetsein, oder es sind geschickte Wortspiele, bei denen heute diese Ansicht gewinnt und morgen die entgegengesetzte.
+l3.013 | p | Kunst-Werke sind von einer unendlichen Einsamkeit und mit nichts so wenig erreichbar als mit Kritik.
+l3.014 | p | Nur Liebe kann sie erfassen und halten und kann gerecht sein gegen sie. –
+l3.015 | p | Geben Sie jedesmal sich und Ihrem Gefühl recht, jeder solchen Auseinandersetzung, Besprechung oder Einführung gegenüber; sollten Sie doch unrecht haben, so wird das natürliche Wachstum Ihres inneren Lebens Sie langsam und mit der Zeit zu anderen Erkenntnissen führen.
+l3.016 | p | Lassen Sie Ihren Urteilen die eigene stille ungestörte Entwicklung, die, wie jeder Fortschritt, tief aus innen kommen muß und durch nichts gedrängt oder beschleunigt werden kann.
+l3.017 | p | Alles ist austragen und dann gebären.
+l3.018 | p | Jeden Eindruck und jeden Keim eines Gefühls ganz in sich, im Dunkel, im Unsagbaren, Unbewußten, dem eigenen Verstande Unerreichbaren sich vollenden lassen und mit tiefer Demut und Geduld die Stunde der Niederkunft einer neuen Klarheit abwarten: das allein heißt künstlerisch leben: im Verstehen wie im Schaffen.
+## paragraph 6
+l3.019 | p | Da gibt es kein Messen mit der Zeit, da gilt kein Jahr, und zehn Jahre sind nichts.
+l3.020 | p | Künstler sein heißt: nicht rechnen und zählen; reifen wie der Baum, der seine Säfte nicht drängt und getrost in den Stürmen des Frühlings steht ohne die Angst, daß dahinter kein Sommer kommen könnte.
+l3.021 | p | Er kommt doch.
+l3.022 | p | Aber er kommt nur zu den Geduldigen, die da sind, als ob die Ewigkeit vor ihnen läge, so sorglos still und weit.
+l3.023 | p | Ich lerne es täglich, lerne es unter Schmerzen, denen ich dankbar bin: Geduld ist alles!
+## paragraph 7
+l3.024 | p | Richard Dehmel: Mir geht es mit seinen Büchern (und nebenbei gesagt auch mit dem Menschen, den ich flüchtig kenne) so, daß wenn ich eine seiner schönen Seiten gefunden habe, ich mich immer vor der nächsten fürchte, die alles wieder zerstören und das Liebenswerte in Unwürdiges verkehren kann.
+l3.025 | p | Sie haben ihn ganz gut charakterisiert mit dem Wort: „brünstig leben und dichten“. –
+l3.026 | p | Und tatsächlich liegt ja künstlerisches Erleben so unglaublich nahe am geschlechtlichen, an seinem Weh und seiner Lust, daß die beiden Erscheinungen eigentlich nur verschiedene Formen einer und derselben Sehnsucht und Seligkeit sind.
+l3.027 | p | Und wenn man statt Brunst – Geschlecht sagen dürfte, Geschlecht im großen, weiten, reinen, durch keinen Kirchenirrtum verdächtigten Sinne, so wäre seine Kunst sehr groß und unendlich wichtig.
+l3.028 | p | Seine dichterische Kraft ist groß und wie ein Urtrieb stark, sie hat eigene rücksichtslose Rhythmen in sich und bricht wie aus Bergen aus ihm aus.
+## paragraph 8
+l3.029 | p | Aber es scheint, daß diese Kraft nicht immer ganz aufrichtig und ohne Pose ist.
+l3.030 | p | (Aber das ist ja auch eine der schwersten Prüfungen an dem Schaffenden: er muß immer der Unbewußte, der Ahnungslose seiner besten Tugenden bleiben, wenn er diesen nicht ihre Unbefangenheit und Unberührtheit nehmen will!)
+l3.031 | p | Und dann, wo sie, durch sein Wesen rauschend, zum Geschlechtlichen kommt, da findet sie keinen ganz so reinen Menschen, wie sie ihn brauchte.
+l3.032 | p | Da ist keine ganz reife und reine Geschlechtswelt, eine, die nicht menschlich genug, die nur männlich ist, Brunst ist, Rausch und Ruhelosigkeit, und beladen mit den alten Vorurteilen und Hoffarten, mit denen der Mann die Liebe entstellt und beladen hat.
+l3.033 | p | Weil er nur als Mann liebt, nicht als Mensch, darum ist in seiner Geschlechtsempfindung etwas Enges, scheinbar Wildes, Gehässiges, Zeitliches, Unewiges, das seine Kunst verringert und sie zweideutig und zweifelhaft macht.
+l3.034 | p | Sie ist nicht ohne Makel, sie ist gezeichnet von der Zeit und von der Leidenschaft, und wenig aus ihr wird dauern und bestehen.
+l3.035 | p | (Die meiste Kunst ist aber so!)
+l3.036 | p | Aber trotzdem kann man sich an dem, was in ihr Großes ist, tief freuen und muß nur nicht daran verlorengehen und Anhänger jener Dehmelschen Welt werden, die so unendlich bange, voll Ehebruch und Wirrnis, ist und fern von den wirklichen Schicksalen, die mehr leiden machen als diese zeitlichen Trübnisse, aber auch mehr Gelegenheit zu Größe geben und mehr Mut zur Ewigkeit.
+## paragraph 9
+l3.037 | p | Was endlich meine Bücher anlangt, so möchte ich Ihnen am liebsten alle senden, die Sie irgend freuen könnten.
+l3.038 | p | Aber ich bin sehr arm, und meine Bücher gehören, sobald sie einmal erschienen sind, nicht mehr mir.
+l3.039 | p | Ich kann sie selbst nicht kaufen – und, wie ich so oft möchte, denen geben, die ihnen Liebes erweisen würden.
+## paragraph 10
+l3.040 | p | Deshalb schreibe ich Ihnen auf einen Zettel die Titel (und Verlage) meiner jüngsterschienenen Bücher (der neuesten, im ganzen habe ich wohl 12 oder 13 veröffentlicht) auf und muß es Ihnen, lieber Herr, überlassen, sich gelegentlich mal etwas davon zu bestellen.
+## paragraph 11
+l3.041 | p | Ich weiß meine Bücher gerne bei Ihnen.
+l3.042 | closing | Leben Sie wohl
+l3.043 | closing | Ihr:
+l3.044 | closing | Rainer Maria Rilke

@@ -1,0 +1,34 @@
+# l9  IX  Furuborg, Jonsered, Schweden, 4 November 1904
+# id | block type | German
+l9.001 | dateline | Furuborg, Jonsered, in Schweden, am 4. November 1904
+l9.002 | salutation | Mein lieber Herr Kappus,
+## paragraph 1
+l9.003 | p | in dieser Zeit, die ohne Brief vergangen ist, war ich teils unterwegs, teils so beschäftigt, daß ich nicht schreiben konnte.
+l9.004 | p | Und auch heute fällt das Schreiben mir schwer, weil ich schon viele Briefe schreiben mußte, so daß meine Hand müde ist.
+l9.005 | p | Könnte ich diktieren, so würde ich Ihnen vieles sagen, so aber nehmen Sie nur wenige Worte für Ihren langen Brief.
+## paragraph 2
+l9.006 | p | Ich denke, lieber Herr Kappus, oft und mit so konzentrierten Wünschen an Sie, daß Ihnen das eigentlich irgendwie helfen müßte.
+l9.007 | p | Ob meine Briefe wirklich eine Hilfe sein können, daran zweifle ich oft.
+l9.008 | p | Sagen Sie nicht: ja, sie sind es.
+l9.009 | p | Nehmen Sie sie ruhig auf und ohne vielen Dank, und lassen Sie uns abwarten, was kommen will.
+## paragraph 3
+l9.010 | p | Es nützt vielleicht nichts, daß ich nun auf Ihre einzelnen Worte eingehe; denn was ich über Ihre Neigung zum Zweifel sagen könnte oder über Ihr Unvermögen, das äußere und innere Leben in Einklang zu bringen, oder über alles, was Sie sonst bedrängt –: es ist immer das, was ich schon gesagt habe: immer der Wunsch, Sie möchten Geduld genug in sich finden, zu ertragen, und Einfalt genug, zu glauben; Sie möchten mehr und mehr Vertrauen gewinnen zu dem, was schwer ist, und zu Ihrer Einsamkeit unter den anderen.
+l9.011 | p | Und im übrigen lassen Sie sich das Leben geschehen.
+l9.012 | p | Glauben Sie mir: Das Leben hat recht, auf alle Fälle.
+## paragraph 4
+l9.013 | p | Und von den Gefühlen: rein sind alle Gefühle, die Sie zusammenfassen und aufheben; unrein ist das Gefühl, das nur eine Seite Ihres Wesens erfaßt und Sie so verzerrt.
+l9.014 | p | Alles, was Sie angesichts Ihrer Kindheit denken können, ist gut.
+l9.015 | p | Alles, was mehr aus Ihnen macht, als Sie bisher in Ihren besten Stunden waren, ist recht.
+l9.016 | p | Jede Steigerung ist gut, wenn sie in Ihrem ganzen Blute ist, wenn sie nicht Rausch ist, nicht Trübe, sondern Freude, der man auf den Grund sieht.
+l9.017 | p | Verstehen Sie, was ich meine?
+## paragraph 5
+l9.018 | p | Und Ihr Zweifel kann eine gute Eigenschaft werden, wenn Sie ihn erziehen.
+l9.019 | p | Er muß wissend werden, er muß Kritik werden.
+l9.020 | p | Fragen Sie ihn, sooft er Ihnen etwas verderben will, weshalb etwas häßlich ist, verlangen Sie Beweise von ihm, prüfen Sie ihn, und Sie werden ihn vielleicht ratlos und verlegen, vielleicht auch aufbegehrend finden.
+l9.021 | p | Aber geben Sie nicht nach, fordern Sie Argumente und handeln Sie so, aufmerksam und konsequent, jedes einzelne Mal, und der Tag wird kommen, da er aus einem Zerstörer einer Ihrer besten Arbeiter werden wird, – vielleicht der klügste von allen, die an Ihrem Leben bauen.
+## paragraph 6
+l9.022 | p | Das ist alles, lieber Herr Kappus, was ich Ihnen heute zu sagen vermag.
+l9.023 | p | Aber ich sende Ihnen zugleich den Separatdruck einer kleinen Dichtung, die jetzt in der Prager „Deutschen Arbeit“ erschienen ist.
+l9.024 | p | Dort rede ich weiter zu Ihnen vom Leben und vom Tode und davon, daß beides groß und herrlich ist.
+l9.025 | closing | Ihr:
+l9.026 | closing | Rainer Maria Rilke

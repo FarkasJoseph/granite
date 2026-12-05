@@ -1,0 +1,78 @@
+# l7  VII  Rom, 14 May 1904
+# id | block type | German
+l7.001 | dateline | Rom, am 14. Mai 1904
+l7.002 | salutation | Mein lieber Herr Kappus,
+## paragraph 1
+l7.003 | p | es ist viel Zeit hingegangen, seit ich Ihren letzten Brief empfangen habe.
+l7.004 | p | Tragen Sie mir das nicht nach; erst war es Arbeit, dann Störung und endlich Kränklichkeit, was mich immer wieder von dieser Antwort abhielt, die (so wollte ich es) aus ruhigen und guten Tagen zu Ihnen kommen sollte.
+l7.005 | p | Nun fühle ich mich wieder etwas wohler (der Frühlingsanfang mit seinen bösen, launischen Übergängen war auch hier arg zu fühlen) und komme dazu, Sie, lieber Herr Kappus, zu grüßen und Ihnen (was ich so herzlich gerne tue) das und jenes auf Ihren Brief zu sagen, so gut ich es weiß.
+## paragraph 2
+l7.006 | p | Sie sehen: ich habe Ihr Sonett abgeschrieben, weil ich fand, daß es schön und einfach ist und in der Form geboren, in der es mit so stillem Anstand geht.
+l7.007 | p | Es sind die besten von den Versen, die ich von Ihnen lesen durfte.
+l7.008 | p | Und nun gebe ich Ihnen jene Abschrift, weil ich weiß, daß es wichtig und voll neuer Erfahrung ist, eine eigene Arbeit in fremder Niederschrift wiederzufinden.
+l7.009 | p | Lesen Sie die Verse, als ob es fremde wären, und Sie werden im Innersten fühlen, wie sehr es die Ihrigen sind. –
+## paragraph 3
+l7.010 | p | Es war eine Freude für mich, dieses Sonett und Ihren Brief oft zu lesen; ich danke Ihnen für beides.
+## paragraph 4
+l7.011 | p | Und Sie dürfen sich nicht beirren lassen in Ihrer Einsamkeit, dadurch, daß etwas in Ihnen ist, das sich herauswünscht aus ihr.
+l7.012 | p | Gerade dieser Wunsch wird Ihnen, wenn Sie ihn ruhig und überlegen und wie ein Werkzeug gebrauchen, Ihre Einsamkeit ausbreiten helfen über weites Land.
+l7.013 | p | Die Leute haben (mit Hilfe von Konventionen) alles nach dem Leichten hin gelöst und nach des Leichten leichtester Seite; es ist aber klar, daß wir uns an das Schwere halten müssen; alles Lebendige hält sich daran, alles in der Natur wächst und wehrt sich nach seiner Art und ist ein Eigenes aus sich heraus, versucht es um jeden Preis zu sein und gegen allen Widerstand.
+l7.014 | p | Wir wissen wenig, aber daß wir uns zu Schwerem halten müssen, ist eine Sicherheit, die uns nicht verlassen wird; es ist gut, einsam zu sein, denn Einsamkeit ist schwer; daß etwas schwer ist, muß uns ein Grund mehr sein, es zu tun.
+## paragraph 5
+l7.015 | p | Auch zu lieben, ist gut: denn Liebe ist schwer.
+l7.016 | p | Liebhaben von Mensch zu Mensch: das ist vielleicht das Schwerste, was uns aufgegeben ist, das Äußerste, die letzte Probe und Prüfung, die Arbeit, für die alle andere Arbeit nur Vorbereitung ist.
+l7.017 | p | Darum können junge Menschen, die Anfänger in allem sind, die Liebe noch nicht: sie müssen sie lernen.
+l7.018 | p | Mit dem ganzen Wesen, mit allen Kräften, versammelt um ihr einsames, banges, aufwärts schlagendes Herz, müssen sie lieben lernen.
+l7.019 | p | Lernzeit aber ist immer eine lange, abgeschlossene Zeit, und so ist Lieben für lange hinaus und weit ins Leben hinein –: Einsamkeit, gesteigertes und vertieftes Alleinsein für den, der liebt.
+l7.020 | p | Lieben ist zunächst nichts, was aufgehen, hingeben und sich mit einem Zweiten vereinen heißt (denn was wäre eine Vereinigung von Ungeklärtem und Unfertigem, noch Untergeordnetem –?), es ist ein erhabener Anlaß für den Einzelnen, zu reifen, in sich etwas zu werden, Welt zu werden, Welt zu werden für sich um eines anderen willen, es ist ein großer unbescheidener Anspruch an ihn, etwas, was ihn auserwählt und zu Weitem beruft.
+l7.021 | p | Nur in diesem Sinne, als Aufgabe an sich zu arbeiten („zu horchen und zu hämmern Tag und Nacht“) dürften junge Menschen die Liebe, die ihnen gegeben wird, gebrauchen.
+l7.022 | p | Das Aufgehen und das Hingeben und alle Art der Gemeinsamkeit ist nicht für sie (die noch lange, lange sparen und sammeln müssen), ist das Endliche, ist vielleicht das, wofür Menschenleben jetzt noch kaum ausreichen.
+## paragraph 6
+l7.023 | p | Darin aber irren die jungen Menschen so oft und so schwer: daß sie (in deren Wesen es liegt, keine Geduld zu haben) sich einander hinwerfen, wenn die Liebe über sie kommt, sich ausstreuen, so wie sie sind in all ihrer Unaufgeräumtheit, Unordnung, Wirrnis...: Was aber soll dann sein?
+l7.024 | p | Was soll das Leben an diesem Haufen von Halbzerschlagenem tun, den sie ihre Gemeinsamkeit heißen und den sie gerne ihr Glück nennen möchten, ginge es an, und ihre Zukunft?
+l7.025 | p | Da verliert jeder sich um des anderen willen und verliert den anderen und viele andere, die noch kommen wollten.
+l7.026 | p | Und verliert die Weiten und Möglichkeiten, tauscht das Nahen und Fliehen leiser, ahnungsvoller Dinge gegen eine unfruchtbare Ratlosigkeit, aus der nichts mehr kommen kann; nichts als ein wenig Ekel, Enttäuschtheit und Armut und die Rettung in eine der vielen Konventionen, die wie allgemeine Schutzhütten an diesem gefährlichsten Wege in großer Zahl angebracht sind.
+l7.027 | p | Kein Gebiet menschlichen Erlebens ist so mit Konventionen versehen wie dieses; Rettungsgürtel der verschiedensten Erfindung, Boote und Schwimmblasen sind da; Zuflüchte in jeder Art hat die gesellschaftliche Auffassung zu schaffen gewußt, denn, da sie geneigt war, das Liebesleben als ein Vergnügen zu nehmen, mußte sie es auch leicht ausgestalten, billig, gefahrlos und sicher, wie öffentliche Vergnügungen sind.
+## paragraph 7
+l7.028 | p | Zwar fühlen viele jungen Menschen, die falsch, d. h. einfach hingebend und uneinsam lieben (der Durchschnitt wird ja immer dabei bleiben –), das Drückende einer Verfehlung und wollen auch den Zustand, in den sie geraten sind, auf ihre eigene, persönliche Art lebensfähig und fruchtbar machen –; denn ihre Natur sagt ihnen, daß die Fragen der Liebe, weniger noch als alles, was sonst wichtig ist, öffentlich und nach dem und jenem Übereinkommen gelöst werden können; daß es Fragen sind, nahe Fragen von Mensch zu Mensch, die einer in jedem Fall neuen, besonderen, nur persönlichen Antwort bedürfen –: aber, wie sollten sie, die sich schon zusammengeworfen haben und sich nicht mehr abgrenzen und unterscheiden, die also nichts Eigenes mehr besitzen, einen Ausweg aus sich selbst heraus, aus der Tiefe der schon verschütteten Einsamkeit, finden können?
+## paragraph 8
+l7.029 | p | Sie handeln aus gemeinsamer Hilflosigkeit, und sie geraten, wenn sie dann, besten Willens, die Konvention, die ihnen auffällt (etwa die Ehe), vermeiden wollen, in die Fangarme einer weniger lauten, aber ebenso tödlichen konventionellen Lösung; denn da ist dann alles, weithin um sie – Konvention; da, wo aus einer früh zusammengeflossenen, trüben Gemeinsamkeit gehandelt wird, ist jede Handlung konventionell: jedes Verhältnis, zu dem solche Verwirrung führt, hat seine Konvention, mag es auch noch so ungebräuchlich (d. h. im gewöhnlichen Sinn unmoralisch) sein; ja, sogar Trennung wäre da ein konventioneller Schritt, ein unpersönlicher Zufallsentschluß ohne Kraft und ohne Frucht.
+## paragraph 9
+l7.030 | p | Wer ernst hinsieht, findet, daß, wie für den Tod, der schwer ist, auch für die schwere Liebe noch keine Aufklärung, keine Lösung, weder Wink noch Weg erkannt worden ist; und es wird für diese beiden Aufgaben, die wir verhüllt tragen und weitergeben, ohne sie aufzutun, keine gemeinsame, in Vereinbarung beruhende Regel sich erforschen lassen.
+l7.031 | p | Aber in demselben Maße, in dem wir beginnen als Einzelne das Leben zu versuchen, werden diese großen Dinge uns, den Einzelnen, in größerer Nähe begegnen.
+l7.032 | p | Die Ansprüche, welche die schwere Arbeit der Liebe an unsere Entwickelung stellt, sind überlebensgroß, und wir sind ihnen, als Anfänger, nicht gewachsen.
+l7.033 | p | Wenn wir aber doch aushalten und diese Liebe auf uns nehmen als Last und Lehrzeit, statt uns zu verlieren an all das leichte und leichtsinnige Spiel, hinter dem die Menschen sich vor dem ernstesten Ernst ihres Daseins verborgen haben, – so wird ein kleiner Fortschritt und eine Erleichterung denen, die lange nach uns kommen, vielleicht fühlbar sein; das wäre viel.
+## paragraph 10
+l7.034 | p | Wir kommen ja doch eben erst dazu, das Verhältnis eines einzelnen Menschen zu einem zweiten Einzelnen vorurteilslos und sachlich zu betrachten, und unsere Versuche, solche Beziehung zu leben, haben kein Vorbild vor sich.
+l7.035 | p | Und doch ist in dem Wandel der Zeit schon manches, das unserer zaghaften Anfängerschaft helfen will.
+## paragraph 11
+l7.036 | p | Das Mädchen und die Frau, in ihrer neuen, eigenen Entfaltung, werden nur vorübergehend Nachahmer männlicher Unart und Art und Wiederholer männlicher Berufe sein.
+l7.037 | p | Nach der Unsicherheit solcher Übergänge wird sich zeigen, daß die Frauen durch die Fülle und den Wechsel jener (oft lächerlichen) Verkleidungen nur gegangen sind, um ihr eigenstes Wesen von den entstellenden Einflüssen des anderen Geschlechtes zu reinigen.
+l7.038 | p | Die Frauen, in denen unmittelbarer, fruchtbarer und vertrauensvoller das Leben verweilt und wohnt, müssen ja im Grunde reifere Menschen geworden sein, menschlichere Menschen, als der leichte, durch die Schwere keiner leiblichen Frucht unter die Oberfläche des Lebens herabgezogene Mann, der, dünkelhaft und hastig, unterschätzt, was er zu lieben meint.
+l7.039 | p | Dieses in Schmerzen und Erniedrigungen ausgetragene Menschentum der Frau wird dann, wenn sie die Konventionen der Nur-Weiblichkeit in den Verwandlungen ihres äußeren Standes abgestreift haben wird, zutage treten, und die Männer, die es heute noch nicht kommen fühlen, werden davon überrascht und geschlagen werden.
+l7.040 | p | Eines Tages (wofür jetzt, zumal in den nordischen Ländern, schon zuverlässige Zeichen sprechen und leuchten), eines Tages wird das Mädchen da sein und die Frau, deren Name nicht mehr nur einen Gegensatz zum Männlichen bedeuten wird, sondern etwas für sich, etwas, wobei man an keine Ergänzung und Grenze denkt, nur an Leben und Dasein, –: der weibliche Mensch.
+## paragraph 12
+l7.041 | p | Dieser Fortschritt wird das Liebe-Erleben, das jetzt voll Irrung ist (sehr gegen den Willen der überholten Männer zunächst), verwandeln, von Grund aus verändern, zu einer Beziehung umbilden, die von Mensch zu Mensch gemeint ist, nicht mehr von Mann zu Weib.
+l7.042 | p | Und diese menschlichere Liebe (die unendlich rücksichtsvoll und leise, und gut und klar in Binden und Lösen sich vollziehen wird) wird jener ähneln, die wir ringend und mühsam vorbereiten, der Liebe, die darin besteht, daß zwei Einsamkeiten einander schützen, grenzen und grüßen.
+## paragraph 13
+l7.043 | p | Und das noch: glauben Sie nicht, daß jene große Liebe, welche Ihnen, dem Knaben, einst auferlegt worden ist, verloren war; können Sie sagen, ob damals nicht große und gute Wünsche in Ihnen gereift sind und Vorsätze, von denen Sie heute noch leben?
+l7.044 | p | Ich glaube, daß jene Liebe so stark und mächtig in Ihrer Erinnerung bleibt, weil sie Ihr erstes tiefes Alleinsein war und die erste innere Arbeit, die Sie an Ihrem Leben getan haben. –
+l7.045 | p | Alle guten Wünsche für Sie, lieber Herr Kappus!
+l7.046 | closing | Ihr:
+l7.047 | closing | Rainer Maria Rilke
+l7.048 | heading | Sonett
+l7.049 | verse | Durch mein Leben zittert ohne Klage,
+l7.050 | verse | ohne Seufzer ein tiefdunkles Weh.
+l7.051 | verse | Meiner Träume reiner Blütenschnee
+l7.052 | verse | ist die Weihe meiner stillsten Tage.
+l7.053 | verse | Öfter aber kreuzt die große Frage
+l7.054 | verse | meinen Pfad. Ich werde klein und geh
+l7.055 | verse | kalt vorüber wie an einem See,
+l7.056 | verse | dessen Flut ich nicht zu messen wage.
+l7.057 | verse | Und dann sinkt ein Leid auf mich, so trübe
+l7.058 | verse | wie das Grau glanzarmer Sommernächte,
+l7.059 | verse | die ein Stern durchflimmert — dann und wann —:
+l7.060 | verse | Meine Hände tasten dann nach Liebe,
+l7.061 | verse | weil ich gerne Laute beten möchte,
+l7.062 | verse | die mein heißer Mund nicht finden kann...
+l7.063 | closing | (Franz Kappus)

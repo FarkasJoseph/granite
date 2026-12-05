@@ -1,0 +1,20 @@
+# l10  X  Paris, 26 December 1908
+# id | block type | German
+l10.001 | dateline | Paris, am zweiten Weihnachtstage 1908
+## paragraph 1
+l10.002 | p | Sie sollen wissen, lieber Herr Kappus, wie froh ich war, diesen schönen Brief von Ihnen zu haben.
+l10.003 | p | Die Nachrichten, die Sie mir geben, wirklich und aussprechbar, wie sie nun wieder sind, scheinen mir gut, und, je länger ichs bedachte, desto mehr empfand ich sie als tatsächlich gute.
+l10.004 | p | Dieses wollte ich Ihnen eigentlich zum Weihnachtsabend schreiben; aber über der Arbeit, in der ich diesen Winter vielfach und ununterbrochen lebe, ist das alte Fest so schnell herangekommen, daß ich kaum mehr Zeit hatte, die nötigsten Besorgungen zu machen, viel weniger zu schreiben.
+## paragraph 2
+l10.005 | p | Aber gedacht hab ich an Sie in diesen Festtagen oft und mir vorgestellt, wie still Sie sein müssen in Ihrem einsamen Fort zwischen den leeren Bergen, über die sich jene großen südlichen Winde stürzen, als wollten sie sie in großen Stücken verschlingen.
+## paragraph 3
+l10.006 | p | Die Stille muß immens sein, in der solche Geräusche und Bewegungen Raum haben, und wenn man denkt, daß zu allem noch des entfernten Meeres Gegenwart hinzukommt und mittönt, vielleicht als der innerste Ton in dieser vorhistorischen Harmonie, so kann man Ihnen nur wünschen, daß Sie vertrauensvoll und geduldig die großartige Einsamkeit an sich arbeiten lassen, die nicht mehr aus Ihrem Leben wird zu streichen sein; die in allem, was Ihnen zu erleben und zu tun bevorsteht, als ein anonymer Einfluß fortgesetzt und leise entscheidend wirken wird, etwa wie in uns Blut von Vorfahren sich unablässig bewegt und sich mit unserm eigenen zu dem Einzigen, nicht Wiederholbaren zusammensetzt, das wir an jeder Wendung unseres Lebens sind.
+## paragraph 4
+l10.007 | p | Ja: ich freue mich, daß Sie diese feste sagbare Existenz mit sich haben, diesen Titel, diese Uniform, diesen Dienst, alles dieses Greifbare und Beschränkte, das in solchen Umgebungen mit einer gleich isolierten nicht zahlreichen Mannschaft Ernst und Notwendigkeit annimmt, über das Spielerische und Zeithinbringende des militärischen Berufs hinaus eine wachsame Verwendung bedeutet und eine selbständige Aufmerksamkeit nicht nur zuläßt, sondern geradezu erzieht.
+l10.008 | p | Und daß wir in Verhältnissen sind, die an uns arbeiten, die uns vor große natürliche Dinge stellen von Zeit zu Zeit, das ist alles, was not tut.
+## paragraph 5
+l10.009 | p | Auch die Kunst ist nur eine Art zu leben, und man kann sich, irgendwie lebend, ohne es zu wissen, auf sie vorbereiten; in jedem Wirklichen ist man ihr näher und benachbarter als in den unwirklichen halbartistischen Berufen, die, indem sie eine Kunstnähe vorspiegeln, das Dasein aller Kunst praktisch leugnen und angreifen, wie etwa der ganze Journalismus es tut und fast alle Kritik und dreiviertel dessen, was Literatur heißt und heißen will.
+l10.010 | p | Ich freu mich, mit einem Wort, daß Sie die Gefahr, dahinein zu geraten, überstanden haben und irgendwo in einer rauhen Realität einsam und mutig sind.
+l10.011 | p | Möchte das Jahr, das bevorsteht, Sie darin erhalten und bestärken.
+l10.012 | closing | Immer Ihr
+l10.013 | closing | R. M. Rilke

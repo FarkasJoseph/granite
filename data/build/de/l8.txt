@@ -1,0 +1,88 @@
+# l8  VIII  Borgeby gård, Schweden, 12 August 1904
+# id | block type | German
+l8.001 | dateline | Borgeby gård, Flädie, Schweden, am 12. August 1904
+## paragraph 1
+l8.002 | p | Ich will wieder eine Weile zu Ihnen reden, lieber Herr Kappus, obwohl ich fast nichts sagen kann, was hilfreich ist, kaum etwas Nützliches.
+l8.003 | p | Sie haben viele und große Traurigkeiten gehabt, die vorübergingen.
+l8.004 | p | Und Sie sagen, daß auch dieses Vorübergehen schwer und verstimmend für Sie war.
+l8.005 | p | Aber, bitte, überlegen Sie, ob diese großen Traurigkeiten nicht vielmehr mitten durch Sie durchgegangen sind?
+l8.006 | p | Ob nicht vieles in Ihnen sich verwandelt hat, ob Sie nicht irgendwo, an irgendeiner Stelle Ihres Wesens sich verändert haben, während Sie traurig waren?
+l8.007 | p | Gefährlich und schlecht sind nur jene Traurigkeiten, die man unter die Leute trägt, um sie zu übertönen; wie Krankheiten, die oberflächlich und töricht behandelt werden, treten sie nur zurück und brechen nach einer kleinen Pause um so furchtbarer aus; und sammeln sich an im Innern und sind Leben, sind ungelebtes, verschmähtes, verlorenes Leben, an dem man sterben kann.
+l8.008 | p | Wäre es uns möglich, weiter zu sehen, als unser Wissen reicht, und noch ein wenig über die Vorwerke unseres Ahnens hinaus, vielleicht würden wir dann unsere Traurigkeiten mit größerem Vertrauen ertragen als unsere Freuden.
+l8.009 | p | Denn sie sind die Augenblicke, da etwas Neues in uns eingetreten ist, etwas Unbekanntes; unsere Gefühle verstummen in scheuer Befangenheit, alles in uns tritt zurück, es entsteht eine Stille, und das Neue, das niemand kennt, steht mitten darin und schweigt.
+## paragraph 2
+l8.010 | p | Ich glaube, daß fast alle unsere Traurigkeiten Momente der Spannung sind, die wir als Lähmung empfinden, weil wir unsere befremdeten Gefühle nicht mehr leben hören.
+l8.011 | p | Weil wir mit dem Fremden, das bei uns eingetreten ist, allein sind; weil uns alles Vertraute und Gewohnte für einen Augenblick fortgenommen ist; weil wir mitten in einem Übergang stehen, wo wir nicht stehen bleiben können.
+l8.012 | p | Darum geht die Traurigkeit auch vorüber: das Neue in uns, das Hinzugekommene, ist in unser Herz eingetreten, ist in seine innerste Kammer gegangen und ist auch dort nicht mehr, – ist schon im Blut.
+l8.013 | p | Und wir erfahren nicht, was es war.
+l8.014 | p | Man könnte uns leicht glauben machen, es sei nichts geschehen, und doch haben wir uns verwandelt, wie ein Haus sich verwandelt, in welches ein Gast eingetreten ist.
+l8.015 | p | Wir können nicht sagen, wer gekommen ist, wir werden es vielleicht nie wissen, aber es sprechen viele Anzeichen dafür, daß die Zukunft in solcher Weise in uns eintritt, um sich in uns zu verwandeln, lange bevor sie geschieht.
+l8.016 | p | Und darum ist es so wichtig, einsam und aufmerksam zu sein, wenn man traurig ist: weil der scheinbar ereignislose und starre Augenblick, da unsere Zukunft uns betritt, dem Leben so viel näher steht, als jener andere laute und zufällige Zeitpunkt, da sie uns, wie von außen her, geschieht.
+l8.017 | p | Je stiller, geduldiger und offener wir als Traurige sind, um so tiefer und um so unbeirrter geht das Neue in uns ein, um so besser erwerben wir es, um so mehr wird es unser Schicksal sein, und wir werden uns ihm, wenn es eines späteren Tages „geschieht“ (das heißt: aus uns heraus zu den anderen tritt), im Innersten verwandt und nahe fühlen.
+l8.018 | p | Und das ist nötig.
+l8.019 | p | Es ist nötig – und dahin wird nach und nach unsere Entwickelung gehen –, daß uns nichts Fremdes widerfahre, sondern nur das, was uns seit lange gehört.
+l8.020 | p | Man hat schon so viele Bewegungs-Begriffe umdenken müssen, man wird auch allmählich erkennen lernen, daß das, was wir Schicksal nennen, aus den Menschen heraustritt, nicht von außen her in sie hinein.
+l8.021 | p | Nur weil so viele ihre Schicksale, solange sie in ihnen lebten, nicht aufsaugten und in sich selbst verwandelten, erkannten sie nicht, was aus ihnen trat; es war ihnen so fremd, daß sie, in ihrem wirren Schrecken, meinten, es müsse gerade jetzt in sie eingegangen sein, denn sie beschworen, vorher nie Ähnliches in sich gefunden zu haben.
+l8.022 | p | Wie man sich lange über die Bewegung der Sonne getäuscht hat, so täuscht man sich immer noch über die Bewegung des Kommenden.
+l8.023 | p | Die Zukunft steht fest, lieber Herr Kappus, wir aber bewegen uns im unendlichen Raume.
+## paragraph 3
+l8.024 | p | Wie sollten wir es nicht schwer haben?
+## paragraph 4
+l8.025 | p | Und wenn wir wieder von der Einsamkeit reden, so wird immer klarer, daß das im Grunde nichts ist, was man wählen oder lassen kann.
+l8.026 | p | Wir sind einsam.
+l8.027 | p | Man kann sich darüber täuschen und tun, als wäre es nicht so.
+l8.028 | p | Das ist alles.
+l8.029 | p | Wieviel besser ist es aber, einzusehen, daß wir es sind, ja geradezu, davon auszugehen.
+l8.030 | p | Da wird es freilich geschehen, daß wir schwindeln; denn alle Punkte, worauf unser Auge zu ruhen pflegte, werden uns fortgenommen, es gibt nichts Nahes mehr, und alles Ferne ist unendlich fern.
+l8.031 | p | Wer aus seiner Stube, fast ohne Vorbereitung und Übergang, auf die Höhe eines großen Gebirges gestellt würde, müßte Ähnliches fühlen: eine Unsicherheit ohnegleichen, ein Preisgegebensein an Namenloses würde ihn fast vernichten.
+l8.032 | p | Er würde vermeinen zu fallen oder sich hinausgeschleudert glauben in den Raum oder in tausend Stücke auseinandergesprengt: welche ungeheuere Lüge müßte sein Gehirn erfinden, um den Zustand seiner Sinne einzuholen und aufzuklären.
+l8.033 | p | So verändern sich für den, der einsam wird, alle Entfernungen, alle Maße; von diesen Veränderungen gehen viele plötzlich vor sich und, wie bei jenem Mann auf dem Berggipfel, entstehen dann ungewöhnliche Einbildungen und seltsame Empfindungen, die über alles Erträgliche hinauszuwachsen scheinen.
+l8.034 | p | Aber es ist notwendig, daß wir auch das erleben.
+l8.035 | p | Wir müssen unser Dasein so weit, als es irgend geht, annehmen; alles, auch das Unerhörte, muß darin möglich sein.
+l8.036 | p | Das ist im Grunde der einzige Mut, den man von uns verlangt: mutig zu sein zu dem Seltsamsten, Wunderlichsten und Unaufklärbarsten, das uns begegnen kann.
+l8.037 | p | Daß die Menschen in diesem Sinne feige waren, hat dem Leben unendlichen Schaden getan; die Erlebnisse, die man „Erscheinungen“ nennt, die ganze sogenannte „Geisterwelt“, der Tod, alle diese uns so anverwandten Dinge, sind durch die tägliche Abwehr aus dem Leben so sehr hinausgedrängt worden, daß die Sinne, mit denen wir sie fassen könnten, verkümmert sind.
+l8.038 | p | Von Gott gar nicht zu reden.
+l8.039 | p | Aber die Angst vor dem Unaufklärbaren hat nicht allein das Dasein des Einzelnen ärmer gemacht, auch die Beziehungen von Mensch zu Mensch sind durch sie beschränkt, gleichsam aus dem Flußbett unendlicher Möglichkeiten herausgehoben worden auf eine brache Uferstelle, der nichts geschieht.
+l8.040 | p | Denn es ist nicht die Trägheit allein, welche macht, daß die menschlichen Verhältnisse sich so unsäglich eintönig und unerneut von Fall zu Fall wiederholen, es ist die Scheu vor irgendeinem neuen, nicht absehbaren Erlebnis, dem man sich nicht gewachsen glaubt.
+l8.041 | p | Aber nur wer auf alles gefaßt ist, wer nichts, auch das Rätselhafteste, nicht ausschließt, wird die Beziehung zu einem anderen als etwas Lebendiges leben und wird selbst sein eigenes Dasein ausschöpfen.
+l8.042 | p | Denn wie wir dieses Dasein des Einzelnen als einen größeren oder kleineren Raum denken, so zeigt sich, daß die meisten nur eine Ecke ihres Raumes kennen lernen, einen Fensterplatz, einen Streifen, auf dem sie auf und nieder gehen.
+l8.043 | p | So haben sie eine gewisse Sicherheit.
+l8.044 | p | Und doch ist jene gefahrvolle Unsicherheit so viel menschlicher, welche die Gefangenen in den Geschichten Poes drängt, die Formen ihrer fürchterlichen Kerker abzutasten und den unsäglichen Schrecken ihres Aufenthaltes nicht fremd zu sein.
+l8.045 | p | Wir aber sind nicht Gefangene.
+l8.046 | p | Nicht Fallen und Schlingen sind um uns aufgestellt, und es gibt nichts, was uns ängstigen oder quälen sollte.
+l8.047 | p | Wir sind ins Leben gesetzt, als in das Element, dem wir am meisten entsprechen, und wir sind überdies durch jahrtausendelange Anpassung diesem Leben so ähnlich geworden, daß wir, wenn wir stille halten, durch ein glückliches Mimikry von allem, was uns umgibt, kaum zu unterscheiden sind.
+l8.048 | p | Wir haben keinen Grund, gegen unsere Welt Mißtrauen zu haben, denn sie ist nicht gegen uns.
+l8.049 | p | Hat sie Schrecken, so sind es unsere Schrecken, hat sie Abgründe, so gehören diese Abgründe uns, sind Gefahren da, so müssen wir versuchen, sie zu lieben.
+l8.050 | p | Und wenn wir nur unser Leben nach jenem Grundsatze einrichten, der uns rät, daß wir uns immer an das Schwere halten müssen, so wird das, welches uns jetzt noch als das Fremdeste erscheint, unser Vertrautestes und Treuestes werden.
+l8.051 | p | Wie sollten wir jener alten Mythen vergessen können, die am Anfange aller Völker stehen; der Mythen von den Drachen, die sich im äußersten Augenblick in Prinzessinnen verwandeln; vielleicht sind alle Drachen unseres Lebens Prinzessinnen, die nur darauf warten, uns einmal schön und mutig zu sehen.
+l8.052 | p | Vielleicht ist alles Schreckliche im tiefsten Grunde das Hilflose, das von uns Hilfe will.
+## paragraph 5
+l8.053 | p | Da dürfen Sie, lieber Herr Kappus, nicht erschrecken, wenn eine Traurigkeit vor Ihnen sich aufhebt, so groß, wie Sie noch keine gesehen haben; wenn eine Unruhe, wie Licht und Wolkenschatten, über Ihre Hände geht und über all Ihr Tun.
+l8.054 | p | Sie müssen denken, daß etwas an Ihnen geschieht, daß das Leben Sie nicht vergessen hat, daß es Sie in der Hand hält; es wird Sie nicht fallen lassen.
+l8.055 | p | Warum wollen Sie irgendeine Beunruhigung, irgendein Weh, irgendeine Schwermut von Ihrem Leben ausschließen, da Sie doch nicht wissen, was diese Zustände an Ihnen arbeiten?
+l8.056 | p | Warum wollen Sie sich mit der Frage verfolgen, woher das alles kommen mag und wohin es will?
+l8.057 | p | Da Sie doch wissen, daß Sie in Übergängen sind und nichts so sehr wünschten, als sich zu verwandeln.
+l8.058 | p | Wenn etwas von Ihren Vorgängen krankhaft ist, so bedenken Sie doch, daß die Krankheit das Mittel ist, mit dem ein Organismus sich von Fremdem befreit; da muß man ihm nur helfen, krank zu sein, seine ganze Krankheit zu haben und auszubrechen, denn das ist sein Fortschritt.
+l8.059 | p | In Ihnen, lieber Herr Kappus, geschieht jetzt so viel; Sie müssen geduldig sein wie ein Kranker und zuversichtlich wie ein Genesender; denn vielleicht sind Sie beides.
+l8.060 | p | Und mehr: Sie sind auch der Arzt, der sich zu überwachen hat.
+l8.061 | p | Aber da gibt es in jeder Krankheit viele Tage, da der Arzt nichts tun kann als abwarten.
+l8.062 | p | Und das ist es, was Sie, soweit Sie Ihr Arzt sind, jetzt vor allem tun müssen.
+## paragraph 6
+l8.063 | p | Beobachten Sie sich nicht zu sehr.
+l8.064 | p | Ziehen Sie nicht zu schnelle Schlüsse aus dem, was Ihnen geschieht; lassen Sie es sich einfach geschehen.
+l8.065 | p | Sie kommen sonst zu leicht dazu, mit Vorwürfen (das heißt: moralisch) auf Ihre Vergangenheit zu schauen, die natürlich an allem, was Ihnen jetzt begegnet, mitbeteiligt ist.
+l8.066 | p | Was aus den Irrungen, Wünschen und Sehnsüchten Ihrer Knabenzeit in Ihnen wirkt, ist aber nicht das, was Sie erinnern und verurteilen.
+l8.067 | p | Die außergewöhnlichen Verhältnisse einer einsamen und hilflosen Kindheit sind so schwer, so kompliziert, so vielen Einflüssen preisgegeben und zugleich so ausgelöst aus allen wirklichen Lebenszusammenhängen, daß, wo ein Laster in sie eintritt, man es nicht ohne weiters Laster nennen darf.
+l8.068 | p | Man muß überhaupt mit den Namen so vorsichtig sein; es ist so oft der Name eines Verbrechens, an dem ein Leben zerbricht, nicht die namenlose und persönliche Handlung selbst, die vielleicht eine ganz bestimmte Notwendigkeit dieses Lebens war und von ihm ohne Mühe aufgenommen werden könnte.
+l8.069 | p | Und der Kraft-Verbrauch scheint Ihnen nur deshalb so groß, weil Sie den Sieg überschätzen; nicht er ist das „Große“, das Sie meinen geleistet zu haben, obwohl Sie recht haben mit Ihrem Gefühl; das Große ist, daß schon etwas da war, was Sie an Stelle jenes Betruges setzen durften, etwas Wahres und Wirkliches.
+l8.070 | p | Ohne dieses wäre auch Ihr Sieg nur eine moralische Reaktion gewesen, ohne weite Bedeutung, so aber ist er ein Abschnitt Ihres Lebens geworden.
+l8.071 | p | Ihres Lebens, lieber Herr Kappus, an das ich mit so vielen Wünschen denke.
+l8.072 | p | Erinnern Sie sich, wie sich dieses Leben aus der Kindheit heraus nach den „Großen“ gesehnt hat?
+l8.073 | p | Ich sehe, wie es sich jetzt von den Großen fort nach den Größeren sehnt.
+l8.074 | p | Darum hört es nicht auf schwer zu sein, aber darum wird es auch nicht aufhören zu wachsen.
+## paragraph 7
+l8.075 | p | Und wenn ich Ihnen noch eines sagen soll, so ist es dies: Glauben Sie nicht, daß der, welcher Sie zu trösten versucht, mühelos unter den einfachen und stillen Worten lebt, die Ihnen manchmal wohltun.
+l8.076 | p | Sein Leben hat viel Mühsal und Traurigkeit und bleibt weit hinter Ihnen zurück.
+l8.077 | p | Wäre es aber anders, so hätte er jene Worte nie finden können.
+l8.078 | closing | Ihr:
+l8.079 | closing | Rainer Maria Rilke

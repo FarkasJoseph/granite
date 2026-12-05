@@ -1,0 +1,29 @@
+# intro  Einleitung  Berlin, June 1929
+# id | block type | German
+## paragraph 1
+intro.001 | p | Im Spätherbst 1902 war es – da saß ich im Park der Militärakademie in Wiener-Neustadt unter uralten Kastanien und las in einem Buch.
+intro.002 | p | So sehr war ich in die Lektüre vertieft, daß ich kaum bemerkte, wie der einzige Nicht-Offizier unter unseren Professoren, der gelehrte und gütige Akademiepfarrer Horaček, sich zu mir gesellte.
+intro.003 | p | Er nahm mir den Band aus der Hand, betrachtete den Umschlag und schüttelte den Kopf.
+intro.004 | p | „Gedichte von Rainer Maria Rilke?“ fragte er nachdenklich.
+intro.005 | p | Hier und dort blätterte er dann auf, überflog ein paar Verse, schaute sinnend ins Weite und nickte schließlich.
+intro.006 | p | „So ist aus dem Zögling René Rilke also ein Dichter geworden.“
+## paragraph 2
+intro.007 | p | Und ich erfuhr von dem schmalen, blassen Knaben, den seine Eltern vor länger als fünfzehn Jahren in die Militär-Unterrealschule in Sankt-Pölten gegeben hatten, damit er später Offizier werde.
+intro.008 | p | Damals hatte Horaček als Anstaltsgeistlicher dort gewirkt, und er entsann sich des ehemaligen Zöglings noch genau.
+intro.009 | p | Er schilderte ihn als einen stillen, ernsten, hochbefähigten Jungen, der sich gerne abseits hielt, den Zwang des Internatslebens geduldig ertrug und nach dem vierten Jahr mit den anderen in die Militär-Oberrealschule vorrückte, die sich in Mährisch-Weißkirchen befand.
+intro.010 | p | Dort freilich erwies sich seine Konstitution als nicht widerstandsfähig genug, weshalb ihn seine Eltern aus der Anstalt nahmen und daheim in Prag weiterstudieren ließen.
+intro.011 | p | Wie sich sein äußerer Lebensweg dann weiter gestaltet hatte, wußte Horaček nicht mehr zu berichten.
+## paragraph 3
+intro.012 | p | Nach all dem ist es wohl begreiflich, daß ich noch in derselben Stunde beschloß, meine dichterischen Versuche an Rainer Maria Rilke zu senden und ihn um sein Urteil zu bitten.
+intro.013 | p | Noch nicht zwanzigjährig und knapp an der Schwelle eines Berufes, den ich meinen Neigungen gerade entgegengesetzt empfand, hoffte ich, wenn überhaupt bei jemandem, so bei dem Dichter des Buches „Mir zur Feier“ Verständnis zu finden.
+intro.014 | p | Und ohne daß ich es eigentlich gewollt hatte, entstand zu meinen Versen ein Begleitbrief, in dem ich mich so rückhaltlos offenbarte wie nie zuvor und niemals nachher einem zweiten Menschen.
+## paragraph 4
+intro.015 | p | Viele Wochen vergingen, bis Antwort kam.
+intro.016 | p | Das blau gesiegelte Schreiben zeigte den Poststempel von Paris, wog schwer in der Hand und wies auf dem Umschlag dieselben klaren, schönen und sicheren Züge, in denen der Text von der ersten Zeile bis zur letzten hingesetzt war.
+intro.017 | p | Damit hob mein regelmäßiger Briefwechsel mit Rainer Maria Rilke an, der bis 1908 währte und dann allmählich versickerte, weil mich das Leben auf Gebiete abtrieb, vor denen des Dichters warme, zarte und rührende Sorge mich eben hatte bewahren wollen.
+## paragraph 5
+intro.018 | p | Doch das ist nicht wichtig.
+intro.019 | p | Allein wichtig sind die zehn Briefe, die hier folgen, wichtig für die Erkenntnis der Welt, in der Rainer Maria Rilke gelebt und geschaffen hat, und wichtig auch für viele Wachsende und Werdende von heute und morgen.
+intro.020 | p | Und wo ein Großer und Einmaliger spricht, haben die Kleinen zu schweigen.
+intro.021 | dateline | Berlin, im Juni 1929
+intro.022 | closing | Franz Xaver Kappus
