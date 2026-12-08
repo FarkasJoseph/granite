@@ -191,6 +191,11 @@ async function shootDevice(dev, theme) {
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight * 0.4));
   await page.waitForTimeout(250);
   await shot(page, dir, '14-en-prose');
+  // Siddhartha: contents with its two parts, and the first chapter with its dedication
+  await go(page, '#/b/siddhartha');
+  await shot(page, dir, '15-hesse-contents');
+  await go(page, '#/b/siddhartha/c1');
+  await shot(page, dir, '16-hesse-chapter');
   await ctx.close();
 }
 
@@ -213,9 +218,10 @@ async function layoutChecks(dev) {
         if (theme !== 'light' && (size !== 0 || mode !== 'reveal')) continue;
         const where = `${dev.name} ${theme} size${size} ${mode}`;
         const { ctx, page } = await newPage(dev, { theme, size, mode });
-        for (const hash of ['#/', `#/b/${BOOK}`, `#/b/${BOOK}/l8`, '#/saved', '#/b/brothers-karamazov', '#/b/hamlet/s3', '#/b/divine-comedy/s3']) {
+        for (const hash of ['#/', `#/b/${BOOK}`, `#/b/${BOOK}/l8`, '#/b/siddhartha', '#/b/siddhartha/c5', '#/saved', '#/b/brothers-karamazov', '#/b/hamlet/s3', '#/b/divine-comedy/s3']) {
           await go(page, hash);
-          if (hash.includes('/l8')) {
+          const reader = /\/(l8|c5)$/.test(hash);
+          if (reader) {
             await page.evaluate(() => document.querySelectorAll('.s').forEach((s, i) => { if (i % 3 === 0) s.click(); }));
             await page.waitForTimeout(150);
           }
@@ -226,7 +232,7 @@ async function layoutChecks(dev) {
             .map(e => { const r = e.getBoundingClientRect(); return { t: (e.getAttribute('aria-label') || e.textContent).trim().slice(0, 30), w: Math.round(r.width), h: Math.round(r.height) }; })
             .filter(x => x.w < 44 || x.h < 44));
           if (small.length) note(`${where} ${hash}`, `small tap targets ${JSON.stringify(small)}`);
-          if (theme === 'light' && size === 0 && mode === 'reveal' || size === 0 && mode === 'reveal' && hash.includes('/l8')) {
+          if (theme === 'light' && size === 0 && mode === 'reveal' || size === 0 && mode === 'reveal' && reader) {
             if (dev.name.startsWith('iphone-portrait') || dev.name.startsWith('ipad13') || dev.name.startsWith('desktop1440')) {
               const axe = await new AxeBuilder({ page }).analyze();
               for (const v of axe.violations.filter(v => ['serious', 'critical'].includes(v.impact))) {
@@ -346,6 +352,8 @@ async function offlineCheck() {
   const fonts = await page.evaluate(async () => { await document.fonts.ready; return document.fonts.check('21px "EB Garamond"') && [...document.fonts].some(f => f.family.includes('EB Garamond') && f.status === 'loaded'); });
   if (!fonts) note('offline', 'Garamond not loaded offline');
   const n = await page.locator('.s').count();
+  await page.goto(BASE + '?sw#/b/siddhartha/c12');
+  await page.waitForSelector('.s[data-id^="c12."]', { timeout: 5000 }).catch(() => note('offline', 'Siddhartha did not load offline'));
   console.log(`  offline: ${n} sentences rendered, fonts ok: ${fonts}`);
   await ctx.close();
 }

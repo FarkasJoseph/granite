@@ -1,0 +1,256 @@
+# c8  Am Flusse (By the River), Zweiter Teil
+# id | block type | German
+## paragraph 1
+c8.001 | p | Siddhartha wanderte im Walde, schon fern von der Stadt, und wußte nichts als das eine, daß er nicht mehr zurück konnte, daß dies Leben, wie er es nun viele Jahre lang geführt, vorüber und dahin und bis zum Ekel ausgekostet und ausgesogen war.
+c8.002 | p | Tot war der Singvogel, von dem er geträumt.
+c8.003 | p | Tot war der Vogel in seinem Herzen.
+c8.004 | p | Tief war er in Sansara verstrickt, Ekel und Tod hatte er von allen Seiten in sich eingesogen, wie ein Schwamm Wasser einsaugt, bis er voll ist.
+c8.005 | p | Voll war er von Überdruß, voll von Elend, voll von Tod, nichts mehr gab es in der Welt, das ihn locken, das ihn freuen, das ihn trösten konnte.
+## paragraph 2
+c8.006 | p | Sehnlich wünschte er, nichts mehr von sich zu wissen, Ruhe zu haben, tot zu sein.
+c8.007 | p | Käme doch ein Blitz und erschlüge ihn!
+c8.008 | p | Käme doch ein Tiger und fräße ihn!
+c8.009 | p | Gäbe es doch einen Wein, ein Gift, das ihm Betäubung brächte, Vergessen und Schlaf, und kein Erwachen mehr!
+c8.010 | p | Gab es denn noch irgendeinen Schmutz, mit dem er sich nicht beschmutzt hatte, eine Sünde und Torheit, die er nicht begangen, eine Seelenöde, die er nicht auf sich geladen hatte?
+c8.011 | p | War es denn noch möglich, zu leben?
+c8.012 | p | War es möglich, nochmals und nochmals wieder Atem zu ziehen, Atem auszustoßen, Hunger zu fühlen, wieder zu essen, wieder zu schlafen, wieder beim Weibe zu liegen?
+c8.013 | p | War dieser Kreislauf nicht für ihn erschöpft und abgeschlossen?
+## paragraph 3
+c8.014 | p | Siddhartha gelangte an den großen Fluß im Walde, an denselben Fluß, über welchen ihn einst, als er noch ein junger Mann war und von der Stadt des Gotama kam, ein Fährmann geführt hatte.
+c8.015 | p | An diesem Flusse machte er Halt, blieb zögernd beim Ufer stehen.
+c8.016 | p | Müdigkeit und Hunger hatten ihn geschwächt, und wozu auch sollte er weitergehen, wohin denn, zu welchem Ziel?
+c8.017 | p | Nein, es gab keine Ziele mehr, es gab nichts mehr als die tiefe, leidvolle Sehnsucht, diesen ganzen wüsten Traum von sich zu schütteln, diesen schalen Wein von sich zu speien, diesem jämmerlichen und schmachvollen Leben ein Ende zu machen.
+## paragraph 4
+c8.018 | p | Über das Flußufer hing ein Baum gebeugt, ein Kokosbaum, an dessen Stamm lehnte sich Siddhartha mit der Schulter, legte den Arm um den Stamm und blickte in das grüne Wasser hinab, das unter ihm zog und zog, blickte hinab und fand sich ganz und gar von dem Wunsche erfüllt, sich loszulassen und in diesem Wasser unterzugehen.
+c8.019 | p | Eine schauerliche Leere spiegelte ihm aus dem Wasser entgegen, welcher die furchtbare Leere in seiner Seele Antwort gab.
+c8.020 | p | Ja, er war am Ende.
+c8.021 | p | Nichts mehr gab es für ihn, als sich auszulöschen, als das mißlungene Gebilde seines Lebens zu zerschlagen, es wegzuwerfen, hohnlachenden Göttern vor die Füße.
+c8.022 | p | Dies war das große Erbrechen, nach dem er sich gesehnt hatte: der Tod, das Zerschlagen der Form, die er haßte!
+c8.023 | p | Mochten ihn die Fische fressen, diesen Hund von Siddhartha, diesen Irrsinnigen, diesen verdorbenen und verfaulten Leib, diese erschlaffte und mißbrauchte Seele!
+c8.024 | p | Mochten die Fische und Krokodile ihn fressen, mochten die Dämonen ihn zerstücken!
+## paragraph 5
+c8.025 | p | Mit verzerrtem Gesichte starrte er ins Wasser, sah sein Gesicht gespiegelt und spie danach.
+c8.026 | p | In tiefer Müdigkeit löste er den Arm vom Baumstamme und drehte sich ein wenig, um sich senkrecht hinabfallen zu lassen, um endlich unterzugehen.
+c8.027 | p | Er sank, mit geschlossenen Augen, dem Tod entgegen.
+## paragraph 6
+c8.028 | p | Da zuckte aus entlegenen Bezirken seiner Seele, aus Vergangenheiten seines ermüdeten Lebens her ein Klang.
+c8.029 | p | Es war ein Wort, eine Silbe, die er ohne Gedanken mit lallender Stimme vor sich hinsprach, das alte Anfangswort und Schlußwort aller brahmanischen Gebete, das heilige „OM“, das so viel bedeutet wie „das Vollkommene“ oder „die Vollendung“.
+c8.030 | p | Und im Augenblick, da der Klang „Om“ Siddharthas Ohr berührte, erwachte sein entschlummerter Geist plötzlich, und erkannte die Torheit seines Tuns.
+## paragraph 7
+c8.031 | p | Siddhartha erschrak tief.
+c8.032 | p | So also stand es um ihn, so verloren war er, so verirrt und von allem Wissen verlassen, daß er den Tod hatte suchen können, daß dieser Wunsch, dieser Kinderwunsch in ihm hatte groß werden können: Ruhe zu finden, indem er seinen Leib auslöschte!
+c8.033 | p | Was alle Qual dieser letzten Zeiten, alle Ernüchterung, alle Verzweiflung nicht bewirkt hatte, das bewirkte dieser Augenblick, da das Om in sein Bewußtsein drang: daß er sich in seinem Elend und in seiner Irrsal erkannte.
+## paragraph 8
+c8.034 | p | Om! sprach er vor sich hin: Om!
+c8.035 | p | Und wußte um Brahman, wußte um die Unzerstörbarkeit des Lebens, wußte um alles Göttliche wieder, das er vergessen hatte.
+## paragraph 9
+c8.036 | p | Doch war dies nur ein Augenblick, ein Blitz.
+c8.037 | p | Am Fuß des Kokosbaumes sank Siddhartha nieder, von der Ermüdung hingestreckt, Om murmelnd, legte sein Haupt auf die Wurzel des Baumes und sank in tiefen Schlaf.
+## paragraph 10
+c8.038 | p | Tief war sein Schlaf und frei von Träumen, seit langer Zeit hatte er einen solchen Schlaf nicht mehr gekannt.
+c8.039 | p | Als er nach manchen Stunden erwachte, war ihm, als seien zehn Jahre vergangen, er hörte das leise Strömen des Wassers, wußte nicht, wo er sei und wer ihn hierher gebracht habe, schlug die Augen auf, sah mit Verwunderung Bäume und Himmel über sich, und erinnerte sich, wo er wäre und wie er hierher gekommen sei.
+c8.040 | p | Doch bedurfte er hierzu einer langen Weile, und das Vergangene erschien ihm wie von einem Schleier überzogen, unendlich fern, unendlich weit weg gelegen, unendlich gleichgültig.
+c8.041 | p | Er wußte nur, daß er sein früheres Leben (im ersten Augenblick der Besinnung erschien ihm dies frühere Leben wie eine weit zurückliegende, einstige Verkörperung, wie eine frühe Vorgeburt seines jetzigen Ich) – daß er sein früheres Leben verlassen habe, daß er voll Ekel und Elend sogar sein Leben habe wegwerfen wollen, daß er aber an einem Flusse, unter einem Kokosbaume, zu sich gekommen sei, das heilige Wort Om auf den Lippen, dann entschlummert sei, und nun erwacht als ein neuer Mensch in die Welt blicke.
+c8.042 | p | Leise sprach er das Wort Om vor sich hin, über welchem er eingeschlafen war, und ihm schien sein ganzer langer Schlaf sei nichts als ein langes, versunkenes Om-Sprechen gewesen, ein Om-Denken, ein Untertauchen und völliges Eingehen in Om, in das Namenlose, Vollendete.
+## paragraph 11
+c8.043 | p | Was für ein wunderbarer Schlaf war dies doch gewesen!
+c8.044 | p | Niemals hatte ein Schlaf ihn so erfrischt, so erneut, so verjüngt!
+c8.045 | p | Vielleicht war er wirklich gestorben, war untergegangen und in einer neuen Gestalt wiedergeboren?
+c8.046 | p | Aber nein, er kannte sich, er kannte seine Hand und seine Füße, kannte den Ort, an dem er lag, kannte dies Ich in seiner Brust, diesen Siddhartha, den Eigenwilligen, den Seltsamen, aber dieser Siddhartha war dennoch verwandelt, war erneut, war merkwürdig ausgeschlafen, merkwürdig wach, freudig und neugierig.
+## paragraph 12
+c8.047 | p | Siddhartha richtete sich empor, da sah er sich gegenüber einen Menschen sitzen, einen fremden Mann, einen Mönch in gelbem Gewande mit rasiertem Kopfe, in der Stellung des Nachdenkens.
+c8.048 | p | Er betrachtete den Mann, der weder Haupthaar noch Bart an sich hatte, und nicht lange hatte er ihn betrachtet, da erkannte er in diesem Mönche Govinda, den Freund seiner Jugend, Govinda, der seine Zuflucht zum erhabenen Buddha genommen hatte.
+c8.049 | p | Govinda war gealtert, auch er, aber noch immer trug sein Gesicht die alten Züge, sprach von Eifer, von Treue, von Suchen, von Ängstlichkeit.
+c8.050 | p | Als nun aber Govinda, seinen Blick fühlend, das Auge aufschlug und ihn anschaute, sah Siddhartha, daß Govinda ihn nicht erkenne.
+c8.051 | p | Govinda freute sich, ihn wach zu finden, offenbar hatte er lange hier gesessen und auf sein Erwachen gewartet, obwohl er ihn nicht kannte.
+## paragraph 13
+c8.052 | p | „Ich habe geschlafen,“ sagte Siddhartha.
+c8.053 | p | „Wie bist denn du hierher gekommen?“
+## paragraph 14
+c8.054 | p | „Du hast geschlafen,“ antwortete Govinda.
+c8.055 | p | „Es ist nicht gut, an solchen Orten zu schlafen, wo häufig Schlangen sind und die Tiere des Waldes ihre Wege haben.
+c8.056 | p | Ich, o Herr, bin ein Jünger des erhabenen Gotama, des Buddha, des Sakyamuni, und bin mit einer Zahl der Unsrigen diesen Weg gepilgert, da sah ich dich liegen und schlafen an einem Orte, wo es gefährlich ist zu schlafen.
+c8.057 | p | Darum suchte ich dich zu wecken, o Herr, und da ich sah, daß dein Schlaf sehr tief war, blieb ich hinter den Meinigen zurück und saß bei dir.
+c8.058 | p | Und dann, so scheint es, bin ich selbst eingeschlafen, der ich deinen Schlaf bewachen wollte.
+c8.059 | p | Schlecht habe ich meinen Dienst versehen, Müdigkeit hat mich übermannt.
+c8.060 | p | Aber nun, da du ja wach bist, laß mich gehen, damit ich meine Brüder einhole.“
+## paragraph 15
+c8.061 | p | „Ich danke dir, Samana, daß du meinen Schlaf behütet hast,“ sprach Siddhartha.
+c8.062 | p | „Freundlich seid Ihr Jünger des Erhabenen.
+c8.063 | p | Nun magst du denn gehen.“
+## paragraph 16
+c8.064 | p | „Ich gehe, Herr.
+c8.065 | p | Möge der Herr sich immer wohl befinden.“
+## paragraph 17
+c8.066 | p | „Ich danke dir, Samana.“
+## paragraph 18
+c8.067 | p | Govinda machte das Zeichen des Grußes und sagte: „Lebe wohl.“
+## paragraph 19
+c8.068 | p | „Lebe wohl, Govinda,“ sagte Siddhartha.
+## paragraph 20
+c8.069 | p | Der Mönch blieb stehen.
+## paragraph 21
+c8.070 | p | „Erlaube, Herr, woher kennst du meinen Namen?“
+## paragraph 22
+c8.071 | p | Da lächelte Siddhartha.
+## paragraph 23
+c8.072 | p | „Ich kenne dich, o Govinda, aus der Hütte deines Vaters, und aus der Brahmanenschule, und von den Opfern, und von unsrem Gang zu den Samanas, und von jener Stunde, da du im Hain Jetavana deine Zuflucht zum Erhabenen nahmest.“
+## paragraph 24
+c8.073 | p | „Du bist Siddhartha!“ rief Govinda laut.
+c8.074 | p | „Jetzt erkenne ich dich, und begreife nicht mehr, wie ich dich nicht sogleich erkennen konnte.
+c8.075 | p | Sei willkommen, Siddhartha, groß ist meine Freude, dich wiederzusehen.“
+## paragraph 25
+c8.076 | p | „Auch mich erfreut es, dich wiederzusehen.
+c8.077 | p | Du bist der Wächter meines Schlafes gewesen, nochmals danke ich dir dafür, obwohl ich keines Wächters bedurft hätte.
+c8.078 | p | Wohin gehst du, o Freund?“
+## paragraph 26
+c8.079 | p | „Nirgendshin gehe ich.
+c8.080 | p | Immer sind wir Mönche unterwegs, solange nicht Regenzeit ist, immer ziehen wir von Ort zu Ort, leben nach der Regel, verkündigen die Lehre, nehmen Almosen, ziehen weiter.
+c8.081 | p | Immer ist es so.
+c8.082 | p | Du aber, Siddhartha, wo gehst du hin?“
+## paragraph 27
+c8.083 | p | Sprach Siddhartha: „Auch mit mir steht es so, Freund, wie mit dir.
+c8.084 | p | Ich gehe nirgendhin.
+c8.085 | p | Ich bin nur unterwegs.
+c8.086 | p | Ich pilgere.“
+## paragraph 28
+c8.087 | p | Govinda sprach: „Du sagst: du pilgerst, und ich glaube dir.
+c8.088 | p | Doch verzeih, o Siddhartha, nicht wie ein Pilger siehst du aus.
+c8.089 | p | Du trägst das Kleid eines Reichen, du trägst die Schuhe eines Vornehmen, und dein Haar, das nach wohlriechendem Wasser duftet, ist nicht das Haar eines Pilgers, nicht das Haar eines Samanas.“
+## paragraph 29
+c8.090 | p | „Wohl, Lieber, gut hast du beobachtet, alles sieht dein scharfes Auge.
+c8.091 | p | Doch habe ich nicht zu dir gesagt, daß ich ein Samana sei.
+c8.092 | p | Ich sagte: ich pilgere.
+c8.093 | p | Und so ist es: ich pilgere.“
+## paragraph 30
+c8.094 | p | „Du pilgerst,“ sagte Govinda.
+c8.095 | p | „Aber wenige pilgern in solchem Kleide, wenige in solchen Schuhen, wenige mit solchen Haaren.
+c8.096 | p | Nie habe ich, der ich schon viele Jahre pilgere, solch einen Pilger angetroffen.“
+## paragraph 31
+c8.097 | p | „Ich glaube es dir, mein Govinda.
+c8.098 | p | Aber nun, heute, hast du eben einen solchen Pilger angetroffen, in solchen Schuhen, mit solchem Gewande.
+c8.099 | p | Erinnere dich, Lieber: Vergänglich ist die Welt der Gestaltungen, vergänglich, höchst vergänglich sind unsere Gewänder, und die Tracht unserer Haare, und unsere Haare und Körper selbst.
+c8.100 | p | Ich trage die Kleider eines Reichen, da hast du recht gesehen.
+c8.101 | p | Ich trage sie, denn ich bin ein Reicher gewesen, und trage das Haar wie die Weltleute und Lüstlinge, denn einer von ihnen bin ich gewesen.“
+## paragraph 32
+c8.102 | p | „Und jetzt, Siddhartha, was bist du jetzt?“
+## paragraph 33
+c8.103 | p | „Ich weiß es nicht, ich weiß es so wenig wie du.
+c8.104 | p | Ich bin unterwegs.
+c8.105 | p | Ich war ein Reicher, und bin es nicht mehr; und was ich morgen sein werde, weiß ich nicht.“
+## paragraph 34
+c8.106 | p | „Du hast deinen Reichtum verloren?“
+## paragraph 35
+c8.107 | p | „Ich habe ihn verloren, oder er mich.
+c8.108 | p | Er ist mir abhanden gekommen.
+c8.109 | p | Schnell dreht sich das Rad der Gestaltungen, Govinda.
+c8.110 | p | Wo ist der Brahmane Siddhartha?
+c8.111 | p | Wo ist der Samana Siddhartha?
+c8.112 | p | Wo ist der Reiche Siddhartha?
+c8.113 | p | Schnell wechselt das Vergängliche, Govinda, du weißt es.“
+## paragraph 36
+c8.114 | p | Govinda blickte den Freund seiner Jugend lange an, Zweifel im Auge.
+c8.115 | p | Darauf grüßte er ihn, wie man Vornehme grüßt, und ging seines Weges.
+## paragraph 37
+c8.116 | p | Mit lächelndem Gesicht schaute Siddhartha ihm nach, er liebte ihn noch immer, diesen Treuen, diesen Ängstlichen.
+c8.117 | p | Und wie hätte er, in diesem Augenblick, in dieser herrlichen Stunde nach seinem wunderbaren Schlafe, durchdrungen von Om, irgend jemand und irgend etwas nicht lieben sollen!
+c8.118 | p | Eben darin bestand die Verzauberung, welche im Schlafe und durch das Om in ihm geschehen war, daß er alles liebte, daß er voll froher Liebe war zu allem, was er sah.
+c8.119 | p | Und eben daran, so schien es ihm jetzt, war er vorher so sehr krank gewesen, daß er nichts und niemand hatte lieben können.
+## paragraph 38
+c8.120 | p | Mit lächelndem Gesichte schaute Siddhartha dem hinweggehenden Mönche nach.
+c8.121 | p | Der Schlaf hatte ihn sehr gestärkt, sehr aber quälte ihn der Hunger, denn er hatte nun zwei Tage nichts gegessen, und lange war die Zeit vorüber, da er hart gegen den Hunger gewesen war.
+c8.122 | p | Mit Kummer, und doch auch mit Lachen, gedachte er jener Zeit.
+c8.123 | p | Damals, so erinnerte er sich, hatte er sich vor Kamala dreier Dinge gerühmt, hatte drei edle und unüberwindliche Künste gekonnt: Fasten – Warten – Denken.
+c8.124 | p | Dies war sein Besitz gewesen, seine Macht und Kraft, sein fester Stab, in den fleißigen, mühseligen Jahren seiner Jugend hatte er diese drei Künste gelernt, nichts anderes.
+c8.125 | p | Und nun hatten sie ihn verlassen, keine von ihnen war mehr sein, nicht Fasten, nicht Warten, nicht Denken.
+c8.126 | p | Um das Elendeste hatte er sie hingegeben, um das Vergänglichste, um Sinnenlust, um Wohlleben, um Reichtum!
+c8.127 | p | Seltsam war es ihm in der Tat ergangen.
+c8.128 | p | Und jetzt, so schien es, jetzt war er wirklich ein Kindermensch geworden.
+## paragraph 39
+c8.129 | p | Siddhartha dachte über seine Lage nach.
+c8.130 | p | Schwer fiel ihm das Denken, er hatte im Grunde keine Lust dazu, doch zwang er sich.
+## paragraph 40
+c8.131 | p | Nun, dachte er, da alle diese vergänglichsten Dinge mir wieder entglitten sind, nun stehe ich wieder unter der Sonne, wie ich einst als kleines Kind gestanden bin, nichts ist mein, nichts kann ich, nichts vermag ich, nichts habe ich gelernt.
+c8.132 | p | Wie ist dies wunderlich!
+c8.133 | p | Jetzt, wo ich nicht mehr jung bin, wo meine Haare schon halb grau sind, wo die Kräfte nachlassen, jetzt fange ich wieder von vorn und beim Kinde an!
+c8.134 | p | Wieder mußte er lächeln.
+c8.135 | p | Ja, seltsam war sein Geschick!
+c8.136 | p | Es ging abwärts mit ihm, und nun stand er wieder leer und nackt und dumm in der Welt.
+c8.137 | p | Aber Kummer darüber konnte er nicht empfinden, nein, er fühlte sogar großen Anreiz zum Lachen, zum Lachen über sich, zum Lachen über diese seltsame, törichte Welt.
+## paragraph 41
+c8.138 | p | „Abwärts geht es mit dir!“ sagte er zu sich selber, und lachte dazu, und wie er es sagte, fiel sein Blick auf den Fluß, und auch den Fluß sah er abwärts gehen, immer abwärts wandern, und dabei singen und fröhlich sein.
+c8.139 | p | Das gefiel ihm wohl, freundlich lächelte er dem Flusse zu.
+c8.140 | p | War dies nicht der Fluß, in welchem er sich hatte ertränken wollen, einst, vor hundert Jahren, oder hatte er das geträumt?
+## paragraph 42
+c8.141 | p | Wunderlich in der Tat war mein Leben, so dachte er, wunderliche Umwege hat es genommen.
+c8.142 | p | Als Knabe habe ich nur mit Göttern und Opfern zu tun gehabt.
+c8.143 | p | Als Jüngling habe ich nur mit Askese, mit Denken und Versenkung zu tun gehabt, war auf der Suche nach Brahman, verehrte das Ewige im Atman.
+c8.144 | p | Als junger Mann aber zog ich den Büßern nach, lebte im Walde, litt Hitze und Frost, lernte hungern, lehrte meinen Leib absterben.
+c8.145 | p | Wunderbar kam mir alsdann in der Lehre des großen Buddha Erkenntnis entgegen, ich fühlte Wissen um die Einheit der Welt in mir kreisen wie mein eigenes Blut.
+c8.146 | p | Aber auch von Buddha und von dem großen Wissen mußte ich wieder fort.
+c8.147 | p | Ich ging und lernte bei Kamala die Liebeslust, lernte bei Kamaswami den Handel, häufte Geld, vertat Geld, lernte meinen Magen lieben, lernte meinen Sinnen schmeicheln.
+c8.148 | p | Viele Jahre mußte ich damit hinbringen, den Geist zu verlieren, das Denken wieder zu verlernen, die Einheit zu vergessen.
+c8.149 | p | Ist es nicht so, als sei ich langsam und auf großen Umwegen aus einem Mann ein Kind geworden, aus einem Denker ein Kindermensch?
+c8.150 | p | Und doch ist dieser Weg sehr gut gewesen, und doch ist der Vogel in meiner Brust nicht gestorben.
+c8.151 | p | Aber welch ein Weg war das!
+c8.152 | p | Ich habe durch so viel Dummheit, durch so viel Laster, durch so viel Irrtum, durch so viel Ekel und Enttäuschung und Jammer hindurchgehen müssen, bloß um wieder ein Kind zu werden und neu anfangen zu können.
+c8.153 | p | Aber es war richtig so, mein Herz sagt Ja dazu, meine Augen lachen dazu.
+c8.154 | p | Ich habe Verzweiflung erleben müssen, ich habe hinabsinken müssen bis zum törichtesten aller Gedanken, zum Gedanken des Selbstmordes, um Gnade erleben zu können, um wieder Om zu vernehmen, um wieder richtig schlafen und richtig erwachen zu können.
+c8.155 | p | Ich habe ein Tor werden müssen, um Atman wieder in mir zu finden.
+c8.156 | p | Ich habe sündigen müssen, um wieder leben zu können.
+c8.157 | p | Wohin noch mag mein Weg mich führen?
+c8.158 | p | Närrisch ist er, dieser Weg, er geht in Schleifen, er geht vielleicht im Kreise.
+c8.159 | p | Mag er gehen, wie er will, ich will ihn gehen.
+## paragraph 43
+c8.160 | p | Wunderbar fühlte er in seiner Brust die Freude wallen.
+## paragraph 44
+c8.161 | p | Woher denn, fragte er sein Herz, woher hast du diese Fröhlichkeit?
+c8.162 | p | Kommt sie wohl aus diesem langen, guten Schlafe her, der mir so sehr wohlgetan hat?
+c8.163 | p | Oder von dem Worte Om, das ich aussprach?
+c8.164 | p | Oder davon, daß ich entronnen bin, daß meine Flucht vollzogen ist, daß ich endlich wieder frei bin und wie ein Kind unter dem Himmel stehe?
+c8.165 | p | O wie gut ist dies Geflohensein, dies Freigewordensein!
+c8.166 | p | Wie rein und schön ist hier die Luft, wie gut zu atmen!
+c8.167 | p | Dort, von wo ich entlief, dort roch alles nach Salbe, nach Gewürzen, nach Wein, nach Überfluß, nach Trägheit.
+c8.168 | p | Wie haßte ich diese Welt der Reichen, der Schlemmer, der Spieler!
+c8.169 | p | Wie habe ich mich selbst gehaßt, daß ich so lang in dieser schrecklichen Welt geblieben bin!
+c8.170 | p | Wie habe ich mich gehaßt, habe mich beraubt, vergiftet, gepeinigt, habe mich alt und böse gemacht!
+c8.171 | p | Nein, nie mehr werde ich, wie ich es einst so gerne tat, mir einbilden, daß Siddhartha weise sei!
+c8.172 | p | Dies aber habe ich gut gemacht, dies gefällt mir, dies muß ich loben, daß es nun ein Ende hat mit jenem Haß gegen mich selber, mit jenem törichten und öden Leben!
+c8.173 | p | Ich lobe dich, Siddharta, nach soviel Jahren der Torheit hast du wieder einmal einen Einfall gehabt, hast etwas getan, hast den Vogel in deiner Brust singen hören und bist ihm gefolgt!
+## paragraph 45
+c8.174 | p | So lobte er sich, hatte Freude an sich, hörte neugierig seinem Magen zu, der vor Hunger knurrte.
+c8.175 | p | Ein Stück Leid, ein Stück Elend hatte er nun, so fühlte er, in diesen letzten Zeiten und Tagen ganz und gar durchgekostet und ausgespien, bis zur Verzweiflung und bis zum Tode ausgefressen.
+c8.176 | p | So war es gut.
+c8.177 | p | Lange noch hätte er bei Kamaswami bleiben können, Geld erwerben, Geld vergeuden, seinen Bauch mästen und seine Seele verdursten lassen, lange noch hätte er in dieser sanften, wohlgepolsterten Hölle wohnen können, wäre dies nicht gekommen: der Augenblick der vollkommenen Trostlosigkeit und Verzweiflung, jener äußerste Augenblick, da er über dem strömenden Wasser hing und bereit war, sich zu vernichten.
+c8.178 | p | Daß er diese Verzweiflung, diesen tiefsten Ekel gefühlt hatte, und daß er ihm nicht erlegen war, daß der Vogel, die frohe Quelle und Stimme in ihm doch noch lebendig war, darüber fühlte er diese Freude, darüber lachte er, darüber strahlte sein Gesicht unter den ergrauten Haaren.
+## paragraph 46
+c8.179 | p | „Es ist gut,“ dachte er, „alles selber zu kosten, was man zu wissen nötig hat.
+c8.180 | p | Daß Weltlust und Reichtum nicht vom Guten sind, habe ich schon als Kind gelernt.
+c8.181 | p | Gewußt habe ich es lange, erlebt habe ich es erst jetzt.
+c8.182 | p | Und nun weiß ich es, weiß es nicht nur mit dem Gedächtnis, sondern mit meinen Augen, mit meinem Herzen, mit meinem Magen.
+c8.183 | p | Wohl mir, daß ich es weiß!“
+## paragraph 47
+c8.184 | p | Lange sann er nach über seine Verwandlung, lauschte dem Vogel, wie er vor Freude sang.
+c8.185 | p | War nicht dieser Vogel in ihm gestorben, hatte er nicht seinen Tod gefühlt?
+c8.186 | p | Nein, etwas anderes in ihm war gestorben, etwas, das schon, lange sich nach Sterben gesehnt hatte.
+c8.187 | p | War es nicht das, was er einst in seinen glühenden Büßerjahren hatte abtöten wollen?
+c8.188 | p | War es nicht sein Ich, sein kleines, banges und stolzes Ich, mit dem er so viele Jahre gekämpft hatte, das ihn immer wieder besiegt hatte, das nach jeder Abtötung wieder da war, Freude verbot, Furcht empfand?
+c8.189 | p | War es nicht dies, was heute endlich seinen Tod gefunden hatte, hier im Walde an diesem lieblichen Flusse?
+c8.190 | p | War es nicht dieses Todes wegen, daß er jetzt wie ein Kind war, so voll Vertrauen, so ohne Furcht, so voll Freude?
+## paragraph 48
+c8.191 | p | Nun auch ahnte Siddhartha, warum er als Brahmane, als Büßer vergeblich mit diesem Ich gekämpft hatte.
+c8.192 | p | Zu viel Wissen hatte ihn gehindert, zu viel heilige Verse, zu viel Opferregeln, zu viel Kasteiung, zu viel Tun und Streben!
+c8.193 | p | Voll Hochmut war er gewesen, immer der Klügste, immer der Eifrigste, immer allen um einen Schritt voran, immer der Wissende und Geistige, immer der Priester oder Weise.
+c8.194 | p | In dies Priestertum, in diesen Hochmut, in diese Geistigkeit hinein hatte sein Ich sich verkrochen, dort saß es fest und wuchs, während er es mit Fasten und Buße zu töten meinte.
+c8.195 | p | Nun sah er es, und sah, daß die heimliche Stimme Recht gehabt hatte, daß kein Lehrer ihn je hätte erlösen können.
+c8.196 | p | Darum hatte er in die Welt gehen müssen, sich an Lust und Macht, an Weib und Geld verlieren müssen, hatte ein Händler, ein Würfelspieler, Trinker und Habgieriger werden müssen, bis der Priester und Samana in ihm tot war.
+c8.197 | p | Darum hatte er weiter diese häßlichen Jahre ertragen müssen, den Ekel ertragen, die Leere, die Sinnlosigkeit eines öden und verlorenen Lebens, bis zum Ende, bis zur bittern Verzweiflung, bis auch der Lüstling Siddhartha, der Habgierige Siddhartha sterben konnte.
+c8.198 | p | Er war gestorben, ein neuer Siddhartha war aus dem Schlaf erwacht.
+c8.199 | p | Auch er würde alt werden, auch er würde einst sterben müssen, vergänglich war Siddhartha, vergänglich war jede Gestaltung.
+c8.200 | p | Heute aber war er jung, war ein Kind, der neue Siddhartha, und war voll Freude.
+## paragraph 49
+c8.201 | p | Diese Gedanken dachte er, lauschte lächelnd auf seinen Magen, hörte dankbar einer summenden Biene zu.
+c8.202 | p | Heiter blickte er in den strömenden Fluß, nie hatte ihm ein Wasser so wohl gefallen wie dieses, nie hatte er Stimme und Gleichnis des ziehenden Wassers so stark und schön vernommen.
+c8.203 | p | Ihm schien, es habe der Fluß ihm etwas Besonderes zu sagen, etwas, das er noch nicht wisse, das noch auf ihn warte.
+c8.204 | p | In diesem Fluß hatte sich Siddhartha ertränken wollen, in ihm war der alte, müde, verzweifelte Siddhartha heute ertrunken.
+c8.205 | p | Der neue Siddhartha aber fühlte eine tiefe Liebe zu diesem strömenden Wasser, und beschloß bei sich, es nicht so bald wieder zu verlassen.

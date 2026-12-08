@@ -1,0 +1,72 @@
+# c4  Erwachen (Awakening), Erster Teil
+# id | block type | German
+## paragraph 1
+c4.001 | p | Als Siddhartha den Hain verließ, in welchem der Buddha, der Vollendete, zurückblieb, in welchem Govinda zurückblieb, da fühlte er, daß in diesem Hain auch sein bisheriges Leben hinter ihm zurückblieb und sich von ihm trennte.
+c4.002 | p | Dieser Empfindung, die ihn ganz erfüllte, sann er im langsamen Dahingehen nach.
+c4.003 | p | Tief sann er nach, wie durch ein tiefes Wasser ließ er sich bis auf den Boden dieser Empfindung hinab, bis dahin, wo die Ursachen ruhen, denn Ursachen erkennen, so schien ihm, das eben ist Denken, und dadurch allein werden Empfindungen zu Erkenntnissen und gehen nicht verloren, sondern werden wesenhaft und beginnen auszustrahlen, was in ihnen ist.
+## paragraph 2
+c4.004 | p | Im langsamen Dahingehen dachte Siddhartha nach.
+c4.005 | p | Er stellte fest, daß er kein Jüngling mehr, sondern ein Mann geworden sei.
+c4.006 | p | Er stellte fest, daß eines ihn verlassen hatte, wie die Schlange von ihrer alten Haut verlassen wird, daß eines nicht mehr in ihm vorhanden war, das durch seine ganze Jugend ihn begleitet und zu ihm gehört hatte: der Wunsch, Lehrer zu haben und Lehren zu hören.
+c4.007 | p | Den letzten Lehrer, der an seinem Wege ihm erschienen war, auch ihn, den höchsten und weisesten Lehrer, den Heiligsten, Buddha, hatte er verlassen, hatte sich von ihm trennen müssen, hatte seine Lehre nicht annehmen können.
+## paragraph 3
+c4.008 | p | Langsamer ging der Denkende dahin und fragte sich selbst: „Was nun ist es aber, das du aus Lehren und von Lehrern hattest lernen wollen, und was sie, die dich viel gelehrt haben, dich doch nicht lehren konnten?“
+c4.009 | p | Und er fand: „Das Ich war es, dessen Sinn und Wesen ich lernen wollte.
+c4.010 | p | Das Ich war es, von dem ich loskommen, das ich überwinden wollte.
+c4.011 | p | Ich konnte es aber nicht überwinden, konnte es nur täuschen, konnte nur vor ihm fliehen, mich nur vor ihm verstecken.
+c4.012 | p | Wahrlich, kein Ding in der Welt hat so viel meine Gedanken beschäftigt wie dieses mein Ich, dies Rätsel, daß ich lebe, daß ich einer und von allen andern getrennt und abgesondert bin, daß ich Siddhartha bin!
+c4.013 | p | Und über kein Ding in der Welt weiß ich weniger als über mich, über Siddhartha!“
+## paragraph 4
+c4.014 | p | Der im langsamen Dahingehen Denkende blieb stehen, von diesem Gedanken erfaßt, und alsbald sprang aus diesem Gedanken ein anderer hervor, ein neuer Gedanke, der lautete: „Daß ich nichts von mir weiß, daß Siddhartha mir so fremd und unbekannt geblieben ist, das kommt aus einer Ursache, einer einzigen: Ich hatte Angst vor mir, ich war auf der Flucht vor mir!
+c4.015 | p | Atman suchte ich, Brahman suchte ich, ich war gewillt, mein Ich zu zerstücken und auseinander zu schälen, um in seinem unbekannten Innersten den Kern aller Schalen zu finden, den Atman, das Leben, das Göttliche, das Letzte.
+c4.016 | p | Ich selbst aber ging mir dabei verloren.“
+## paragraph 5
+c4.017 | p | Siddhartha schlug die Augen auf und sah um sich, ein Lächeln erfüllte sein Gesicht, und ein tiefes Gefühl von Erwachen aus langen Träumen durchströmte ihn bis in die Zehen.
+c4.018 | p | Und alsbald lief er wieder, lief rasch, wie ein Mann, welcher weiß, was er zu tun hat.
+## paragraph 6
+c4.019 | p | „O,“ dachte er aufatmend mit tiefem Atemzug, „nun will ich mir den Siddhartha nicht mehr entschlüpfen lassen!
+c4.020 | p | Nicht mehr will ich mein Denken und mein Leben beginnen mit Atman und mit dem Leid der Welt.
+c4.021 | p | Ich will mich nicht mehr töten und zerstücken, um hinter den Trümmern ein Geheimnis zu finden.
+c4.022 | p | Nicht Yoga-Veda mehr soll mich lehren, noch Atharva-Veda, noch die Asketen, noch irgendwelche Lehre.
+c4.023 | p | Bei mir selbst will ich lernen, will ich Schüler sein, will ich mich kennen lernen, das Geheimnis Siddhartha.“
+## paragraph 7
+c4.024 | p | Er blickte um sich, als sähe er zum ersten Male die Welt.
+c4.025 | p | Schön war die Welt, bunt war die Welt, seltsam und rätselhaft war die Welt!
+c4.026 | p | Hier war Blau, hier war Gelb, hier war Grün, Himmel floß und Fluß, Wald starrte und Gebirg, alles schön, alles rätselvoll und magisch, und inmitten er, Siddhartha, der Erwachende, auf dem Wege zu sich selbst.
+c4.027 | p | All dieses, all dies Gelb und Blau, Fluß und Wald, ging zum erstenmal durchs Auge in Siddhartha ein, war nicht mehr Zauber Maras, war nicht mehr der Schleier der Maya, war nicht mehr sinnlose und zufällige Vielfalt der Erscheinungswelt, verächtlich dem tief denkenden Brahmanen, der die Vielfalt verschmäht, der die Einheit sucht.
+c4.028 | p | Blau war Blau, Fluß war Fluß, und wenn auch im Blau und Fluß in Siddhartha das Eine und Göttliche verborgen lebte, so war es doch eben des Göttlichen Art und Sinn, hier Gelb, hier Blau, dort Himmel, dort Wald und hier Siddhartha zu sein.
+c4.029 | p | Sinn und Wesen war nicht irgendwo hinter den Dingen, sie waren in ihnen, in allem.
+## paragraph 8
+c4.030 | p | „Wie bin ich taub und stumpf gewesen!“ dachte der rasch dahin Wandelnde.
+c4.031 | p | „Wenn einer eine Schrift liest, deren Sinn er suchen will, so verachtet er nicht die Zeichen und Buchstaben und nennt sie Täuschung, Zufall und wertlose Schale, sondern er liest sie, er studiert und liebt sie, Buchstabe um Buchstabe.
+c4.032 | p | Ich aber, der ich das Buch der Welt und das Buch meines eigenen Wesens lesen wollte, ich habe, einem im voraus vermuteten Sinn zuliebe, die Zeichen und Buchstaben verachtet, ich nannte die Welt der Erscheinungen Täuschung, nannte mein Auge und meine Zunge zufällige und wertlose Erscheinungen.
+c4.033 | p | Nein, dies ist vorüber, ich bin erwacht, ich bin in der Tat erwacht und heute erst geboren.“
+## paragraph 9
+c4.034 | p | Indem Siddhartha diesen Gedanken dachte, blieb er abermals stehen, plötzlich, als läge eine Schlange vor ihm auf dem Weg.
+## paragraph 10
+c4.035 | p | Denn plötzlich war auch dies ihm klar geworden: Er, der in der Tat wie ein Erwachter oder Neugeborener war, er mußte sein Leben neu und völlig von vorn beginnen.
+c4.036 | p | Als er an diesem selben Morgen den Hain Jetavana, den Hain jenes Erhabenen, verlassen hatte, schon erwachend, schon auf dem Wege zu sich selbst, da war es seine Absicht gewesen und war ihm natürlich und selbstverständlich erschienen, daß er, nach den Jahren seines Asketentums, in seine Heimat und zu seinem Vater zurückkehre.
+c4.037 | p | Jetzt aber, erst in diesem Augenblick, da er stehen blieb, als läge eine Schlange auf seinem Wege, erwachte er auch zu dieser Einsicht: „Ich bin ja nicht mehr, der ich war, ich bin nicht mehr Asket, ich bin nicht mehr Priester, ich bin nicht mehr Brahmane.
+c4.038 | p | Was denn soll ich zu Hause und bei meinem Vater tun?
+c4.039 | p | Studieren?
+c4.040 | p | Opfern?
+c4.041 | p | Die Versenkung pflegen?
+c4.042 | p | Dies alles ist ja vorüber, dies alles liegt nicht mehr an meinem Wege.“
+## paragraph 11
+c4.043 | p | Regungslos blieb Siddhartha stehen, und einen Augenblick und Atemzug lang fror sein Herz, er fühlte es in der Brust innen frieren wie ein kleines Tier, einen Vogel oder einen Hasen, als er sah, wie allein er sei.
+c4.044 | p | Jahrelang war er heimatlos gewesen und hatte es nicht gefühlt.
+c4.045 | p | Nun fühlte er es.
+c4.046 | p | Immer noch, auch in der fernsten Versenkung, war er seines Vaters Sohn gewesen, war Brahmane gewesen, hohen Standes, ein Geistiger.
+c4.047 | p | Jetzt war er nur noch Siddhartha, der Erwachte, sonst nichts mehr.
+c4.048 | p | Tief sog er den Atem ein, und einen Augenblick fror er und schauderte.
+c4.049 | p | Niemand war so allein wie er.
+c4.050 | p | Kein Adliger, der nicht zu den Adligen, kein Handwerker, der nicht zu den Handwerkern gehörte und Zuflucht bei ihnen fand, ihr Leben teilte, ihre Sprache sprach.
+c4.051 | p | Kein Brahmane, der nicht zu den Brahmanen zählte und mit ihnen lebte, kein Asket, der nicht im Stande der Samanas seine Zuflucht fand, und auch der verlorenste Einsiedler im Walde war nicht einer und allein, auch ihn umgab Zugehörigkeit, auch er gehörte einem Stande an, der ihm Heimat war.
+c4.052 | p | Govinda war Mönch geworden, und tausend Mönche waren seine Brüder, trugen sein Kleid, glaubten seinen Glauben, sprachen seine Sprache.
+c4.053 | p | Er aber, Siddhartha, wo war er zugehörig?
+c4.054 | p | Wessen Leben würde er teilen?
+c4.055 | p | Wessen Sprache würde er sprechen?
+## paragraph 12
+c4.056 | p | Aus diesem Augenblick, wo die Welt rings von ihm wegschmolz, wo er allein stand wie ein Stern am Himmel, aus diesem Augenblick einer Kälte und Verzagtheit tauchte Siddhartha empor, mehr Ich als zuvor, fester geballt.
+c4.057 | p | Er fühlte: Dies war der letzte Schauder des Erwachens gewesen, der letzte Krampf der Geburt.
+c4.058 | p | Und alsbald schritt er wieder aus, begann rasch und ungeduldig zu gehen, nicht mehr nach Hause, nicht mehr zum Vater, nicht mehr zurück.

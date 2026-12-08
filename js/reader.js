@@ -58,6 +58,7 @@ function blockEl(b) {
     case 'p': return h('p', { class: 'blk para' }, kids);
     case 'dateline': return h('p', { class: 'blk dateline' }, kids);
     case 'salutation': return h('p', { class: 'blk salutation' }, kids);
+    case 'dedication': return h('p', { class: 'blk dedication' }, kids);
     case 'heading': return h('h2', { class: 'blk verse-title' }, kids);
     case 'verse': return h('div', { class: 'blk verse' }, kids);
     case 'closing': return h('div', { class: 'blk closing' }, kids);
@@ -127,7 +128,7 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
         h('span', { class: 'sec-num', 'aria-hidden': 'true' }, section.numeral))
     : h('h1', { class: 'sec-head' },
         h('span', { class: 'sec-title', lang: 'de' }, section.title),
-        h('span', { class: 'sec-sub' }, `${section.titleEn} by ${section.by}`));
+        h('span', { class: 'sec-sub' }, section.by ? `${section.titleEn} by ${section.by}` : section.titleEn));
 
   const article = plain
     ? h('article', { class: 'text plain', lang: book.lang, html: section.html })

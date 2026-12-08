@@ -1,41 +1,28 @@
-"""Split the structured source into sentences with stable ids.
+"""Split a book's structured source into sentences with stable ids.
 
-Reads  sources/insel-1929/structured.json
-Writes data/build/rilke-briefe.de.json
+Usage: python tools/split_sentences.py [book]   (default rilke-briefe; books are in tools/books.py)
+Reads  the book's structured source, e.g. sources/insel-1929/structured.json
+Writes <build>/<book>.de.json, e.g. data/build/rilke-briefe.de.json
 
 Splits only at real sentence ends: . ! ? (plus any closing quote or bracket) followed by a space and a
 capital letter or an opening quote. Semicolons, colons and dashes never split. Hard check: joining a
 paragraph's sentences with single spaces gives back the paragraph text exactly.
 """
 import json
-import pathlib
 import re
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-SRC = ROOT / 'sources' / 'insel-1929' / 'structured.json'
-OUT = ROOT / 'data' / 'build' / 'rilke-briefe.de.json'
+from books import ROOT, from_argv
+
+BOOK_ID, CFG, BUILD = from_argv()
+SRC = ROOT / CFG['source']
+OUT = BUILD / f'{BOOK_ID}.de.json'
 
 MONTHS = 'Januar Februar März April Mai Juni Juli August September Oktober November Dezember'.split()
-# Tokens ending in a period that don't end a sentence.
-ABBREV = {'z.', 'Z.', 'd.', 'h.', 'v.', 'B.', 'usw.', 'etc.', 'Prof.', 'Dr.', 'St.'}
+ABBREV = CFG['abbrev']
 # Hand fixes: a boundary is identified by the text just before and just after it.
-NO_SPLIT = []
-FORCE_SPLIT = []
-
-SECTIONS = [
-    dict(id='intro', numeral='', title='Einleitung', titleEn='Introduction', by='Franz Xaver Kappus',
-         place='Berlin', dateEn='June 1929', date='1929-06'),
-    dict(id='l1', numeral='I', place='Paris', date='1903-02-17', dateEn='17 February 1903'),
-    dict(id='l2', numeral='II', place='Viareggio bei Pisa', date='1903-04-05', dateEn='5 April 1903'),
-    dict(id='l3', numeral='III', place='Viareggio bei Pisa', date='1903-04-23', dateEn='23 April 1903'),
-    dict(id='l4', numeral='IV', place='Worpswede bei Bremen', date='1903-07-16', dateEn='16 July 1903'),
-    dict(id='l5', numeral='V', place='Rom', date='1903-10-29', dateEn='29 October 1903'),
-    dict(id='l6', numeral='VI', place='Rom', date='1903-12-23', dateEn='23 December 1903'),
-    dict(id='l7', numeral='VII', place='Rom', date='1904-05-14', dateEn='14 May 1904'),
-    dict(id='l8', numeral='VIII', place='Borgeby gård, Schweden', date='1904-08-12', dateEn='12 August 1904'),
-    dict(id='l9', numeral='IX', place='Furuborg, Jonsered, Schweden', date='1904-11-04', dateEn='4 November 1904'),
-    dict(id='l10', numeral='X', place='Paris', date='1908-12-26', dateEn='26 December 1908'),
-]
+NO_SPLIT = CFG.get('no_split', [])
+FORCE_SPLIT = CFG.get('force_split', [])
+SECTIONS = CFG['sections']
 
 BOUNDARY = re.compile(r'([.!?](?:\.\.)?[“‘)]*(?: –)?) (?=[A-ZÄÖÜ„‚(])')
 
@@ -82,6 +69,8 @@ def main():
     review = []
     sections = []
     total = 0
+    if len(SECTIONS) != len(src['sections']):
+        raise SystemExit(f'{len(SECTIONS)} sections in tools/books.py, {len(src["sections"])} in the source')
     for meta, sec in zip(SECTIONS, src['sections']):
         n = 0
         blocks = []
@@ -100,7 +89,7 @@ def main():
                 if norm(' '.join(parts)) != norm(b['text']):
                     raise SystemExit(f'join check failed in {meta["id"]}: {b["text"][:60]}')
                 blocks.append({'type': 'p', 'sentences': [sent(p) for p in parts]})
-            elif t in ('dateline', 'salutation', 'heading'):
+            elif t in ('dateline', 'salutation', 'heading', 'dedication'):
                 blocks.append({'type': t, 'sentences': [sent(b['text'])]})
             elif t in ('verse', 'closing'):
                 blocks.append({'type': t, 'sentences': [sent(l) for l in b['lines']]})
@@ -110,7 +99,7 @@ def main():
         sections.append({**meta, 'blocks': blocks})
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({'id': 'rilke-briefe', 'emendations': src['emendations'], 'sections': sections},
+    OUT.write_text(json.dumps({'id': BOOK_ID, 'emendations': src['emendations'], 'sections': sections},
                               ensure_ascii=False, indent=1), encoding='utf-8')
     print(f'{total} sentences in {len(sections)} sections; join check passed for every paragraph')
     for r in review:

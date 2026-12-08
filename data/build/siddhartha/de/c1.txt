@@ -1,0 +1,191 @@
+# c1  Der Sohn des Brahmanen (The Son of the Brahmin), Erster Teil
+# id | block type | German
+c1.001 | dedication | Romain Rolland dem verehrten Freunde gewidmet
+## paragraph 1
+c1.002 | p | Im Schatten des Hauses, in der Sonne des Flußufers bei den Booten, im Schatten des Salwaldes, im Schatten des Feigenbaumes wuchs Siddhartha auf, der schöne Sohn des Brahmanen, der junge Falke, zusammen mit Govinda, seinem Freunde, dem Brahmanensohn.
+c1.003 | p | Sonne bräunte seine lichten Schultern am Flußufer, beim Bade, bei den heiligen Waschungen, bei den heiligen Opfern.
+c1.004 | p | Schatten floß in seine schwarzen Augen im Mangohain, bei den Knabenspielen, beim Gesang der Mutter, bei den heiligen Opfern, bei den Lehren seines Vaters, des Gelehrten, beim Gespräch der Weisen.
+c1.005 | p | Lange schon nahm Siddhartha am Gespräch der Weisen teil, übte sich mit Govinda im Redekampf, übte sich mit Govinda in der Kunst der Betrachtung, im Dienst der Versenkung.
+c1.006 | p | Schon verstand er, lautlos das Om zu sprechen, das Wort der Worte, es lautlos in sich hinein zu sprechen mit dem Einhauch, es lautlos aus sich heraus zu sprechen mit dem Aushauch, mit gesammelter Seele, die Stirn umgeben vom Glanz des klardenkenden Geistes.
+c1.007 | p | Schon verstand er, im Innern seines Wesens Atman zu wissen, unzerstörbar, eins mit dem Weltall.
+## paragraph 2
+c1.008 | p | Freude sprang in seines Vaters Herzen über den Sohn, den Gelehrigen, den Wissensdurstigen, einen großen Weisen und Priester sah er in ihm heranwachsen, einen Fürsten unter den Brahmanen.
+## paragraph 3
+c1.009 | p | Wonne sprang in seiner Mutter Brust, wenn sie ihn sah, wenn sie ihn schreiten, wenn sie ihn niedersitzen und aufstehen sah, Siddhartha, den Starken, den Schönen, den auf schlanken Beinen Schreitenden, den mit vollkommenem Anstand sie Begrüßenden.
+## paragraph 4
+c1.010 | p | Liebe rührte sich in den Herzen der jungen Brahmanentöchter, wenn Siddhartha durch die Gassen der Stadt ging, mit der leuchtenden Stirn, mit dem Königsauge, mit den schmalen Hüften.
+## paragraph 5
+c1.011 | p | Mehr als sie alle aber liebte ihn Govinda, sein Freund, der Brahmanensohn.
+c1.012 | p | Er liebte Siddharthas Auge und holde Stimme, er liebte seinen Gang und den vollkommenen Anstand seiner Bewegungen, er liebte alles, was Siddhartha tat und sagte, und am meisten liebte er seinen Geist, seine hohen, feurigen Gedanken, seinen glühenden Willen, seine hohe Berufung.
+c1.013 | p | Govinda wußte: dieser wird kein gemeiner Brahmane werden, kein fauler Opferbeamter, kein habgieriger Händler mit Zaubersprüchen, kein eitler, leerer Redner, kein böser, hinterlistiger Priester, und auch kein gutes, dummes Schaf in der Herde der Vielen.
+c1.014 | p | Nein, und auch er, Govinda, wollte kein solcher werden, kein Brahmane, wie es zehntausend gibt.
+c1.015 | p | Er wollte Siddhartha folgen, dem Geliebten, dem Herrlichen.
+c1.016 | p | Und wenn Siddhartha einstmals ein Gott würde, wenn er einstmals eingehen würde zu den Strahlenden, dann wollte Govinda ihm folgen, als sein Freund, als sein Begleiter, als sein Diener, als sein Speerträger, sein Schatten.
+## paragraph 6
+c1.017 | p | So liebten den Siddhartha alle.
+c1.018 | p | Allen schuf er Freude, allen war er zur Lust.
+## paragraph 7
+c1.019 | p | Er aber, Siddhartha, schuf sich nicht Freude, er war sich nicht zur Lust.
+c1.020 | p | Wandelnd auf den rosigen Wegen des Feigengartens, sitzend im bläulichen Schatten des Hains der Betrachtung, waschend seine Glieder im täglichen Sühnebad, opfernd im tiefschattigen Mangowald, von vollkommenem Anstand der Gebärden, von allen geliebt, aller Freude, trug er doch keine Freude im Herzen.
+c1.021 | p | Träume kamen ihm und rastlose Gedanken aus dem Wasser des Flusses geflossen, aus den Sternen der Nacht gefunkelt, aus den Strahlen der Sonne geschmolzen, Träume kamen ihm und Ruhelosigkeit der Seele, aus den Opfern geraucht, aus den Versen der Rig-Veda gehaucht, aus den Lehren der alten Brahmanen geträufelt.
+## paragraph 8
+c1.022 | p | Siddhartha hatte begonnen, Unzufriedenheit in sich zu nähren.
+c1.023 | p | Er hatte begonnen zu fühlen, daß die Liebe seines Vaters, und die Liebe seiner Mutter, und auch die Liebe seines Freundes, Govindas, nicht immer und für alle Zeit ihn beglücken, ihn stillen, ihn sättigen, ihm genügen werde.
+c1.024 | p | Er hatte begonnen zu ahnen, daß sein ehrwürdiger Vater und seine anderen Lehrer, daß die weisen Brahmanen ihm von ihrer Weisheit das meiste und beste schon mitgeteilt, daß sie ihre Fülle schon in sein wartendes Gefäß gegossen hätten, und das Gefäß war nicht voll, der Geist war nicht begnügt, die Seele war nicht ruhig, das Herz nicht gestillt.
+c1.025 | p | Die Waschungen waren gut, aber sie waren Wasser, sie wuschen nicht Sünde ab, sie heilten nicht Geistesdurst, sie lösten nicht Herzensangst.
+c1.026 | p | Vortrefflich waren die Opfer und die Anrufung der Götter – aber war dies alles?
+c1.027 | p | Gaben die Opfer Glück?
+c1.028 | p | Und wie war das mit den Göttern?
+c1.029 | p | War es wirklich Prajapati, der die Welt erschaffen hat?
+c1.030 | p | War es nicht der Atman, Er, der Einzige, der Alleine?
+c1.031 | p | Waren nicht die Götter Gestaltungen, erschaffen wie ich und du, der Zeit untertan, vergänglich?
+c1.032 | p | War es also gut, war es richtig, war es ein sinnvolles und höchstes Tun, den Göttern zu opfern?
+c1.033 | p | Wem anders war zu opfern, wem anders war Verehrung darzubringen als Ihm, dem Einzigen, dem Atman?
+c1.034 | p | Und wo war Atman zu finden, wo wohnte Er, wo schlug Sein ewiges Herz, wo anders als im eigenen Ich, im Innersten, im Unzerstörbaren, das ein jeder in sich trug?
+c1.035 | p | Aber wo, wo war dies Ich, dies Innerste, dies Letzte?
+c1.036 | p | Es war nicht Fleisch und Bein, es war nicht Denken noch Bewußtsein, so lehrten die Weisesten.
+c1.037 | p | Wo, wo also war es?
+c1.038 | p | Dorthin zu dringen, zum Ich, zu mir, zum Atman, – gab es einen andern Weg, den zu suchen sich lohnte?
+c1.039 | p | Ach, und niemand zeigte diesen Weg, niemand wußte ihn, nicht der Vater, nicht die Lehrer und Weisen, nicht die heiligen Opfergesänge!
+c1.040 | p | Alles wußten sie, die Brahmanen und ihre heiligen Bücher, alles wußten sie, um alles hatten sie sich gekümmert und um mehr als alles, die Erschaffung der Welt, das Entstehen der Rede, der Speise, des Einatmens, des Ausatmens, die Ordnungen der Sinne, die Taten der Götter – unendlich vieles wußten sie – aber war es wertvoll, dies alles zu wissen, wenn man das Eine und Einzige nicht wußte, das Wichtigste, das allein Wichtige?
+## paragraph 9
+c1.041 | p | Gewiß, viele Verse der heiligen Bücher, zumal in den Upanishaden des Samaveda, sprachen von diesem Innersten und Letzten, herrliche Verse.
+c1.042 | p | „Deine Seele ist die ganze Welt“, stand da geschrieben, und geschrieben stand, daß der Mensch im Schlafe, im Tiefschlaf, zu seinem Innersten eingehe und im Atman wohne.
+c1.043 | p | Wunderbare Weisheit stand in diesen Versen, alles Wissen der Weisesten stand hier in magischen Worten gesammelt, rein wie von Bienen gesammelter Honig.
+c1.044 | p | Nein, nicht gering zu achten war das Ungeheure an Erkenntnis, das hier von unzählbaren Geschlechterfolgen weiser Brahmanen gesammelt und bewahrt lag. –
+c1.045 | p | Aber wo waren die Brahmanen, wo die Priester, wo die Weisen oder Büßer, denen es gelungen war, dieses tiefste Wissen nicht bloß zu wissen, sondern zu leben?
+c1.046 | p | Wo war der Kundige, der das Daheimsein im Atman aus dem Schlafe herüberzauberte ins Wachsein, in das Leben, in Schritt und Tritt, in Wort und Tat?
+c1.047 | p | Viele ehrwürdige Brahmanen kannte Siddhartha, seinen Vater vor allen, den Reinen, den Gelehrten, den höchst Ehrwürdigen.
+c1.048 | p | Zu bewundern war sein Vater, still und edel war sein Gehaben, rein sein Leben, weise sein Wort, feine und adlige Gedanken wohnten in seiner Stirn – aber auch er, der so viel Wissende, lebte er denn in Seligkeit, hatte er Frieden, war er nicht auch nur ein Suchender, ein Dürstender?
+c1.049 | p | Mußte er nicht immer und immer wieder an heiligen Quellen, ein Durstender, trinken, am Opfer, an den Büchern, an der Wechselrede der Brahmanen?
+c1.050 | p | Warum mußte er, der Untadelige, jeden Tag Sünde abwaschen, jeden Tag sich um Reinigung mühen, jeden Tag von neuem?
+c1.051 | p | War denn nicht Atman in ihm, floß denn nicht in seinem eigenen Herzen der Urquell?
+c1.052 | p | Ihn mußte man finden, den Urquell im eigenen Ich, ihn mußte man zu eigen haben!
+c1.053 | p | Alles andre war Suchen, war Umweg, war Verirrung.
+## paragraph 10
+c1.054 | p | So waren Siddharthas Gedanken, dies war sein Durst, dies sein Leiden.
+## paragraph 11
+c1.055 | p | Oft sprach er aus einem Chandogya-Upanishad sich die Worte vor: „Fürwahr, der Name des Brahman ist satyam – wahrlich, wer solches weiß, der geht täglich ein in die himmlische Welt.“
+c1.056 | p | Oft schien sie nahe, die himmlische Welt, aber niemals hatte er sie ganz erreicht, nie den letzten Durst gelöscht.
+c1.057 | p | Und von allen Weisen und Weisesten, die er kannte und deren Belehrung er genoß, von ihnen allen war keiner, der sie ganz erreicht hatte, die himmlische Welt, der ihn ganz gelöscht hatte, den ewigen Durst.
+## paragraph 12
+c1.058 | p | „Govinda,“ sprach Siddhartha zu seinem Freunde, „Govinda, Lieber, komm mit mir unter den Banyanenbaum, wir wollen der Versenkung pflegen.“
+## paragraph 13
+c1.059 | p | Sie gingen zum Banyanenbaum, sie setzten sich nieder, hier Siddhartha, zwanzig Schritte weiter Govinda.
+c1.060 | p | Indem er sich niedersetzte, bereit, das Om zu sprechen, wiederholte Siddhartha murmelnd den Vers:
+## paragraph 14
+c1.061 | p | Om ist Bogen, der Pfeil ist Seele, Das Brahman ist des Pfeiles Ziel, Das soll man unentwegt treffen.
+## paragraph 15
+c1.062 | p | Als die gewohnte Zeit der Versenkungsübung hingegangen war, erhob sich Govinda.
+c1.063 | p | Der Abend war gekommen, Zeit war es, die Waschung der Abendstunde vorzunehmen.
+c1.064 | p | Er rief Siddharthas Namen.
+c1.065 | p | Siddhartha gab nicht Antwort.
+c1.066 | p | Siddhartha saß versunken, seine Augen standen starr auf ein sehr fernes Ziel gerichtet, seine Zungenspitze stand ein wenig zwischen den Zähnen hervor, er schien nicht zu atmen.
+c1.067 | p | So saß er, in Versenkung gehüllt, Om denkend, seine Seele als Pfeil nach dem Brahman ausgesandt.
+## paragraph 16
+c1.068 | p | Einst waren Samanas durch Siddharthas Stadt gezogen, pilgernde Asketen, drei dürre, erloschene Männer, nicht alt noch jung, mit staubigen und blutigen Schultern, nahezu nackt von der Sonne versengt, von Einsamkeit umgeben, fremd und feind der Welt, Fremdlinge und hagere Schakale im Reich der Menschen.
+c1.069 | p | Hinter ihnen her wehte heiß ein Duft von stiller Leidenschaft, von zerstörendem Dienst, von mitleidloser Entselbstung.
+## paragraph 17
+c1.070 | p | Am Abend, nach der Stunde der Betrachtung, sprach Siddhartha zu Govinda: „Morgen in der Frühe, mein Freund, wird Siddhartha zu den Samanas gehen.
+c1.071 | p | Er wird ein Samana werden.“
+## paragraph 18
+c1.072 | p | Govinda erbleichte, da er die Worte hörte und im unbewegten Gesicht seines Freundes den Entschluß las, unablenkbar wie der vom Bogen losgeschnellte Pfeil.
+c1.073 | p | Alsbald und beim ersten Blick erkannte Govinda: Nun beginnt es, nun geht Siddhartha seinen Weg, nun beginnt sein Schicksal zu sprossen, und mit seinem das meine.
+c1.074 | p | Und er wurde bleich wie eine trockene Bananenschale.
+## paragraph 19
+c1.075 | p | „O Siddhartha,“ rief er, „wird das dein Vater dir erlauben?“
+## paragraph 20
+c1.076 | p | Siddhartha blickte herüber wie ein Erwachender.
+c1.077 | p | Pfeilschnell las er in Govindas Seele, las die Angst, las die Ergebung.
+## paragraph 21
+c1.078 | p | „O Govinda,“ sprach er leise, „wir wollen nicht Worte verschwenden.
+c1.079 | p | Morgen mit Tagesanbruch werde ich das Leben der Samanas beginnen.
+c1.080 | p | Rede nicht mehr davon.“
+## paragraph 22
+c1.081 | p | Siddhartha trat in die Kammer, wo sein Vater auf einer Matte aus Bast saß, und trat hinter seinen Vater und blieb da stehen, bis sein Vater fühlte, daß einer hinter ihm stehe.
+c1.082 | p | Sprach der Brahmane: „Bist du es, Siddhartha?
+c1.083 | p | So sage, was zu sagen du gekommen bist.“
+## paragraph 23
+c1.084 | p | Sprach Siddhartha: „Mit deiner Erlaubnis, mein Vater.
+c1.085 | p | Ich bin gekommen, dir zu sagen, daß mich verlangt, morgen dein Haus zu verlassen und zu den Asketen zu gehen.
+c1.086 | p | Ein Samana zu werden ist mein Verlangen.
+c1.087 | p | Möge mein Vater dem nicht entgegen sein.“
+## paragraph 24
+c1.088 | p | Der Brahmane schwieg, und schwieg so lange, daß im kleinen Fenster die Sterne wanderten und ihre Figur veränderten, ehe das Schweigen in der Kammer ein Ende fand.
+c1.089 | p | Stumm und regungslos stand mit gekreuzten Armen der Sohn, stumm und regungslos saß auf der Matte der Vater, und die Sterne zogen am Himmel.
+c1.090 | p | Da sprach der Vater: „Nicht ziemt es dem Brahmanen, heftige und zornige Worte zu reden.
+c1.091 | p | Aber Unwille bewegt mein Herz.
+c1.092 | p | Nicht möchte ich diese Bitte zum zweiten Male aus deinem Munde hören.“
+## paragraph 25
+c1.093 | p | Langsam erhob sich der Brahmane, Siddhartha stand stumm mit gekreuzten Armen.
+## paragraph 26
+c1.094 | p | „Worauf wartest du?“ fragte der Vater.
+## paragraph 27
+c1.095 | p | Sprach Siddhartha: „Du weißt es.“
+## paragraph 28
+c1.096 | p | Unwillig ging der Vater aus der Kammer, unwillig suchte er sein Lager auf und legte sich nieder.
+## paragraph 29
+c1.097 | p | Nach einer Stunde, da kein Schlaf in seine Augen kam, stand der Brahmane auf, tat Schritte hin und her, trat aus dem Hause.
+c1.098 | p | Durch das kleine Fenster der Kammer blickte er hinein, da sah er Siddhartha stehen, mit gekreuzten Armen, unverrückt.
+c1.099 | p | Bleich schimmerte sein helles Obergewand.
+c1.100 | p | Unruhe im Herzen, kehrte der Vater zu seinem Lager zurück.
+## paragraph 30
+c1.101 | p | Nach einer Stunde, da kein Schlaf in seine Augen kam, stand der Brahmane von neuem auf, tat Schritte hin und her, trat vor das Haus, sah den Mond aufgegangen.
+c1.102 | p | Durch das Fenster der Kammer blickte er hinein, da stand Siddhartha, unverrückt, mit gekreuzten Armen, an seinen bloßen Schienbeinen spiegelte das Mondlicht.
+c1.103 | p | Besorgnis im Herzen, suchte der Vater sein Lager auf.
+## paragraph 31
+c1.104 | p | Und er kam wieder nach einer Stunde, und kam wieder nach zweien Stunden, blickte durchs kleine Fenster, sah Siddhartha stehen, im Mond, im Sternenschein, in der Finsternis.
+c1.105 | p | Und kam wieder von Stunde zu Stunde, schweigend, blickte in die Kammer, sah den unverrückt Stehenden, füllte sein Herz mit Zorn, füllte sein Herz mit Unruhe, füllte sein Herz mit Zagen, füllte es mit Leid.
+## paragraph 32
+c1.106 | p | Und in der letzten Nachtstunde, ehe der Tag begann, kehrte er wieder, trat in die Kammer, sah den Jüngling stehen, der ihm groß und wie fremd erschien.
+## paragraph 33
+c1.107 | p | „Siddhartha,“ sprach er, „worauf wartest du?“
+## paragraph 34
+c1.108 | p | „Du weißt es.“
+## paragraph 35
+c1.109 | p | „Wirst du immer so stehen und warten, bis es Tag wird, Mittag wird, Abend wird?“
+## paragraph 36
+c1.110 | p | „Ich werde stehen und warten.“
+## paragraph 37
+c1.111 | p | „Du wirst müde werden, Siddhartha.“
+## paragraph 38
+c1.112 | p | „Ich werde müde werden.“
+## paragraph 39
+c1.113 | p | „Du wirst einschlafen, Siddhartha.“
+## paragraph 40
+c1.114 | p | „Ich werde nicht einschlafen.“
+## paragraph 41
+c1.115 | p | „Du wirst sterben, Siddhartha.“
+## paragraph 42
+c1.116 | p | „Ich werde sterben.“
+## paragraph 43
+c1.117 | p | „Und willst lieber sterben, als deinem Vater gehorchen?“
+## paragraph 44
+c1.118 | p | „Siddhartha hat immer seinem Vater gehorcht.“
+## paragraph 45
+c1.119 | p | „So willst du dein Vorhaben aufgeben?“
+## paragraph 46
+c1.120 | p | „Siddhartha wird tun, was sein Vater ihm sagen wird.“
+## paragraph 47
+c1.121 | p | Der erste Schein des Tages fiel in die Kammer.
+c1.122 | p | Der Brahmane sah, daß Siddhartha in den Knien leise zitterte.
+c1.123 | p | In Siddharthas Gesicht sah er kein Zittern, fernhin blickten die Augen.
+c1.124 | p | Da erkannte der Vater, daß Siddhartha schon jetzt nicht mehr bei ihm und in der Heimat weile, daß er ihn schon jetzt verlassen habe.
+## paragraph 48
+c1.125 | p | Der Vater berührte Siddharthas Schulter.
+## paragraph 49
+c1.126 | p | „Du wirst,“ sprach er, „in den Wald gehen und ein Samana sein.
+c1.127 | p | Hast du Seligkeit gefunden im Walde, so komm und lehre mich Seligkeit.
+c1.128 | p | Findest du Enttäuschung, dann kehre wieder und laß uns wieder gemeinsam den Göttern opfern.
+c1.129 | p | Nun gehe und küsse deine Mutter, sage ihr, wohin du gehst.
+c1.130 | p | Für mich aber ist es Zeit, an den Fluß zu gehen und die erste Waschung vorzunehmen.“
+## paragraph 50
+c1.131 | p | Er nahm die Hand von der Schulter seines Sohnes und ging hinaus.
+c1.132 | p | Siddhartha schwankte zur Seite, als er zu gehen versuchte.
+c1.133 | p | Er bezwang seine Glieder, verneigte sich vor seinem Vater und ging zur Mutter, um zu tun, wie der Vater gesagt hatte.
+## paragraph 51
+c1.134 | p | Als er im ersten Tageslicht langsam auf erstarrten Beinen die noch stille Stadt verließ, erhob sich bei der letzten Hütte ein Schatten, der dort gekauert war, und schloß sich an den Pilgernden an – Govinda.
+## paragraph 52
+c1.135 | p | „Du bist gekommen“, sagte Siddhartha und lächelte.
+## paragraph 53
+c1.136 | p | „Ich bin gekommen,“ sagte Govinda.

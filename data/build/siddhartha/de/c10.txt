@@ -1,0 +1,200 @@
+# c10  Der Sohn (The Son), Zweiter Teil
+# id | block type | German
+## paragraph 1
+c10.001 | p | Scheu und weinend hatte der Knabe der Bestattung seiner Mutter beigewohnt, finster und scheu hatte er Siddhartha angehört, der ihn als seinen Sohn begrüßte und ihn bei sich in Vasudevas Hütte willkommen hieß.
+c10.002 | p | Bleich saß er tagelang am Hügel der Toten, mochte nicht essen, verschloß seinen Blick, verschloß sein Herz, wehrte und sträubte sich gegen das Schicksal.
+## paragraph 2
+c10.003 | p | Siddhartha schonte ihn und ließ ihn gewähren, er ehrte seine Trauer.
+c10.004 | p | Siddhartha verstand, daß sein Sohn ihn nicht kenne, daß er ihn nicht lieben könne wie einen Vater.
+c10.005 | p | Langsam sah und verstand er auch, daß der Elfjährige ein verwöhnter Knabe war, ein Mutterkind, und in Gewohnheiten des Reichtums aufgewachsen, gewohnt an feinere Speisen, an ein weiches Bett, gewohnt, Dienern zu befehlen.
+c10.006 | p | Siddhartha verstand, daß der Trauernde und Verwöhnte nicht plötzlich und gutwillig in der Fremde und Armut sich zufrieden geben könne.
+c10.007 | p | Er zwang ihn nicht, er tat manche Arbeit für ihn, suchte stets den besten Bissen für ihn aus.
+c10.008 | p | Langsam hoffte er ihn zu gewinnen, durch freundliche Geduld.
+## paragraph 3
+c10.009 | p | Reich und glücklich hatte er sich genannt, als der Knabe zu ihm gekommen war.
+c10.010 | p | Da indessen die Zeit hinfloß, und der Knabe fremd und finster blieb, da er ein stolzes und trotziges Herz zeigte, keine Arbeit tun wollte, den Alten keine Ehrfurcht erwies, Vasudevas Fruchtbäume beraubte, da begann Siddhartha zu verstehen, daß mit seinem Sohne nicht Glück und Friede zu ihm gekommen war, sondern Leid und Sorge.
+c10.011 | p | Aber er liebte ihn, und lieber war ihm Leid und Sorge der Liebe, als ihm Glück und Freude ohne den Knaben gewesen war.
+c10.012 | p | Seit der junge Siddhartha in der Hütte war, hatten die Alten sich in die Arbeit geteilt.
+c10.013 | p | Vasudeva hatte das Amt des Fährmanns wieder allein übernommen, und Siddhartha, um bei dem Sohne zu sein, die Arbeit in Hütte und Feld.
+## paragraph 4
+c10.014 | p | Lange Zeit, lange Monate wartete Siddhartha darauf, daß sein Sohn ihn verstehe, daß er seine Liebe annehme, daß er sie vielleicht erwidere.
+c10.015 | p | Lange Monate wartete Vasudeva, zusehend, wartete und schwieg.
+c10.016 | p | Eines Tages, als Siddhartha der Junge seinen Vater wieder sehr mit Trotz und Launen gequält und ihm beide Reisschüsseln zerbrochen hatte, nahm Vasudeva seinen Freund am Abend beiseite und sprach mit ihm.
+## paragraph 5
+c10.017 | p | „Entschuldige mich,“ sagte er, „aus freundlichem Herzen rede ich zu dir.
+c10.018 | p | Ich sehe, daß du dich quälst, ich sehe, daß du Kummer hast.
+c10.019 | p | Dein Sohn, Lieber, macht dir Sorge, und auch mir macht er Sorge.
+c10.020 | p | An ein anderes Leben, an ein anderes Nest ist der junge Vogel gewöhnt.
+c10.021 | p | Nicht wie du ist er dem Reichtum und der Stadt entlaufen aus Ekel und Überdruß, er hat wider seinen Willen dies alles dahinten lassen müssen.
+c10.022 | p | Ich fragte den Fluß, o Freund, vielemale habe ich ihn gefragt.
+c10.023 | p | Der Fluß aber lacht, er lacht mich aus, mich und dich lacht er aus, und schüttelt sich über unsre Torheit.
+c10.024 | p | Wasser will zu Wasser, Jugend will zu Jugend, dein Sohn ist nicht an dem Orte, wo er gedeihen kann.
+c10.025 | p | Frage auch du den Fluß, höre auch du auf ihn!“
+## paragraph 6
+c10.026 | p | Bekümmert blickte Siddhartha ihm in das freundliche Gesicht, in dessen vielen Runzeln beständige Heiterkeit wohnte.
+## paragraph 7
+c10.027 | p | „Kann ich mich denn von ihm trennen?“ sagte er leise, beschämt.
+c10.028 | p | „Laß mir noch Zeit, Lieber!
+c10.029 | p | Sieh, ich kämpfe um ihn, ich werbe um sein Herz, mit Liebe und mit freundlicher Geduld will ich es fangen.
+c10.030 | p | Auch zu ihm soll einst der Fluß reden, auch er ist berufen.“
+## paragraph 8
+c10.031 | p | Vasudevas Lächeln blühte wärmer.
+c10.032 | p | „O ja, auch er ist berufen, auch er ist vom ewigen Leben.
+c10.033 | p | Aber wissen wir denn, du und ich, wozu er berufen ist, zu welchem Wege, zu welchen Taten, zu welchen Leiden?
+c10.034 | p | Nicht klein wird sein Leiden sein, stolz und hart ist ja sein Herz, viel müssen solche leiden, viel irren, viel Unrecht tun, sich viel Sünde aufladen.
+c10.035 | p | Sage mir, mein Lieber: du erziehst deinen Sohn nicht?
+c10.036 | p | Du zwingst ihn nicht?
+c10.037 | p | Schlägst ihn nicht?
+c10.038 | p | Strafst ihn nicht?“
+## paragraph 9
+c10.039 | p | „Nein, Vasudeva, das tue ich alles nicht.“
+## paragraph 10
+c10.040 | p | „Ich wußte es.
+c10.041 | p | Du zwingst ihn nicht, schlägst ihn nicht, befiehlst ihm nicht, weil du weißt, daß Weich stärker ist als Hart, Wasser stärker als Fels, Liebe stärker als Gewalt.
+c10.042 | p | Sehr gut, ich lobe dich.
+c10.043 | p | Aber ist es nicht ein Irrtum von dir, zu meinen, daß du ihn nicht zwingest, nicht strafest?
+c10.044 | p | Bindest du ihn nicht in Bande mit deiner Liebe?
+c10.045 | p | Beschämst du ihn nicht täglich, und machst es ihm noch schwerer, mit deiner Güte und Geduld?
+c10.046 | p | Zwingst du ihn nicht, den hochmütigen und verwöhnten Knaben, in einer Hütte bei zwei alten Bananenessern zu leben, welchen schon Reis ein Leckerbissen ist, deren Gedanken nicht seine sein können, deren Herz alt und still ist und anderen Gang hat als das seine?
+c10.047 | p | Ist er mit alledem nicht gezwungen, nicht gestraft?“
+## paragraph 11
+c10.048 | p | Betroffen blickte Siddhartha zur Erde.
+c10.049 | p | Leise fragte er: „Was, meinst du, soll ich tun?“
+## paragraph 12
+c10.050 | p | Sprach Vasudeva: „Bring ihn zur Stadt, bringe ihn in seiner Mutter Haus, es werden noch Diener dort sein, denen gib ihn.
+c10.051 | p | Und wenn keine mehr da sind, so bringe ihn einem Lehrer, nicht der Lehre wegen, aber daß er zu anderen Knaben komme, und zu Mädchen, und in die Welt, welche die seine ist.
+c10.052 | p | Hast du daran nie gedacht?“
+## paragraph 13
+c10.053 | p | „Du siehst in mein Herz,“ sprach Siddhartha traurig.
+c10.054 | p | „Oft habe ich daran gedacht.
+c10.055 | p | Aber sieh, wie soll ich ihn, der ohnehin kein sanftes Herz hat, in diese Welt geben?
+c10.056 | p | Wird er nicht üppig werden, wird er nicht sich an Lust und Macht verlieren, wird er nicht alle Irrtümer seines Vaters wiederholen, wird er nicht vielleicht ganz und gar in Sansara verloren gehen?“
+## paragraph 14
+c10.057 | p | Hell strahlte des Fährmanns Lächeln auf; er berührte zart Siddharthas Arm und sagte: „Frage den Fluß darüber, Freund!
+c10.058 | p | Höre ihn darüber lachen!
+c10.059 | p | Glaubst du denn wirklich, daß du deine Torheiten begangen habest, um sie dem Sohn zu ersparen?
+c10.060 | p | Und kannst du denn deinen Sohn vor Sansara schützen?
+c10.061 | p | Wie denn?
+c10.062 | p | Durch Lehre, durch Gebet, durch Ermahnung?
+c10.063 | p | Lieber, hast du jene Geschichte denn ganz vergessen, jene lehrreiche Geschichte vom Brahmanensohn Siddhartha, die du mir einst hier an dieser Stelle erzählt hast?
+c10.064 | p | Wer hat den Samana Siddhartha vor Sansara bewahrt, vor Sünde, vor Habsucht, vor Torheit?
+c10.065 | p | Hat seines Vaters Frömmigkeit, seiner Lehrer Ermahnung, hat sein eigenes Wissen, sein eigenes Suchen ihn bewahren können?
+c10.066 | p | Welcher Vater, welcher Lehrer hat ihn davor schützen können, selbst das Leben zu leben, selbst sich mit dem Leben zu beschmutzen, selbst Schuld auf sich zu laden, selbst den bitteren Trank zu trinken, selber seinen Weg zu finden?
+## paragraph 15
+c10.067 | p | Glaubst du denn, Lieber, dieser Weg bleibe irgend jemandem vielleicht erspart?
+c10.068 | p | Vielleicht deinem Söhnchen, weil du es liebst, weil du ihm gern Leid und Schmerz und Enttäuschung ersparen möchtest?
+c10.069 | p | Aber auch wenn du zehnmal für ihn stürbest, würdest du ihm nicht den kleinsten Teil seines Schicksals damit abnehmen können.“
+## paragraph 16
+c10.070 | p | Noch niemals hatte Vasudeva so viele Worte gesprochen.
+c10.071 | p | Freundlich dankte ihm Siddhartha, ging bekümmert in die Hütte, fand lange keinen Schlaf.
+c10.072 | p | Vasudeva hatte ihm nichts gesagt, das er nicht selbst schon gedacht und gewußt hätte.
+c10.073 | p | Aber es war ein Wissen, das er nicht tun konnte, stärker als das Wissen war seine Liebe zu dem Knaben, stärker seine Zärtlichkeit, seine Angst, ihn zu verlieren.
+c10.074 | p | Hatte er denn jemals an irgend etwas so sehr sein Herz verloren, hatte er je irgendeinen Menschen so geliebt, so blind, so leidend, so erfolglos, und doch so glücklich?
+## paragraph 17
+c10.075 | p | Siddhartha konnte seines Freundes Rat nicht befolgen, er konnte den Sohn nicht hergeben.
+c10.076 | p | Er ließ sich von dem Knaben befehlen, er ließ sich von ihm mißachten.
+c10.077 | p | Er schwieg und wartete, begann täglich den stummen Kampf der Freundlichkeit, den lautlosen Krieg der Geduld.
+c10.078 | p | Auch Vasudeva schwieg und wartete, freundlich, wissend, langmütig.
+c10.079 | p | In der Geduld waren sie beide Meister.
+## paragraph 18
+c10.080 | p | Einst, als des Knaben Gesicht ihn sehr an Kamala erinnerte, mußte Siddhartha plötzlich eines Wortes gedenken, das Kamala vor Zeiten, in den Tagen der Jugend, einmal zu ihm gesagt hatte.
+c10.081 | p | „Du kannst nicht lieben,“ hatte sie ihm gesagt, und er hatte ihr Recht gegeben und hatte sich mit einem Stern, die Kindermenschen aber mit fallendem Laub verglichen, und dennoch hatte er in jenem Wort auch einen Vorwurf gespürt.
+c10.082 | p | In der Tat hatte er niemals sich an einen anderen Menschen ganz verlieren und hingeben können, sich selbst vergessen, Torheiten der Liebe eines anderen wegen begehen; nie hatte er das gekonnt, und dies war, wie ihm damals schien, der große Unterschied gewesen, der ihn von den Kindermenschen trennte.
+c10.083 | p | Nun aber, seit sein Sohn da war, nun war auch er, Siddhartha, vollends ein Kindermensch geworden, eines Menschen wegen leidend, einen Menschen liebend, an eine Liebe verloren, einer Liebe wegen ein Tor geworden.
+c10.084 | p | Nun fühlte auch er, spät, einmal im Leben diese stärkste und seltsamste Leidenschaft, litt an ihr, litt kläglich, und war doch beseligt, war doch um etwas erneuert, um etwas reicher.
+## paragraph 19
+c10.085 | p | Wohl spürte er, daß diese Liebe, diese blinde Liebe zu seinem Sohn eine Leidenschaft, etwas sehr Menschliches, daß sie Sansara sei, eine trübe Quelle, ein dunkles Wasser.
+c10.086 | p | Dennoch, so fühlte er gleichzeitig, war sie nicht wertlos, war sie notwendig, kam aus seinem eigenen Wesen.
+c10.087 | p | Auch diese Lust wollte gebüßt, auch diese Schmerzen wollten gekostet sein, auch diese Torheiten begangen.
+## paragraph 20
+c10.088 | p | Der Sohn indessen ließ ihn seine Torheiten begehen, ließ ihn werben, ließ ihn täglich sich vor seinen Launen demütigen.
+c10.089 | p | Dieser Vater hatte nichts, was ihn entzückt, und nichts, was er gefürchtet hätte.
+c10.090 | p | Er war ein guter Mann, dieser Vater, ein guter, gütiger, sanfter Mann, vielleicht ein sehr frommer Mann, vielleicht ein Heiliger – dies alles waren nicht Eigenschaften, welche den Knaben gewinnen konnten.
+c10.091 | p | Langweilig war ihm dieser Vater, der ihn da in seiner elenden Hütte gefangen hielt, langweilig war er ihm, und daß er jede Unart mit Lächeln, jeden Schimpf mit Freundlichkeit, jede Bosheit mit Güte beantwortete, das eben war die verhaßteste List dieses alten Schleichers.
+c10.092 | p | Viel lieber wäre der Knabe von ihm bedroht, von ihm mißhandelt worden.
+## paragraph 21
+c10.093 | p | Es kam ein Tag, an welchem des jungen Siddhartha Sinn zum Ausbruch kam und sich offen gegen seinen Vater wandte.
+c10.094 | p | Der hatte ihm einen Auftrag erteilt, er hatte ihn Reisig sammeln geheißen.
+c10.095 | p | Der Knabe ging aber nicht aus der Hütte, er blieb trotzig und wütend stehen, stampfte den Boden, ballte die Fäuste, und schrie in gewaltigem Ausbruch seinem Vater Haß und Verachtung ins Gesicht.
+## paragraph 22
+c10.096 | p | „Hole du selber dein Reisig!“ rief er schäumend, „ich bin nicht dein Knecht.
+c10.097 | p | Ich weiß ja, daß du mich nicht schlägst, du wagst es ja nicht; ich weiß ja, daß du mich mit deiner Frömmigkeit und deiner Nachsicht beständig strafen und klein machen willst.
+c10.098 | p | Du willst, daß ich werden soll wie du, auch so fromm, auch so sanft, auch so weise!
+c10.099 | p | Ich aber, höre, ich will, dir zu Leide, lieber ein Straßenräuber und Mörder werden und zur Hölle fahren, als so werden wie du!
+c10.100 | p | Ich hasse dich, du bist nicht mein Vater, und wenn du zehnmal meiner Mutter Buhle gewesen bist!“
+## paragraph 23
+c10.101 | p | Zorn und Gram liefen in ihm über, schäumten in hundert wüsten und bösen Worten dem Vater entgegen.
+c10.102 | p | Dann lief der Knabe davon und kam erst spät am Abend wieder.
+## paragraph 24
+c10.103 | p | Am andern Morgen aber war er verschwunden.
+c10.104 | p | Verschwunden war auch ein kleiner, aus zweifarbigem Bast geflochtener Korb, in welchem die Fährleute jene Kupfer- und Silbermünzen aufbewahrten, welche sie als Fährlohn erhielten.
+c10.105 | p | Verschwunden war auch das Boot, Siddhartha sah es am jenseitigen Ufer liegen.
+c10.106 | p | Der Knabe war entlaufen.
+## paragraph 25
+c10.107 | p | „Ich muß ihm folgen,“ sagte Siddhartha, der seit jenen gestrigen Schimpfreden des Knaben vor Jammer zitterte.
+c10.108 | p | „Ein Kind kann nicht allein durch den Wald gehen.
+c10.109 | p | Er wird umkommen.
+c10.110 | p | Wir müssen ein Floß bauen, Vasudeva, um übers Wasser zu kommen.“
+## paragraph 26
+c10.111 | p | „Wir werden ein Floß bauen,“ sagte Vasudeva, „um unser Boot wieder zu holen, das der Junge entführt hat.
+c10.112 | p | Ihn aber solltest du laufen lassen, Freund, er ist kein Kind mehr, er weiß sich zu helfen.
+c10.113 | p | Er sucht den Weg nach der Stadt, und er hat Recht, vergiß das nicht.
+c10.114 | p | Er tut das, was du selbst zu tun versäumt hast.
+c10.115 | p | Er sorgt für sich, er geht seine Bahn.
+c10.116 | p | Ach, Siddhartha, ich sehe dich leiden, aber du leidest Schmerzen, über die man lachen möchte, über die du selbst bald lachen wirst.“
+## paragraph 27
+c10.117 | p | Siddhartha antwortete nicht.
+c10.118 | p | Er hielt schon das Beil in Händen, und begann ein Floß aus Bambus zu machen, und Vasudeva half ihm, die Stämme mit Grasseilen zuzammen zu binden.
+c10.119 | p | Dann fuhren sie hinüber, wurden weit abgetrieben, zogen das Floß am jenseitigen Ufer flußauf.
+## paragraph 28
+c10.120 | p | „Warum hast du das Beil mitgenommen?“ fragte Siddhartha.
+## paragraph 29
+c10.121 | p | Vasudeva sagte: „Es könnte sein, daß das Ruder unsres Bootes verloren gegangen wäre.“
+## paragraph 30
+c10.122 | p | Siddhartha aber wußte, was sein Freund dachte.
+c10.123 | p | Er dachte, der Knabe werde das Ruder weggeworfen oder zerbrochen haben, um sich zu rächen und um sie an der Verfolgung zu hindern.
+c10.124 | p | Und wirklich war kein Ruder mehr im Boote.
+c10.125 | p | Vasudeva wies auf den Boden des Bootes, und sah den Freund mit Lächeln an, als wollte er sagen: „Siehst du nicht, was dein Sohn dir sagen will?
+c10.126 | p | Siehst du nicht, daß er nicht verfolgt sein will?“
+c10.127 | p | Doch sagte er dies nicht mit Worten.
+c10.128 | p | Er machte sich daran, ein neues Ruder zu zimmern.
+c10.129 | p | Siddhartha aber nahm Abschied, um nach dem Entflohenen zu suchen.
+c10.130 | p | Vasudeva hinderte ihn nicht.
+## paragraph 31
+c10.131 | p | Als Siddhartha schon lange im Walde unterwegs war, kam ihm der Gedanke, daß sein Suchen nutzlos sei.
+c10.132 | p | Entweder, so dachte er, war der Knabe längst voraus und schon in der Stadt angelangt, oder, wenn er noch unterwegs sein sollte, würde er vor ihm, dem Verfolgenden, sich verborgen halten.
+c10.133 | p | Da er weiter dachte, fand er auch, daß er selbst nicht in Sorge um seinen Sohn war, daß er im Innersten wußte, er sei weder umgekommen, noch drohe ihm im Walde Gefahr.
+c10.134 | p | Dennoch lief er ohne Rast, nicht mehr, um ihn zu retten, nur aus Verlangen, nur um ihn vielleicht nochmals zu sehen.
+c10.135 | p | Und er lief bis vor die Stadt.
+## paragraph 32
+c10.136 | p | Als er nahe bei der Stadt auf die breite Straße gelangte, blieb er stehen, am Eingang des schönen Lustgartens, der einst Kamala gehört hatte, wo er sie einst, in der Sänfte, zum erstenmal gesehen hatte.
+c10.137 | p | Das Damalige stand in seiner Seele auf, wieder sah er sich dort stehen, jung, ein bärtiger nackter Samana, das Haar voll Staub.
+c10.138 | p | Lange stand Siddhartha und blickte durch das offne Tor in den Garten, Mönche in gelben Kutten sah er unter den schönen Bäumen gehen.
+## paragraph 33
+c10.139 | p | Lange stand er, nachdenkend, Bilder sehend, der Geschichte seines Lebens lauschend.
+c10.140 | p | Lange stand er, blickte nach den Mönchen, sah statt ihrer den jungen Siddhartha, sah die junge Kamala unter den hohen Bäumen gehen.
+c10.141 | p | Deutlich sah er sich, wie er von Kamala bewirtet ward, wie er ihren ersten Kuß empfing, wie er stolz und verächtlich auf sein Brahmanentum zurückblickte, stolz und verlangend sein Weltleben begann.
+c10.142 | p | Er sah Kamaswami, sah die Diener, die Gelage, die Würfelspieler, die Musikanten, sah Kamalas Singvogel im Käfig, lebte dies alles nochmals, atmete Sansara, war nochmals alt und müde, fühlte nochmals den Ekel, fühlte nochmals den Wunsch, sich auszulöschen, genas nochmals am heiligen Om.
+## paragraph 34
+c10.143 | p | Nachdem er lange beim Tor des Gartens gestanden war, sah Siddhartha ein, daß das Verlangen töricht war, das ihn bis zu dieser Stätte getrieben hatte, daß er seinem Sohne nicht helfen konnte, daß er sich nicht an ihn hängen durfte.
+c10.144 | p | Tief fühlte er die Liebe zu dem Entflohenen im Herzen, wie eine Wunde, und fühlte zugleich, daß ihm die Wunde nicht gegeben war, um in ihr zu wühlen, daß sie zur Blüte werden und strahlen müsse.
+## paragraph 35
+c10.145 | p | Daß die Wunde zu dieser Stunde noch nicht blühte, noch nicht strahlte, machte ihn traurig.
+c10.146 | p | An der Stelle des Wunschzieles, das ihn hierher und dem entflohenen Sohne nachgezogen hatte, stand nun Leere.
+c10.147 | p | Traurig setzte er sich nieder, fühlte etwas in seinem Herzen sterben, empfand Leere, sah keine Freude mehr, kein Ziel.
+c10.148 | p | Er saß versunken, und wartete.
+c10.149 | p | Dies hatte er am Flusse gelernt, dies eine: warten, Geduld haben, lauschen.
+c10.150 | p | Und er saß und lauschte, im Staub der Straße, lauschte seinem Herzen, wie es müd und traurig ging, wartete auf eine Stimme.
+c10.151 | p | Manche Stunde kauerte er lauschend, sah keine Bilder mehr, sank in die Leere, ließ sich sinken, ohne einen Weg zu sehen.
+c10.152 | p | Und wenn er die Wunde brennen fühlte, sprach er lautlos das Om, füllte sich mit Om.
+c10.153 | p | Die Mönche im Garten sahen ihn, und da er viele Stunden kauerte, und auf seinen grauen Haaren der Staub sich sammelte, kam einer gegangen und legte zwei Pisangfrüchte vor ihm nieder.
+c10.154 | p | Der Alte sah ihn nicht.
+## paragraph 36
+c10.155 | p | Aus dieser Erstarrung weckte ihn eine Hand, welche seine Schulter berührte.
+c10.156 | p | Alsbald erkannte er diese Berührung, die zarte, schamhafte, und kam zu sich.
+c10.157 | p | Er erhob sich und begrüßte Vasudeva, welcher ihm nachgegangen war.
+c10.158 | p | Und da er in Vasudevas freundliches Gesicht schaute, in die kleinen, wie mit lauter Lächeln ausgefüllten Falten, in die heiteren Augen, da lächelte auch er.
+c10.159 | p | Er sah nun die Pisangfrüchte vor sich liegen, hob sie auf, gab eine dem Fährmann, aß selbst die andere.
+c10.160 | p | Darauf ging er schweigend mit Vasudeva in den Wald zurück, kehrte zur Fähre heim.
+c10.161 | p | Keiner sprach von dem, was heute geschehen war, keiner nannte den Namen des Knaben, keiner sprach von seiner Flucht, keiner sprach von der Wunde.
+c10.162 | p | In der Hütte legte sich Siddhartha auf sein Lager, und da nach einer Weile Vasudeva zu ihm trat, um ihm eine Schale Kokosmilch anzubieten, fand er ihn schon schlafend.

@@ -1,0 +1,345 @@
+# c5  Kamala (Kamala), Zweiter Teil
+# id | block type | German
+c5.001 | dedication | Wilhelm Gundert meinem Vetter in Japan gewidmet
+## paragraph 1
+c5.002 | p | Siddhartha lernte Neues auf jedem Schritt seines Weges, denn die Welt war verwandelt, und sein Herz war bezaubert.
+c5.003 | p | Er sah die Sonne überm Waldgebirge aufgehen und überm fernen Palmenstrande untergehen.
+c5.004 | p | Er sah nachts am Himmel die Sterne geordnet, und den Sichelmond wie ein Boot im Blauen schwimmend.
+c5.005 | p | Er sah Bäume, Sterne, Tiere, Wolken, Regenbogen, Felsen, Kräuter, Blumen, Bach und Fluß, Taublitz im morgendlichen Gesträuch, ferne hohe Berge blau und bleich, Vögel sangen und Bienen, Wind wehte silbern im Reisfelde.
+c5.006 | p | Dies alles, tausendfalt und bunt, war immer dagewesen, immer hatten Sonne und Mond geschienen, immer Flüsse gerauscht und Bienen gesummt, aber es war in den früheren Zeiten für Siddhartha dies alles nichts gewesen als ein flüchtiger und trügerischer Schleier vor seinem Auge, mit Mißtrauen betrachtet, dazu bestimmt, vom Gedanken durchdrungen und vernichtet zu werden, da es nicht Wesen war, da das Wesen jenseits der Sichtbarkeit lag.
+c5.007 | p | Nun aber weilte sein befreites Auge diesseits, es sah und erkannte die Sichtbarkeit, suchte Heimat in dieser Welt, suchte nicht das Wesen, zielte in kein Jenseits.
+c5.008 | p | Schön war die Welt, wenn man sie so betrachtete, so ohne Suchen, so einfach, so kinderhaft.
+c5.009 | p | Schön war Mond und Gestirn, schön war Bach und Ufer, Wald und Fels, Ziege und Goldkäfer, Blume und Schmetterling.
+c5.010 | p | Schön und lieblich war es, so durch die Welt zu gehen, so kindlich, so erwacht, so dem Nahen aufgetan, so ohne Mißtrauen.
+c5.011 | p | Anders brannte die Sonne aufs Haupt, anders kühlte der Waldschatten, anders schmeckte Bach und Zisterne, anders Kürbis und Banane.
+c5.012 | p | Kurz waren die Tage, kurz die Nächte, jede Stunde floh schnell hinweg wie ein Segel auf dem Meere, unterm Segel ein Schiff voll von Schätzen, voll von Freuden.
+c5.013 | p | Siddhartha sah ein Affenvolk im hohen Waldgewölbe wandern, hoch im Geäst, und hörte seinen wilden, gierigen Gesang.
+c5.014 | p | Siddhartha sah einen Schafbock ein Schaf verfolgen und begatten.
+c5.015 | p | Er sah in einem Schilfsee den Hecht im Abendhunger jagen, vor ihm her schnellten angstvoll, flatternd und blitzend die jungen Fische in Scharen aus dem Wasser, Kraft und Leidenschaft duftete dringlich aus den hastigen Wasserwirbeln, die der ungestüm Jagende zog.
+## paragraph 2
+c5.016 | p | All dieses war immer gewesen, und er hatte es nicht gesehen; er war nicht dabei gewesen.
+c5.017 | p | Jetzt war er dabei, er gehörte dazu.
+c5.018 | p | Durch sein Auge lief Licht und Schatten, durch sein Herz lief Stern und Mond.
+## paragraph 3
+c5.019 | p | Siddhartha erinnerte sich unterwegs auch alles dessen, was er im Garten Jetavana erlebt hatte, der Lehre, die er dort gehört, des göttlichen Buddha, des Abschiedes von Govinda, des Gespräches mit dem Erhabenen.
+c5.020 | p | Seiner eigenen Worte, die er zum Erhabenen gesprochen hatte, erinnerte er sich wieder, jedes Wortes, und mit Erstaunen wurde er dessen inne, daß er da Dinge gesagt hatte, die er damals noch gar nicht eigentlich wußte.
+c5.021 | p | Was er zu Gotama gesagt hatte: sein, des Buddha, Schatz und Geheimnis sei nicht die Lehre, sondern das Unaussprechliche und nicht Lehrbare, das er einst zur Stunde seiner Erleuchtung erlebt habe – dies war es ja eben, was zu erleben er jetzt auszog, was zu erleben er jetzt begann.
+c5.022 | p | Sich selbst mußte er jetzt erleben.
+c5.023 | p | Wohl hatte er schon lange gewußt, daß sein Selbst Atman sei, vom selben ewigen Wesen wie Brahman.
+c5.024 | p | Aber nie hatte er dies Selbst wirklich gefunden, weil er es mit dem Netz des Gedankens hatte fangen wollen.
+c5.025 | p | War auch gewiß der Körper nicht das Selbst, und nicht das Spiel der Sinne, so war es doch auch das Denken nicht, nicht der Verstand, nicht die erlernte Weisheit, nicht die erlernte Kunst, Schlüsse zu ziehen und aus schon Gedachtem neue Gedanken zu spinnen.
+c5.026 | p | Nein, auch diese Gedankenwelt war noch diesseits, und es führte zu keinem Ziele, wenn man das zufällige Ich der Sinne tötete, dafür aber das zufällige Ich der Gedanken und Gelehrsamkeiten mästete.
+c5.027 | p | Beide, die Gedanken wie die Sinne, waren hübsche Dinge, hinter beiden lag der letzte Sinn verborgen, beide galt es zu hören, mit beiden zu spielen, beide weder zu verachten noch zu überschätzen, aus beiden die geheimen Stimmen des Innersten zu erlauschen.
+c5.028 | p | Nach nichts wollte er trachten, als wonach die Stimme ihm zu trachten beföhle, bei nichts verweilen, als wo die Stimme es riete.
+c5.029 | p | Warum war Gotama einst, in der Stunde der Stunden, unter dem Bo-Baume niedergesessen, wo die Erleuchtung ihn traf?
+c5.030 | p | Er hatte eine Stimme gehört, eine Stimme im eigenen Herzen, die ihm befahl, unter diesem Baume Rast zu suchen, und er hatte nicht Kasteiung, Opfer, Bad oder Gebet, nicht Essen noch Trinken, nicht Schlaf noch Traum vorgezogen, er hatte der Stimme gehorcht.
+c5.031 | p | So zu gehorchen, nicht äußerm Befehl, nur der Stimme, so bereit zu sein, das war gut, das war notwendig, nichts anderes war notwendig.
+## paragraph 4
+c5.032 | p | In der Nacht, da er in der strohernen Hütte eines Fährmanns am Flusse schlief, hatte Siddhartha einen Traum: Govinda stand vor ihm, in einem gelben Asketengewand.
+c5.033 | p | Traurig sah Govinda aus, traurig fragte er: Warum hast du mich verlassen?
+c5.034 | p | Da umarmte er Govinda, schlang seine Arme um ihn, und indem er ihn an seine Brust zog und küßte, war es nicht Govinda mehr, sondern ein Weib, und aus des Weibes Gewand quoll eine volle Brust, an der lag Siddhartha und trank, süß und stark schmeckte die Milch dieser Brust.
+c5.035 | p | Sie schmeckte nach Weib und Mann, nach Sonne und Wald, nach Tier und Blume, nach jeder Frucht, nach jeder Lust.
+c5.036 | p | Sie machte trunken und bewußtlos. –
+c5.037 | p | Als Siddhartha erwachte, schimmerte der bleiche Fluß durch die Tür der Hütte, und im Walde klang tief und wohllaut ein dunkler Eulenruf.
+## paragraph 5
+c5.038 | p | Als der Tag begann, bat Siddhartha seinen Gastgeber, den Fährmann, ihn über den Fluß zu setzen.
+c5.039 | p | Der Fährmann setzte ihn auf seinem Bambusfloß über den Fluß, rötlich schimmerte im Morgenschein das breite Wasser.
+## paragraph 6
+c5.040 | p | „Das ist ein schöner Fluß,“ sagte er zu seinem Begleiter.
+## paragraph 7
+c5.041 | p | „Ja,“ sagte der Fährmann, „ein sehr schöner Fluß, ich liebe ihn über alles.
+c5.042 | p | Oft habe ich ihm zugehört, oft in seine Augen gesehen, und immer habe ich von ihm gelernt.
+c5.043 | p | Man kann viel von einem Flusse lernen.“
+## paragraph 8
+c5.044 | p | „Ich danke dir, mein Wohltäter,“ sprach Siddhartha, da er ans andere Ufer stieg.
+c5.045 | p | „Kein Gastgeschenk habe ich dir zu geben, Lieber, und keinen Lohn zu geben.
+c5.046 | p | Ein Heimatloser bin ich, ein Brahmanensohn und Samana.“
+## paragraph 9
+c5.047 | p | „Ich sah es wohl,“ sprach der Fährmann, „und ich habe keinen Lohn vor dir erwartet, und kein Gastgeschenk.
+c5.048 | p | Du wirst mir das Geschenk ein anderes Mal geben.“
+## paragraph 10
+c5.049 | p | „Glaubst du?“ sagte Siddhartha lustig.
+## paragraph 11
+c5.050 | p | „Gewiß.
+c5.051 | p | Auch das habe ich vom Flusse gelernt: alles kommt wieder!
+c5.052 | p | Auch du, Samana, wirst wieder kommen.
+c5.053 | p | Nun lebe wohl!
+c5.054 | p | Möge deine Freundschaft mein Lohn sein.
+c5.055 | p | Mögest du meiner gedenken, wenn du den Göttern opferst.“
+## paragraph 12
+c5.056 | p | Lächelnd schieden sie voneinander.
+c5.057 | p | Lächelnd freute sich Siddhartha über die Freundschaft und Freundlichkeit des Fährmanns.
+c5.058 | p | „Wie Govinda ist er,“ dachte er lächelnd, „alle, die ich auf meinem Wege antreffe, sind wie Govinda.
+c5.059 | p | Alle sind dankbar, obwohl sie selbst Anspruch auf Dank hätten.
+c5.060 | p | Alle sind unterwürfig, alle mögen gern Freund sein, gern gehorchen, wenig denken.
+c5.061 | p | Kinder sind die Menschen.“
+## paragraph 13
+c5.062 | p | Um die Mittagszeit kam er durch ein Dorf.
+c5.063 | p | Vor den Lehmhütten wälzten sich Kinder auf der Gasse, spielten mit Kürbiskernen und Muscheln, schrien und balgten sich, flohen aber alle scheu vor dem fremden Samana.
+c5.064 | p | Am Ende des Dorfes führte der Weg durch einen Bach, und am Rande des Baches kniete ein junges Weib und wusch Kleider.
+c5.065 | p | Als Siddhartha sie grüßte, hob sie den Kopf, und blickte mit Lächeln zu ihm auf, daß er das Weiße in ihrem Auge blitzen sah.
+c5.066 | p | Er rief einen Segensspruch hinüber, wie er unter Reisenden üblich ist, und fragte, wie weit der Weg bis zur großen Stadt noch sei.
+c5.067 | p | Da stand sie auf und trat zu ihm her, schön schimmerte ihr feuchter Mund im jungen Gesicht.
+c5.068 | p | Sie tauschte Scherzreden mit ihm, fragte, ob er schon gegessen habe, und ob es wahr sei, daß die Samanas nachts allein im Walde schliefen und keine Frauen bei sich haben dürfen.
+c5.069 | p | Dabei setzte sie ihren linken Fuß auf seinen rechten und machte eine Bewegung, wie die Frau sie macht, wenn sie den Mann zu jener Art des Liebesgenusses auffordert, welchen die Lehrbücher „das Baumbesteigen“ nennen.
+c5.070 | p | Siddhartha fühlte sein Blut erwarmen, und da sein Traum ihm in diesem Augenblick wieder einfiel, bückte er sich ein wenig zu dem Weibe herab und küßte mit den Lippen die braune Spitze ihrer Brust.
+c5.071 | p | Aufschauend sah er ihr Gesicht voll Verlangen lächeln und die verkleinerten Augen in Sehnsucht flehen.
+## paragraph 14
+c5.072 | p | Auch Siddhartha fühlte Sehnsucht und den Quell des Geschlechts sich bewegen; da er aber noch nie ein Weib berührt hatte, zögerte er einen Augenblick, während seine Hände schon bereit waren, nach ihr zu greifen.
+c5.073 | p | Und in diesem Augenblick hörte er, erschauernd, die Stimme seines Innern, und die Stimme sagte Nein.
+c5.074 | p | Da wich vom lächelnden Gesicht der jungen Frau aller Zauber, er sah nichts mehr als den feuchten Blick eines brünstigen Tierweibchens.
+c5.075 | p | Freundlich streichelte er ihre Wange, wandte sich von ihr und verschwand vor der Enttäuschten leichtfüßig in das Bambusgehölze.
+## paragraph 15
+c5.076 | p | An diesem Tage erreichte er vor Abend eine große Stadt, und freute sich, denn er begehrte nach Menschen.
+c5.077 | p | Lange hatte er in den Wäldern gelebt, und die stroherne Hütte des Fährmanns, in welcher er diese Nacht geschlafen hatte, war seit langer Zeit das erste Dach, das er über sich gehabt hatte.
+## paragraph 16
+c5.078 | p | Vor der Stadt, bei einem schönen umzäunten Haine, begegnete dem Wandernden ein kleiner Troß von Dienern und Dienerinnen, mit Körben beladen.
+c5.079 | p | Inmitten in einer geschmückten Sänfte, von Vieren getragen, saß auf roten Kissen unter einem bunten Sonnendach eine Frau, die Herrin.
+c5.080 | p | Siddhartha blieb beim Eingang des Lusthaines stehen und sah dem Aufzuge zu, sah die Diener, die Mägde, die Körbe, sah die Sänfte, und sah in der Sänfte die Dame.
+c5.081 | p | Unter hochgetürmten schwarzen Haaren sah er ein sehr helles, sehr zartes, sehr kluges Gesicht, hellroten Mund wie eine frisch aufgebrochene Feige, Augenbrauen gepflegt und gemalt in hohen Bogen, dunkle Augen klug und wachsam, lichten hohen Hals aus grün und goldenem Oberkleide steigend, ruhende helle Hände lang und schmal mit breiten Goldreifen über den Gelenken.
+## paragraph 17
+c5.082 | p | Siddhartha sah, wie schön sie war, und sein Herz lachte.
+c5.083 | p | Tief verneigte er sich, als die Sänfte nahe kam, und sich wieder aufrichtend blickte er in das helle holde Gesicht, las einen Augenblick in den klugen hochüberwölbten Augen, atmete einen Hauch von Duft, den er nicht kannte.
+c5.084 | p | Lächelnd nickte die schöne Frau, einen Augenblick, und verschwand im Hain, und hinter ihr die Diener.
+## paragraph 18
+c5.085 | p | So betrete ich diese Stadt, dachte Siddhartha, unter einem holden Zeichen.
+c5.086 | p | Es zog ihn, sogleich in den Hain zu treten, doch bedachte er sich, und nun erst ward ihm bewußt, wie ihn die Diener und Mägde am Eingang betrachtet hatten, wie verächtlich, wie mißtrauisch, wie abweisend.
+## paragraph 19
+c5.087 | p | Noch bin ich ein Samana, dachte er, noch immer, ein Asket und Bettler.
+c5.088 | p | Nicht so werde ich bleiben dürfen, nicht so in den Hain treten.
+c5.089 | p | Und er lachte.
+## paragraph 20
+c5.090 | p | Den nächsten Menschen, der des Weges kam, fragte er nach dem Hain und nach dem Namen dieser Frau, und erfuhr, daß dies der Hain der Kamala war, der berühmten Kurtisane, und daß sie außer dem Haine ein Haus in der Stadt besaß.
+## paragraph 21
+c5.091 | p | Dann betrat er die Stadt.
+c5.092 | p | Er hatte nun ein Ziel.
+## paragraph 22
+c5.093 | p | Sein Ziel verfolgend, ließ er sich von der Stadt einschlürfen, trieb im Strom der Gassen, stand auf Plätzen still, ruhte auf Steintreppen am Flusse aus.
+c5.094 | p | Gegen den Abend befreundete er sich mit einem Barbiergehilfen, den er im Schatten eines Gewölbes hatte arbeiten sehen, den er betend in einem Tempel Vishnus wiederfand, dem er von den Geschichten Vishnu’s und der Lakschmi erzählte.
+c5.095 | p | Bei den Booten am Flusse schlief er die Nacht, und früh am Morgen, ehe die ersten Kunden in seinen Laden kamen, ließ er sich von dem Barbiergehilfen den Bart rasieren und das Haar beschneiden, das Haar kämmen und mit feinem Öle salben.
+c5.096 | p | Dann ging er im Flusse baden.
+## paragraph 23
+c5.097 | p | Als am Spätnachmittag die schöne Kamala in der Sänfte sich ihrem Haine näherte, stand am Eingang Siddhartha, verbeugte sich und empfing den Gruß der Kurtisane.
+c5.098 | p | Demjenigen Diener aber, der zuletzt im Zuge ging, winkte er und bat ihn, der Herrin zu melden, daß ein junger Brahmane mit ihr zu sprechen begehre.
+c5.099 | p | Nach einer Weile kam der Diener zurück, forderte den Wartenden auf, ihm zu folgen, führte den ihm Folgenden schweigend in einen Pavillon, wo Kamala auf einem Ruhebette lag, und ließ ihn bei ihr allein.
+## paragraph 24
+c5.100 | p | „Bist du nicht gestern schon da draußen gestanden und hast mich begrüßt?“ fragte Kamala.
+## paragraph 25
+c5.101 | p | „Wohl habe ich gestern schon dich gesehen und begrüßt.“
+## paragraph 26
+c5.102 | p | „Aber trugst du nicht gestern einen Bart, und lange Haare, und Staub in den Haaren?“
+## paragraph 27
+c5.103 | p | „Wohl hast du beobachtet, alles hast du gesehen.
+c5.104 | p | Du hast Siddhartha gesehen, den Brahmanensohn, welcher seine Heimat verlassen hat, um ein Samana zu werden, und drei Jahre lang ein Samana gewesen ist.
+c5.105 | p | Nun aber habe ich jenen Pfad verlassen, und kam in diese Stadt, und die erste, die mir noch vor dem Betreten der Stadt begegnete, warst du.
+c5.106 | p | Dies zu sagen, bin ich zu dir gekommen, o Kamala!
+c5.107 | p | Du bist die erste Frau, zu welcher Siddhartha anders als mit niedergeschlagenen Augen redet.
+c5.108 | p | Nie mehr will ich meine Augen niederschlagen, wenn eine schöne Frau mir begegnet.“
+## paragraph 28
+c5.109 | p | Kamala lächelte und spielte mit ihrem Fächer aus Pfauenfedern.
+c5.110 | p | Und fragte: „Und nur um mir dies zu sagen, ist Siddhartha zu mir gekommen?“
+## paragraph 29
+c5.111 | p | „Um dir dies zu sagen, und um dir zu danken, daß du so schön bist.
+c5.112 | p | Und wenn es dir nicht mißfällt, Kamala, möchte ich dich bitten, meine Freundin und Lehrerin zu sein, denn ich weiß noch nichts von der Kunst, in welcher du Meisterin bist.“
+## paragraph 30
+c5.113 | p | Da lachte Kamala laut.
+## paragraph 31
+c5.114 | p | „Nie ist mir das geschehen, Freund, daß ein Samana aus dem Walde zu mir kam und von mir lernen wollte!
+c5.115 | p | Nie ist mir das geschehen, daß ein Samana mit langen Haaren und in einem alten zerrissenen Schamtuche zu mir kam!
+c5.116 | p | Viele Jünglinge kommen zu mir, und auch Brahmanensöhne sind darunter, aber sie kommen in schönen Kleidern, sie kommen in feinen Schuhen, sie haben Wohlgeruch im Haar und Geld in den Beuteln.
+c5.117 | p | So, du Samana, sind die Jünglinge beschaffen, welche zu mir kommen.“
+## paragraph 32
+c5.118 | p | Sprach Siddhartha: „Schon fange ich an, von dir zu lernen.
+c5.119 | p | Auch gestern schon habe ich gelernt.
+c5.120 | p | Schon habe ich den Bart abgelegt, habe das Haar gekämmt, habe Öl im Haare.
+c5.121 | p | Weniges ist, das mir noch fehlt, du Vortreffliche: feine Kleider, feine Schuhe, Geld im Beutel.
+c5.122 | p | Wisse, Schwereres hat Siddhartha sich vorgenommen, als solche Kleinigkeiten sind, und hat es erreicht.
+c5.123 | p | Wie sollte ich nicht erreichen, was ich gestern mir vorgenommen habe: dein Freund zu sein und die Freuden der Liebe von dir zu lernen!
+c5.124 | p | Du wirst mich gelehrig sehen, Kamala, Schwereres habe ich gelernt, als was du mich lehren sollst.
+c5.125 | p | Und nun also: Siddhartha genügt dir nicht, so wie er ist, mit Öl im Haar, aber ohne Kleider, ohne Schuhe, ohne Geld?“
+## paragraph 33
+c5.126 | p | Lachend rief Kamala: „Nein, Werter, er genügt noch nicht.
+c5.127 | p | Kleider muß er haben, hübsche Kleider, und Schuhe, hübsche Schuhe, und viel Geld im Beutel, und Geschenke für Kamala.
+c5.128 | p | Weißt du es nun, Samana aus dem Walde?
+c5.129 | p | Hast du es dir gemerkt?“
+## paragraph 34
+c5.130 | p | „Wohl habe ich es mir gemerkt,“ rief Siddhartha.
+c5.131 | p | „Wie sollte ich mir nicht merken, was aus einem solchen Munde kommt!
+c5.132 | p | Dein Mund ist wie eine frisch aufgebrochene Feige, Kamala.
+c5.133 | p | Auch mein Mund ist rot und frisch, er wird zu deinem passen, du wirst sehen. –
+c5.134 | p | Aber sage, schöne Kamala, hast du gar keine Furcht vor dem Samana aus dem Walde, der gekommen ist, um Liebe zu lernen?“
+## paragraph 35
+c5.135 | p | „Warum sollte ich denn Furcht vor einem Samana haben, einem dummen Samana aus dem Walde, der von den Schakalen kommt und noch gar nicht weiß, was Frauen sind?“
+## paragraph 36
+c5.136 | p | „O, er ist stark, der Samana, und er fürchtet nichts.
+c5.137 | p | Er könnte dich zwingen, schönes Mädchen.
+c5.138 | p | Er könnte dich rauben.
+c5.139 | p | Er könnte dir weh tun.“
+## paragraph 37
+c5.140 | p | „Nein, Samana, das fürchte ich nicht.
+c5.141 | p | Hat je ein Samana oder ein Brahmane gefürchtet, Einer könnte kommen und ihn packen und ihm seine Gelehrsamkeit, und seine Frömmigkeit, und seinen Tiefsinn rauben?
+c5.142 | p | Nein, denn die gehören ihm zu eigen und er gibt davon nur, was er geben will und wem er geben will.
+c5.143 | p | So ist es, genau ebenso ist es auch mit Kamala, und mit den Freuden der Liebe.
+c5.144 | p | Schön und rot ist Kamalas Mund, aber versuche, ihn gegen Kamalas Willen zu küssen, und nicht einen Tropfen Süßigkeit wirst du von ihm haben, der so viel Süßes zu geben versteht!
+c5.145 | p | Du bist gelehrig, Siddhartha, so lerne auch dies: Liebe kann man erbetteln, erkaufen, geschenkt bekommen, auf der Gasse finden, aber rauben kann man sie nicht.
+c5.146 | p | Da hast du dir einen falschen Weg ausgedacht.
+c5.147 | p | Nein, schade wäre es, wenn ein hübscher Jüngling wie du es so falsch angreifen wollte.“
+## paragraph 38
+c5.148 | p | Siddhartha verneigte sich lächelnd.
+c5.149 | p | „Schade wäre es, Kamala, wie sehr hast du recht!
+c5.150 | p | Überaus schade wäre es.
+c5.151 | p | Nein, von deinem Munde soll mir kein Tropfen Süßigkeit verloren gehen, noch dir von dem meinen!
+c5.152 | p | Es bleibt also dabei: Siddhartha wird wiederkommen, wenn er hat, was ihm noch fehlt: Kleider, Schuhe, Geld.
+c5.153 | p | Aber sprich, holde Kamala, kannst du mir nicht noch einen kleinen Rat geben?“
+## paragraph 39
+c5.154 | p | „Einen Rat?
+c5.155 | p | Warum nicht?
+c5.156 | p | Wer wollte nicht gerne einem armen, unwissenden Samana, der von den Schakalen aus dem Walde kommt, einen Rat geben?“
+## paragraph 40
+c5.157 | p | „Liebe Kamala, so rate mir wohin soll ich gehen, daß ich am raschesten jene drei Dinge finde?“
+## paragraph 41
+c5.158 | p | „Freund, das möchten viele wissen.
+c5.159 | p | Du mußt tun, was du gelernt hast, und dir dafür Geld geben lassen, und Kleider, und Schuhe.
+c5.160 | p | Anders kommt ein Armer nicht zu Geld.
+c5.161 | p | Was kannst du denn?“
+## paragraph 42
+c5.162 | p | „Ich kann denken.
+c5.163 | p | Ich kann warten.
+c5.164 | p | Ich kann fasten.“
+## paragraph 43
+c5.165 | p | „Nichts sonst?“
+## paragraph 44
+c5.166 | p | „Nichts.
+c5.167 | p | Doch, ich kann auch dichten.
+c5.168 | p | Willst du mir für ein Gedicht einen Kuß geben?“
+## paragraph 45
+c5.169 | p | „Das will ich tun, wenn dein Gedicht mir gefällt.
+c5.170 | p | Wie heißt es denn?“
+## paragraph 46
+c5.171 | p | Siddhartha sprach, nachdem er sich einen Augenblick besonnen hatte, diese Verse:
+## paragraph 47
+c5.172 | p | In ihren schattigen Hain trat die schöne Kamala,
+## paragraph 48
+c5.173 | p | An Haines Eingang stand der braune Samana.
+## paragraph 49
+c5.174 | p | Tief, da er die Lotusblüte erblickte,
+## paragraph 50
+c5.175 | p | Beugte sich jener, lächelnd dankte Kamala.
+## paragraph 51
+c5.176 | p | Lieblicher, dachte der Jüngling, als Göttern zu opfern,
+## paragraph 52
+c5.177 | p | Lieblicher ist es zu opfern der schönen Kamala.
+## paragraph 53
+c5.178 | p | Laut klatschte Kamala in die Hände, daß die goldenen Armringe klangen.
+## paragraph 54
+c5.179 | p | „Schön sind deine Verse, brauner Samana, und wahrlich, ich verliere nichts, wenn ich dir einen Kuß für sie gebe.“
+## paragraph 55
+c5.180 | p | Sie zog ihn mit den Augen zu sich, er beugte sein Gesicht auf ihres, und legte seinen Mund auf den Mund, der wie eine frisch aufgebrochene Feige war.
+c5.181 | p | Lange küßte ihn Kamala, und mit tiefem Erstaunen fühlte Siddhartha, wie sie ihn lehrte, wie sie weise war, wie sie ihn beherrschte, ihn zurückwies, ihn lockte, und wie hinter diesem ersten eine lange, eine wohlgeordnete, wohlerprobte Reihe von Küssen stand, jeder vom andern verschieden, die ihn noch erwarteten.
+c5.182 | p | Tief atmend blieb er stehen, und war in diesem Augenblick wie ein Kind erstaunt über die Fülle des Wissens und Lernenswerten, die sich vor seinen Augen erschloß.
+## paragraph 56
+c5.183 | p | „Sehr schön sind deine Verse,“ rief Kamala, „wenn ich reich wäre, gäbe ich dir Goldstücke dafür.
+c5.184 | p | Aber schwer wird es dir werden, mit Versen so viel Geld zu erwerben, wie du brauchst.
+c5.185 | p | Denn du brauchst viel Geld, wenn du Kamalas Freund sein willst.“
+## paragraph 57
+c5.186 | p | „Wie kannst du küssen, Kamala!“ stammelte Siddhartha.
+## paragraph 58
+c5.187 | p | „Ja, das kann ich schon, darum fehlt es mir auch nicht an Kleidern, Schuhen, Armbändern und allen schönen Dingen.
+c5.188 | p | Aber was wird aus dir werden?
+c5.189 | p | Kannst du nichts als denken, fasten, dichten?“
+## paragraph 59
+c5.190 | p | „Ich kann auch die Opferlieder,“ sagte Siddhartha, „aber ich will sie nicht mehr singen.
+c5.191 | p | Ich kann auch Zaubersprüche, aber ich will sie nicht mehr sprechen.
+c5.192 | p | Ich habe die Schriften gelesen – „
+## paragraph 60
+c5.193 | p | „Halt,“ unterbrach ihn Kamala.
+c5.194 | p | „Du kannst lesen?
+c5.195 | p | Und schreiben?“
+## paragraph 61
+c5.196 | p | „Gewiß kann ich das.
+c5.197 | p | Manche können das.“
+## paragraph 62
+c5.198 | p | „Die meisten können es nicht.
+c5.199 | p | Auch ich kann es nicht.
+c5.200 | p | Es ist sehr gut, daß du lesen und schreiben kannst, sehr gut.
+c5.201 | p | Auch die Zaubersprüche wirst du noch brauchen können.“
+## paragraph 63
+c5.202 | p | In diesem Augenblick kam eine Dienerin gelaufen und flüsterte der Herrin eine Nachricht ins Ohr.
+## paragraph 64
+c5.203 | p | „Ich bekomme Besuch,“ rief Kamala.
+c5.204 | p | „Eile und verschwinde, Siddhartha, niemand darf dich hier sehen, das merke dir!
+c5.205 | p | Morgen sehe ich dich wieder.“
+## paragraph 65
+c5.206 | p | Der Magd aber befahl sie, dem frommen Brahmanen ein weißes Obergewand zu geben.
+c5.207 | p | Ohne zu wissen, wie ihm geschah, sah sich Siddhartha von der Magd hinweggezogen, auf Umwegen in ein Gartenhaus gebracht, mit einem Oberkleid beschenkt, ins Gebüsch geführt und dringlich ermahnt, sich alsbald ungesehen aus dem Hain zu verlieren.
+## paragraph 66
+c5.208 | p | Zufrieden tat er, wie ihm geheißen war.
+c5.209 | p | Des Waldes gewohnt, brachte er sich lautlos aus dem Hain und über die Hecke.
+c5.210 | p | Zufrieden kehrte er in die Stadt zurück, das zusammengerollte Kleid unterm Arme tragend.
+c5.211 | p | In einer Herberge, wo Reisende einkehrten, stellte er sich an die Tür, bat schweigend um Essen, nahm schweigend ein Stück Reiskuchen an.
+c5.212 | p | Vielleicht schon morgen, dachte er, werde ich niemand mehr um Essen bitten.
+## paragraph 67
+c5.213 | p | Stolz flammte plötzlich in ihm auf.
+c5.214 | p | Er war kein Samana mehr, nicht mehr stand es ihm an, zu betteln.
+c5.215 | p | Er gab den Reiskuchen einem Hunde und blieb ohne Speise.
+## paragraph 68
+c5.216 | p | „Einfach ist das Leben, das man in der Welt hier führt,“ dachte Siddhartha.
+c5.217 | p | „Es hat keine Schwierigkeiten.
+c5.218 | p | Schwer war alles, mühsam und am Ende hoffnungslos, als ich noch Samana war.
+c5.219 | p | Nun ist alles leicht, leicht wie der Unterricht im Küssen, den mir Kamala gibt.
+c5.220 | p | Ich brauche Kleider und Geld, sonst nichts, das sind kleine nahe Ziele, sie stören einem nicht den Schlaf.“
+## paragraph 69
+c5.221 | p | Längst hatte er das Stadthaus Kamalas erkundet, dort fand er sich am andern Tage ein.
+## paragraph 70
+c5.222 | p | „Es geht gut,“ rief sie ihm entgegen.
+c5.223 | p | „Du wirst bei Kamaswami erwartet, er ist der reichste Kaufmann dieser Stadt.
+c5.224 | p | Wenn du ihm gefällst, wird er dich in Dienst nehmen.
+c5.225 | p | Sei klug, brauner Samana.
+c5.226 | p | Ich habe ihm durch andre von dir erzählen lassen.
+c5.227 | p | Sei freundlich gegen ihn, er ist sehr mächtig.
+c5.228 | p | Aber sei nicht zu bescheiden!
+c5.229 | p | Ich will nicht, daß du sein Diener wirst, du sollst seinesgleichen werden, sonst bin ich nicht mit dir zufrieden.
+c5.230 | p | Kamaswami fängt an, alt und bequem zu werden.
+c5.231 | p | Gefällst du ihm, so wird er dir viel anvertrauen.“
+## paragraph 71
+c5.232 | p | Siddhartha dankte ihr und lachte, und da sie erfuhr, er habe gestern und heute nichts gegessen, ließ sie Brot und Früchte bringen und bewirtete ihn.
+## paragraph 72
+c5.233 | p | „Du hast Glück gehabt,“ sagte sie beim Abschied, „eine Tür um die andre tut sich dir auf.
+c5.234 | p | Wie kommt das wohl?
+c5.235 | p | Hast du einen Zauber?“
+## paragraph 73
+c5.236 | p | Siddhartha sagte: „Gestern erzählte ich dir, ich verstünde zu denken, zu warten und zu fasten, du aber fandest, das sei zu nichts nütze.
+c5.237 | p | Es ist aber zu vielem nütze, Kamala, du wirst es sehen.
+c5.238 | p | Du wirst sehen, daß die dummen Samanas im Walde viel Hübsches lernen und können, das Ihr nicht könnet.
+c5.239 | p | Vorgestern war ich noch ein struppiger Bettler, gestern habe ich schon Kamala geküßt, und bald werde ich ein Kaufmann sein und Geld haben und all diese Dinge, auf die du Wert legst.“
+## paragraph 74
+c5.240 | p | „Nun ja,“ gab sie zu.
+c5.241 | p | „Aber wie stünde es mit dir ohne mich?
+c5.242 | p | Was wärest du, wenn Kamala dir nicht hülfe?“
+## paragraph 75
+c5.243 | p | „Liebe Kamala,“ sagte Siddhartha und richtete sich hoch auf, „als ich zu dir in deinen Hain kam, tat ich den ersten Schritt.
+c5.244 | p | Es war mein Vorsatz, bei dieser schönsten Frau die Liebe zu lernen.
+c5.245 | p | Von jenem Augenblick an, da ich den Vorsatz faßte, wußte ich auch, daß ich ihn ausführen werde.
+c5.246 | p | Ich wußte, daß du mir helfen würdest, bei deinem ersten Blick am Eingang des Haines wußte ich es schon.“
+## paragraph 76
+c5.247 | p | „Wenn ich aber nicht gewollt hätte?“
+## paragraph 77
+c5.248 | p | „Du hast gewollt.
+c5.249 | p | Sieh, Kamala: Wenn du einen Stein ins Wasser wirfst, so eilt er auf dem schnellsten Wege zum Grunde des Wassers.
+c5.250 | p | So ist es, wenn Siddhartha ein Ziel, einen Vorsatz hat.
+c5.251 | p | Siddhartha tut nichts, er wartet, er denkt, er fastet, aber er geht durch die Dinge der Welt hindurch wie der Stein durchs Wasser, ohne etwas zu tun, ohne sich zu rühren; er wird gezogen, er läßt sich fallen.
+c5.252 | p | Sein Ziel zieht ihn an sich, denn er läßt nichts in seine Seele ein, was dem Ziel widerstreben könnte.
+c5.253 | p | Das ist es, was Siddhartha bei den Samanas gelernt hat.
+c5.254 | p | Es ist das, was die Toren Zauber nennen und wovon sie meinen, es werde durch die Dämonen bewirkt.
+c5.255 | p | Nichts wird von Dämonen bewirkt, es gibt keine Dämonen.
+c5.256 | p | Jeder kann zaubern, jeder kann seine Ziele erreichen, wenn er denken kann, wenn er warten kann, wenn er fasten kann.“
+## paragraph 78
+c5.257 | p | Kamala hörte ihm zu.
+c5.258 | p | Sie liebte seine Stimme, sie liebte den Blick seiner Augen.
+## paragraph 79
+c5.259 | p | „Vielleicht ist es so,“ sagte sie leise, „wie du sprichst, Freund.
+c5.260 | p | Vielleicht ist es aber auch so, daß Siddhartha ein hübscher Mann ist, daß sein Blick den Frauen gefällt, daß darum das Glück ihm entgegenkommt.“
+## paragraph 80
+c5.261 | p | Mit einem Kuß nahm Siddhartha Abschied.
+c5.262 | p | „Möge es so sein, meine Lehrerin.
+c5.263 | p | Möge immer mein Blick dir gefallen, möge immer von dir mir Glück entgegenkommen!“

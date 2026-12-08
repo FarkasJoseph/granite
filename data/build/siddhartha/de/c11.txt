@@ -1,0 +1,113 @@
+# c11  Om (Om), Zweiter Teil
+# id | block type | German
+## paragraph 1
+c11.001 | p | Lange noch brannte die Wunde.
+c11.002 | p | Manchen Reisenden mußte Siddhartha über den Fluß setzen, der einen Sohn oder eine Tochter bei sich hatte, und keinen von ihnen sah er, ohne daß er ihn beneidete, ohne daß er dachte: „So viele, so viel Tausende besitzen dies holdeste Glück – warum ich nicht?
+c11.003 | p | Auch böse Menschen, auch Diebe, und Räuber haben Kinder, und lieben sie, und werden von ihnen geliebt, nur ich nicht.“
+c11.004 | p | So einfach, so ohne Verstand dachte er nun, so ähnlich war er den Kindermenschen geworden.
+## paragraph 2
+c11.005 | p | Anders sah er jetzt die Menschen an als früher, weniger klug, weniger stolz, dafür wärmer, dafür neugieriger, beteiligter.
+c11.006 | p | Wenn er Reisende der gewöhnlichen Art übersetzte, Kindermenschen, Geschäftsleute, Krieger, Weibervolk, so erschienen diese Leute ihm nicht fremd wie einst: er verstand sie, er verstand und teilte ihr nicht von Gedanken und Einsichten, sondern einzig von Trieben und Wünschen geleitetes Leben, er fühlte sich wie sie.
+c11.007 | p | Obwohl er nahe der Vollendung war, und an seiner letzten Wunde trug, schien ihm doch, diese Kindermenschen seien seine Brüder, ihre Eitelkeiten, Begehrlichkeiten und Lächerlichkeiten verloren das Lächerliche für ihn, wurden begreiflich, wurden liebenswert, wurden ihm sogar verehrungswürdig.
+c11.008 | p | Die blinde Liebe einer Mutter zu ihrem Kind, den dummen, blinden Stolz eines eingebildeten Vaters auf sein einziges Söhnlein, das blinde, wilde Streben nach Schmuck und nach bewundernden Männeraugen bei einem jungen, eitlen Weibe, alle diese Triebe, alle diese Kindereien, alle diese einfachen, törichten, aber ungeheuer starken, stark lebenden, stark sich durchsetzenden Triebe und Begehrlichkeiten waren für Siddhartha jetzt keine Kindereien mehr, er sah um ihretwillen die Menschen leben, sah sie um ihretwillen Unendliches leisten, Reisen tun, Kriege führen, Unendliches leiden, Unendliches ertragen, und er konnte sie dafür lieben, er sah das Leben, das Lebendige, das Unzerstörbare, das Brahman in jeder ihrer Leidenschaften, jeder ihrer Taten.
+c11.009 | p | Liebenswert und bewundernswert waren diese Menschen in ihrer blinden Treue, ihrer blinden Stärke und Zähigkeit.
+c11.010 | p | Nichts fehlte ihnen, nichts hatte der Wissende und Denker vor ihnen voraus als eine einzige Kleinigkeit, eine einzige winzig kleine Sache: das Bewußtsein, den bewußten Gedanken der Einheit alles Lebens.
+c11.011 | p | Und Siddhartha zweifelte sogar zu mancher Stunde, ob dies Wissen, dieser Gedanke so sehr hoch zu werten, ob nicht auch er vielleicht eine Kinderei der Denkmenschen, der Denk-Kindermenschen sein möchte.
+c11.012 | p | In allem andern waren die Weltmenschen dem Weisen ebenbürtig, waren ihm oft weit überlegen, wie ja auch Tiere in ihrem zähen, unbeirrten Tun des Notwendigen in manchen Augenblicken den Menschen überlegen scheinen können.
+## paragraph 3
+c11.013 | p | Langsam blühte, langsam reifte in Siddhartha die Erkenntnis, das Wissen darum, was eigentlich Weisheit sei, was seines langen Suchens Ziel sei.
+c11.014 | p | Es war nichts als eine Bereitschaft der Seele, eine Fähigkeit, eine geheime Kunst, jeden Augenblick, mitten im Leben, den Gedanken der Einheit denken, die Einheit fühlen und einatmen zu können.
+c11.015 | p | Langsam blühte dies in ihm auf, strahlte ihm aus Vasudevas altem Kindergesicht wider: Harmonie, Wissen um die ewige Vollkommenheit der Welt, Lächeln, Einheit.
+## paragraph 4
+c11.016 | p | Die Wunde aber brannte noch, sehnlich und bitter gedachte Siddhartha seines Sohnes, pflegte seine Liebe und Zärtlichkeit im Herzen, ließ den Schmerz an sich fressen, beging alle Torheiten der Liebe.
+c11.017 | p | Nicht von selbst erlosch diese Flamme.
+## paragraph 5
+c11.018 | p | Und eines Tages, als die Wunde heftig brannte, fuhr Siddhartha über den Fluß, gejagt von Sehnsucht, stieg aus und war Willens, nach der Stadt zu gehen und seinen Sohn zu suchen.
+c11.019 | p | Der Fluß floß sanft und leise, es war in der trockenen Jahreszeit, aber seine Stimme klang sonderbar: sie lachte!
+c11.020 | p | Sie lachte deutlich.
+c11.021 | p | Der Fluß lachte, er lachte hell und klar den alten Fährmann aus.
+c11.022 | p | Siddhartha blieb stehen, er beugte sich übers Wasser, um noch besser zu hören, und im still ziehenden Wasser sah er sein Gesicht gespiegelt, und in diesem gespiegelten Gesicht war etwas, das ihn erinnerte, etwas Vergessenes, und da er sich besann, fand er es: dies Gesicht glich einem andern, das er einst gekannt und geliebt und auch gefürchtet hatte.
+c11.023 | p | Es glich dem Gesicht seines Vaters, des Brahmanen.
+c11.024 | p | Und er erinnerte sich, wie er vor Zeiten, ein Jüngling, seinen Vater gezwungen hatte, ihn zu den Büßern gehen zu lassen, wie er Abschied von ihm genommen hatte, wie er gegangen und nie mehr wiedergekommen war.
+c11.025 | p | Hatte nicht auch sein Vater um ihn dasselbe Leid gelitten, wie er es nun um seinen Sohn litt?
+c11.026 | p | War nicht sein Vater längst gestorben, allein, ohne seinen Sohn wiedergesehen zu haben?
+c11.027 | p | Mußte er selbst nicht dies selbe Schicksal erwarten?
+c11.028 | p | War es nicht eine Komödie, eine seltsame und dumme Sache, diese Wiederholung, dieses Laufen in einem verhängnisvollen Kreise?
+## paragraph 6
+c11.029 | p | Der Fluß lachte.
+c11.030 | p | Ja, es war so, es kam alles wieder, was nicht bis zu Ende gelitten und gelöst ward, es wurden immer wieder dieselben Leiden gelitten.
+c11.031 | p | Siddhartha aber stieg wieder in das Boot und fuhr zu der Hütte zurück, seines Vaters gedenkend, seines Sohnes gedenkend, vom Flusse verlacht, mit sich selbst im Streit, geneigt zur Verzweiflung, und nicht minder geneigt, über sich und die ganze Welt laut mitzulachen.
+c11.032 | p | Ach, noch blühte die Wunde nicht, noch wehrte sein Herz sich wider das Schicksal, noch strahlte nicht Heiterkeit und Sieg aus seinem Leide.
+c11.033 | p | Doch fühlte er Hoffnung, und da er zur Hütte zurückgekehrt war, spürte er ein unbesiegbares Verlangen, sich vor Vasudeva zu öffnen, ihm alles zu zeigen, ihm, dem Meister des Zuhörens, alles zu sagen.
+## paragraph 7
+c11.034 | p | Vasudeva saß in der Hütte und flocht an einem Korbe.
+c11.035 | p | Er fuhr nicht mehr mit dem Fährboot, seine Augen begannen schwach zu werden, und nicht nur seine Augen, auch seine Arme und Hände.
+c11.036 | p | Unverändert und blühend war nur die Freude und das heitere Wohlwollen seines Gesichtes.
+## paragraph 8
+c11.037 | p | Siddhartha setzte sich zu dem Greise, langsam begann er zu sprechen.
+c11.038 | p | Worüber sie niemals gesprochen hatten, davon erzählte er jetzt, von seinem Gange zur Stadt, damals, von der brennenden Wunde, von seinem Neid beim Anblick glücklicher Väter, von seinem Wissen um die Torheit solcher Wünsche, von seinem vergeblichen Kampf wider sie.
+c11.039 | p | Alles berichtete er, alles konnte er sagen, auch das Peinlichste, alles ließ sich sagen, alles sich zeigen, alles konnte er erzählen.
+c11.040 | p | Er zeigte seine Wunde dar, erzählte auch seine heutige Flucht, wie er übers Wasser gefahren sei, kindischer Flüchtling, willens nach der Stadt zu wandern, wie der Fluß gelacht habe.
+## paragraph 9
+c11.041 | p | Während er sprach, lange sprach, während Vasudeva mit stillem Gesicht lauschte, empfand Siddhartha dies Zuhören Vasudevas stärker, als er es jemals gefühlt hatte, er spürte, wie seine Schmerzen, seine Beängstigungen hinüberflossen, wie seine heimliche Hoffnung hinüberfloß, ihm von drüben wieder entgegenkam.
+c11.042 | p | Diesem Zuhörer seine Wunde zu zeigen, war dasselbe, wie sie im Flusse baden, bis sie kühl und mit dem Flusse eins wurde.
+c11.043 | p | Während er immer noch sprach, immer noch bekannte und beichtete, fühlte Siddhartha mehr und mehr, daß dies nicht mehr Vasudeva, nicht mehr ein Mensch war, der ihm zuhörte, daß dieser regungslos Lauschende seine Beichte in sich einsog wie ein Baum den Regen, daß dieser Regungslose der Fluß selbst, daß er Gott selbst, daß er das Ewige selbst war.
+c11.044 | p | Und während Siddhartha aufhörte, an sich und an seine Wunde zu denken, nahm diese Erkenntnis vom veränderten Wesen des Vasudeva von ihm Besitz, und je mehr er es empfand und darein eindrang, desto weniger wunderlich wurde es, desto mehr sah er ein, daß alles in Ordnung und natürlich war, daß Vasudeva schon lange, beinahe schon immer so gewesen sei, daß nur er selbst es nicht ganz erkannt hatte, ja daß er selbst von jenem kaum noch verschieden sei.
+c11.045 | p | Er empfand, daß er den alten Vasudeva nun so sehe, wie das Volk die Götter sieht, und daß dies nicht von Dauer sein könne; er begann im Herzen von Vasudeva Abschied zu nehmen.
+c11.046 | p | Dabei sprach er immer fort.
+## paragraph 10
+c11.047 | p | Als er zu Ende gesprochen hatte, richtete Vasudeva seinen freundlichen, etwas schwach gewordenen Blick auf ihn, sprach nicht, strahlte ihm schweigend Liebe und Heiterkeit entgegen, Verständnis und Wissen.
+c11.048 | p | Er nahm Siddharthas Hand, führte ihn zum Sitz am Ufer, setzte sich mit ihm nieder, lächelte dem Flusse zu.
+## paragraph 11
+c11.049 | p | „Du hast ihn lachen hören,“ sagte er.
+c11.050 | p | „Aber du hast nicht alles gehört.
+c11.051 | p | Laß uns lauschen, du wirst mehr hören.“
+## paragraph 12
+c11.052 | p | Sie lauschten.
+c11.053 | p | Sanft klang der vielstimmige Gesang des Flusses.
+c11.054 | p | Siddhartha schaute ins Wasser, und im ziehenden Wasser erschienen ihm Bilder: sein Vater erschien, einsam, um den Sohn trauernd; er selbst erschien, einsam, auch er mit den Banden der Sehnsucht an den fernen Sohn gebunden; es erschien sein Sohn, einsam auch er, der Knabe, begehrlich auf der brennenden Bahn seiner jungen Wünsche stürmend, jeder auf sein Ziel gerichtet, jeder vom Ziel besessen, jeder leidend.
+c11.055 | p | Der Fluß sang mit einer Stimme des Leidens, sehnlich sang er, sehnlich floß er seinem Ziele zu, klagend klang seine Stimme.
+## paragraph 13
+c11.056 | p | „Hörst du?“ fragte Vasudevas stummer Blick.
+c11.057 | p | Siddhartha nickte.
+## paragraph 14
+c11.058 | p | „Höre besser!“ flüsterte Vasudeva.
+## paragraph 15
+c11.059 | p | Siddhartha bemühte sich, besser zu hören.
+c11.060 | p | Das Bild des Vaters, sein eigenes Bild, das Bild des Sohnes flossen ineinander, auch Kamalas Bild erschien und zerfloß, und das Bild Govindas, und andre Bilder, und flossen ineinander über, wurden alle zum Fluß, strebten alle als Fluß dem Ziele zu, sehnlich, begehrend, leidend, und des Flusses Stimme klang voll Sehnsucht, voll von brennendem Weh, voll von unstillbarem Verlangen.
+c11.061 | p | Zum Ziele strebte der Fluß, Siddhartha sah ihn eilen, den Fluß, der aus ihm und den Seinen und aus allen Menschen bestand, die er je gesehen hatte, alle die Wellen und Wasser eilten, leidend, Zielen zu, vielen Zielen, dem Wasserfall, dem See, der Stromschnelle, dem Meere, und alle Ziele wurden erreicht, und jedem folgte ein neues, und aus dem Wasser ward Dampf und stieg in den Himmel, ward Regen und stürzte aus dem Himmel herab, ward Quelle, ward Bach, ward Fluß, strebte aufs Neue, floß aufs Neue.
+c11.062 | p | Aber die sehnliche Stimme hatte sich verändert.
+c11.063 | p | Noch tönte sie, leidvoll, suchend, aber andre Stimmen gesellten sich zu ihr, Stimmen der Freude und des Leides, gute und böse Stimmen, lachende und trauernde, hundert Stimmen, tausend Stimmen.
+## paragraph 16
+c11.064 | p | Siddhartha lauschte.
+c11.065 | p | Er war nun ganz Lauscher, ganz ins Zuhören vertieft, ganz leer, ganz einsaugend, er fühlte, daß er nun das Lauschen zu Ende gelernt habe.
+c11.066 | p | Oft schon hatte er all dies gehört, diese vielen Stimmen im Fluß, heute klang es neu.
+c11.067 | p | Schon konnte er die vielen Stimmen nicht mehr unterscheiden, nicht frohe von weinenden, nicht kindliche von männlichen, sie gehörten alle zusammen, Klage der Sehnsucht und Lachen des Wissenden, Schrei des Zorns und Stöhnen der Sterbenden, alles war eins, alles war ineinander verwoben und verknüpft, tausendfach verschlungen.
+c11.068 | p | Und alles zusammen, alle Stimmen, alle Ziele, alles Sehnen, alle Leiden, alle Lust, alles Gute und Böse, alles zusammen war die Welt.
+c11.069 | p | Alles zusammen war der Fluß des Geschehens, war die Musik des Lebens.
+c11.070 | p | Und wenn Siddhartha aufmerksam diesem Fluß, diesem tausendstimmigen Liede lauschte, wenn er nicht auf das Leid noch auf das Lachen hörte, wenn er seine Seele nicht an irgendeine Stimme band und mit seinem Ich in sie einging, sondern alle hörte, das Ganze, die Einheit vernahm, dann bestand das große Lied der tausend Stimmen aus einem einzigen Worte, das hieß Om: die Vollendung.
+## paragraph 17
+c11.071 | p | „Hörst du,“ fragte wieder Vasudevas Blick.
+## paragraph 18
+c11.072 | p | Hell glänzte Vasudevas Lächeln, über all den Runzeln seines alten Antlitzes schwebte es leuchtend, wie über all den Stimmen des Flusses das Om schwebte.
+c11.073 | p | Hell glänzte sein Lächeln, als er den Freund anblickte, und hell glänzte nun auch auf Siddharthas Gesicht dasselbe Lächeln auf.
+c11.074 | p | Seine Wunde blühte, sein Leid strahlte, sein Ich war in die Einheit geflossen.
+## paragraph 19
+c11.075 | p | In dieser Stunde hörte Siddhartha auf, mit dem Schicksal zu kämpfen, hörte auf zu leiden.
+c11.076 | p | Auf seinem Gesicht blühte die Heiterkeit des Wissens, dem kein Wille mehr entgegensteht, das die Vollendung kennt, das einverstanden ist mit dem Fluß des Geschehens, mit dem Strom des Lebens, voll Mitleid, voll Mitlust, dem Strömen hingegeben, der Einheit zugehörig.
+## paragraph 20
+c11.077 | p | Als Vasudeva sich von dem Sitz am Ufer erhob, als er in Siddharthas Augen blickte und die Heiterkeit des Wissens darin strahlen sah, berührte er dessen Schulter leise mit der Hand, in seiner behutsamen und zarten Weise, und sagte: „Ich habe auf diese Stunde gewartet, Lieber.
+c11.078 | p | Nun sie gekommen ist, laß mich gehen.
+c11.079 | p | Lange habe ich auf diese Stunde gewartet, lange bin ich der Fährmann Vasudeva gewesen.
+c11.080 | p | Nun ist es genug.
+c11.081 | p | Lebe wohl, Hütte, lebe wohl, Fluß, lebe wohl, Siddhartha!“
+## paragraph 21
+c11.082 | p | Siddhartha verneigte sich tief vor dem Abschiednehmenden.
+## paragraph 22
+c11.083 | p | „Ich habe es gewußt,“ sagte er leise.
+c11.084 | p | „Du wirst in die Wälder gehen?“
+## paragraph 23
+c11.085 | p | „Ich gehe in die Wälder, ich gehe in die Einheit,“ sprach Vasudeva strahlend.
+## paragraph 24
+c11.086 | p | Strahlend ging er hinweg; Siddhartha blickte ihm nach.
+c11.087 | p | Mit tiefer Freude, mit tiefem Ernst blickte er ihm nach, sah seine Schritte voll Frieden, sah sein Haupt voll Glanz, sah seine Gestalt voll Licht.

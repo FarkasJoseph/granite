@@ -1,0 +1,203 @@
+# c6  Bei den Kindermenschen (With the Child People), Zweiter Teil
+# id | block type | German
+## paragraph 1
+c6.001 | p | Siddhartha ging zum Kaufmann Kamaswami, in ein reiches Haus ward er gewiesen, Diener führten ihn zwischen kostbaren Teppichen in ein Gemach, wo er den Hausherrn erwartete.
+## paragraph 2
+c6.002 | p | Kamaswami trat ein, ein rascher, geschmeidiger Mann mit stark ergrauendem Haar, mit sehr klugen, vorsichtigen Augen, mit einem begehrlichen Mund.
+c6.003 | p | Freundlich begrüßten sich Herr und Gast.
+## paragraph 3
+c6.004 | p | „Man hat mir gesagt,“ begann der Kaufmann, „daß du ein Brahmane bist, ein Gelehrter, daß du aber Dienste bei einem Kaufmann suchst.
+c6.005 | p | Bist du denn in Not geraten, Brahmane, daß du Dienste suchst?“
+## paragraph 4
+c6.006 | p | „Nein,“ sagte Siddhartha, „ich bin nicht in Not geraten und bin nie in Not gewesen.
+c6.007 | p | Wisse, daß ich von den Samanas komme, bei welchen ich lange Zeit gelebt habe.“
+## paragraph 5
+c6.008 | p | „Wenn du von den Samanas kommst, wie solltest du da nicht in Not sein?
+c6.009 | p | Sind nicht die Samanas völlig besitzlos?“,
+## paragraph 6
+c6.010 | p | „Besitzlos bin ich,“ sagte Siddhartha, „wenn es das ist, was du meinst.
+c6.011 | p | Gewiß bin ich besitzlos.
+c6.012 | p | Doch bin ich es freiwillig, bin also nicht in Not.“
+## paragraph 7
+c6.013 | p | „Wovon aber willst du leben, wenn du besitzlos bist?“
+## paragraph 8
+c6.014 | p | „Ich habe daran noch nie gedacht, Herr.
+c6.015 | p | Ich bin mehr als drei Jahre besitzlos gewesen, und habe niemals daran gedacht, wovon ich leben solle.“
+## paragraph 9
+c6.016 | p | „So hast du vom Besitz anderer gelebt.“
+## paragraph 10
+c6.017 | p | „Vermutlich ist es so.
+c6.018 | p | Auch der Kaufmann lebt ja von der Habe anderer.“
+## paragraph 11
+c6.019 | p | „Wohl gesprochen.
+c6.020 | p | Doch nimmt er von den andern das ihre nicht umsonst; er gibt ihnen seine Waren dafür.“
+## paragraph 12
+c6.021 | p | „So scheint es sich in der Tat zu verhalten.
+c6.022 | p | Jeder nimmt, jeder gibt, so ist das Leben.“
+## paragraph 13
+c6.023 | p | „Aber erlaube: wenn du besitzlos bist, was willst du da geben?“
+## paragraph 14
+c6.024 | p | „Jeder gibt, was er hat.
+c6.025 | p | Der Krieger gibt Kraft, der Kaufmann gibt Ware, der Lehrer Lehre, der Bauer Reis, der Fischer Fische.“
+## paragraph 15
+c6.026 | p | „Sehr wohl.
+c6.027 | p | Und was ist es nun, was du zu geben hast?
+c6.028 | p | Was ist es, das du gelernt hast, das du kannst?“
+## paragraph 16
+c6.029 | p | „Ich kann denken.
+c6.030 | p | Ich kann warten.
+c6.031 | p | Ich kann fasten.“
+## paragraph 17
+c6.032 | p | „Das ist alles?“
+## paragraph 18
+c6.033 | p | „Ich glaube, es ist alles!“
+## paragraph 19
+c6.034 | p | „Und wozu nützt es?
+c6.035 | p | Zum Beispiel das Fasten – wozu ist es gut?“
+## paragraph 20
+c6.036 | p | „Es ist sehr gut, Herr.
+c6.037 | p | Wenn ein Mensch nichts zu essen hat, so ist Fasten das Allerklügste, was er tun kann.
+c6.038 | p | Wenn, zum Beispiel, Siddhartha nicht fasten gelernt hätte, so müßte er heute noch irgendeinen Dienst annehmen, sei es bei dir oder wo immer, denn der Hunger würde ihn dazu zwingen.
+c6.039 | p | So aber kann Siddhartha ruhig warten, er kennt keine Ungeduld, er kennt keine Notlage, lange kann er sich vom Hunger belagern lassen und kann dazu lachen.
+c6.040 | p | Dazu, Herr, ist Fasten gut.“
+## paragraph 21
+c6.041 | p | „Du hast Recht, Samana.
+c6.042 | p | Warte einen Augenblick.“
+## paragraph 22
+c6.043 | p | Kamaswami ging hinaus und kehrte mit einer Rolle wieder, die er seinem Gaste hinreichte, indem er fragte: „Kannst du dies lesen?“
+## paragraph 23
+c6.044 | p | Siddhartha betrachtete die Rolle, in welcher ein Kaufvertrag niedergeschrieben war, und begann ihren Inhalt vorzulesen.
+## paragraph 24
+c6.045 | p | „Vortrefflich“, sagte Kamaswami.
+c6.046 | p | „Und willst du mir etwas auf dieses Blatt schreiben?“
+## paragraph 25
+c6.047 | p | Er gab ihm ein Blatt und einen Griffel, und Siddhartha schrieb und gab das Blatt zurück.
+## paragraph 26
+c6.048 | p | Kamaswami las: „Schreiben ist gut, Denken ist besser.
+c6.049 | p | Klugheit ist gut, Geduld ist besser.“
+## paragraph 27
+c6.050 | p | „Vorzüglich verstehst du zu schreiben,“ lobte der Kaufmann.
+c6.051 | p | „Manches werden wir noch miteinander zu sprechen haben.
+c6.052 | p | Für heute bitte ich dich, sei mein Gast und nimm in diesem Hause Wohnung.“
+## paragraph 28
+c6.053 | p | Siddhartha dankte und nahm an, und wohnte nun im Hause des Händlers.
+c6.054 | p | Kleider wurden ihm gebracht, und Schuhe, und ein Diener bereitete ihm täglich das Bad.
+c6.055 | p | Zweimal am Tage wurde eine reichliche Mahlzeit aufgetragen, Siddhartha aber aß nur einmal am Tage, und aß weder Fleisch noch trank er Wein.
+c6.056 | p | Kamaswami erzählte ihm von seinem Handel, zeigte ihm Waren und Magazine, zeigte ihm Berechnungen.
+c6.057 | p | Vieles Neue lernte Siddhartha kennen, er hörte viel und sprach wenig.
+c6.058 | p | Und der Worte Kamalas eingedenk, ordnete er sich niemals dem Kaufmanne unter, zwang ihn, daß er ihn als seinesgleichen, ja als mehr denn seinesgleichen behandle.
+c6.059 | p | Kamaswami betrieb seine Geschäfte mit Sorglichkeit und oft mit Leidenschaft, Siddhartha aber betrachtete dies alles wie ein Spiel, dessen Regeln genau zu lernen er bemüht war, dessen Inhalt aber sein Herz nicht berührte.
+## paragraph 29
+c6.060 | p | Nicht lange war er in Kamaswamis Hause, da nahm er schon an seines Hausherrn Handel teil.
+c6.061 | p | Täglich aber zu der Stunde, die sie ihm nannte, besuchte er die schöne Kamala, in hübschen Kleidern, in feinen Schuhen, und bald brachte er ihr auch Geschenke mit.
+c6.062 | p | Vieles lehrte ihn ihr roter, kluger Mund.
+c6.063 | p | Vieles lehrte ihn ihre zarte, geschmeidige Hand.
+c6.064 | p | Ihm, der in der Liebe noch ein Knabe war und dazu neigte, sich blindlings und unersättlich in die Lust zu stürzen wie ins Bodenlose, lehrte sie von Grund auf die Lehre, daß man Lust nicht nehmen kann, ohne Lust zu geben, und daß jede Gebärde, jedes Streicheln, jede Berührung, jeder Anblick, jede kleinste Stelle des Körpers ihr Geheimnis hat, das zu wecken dem Wissenden Glück bereitet.
+c6.065 | p | Sie lehrte ihn, daß Liebende nach einer Liebesfeier nicht voneinander gehen dürfen, ohne eins das andere zu bewundern, ohne ebenso besiegt zu sein, wie gesiegt zu haben, so daß bei keinem von beiden Übersättigung und Öde entstehe und das böse Gefühl, mißbraucht zu haben oder mißbraucht worden zu sein.
+c6.066 | p | Wunderbare Stunden brachte er bei der schönen und klugen Künstlerin zu, wurde ihr Schüler, ihr Liebhaber, ihr Freund.
+c6.067 | p | Hier bei Kamala lag der Wert und Sinn seines jetzigen Lebens, nicht im Handel des Kamaswami.
+## paragraph 30
+c6.068 | p | Der Kaufmann übertrug ihm das Schreiben wichtiger Briefe und Verträge, und gewöhnte sich daran, alle wichtigen Angelegenheiten mit ihm zu beraten.
+c6.069 | p | Er sah bald, daß Siddhartha von Reis und Wolle, von Schiffahrt und Handel wenig verstand, daß aber seine Hand eine glückliche war, und daß Siddhartha ihn, den Kaufmann, übertraf an Ruhe und Gleichmut, und in der Kunst des Zuhörenkönnens und Eindringens in fremde Menschen.
+c6.070 | p | „Dieser Brahmane,“ sagte er zu einem Freunde, „ist kein richtiger Kaufmann und wird nie einer werden, nie ist seine Seele mit Leidenschaft bei den Geschäften.
+c6.071 | p | Aber er hat das Geheimnis jener Menschen, zu welchen der Erfolg von selber kommt, sei das nun ein angeborener guter Stern, sei es Zauber, sei es etwas, das er bei den Samanas gelernt hat.
+c6.072 | p | Immer scheint er mit den Geschäften nur zu spielen, nie gehen sie ganz in ihn ein, nie beherrschen sie ihn, nie fürchtet er Mißerfolg, nie bekümmert ihn ein Verlust.“
+## paragraph 31
+c6.073 | p | Der Freund riet dem Händler: „Gib ihm von den Geschäften, die er für dich treibt, einen Drittel vom Gewinn, laß ihn aber auch denselben Anteil des Verlustes treffen, wenn Verlust entsteht.
+c6.074 | p | So wird er eifriger werden.“
+## paragraph 32
+c6.075 | p | Kamaswami folgte dem Rat.
+c6.076 | p | Siddhartha aber kümmerte sich wenig darum.
+c6.077 | p | Traf ihn Gewinn, so nahm er ihn gleichmütig hin; traf ihn Verlust, so lachte er und sagte: „Ei sieh, dies ist also schlecht gegangen!“
+## paragraph 33
+c6.078 | p | Es schien in der Tat, als seien die Geschäfte ihm gleichgültig.
+c6.079 | p | Einmal reiste er in ein Dorf, um dort eine große Reisernte aufzukaufen.
+c6.080 | p | Als er ankam, war aber der Reis schon an einen andern Händler verkauft.
+c6.081 | p | Dennoch blieb Siddhartha manche Tage in jenem Dorf, bewirtete die Bauern, schenkte ihren Kindern Kupfermünzen, feierte eine Hochzeit mit und kam überaus zufrieden von der Reise zurück.
+c6.082 | p | Kamaswami machte ihm Vorwürfe, daß er nicht sogleich umgekehrt sei, daß er Zeit und Geld vergeudet habe.
+c6.083 | p | Siddhartha antwortete: „Laß das Schelten, lieber Freund!
+c6.084 | p | Noch nie ist mit Schelten etwas erreicht worden.
+c6.085 | p | Ist Verlust entstanden, so laß mich den Verlust tragen.
+c6.086 | p | Ich bin sehr zufrieden mit dieser Reise.
+c6.087 | p | Ich habe vielerlei Menschen kennen gelernt, ein Brahmane ist mein Freund geworden, Kinder sind auf meinen Knien geritten, Bauern haben mir ihre Felder gezeigt, niemand hat mich für einen Händler gehalten.“
+## paragraph 34
+c6.088 | p | „Sehr hübsch ist dies alles,“ rief Kamaswami unwillig, „aber tatsächlich bist du doch ein Händler, sollte ich meinen!
+c6.089 | p | Oder bist du denn nur zu deinem Vergnügen gereist?“
+## paragraph 35
+c6.090 | p | „Gewiß,“ lachte Siddhartha, „gewiß bin ich zu meinem Vergnügen gereist.
+c6.091 | p | Wozu denn sonst?
+c6.092 | p | Ich habe Menschen und Gegenden kennen gelernt, ich habe Freundlichkeit und Vertrauen genossen, ich habe Freundschaft gefunden.
+c6.093 | p | Sieh, Lieber, wenn ich Kamaswami gewesen wäre, so wäre ich sofort, als ich meinen Kauf vereitelt sah, voll Ärger und in Eile wieder zurückgereist, und Zeit und Geld wäre in der Tat verloren gewesen.
+c6.094 | p | So aber habe ich gute Tage gehabt, habe gelernt, habe Freude genossen, habe weder mich noch andre durch Ärger und durch Eilfertigkeit geschädigt.
+c6.095 | p | Und wenn ich jemals wieder dorthin komme, vielleicht um eine spätere Ernte zu kaufen, oder zu welchem Zwecke es sei, so werden freundliche Menschen mich freundlich und heiter empfangen, und ich werde mich dafür loben, daß ich damals nicht Eile und Unmut gezeigt habe.
+c6.096 | p | Also laß gut sein, Freund, und schade dir nicht durch Schelten!
+c6.097 | p | Wenn der Tag kommt, an dem du sehen wirst: Schaden bringt mir dieser Siddhartha, dann sprich ein Wort, und Siddhartha wird seiner Wege gehen.
+c6.098 | p | Bis dahin aber laß uns einer mit dem andern zufrieden sein.“
+## paragraph 36
+c6.099 | p | Vergeblich waren auch die Versuche des Kaufmanns, Siddhartha zu überzeugen, daß er sein, Kamaswamis, Brot esse.
+c6.100 | p | Siddhartha aß sein eignes Brot, vielmehr sie beide aßen das Brot anderer, das Brot aller.
+c6.101 | p | Niemals hatte Siddhartha ein Ohr für Kamaswamis Sorgen, und Kamaswami machte sich viele Sorgen.
+c6.102 | p | War ein Geschäft im Gange, welchem Mißerfolg drohte, schien eine Warensendung verloren, schien ein Schuldner nicht zahlen zu können, nie konnte Kamaswami seinen Mitarbeiter überzeugen, daß es nützlich sei, Worte des Kummers oder des Zornes zu verlieren, Falten auf der Stirn zu haben, schlecht zu schlafen.
+c6.103 | p | Als ihm Kamaswami einstmals vorhielt, er habe alles, was er verstehe, von ihm gelernt, gab er zur Antwort: „Wolle mich doch nicht mit solchen Späßen zum Besten haben!
+c6.104 | p | Von dir habe ich gelernt, wieviel ein Korb voll Fische kostet, und wieviel Zins man für geliehenes Geld fordern kann.
+c6.105 | p | Das sind deine Wissenschaften.
+c6.106 | p | Denken habe ich nicht bei dir gelernt, teurer Kamaswami, suche lieber du es von mir zu lernen.“
+## paragraph 37
+c6.107 | p | In der Tat war seine Seele nicht beim Handel.
+c6.108 | p | Die Geschäfte waren gut, um ihm Geld für Kamala einzubringen, und sie brachten weit mehr ein, als er brauchte.
+c6.109 | p | Im übrigen war Siddharthas Teilnahme und Neugierde nur bei den Menschen, deren Geschäfte, Handwerke, Sorgen, Lustbarkeiten und Torheiten ihm früher fremd und fern gewesen waren wie der Mond.
+c6.110 | p | So leicht es ihm gelang, mit allen zu sprechen, mit allen zu leben, von allen zu lernen, so sehr ward ihm dennoch bewußt, daß etwas sei, was ihn von ihnen trenne, und dies Trennende war sein Samanatum.
+c6.111 | p | Er sah die Menschen auf eine kindliche oder tierhafte Art dahinleben, welche er zugleich liebte und auch verachtete.
+c6.112 | p | Er sah sie sich mühen, sah sie leiden und grau werden um Dinge, die ihm dieses Preises ganz unwert schienen, um Geld, um kleine Lust, um kleine Ehren, er sah sie einander schelten und beleidigen, er sah sie um Schmerzen wehklagen, über die der Samana lächelt, und unter Entbehrungen leiden, die ein Samana nicht fühlt.
+## paragraph 38
+c6.113 | p | Allem stand er offen, was diese Menschen ihm zubrachten.
+c6.114 | p | Willkommen war ihm der Händler, der ihm Leinwand zum Kauf anbot, willkommen der Verschuldete, der ein Darlehen suchte, willkommen der Bettler, der ihm eine Stunde lang die Geschichte seiner Armut erzählte, und welcher nicht halb so arm war als ein jeder Samana.
+c6.115 | p | Den reichen ausländischen Händler behandelte er nicht anders als den Diener, der ihn rasierte, und den Straßenverkäufer, von dem er sich beim Bananenkauf um kleine Münze betrügen ließ.
+c6.116 | p | Wenn Kamaswami zu ihm kam, um über seine Sorgen zu klagen oder ihm wegen eines Geschäftes Vorwürfe zu machen, so hörte er neugierig und heiter zu, wunderte sich über ihn, suchte ihn zu verstehen, ließ ihn ein wenig Recht haben, eben soviel als ihm unentbehrlich schien, und wandte sich von ihm ab, dem Nächsten zu, der ihn begehrte.
+c6.117 | p | Und es kamen viele zu ihm, viele um mit ihm zu handeln, viele um ihn zu betrügen, viele um ihn auszuhorchen, viele um sein Mitleid anzurufen, viele um seinen Rat zu hören.
+c6.118 | p | Er gab Rat, er bemitleidete, er schenkte, er ließ sich ein wenig betrügen, und dieses ganze Spiel und die Leidenschaft, mit welcher alle Menschen dies Spiel betrieben, beschäftigte seine Gedanken ebensosehr, wie einst die Götter und das Brahman sie beschäftigt hatten.
+## paragraph 39
+c6.119 | p | Zuzeiten spürte er, tief in der Brust, eine sterbende, leise Stimme, die mahnte leise, klagte leise, kaum daß er sie vernahm.
+c6.120 | p | Alsdann kam ihm für eine Stunde zum Bewußtsein, daß er ein seltsames Leben führe, daß er da lauter Dinge tue, die bloß ein Spiel waren, daß er wohl heiter sei und zuweilen Freude fühle, daß aber das eigentliche Leben dennoch an ihm vorbeifließe und ihn nicht berühre.
+c6.121 | p | Wie ein Ballspieler mit seinen Bällen spielt, so spielte er mit seinen Geschäften, mit den Menschen seiner Umgebung, sah ihnen zu, fand seinen Spaß an ihnen; mit dem Herzen, mit der Quelle seines Wesens war er nicht dabei.
+c6.122 | p | Die Quelle lief irgendwo, wie fern von ihm, lief und lief unsichtbar, hatte nichts mehr mit seinem Leben zu tun.
+c6.123 | p | Und einigemal erschrak er ob solchen Gedanken und wünschte sich, es möge doch auch ihm gegeben sein, bei all dem kindlichen Tun des Tages mit Leidenschaft und mit dem Herzen beteiligt zu sein, wirklich zu leben, wirklich zu tun, wirklich zu genießen und zu leben, statt nur so als ein Zuschauer daneben zu stehen.
+c6.124 | p | Immer aber kam er wieder zur schönen Kamala, lernte Liebeskunst, übte den Kult der Lust, bei welchem mehr als irgendwo geben und nehmen zu einem wird, plauderte mit ihr, lernte von ihr, gab ihr Rat, empfing Rat.
+c6.125 | p | Sie verstand ihn besser, als Govinda ihn einst verstanden hatte, sie war ihm ähnlicher.
+## paragraph 40
+c6.126 | p | Einmal sagte er zu ihr: „Du bist wie ich, du bist anders als die meisten Menschen.
+c6.127 | p | Du bist Kamala, nichts andres, und in dir innen ist eine Stille und Zuflucht, in welche du zu jeder Stunde eingehen und bei dir daheim sein kannst, so wie auch ich es kann.
+c6.128 | p | Wenige Menschen haben das, und doch könnten alle es haben.“
+## paragraph 41
+c6.129 | p | „Nicht alle Menschen sind klug,“ sagte Kamala.
+## paragraph 42
+c6.130 | p | „Nein,“ sagte Siddhartha, „nicht daran liegt es.
+c6.131 | p | Kamaswami ist ebenso klug wie ich, und hat doch keine Zuflucht in sich.
+c6.132 | p | Andre haben sie, die an Verstand kleine Kinder sind.
+c6.133 | p | Die meisten Menschen, Kamala, sind wie ein fallendes Blatt, das weht und dreht sich durch die Luft; und schwankt, und taumelt zu Boden.
+c6.134 | p | Andre aber, wenige, sind wie Sterne, die gehen eine feste Bahn, kein Wind erreicht sie, in sich selber haben sie ihr Gesetz und ihre Bahn.
+c6.135 | p | Unter allen Gelehrten und Samanas, deren ich viele kannte, war einer von dieser Art, ein Vollkommener, nie kann ich ihn vergessen.
+c6.136 | p | Es ist jener Gotama, der Erhabene, der Verkündiger jener Lehre.
+c6.137 | p | Tausend Jünger hören jeden Tag seine Lehre, folgen jede Stunde seiner Vorschrift, aber sie alle sind fallendes Laub, nicht in sich selbst haben sie Lehre und Gesetz.“
+## paragraph 43
+c6.138 | p | Kamala betrachtete ihn mit Lächeln.
+c6.139 | p | „Wieder redest du von ihm,“ sagte sie, „wieder hast du Samana-Gedanken.“
+## paragraph 44
+c6.140 | p | Siddhartha schwieg, und sie spielten das Spiel der Liebe, eines von den dreißig oder vierzig verschiedenen Spielen, welche Kamala wußte.
+c6.141 | p | Ihr Leib war biegsam wie der eines Jaguars, und wie der Bogen eines Jägers; wer von ihr die Liebe gelernt hatte, war vieler Lüste, vieler Geheimnisse kundig.
+c6.142 | p | Lange spielte sie mit Siddhartha, lockte ihn, wies ihn zurück, zwang ihn, umspannte ihn, freute sich seiner Meisterschaft, bis er besiegt war und erschöpft an ihrer Seite ruhte.
+## paragraph 45
+c6.143 | p | Die Hetäre beugte sich über ihn, sah lang in sein Gesicht, in seine müdgewordenen Augen.
+## paragraph 46
+c6.144 | p | „Du bist der beste Liebende,“ sagte sie nachdenklich, „den ich gesehen habe.
+c6.145 | p | Du bist stärker als andre, biegsamer, williger.
+c6.146 | p | Gut hast du meine Kunst gelernt, Siddhartha.
+c6.147 | p | Einst, wenn ich älter bin, will ich von dir ein Kind haben.
+c6.148 | p | Und dennoch, Lieber, bist du ein Samana geblieben, dennoch liebst du mich nicht, du liebst keinen Menschen.
+c6.149 | p | Ist es nicht so?“
+## paragraph 47
+c6.150 | p | „Es mag wohl so sein“, sagte Siddhartha müde.
+c6.151 | p | „Ich bin wie du.
+c6.152 | p | Auch du liebst nicht – wie könntest du sonst die Liebe als eine Kunst betreiben?
+c6.153 | p | Die Menschen von unserer Art können vielleicht nicht lieben.
+c6.154 | p | Die Kindermenschen können es; das ist ihr Geheimnis.“

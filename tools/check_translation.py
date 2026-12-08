@@ -1,18 +1,20 @@
-"""Validate translation files in data/build/en/<section>.json against the German.
+"""Validate translation files in <build>/en/<section>.json against the German.
 
-Usage: python tools/check_translation.py [section ...]   (default: every section that has a file)
+Usage: python tools/check_translation.py [book] [section ...]   (default: rilke-briefe, every section that
+has a file; books are in tools/books.py)
 
 Each file: {"section": "l1", "sentences": [{"id", "en", "glosses": [...]}, ...]} in German order.
 Exits non-zero and lists every problem it finds.
 """
 import json
-import pathlib
 import re
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-DE = ROOT / 'data' / 'build' / 'rilke-briefe.de.json'
-EN = ROOT / 'data' / 'build' / 'en'
+from books import ROOT, from_argv
+
+BOOK_ID, _, BUILD = from_argv()
+DE = BUILD / f'{BOOK_ID}.de.json'
+EN = BUILD / 'en'
 POS = {'noun', 'verb', 'adj', 'adv', 'prep', 'conj', 'pron', 'particle', 'phrase', 'num'}
 GLOSS_KEYS = {'text', 'lemma', 'pos', 'gender', 'plural', 'meaning', 'note'}
 WORD = re.compile(r'[\wÄÖÜäöüß]', re.UNICODE)
