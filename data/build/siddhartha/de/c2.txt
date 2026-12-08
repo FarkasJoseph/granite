@@ -1,0 +1,188 @@
+# c2  Bei den Samanas (With the Samanas), Erster Teil
+# id | block type | German
+## paragraph 1
+c2.001 | p | Am Abend dieses Tages holten sie die Asketen ein, die dürren Samanas, und boten ihnen Begleitschaft und Gehorsam an.
+c2.002 | p | Sie wurden angenommen.
+## paragraph 2
+c2.003 | p | Siddhartha schenkte sein Gewand einem armen Brahmanen auf der Straße.
+c2.004 | p | Er trug nur noch die Schambinde und den erdfarbenen ungenähten Überwurf.
+c2.005 | p | Er aß nur einmal am Tage, und niemals Gekochtes.
+c2.006 | p | Er fastete fünfzehn Tage.
+c2.007 | p | Er fastete achtundzwanzig Tage.
+c2.008 | p | Das Fleisch schwand ihm von Schenkeln und Wangen.
+c2.009 | p | Heiße Träume flackerten aus seinen vergrößerten Augen, an seinen dorrenden Fingern wuchsen lang die Nägel und am Kinn der trockne, struppige Bart.
+c2.010 | p | Eisig wurde sein Blick, wenn er Weibern begegnete; sein Mund zuckte Verachtung, wenn er durch eine Stadt mit schön gekleideten Menschen ging.
+c2.011 | p | Er sah Händler handeln, Fürsten zur Jagd gehen, Leidtragende ihre Toten beweinen, Huren sich anbieten, Ärzte sich um Kranke mühen, Priester den Tag für die Aussaat bestimmen, Liebende lieben, Mütter ihre Kinder stillen – und alles war nicht den Blick seines Auges wert, alles log, alles stank, alles stank nach Lüge, alles täuschte Sinn und Glück und Schönheit vor, und alles war uneingestandene Verwesung.
+c2.012 | p | Bitter schmeckte die Welt.
+c2.013 | p | Qual war das Leben.
+## paragraph 3
+c2.014 | p | Ein Ziel stand vor Siddhartha, ein einziges: leer werden, leer von Durst, leer von Wunsch, leer von Traum, leer von Freude und Leid.
+c2.015 | p | Von sich selbst wegsterben, nicht mehr Ich sein, entleerten Herzens Ruhe zu finden, im entselbsteten Denken dem Wunder offen zu stehen, das war sein Ziel.
+c2.016 | p | Wenn alles Ich überwunden und gestorben war, wenn jede Sucht und jeder Trieb im Herzen schwieg, dann mußte das Letzte erwachen, das Innerste im Wesen, das nicht mehr Ich ist, das große Geheimnis.
+## paragraph 4
+c2.017 | p | Schweigend stand Siddhartha im senkrechten Sonnenbrand, glühend vor Schmerz, glühend vor Durst, und stand, bis er nicht Schmerz noch Durst mehr fühlte.
+c2.018 | p | Schweigend stand er in der Regenzeit, aus seinem Haare troff das Wasser über frierende Schultern, über frierende Hüften und Beine, und der Büßer stand, bis Schultern und Beine nicht mehr froren, bis sie schwiegen, bis sie still waren.
+c2.019 | p | Schweigend kauerte er im Dorngerank, aus der brennenden Haut tropfte das Blut, aus Schwären der Eiter, und Siddhartha verweilte starr, verweilte regungslos, bis kein Blut mehr floß, bis nichts mehr stach, bis nichts mehr brannte.
+## paragraph 5
+c2.020 | p | Siddhartha saß aufrecht und lernte den Atem sparen, lernte mit wenig Atem auskommen, lernte den Atem abzustellen.
+c2.021 | p | Er lernte, mit dem Atem beginnend, seinen Herzschlag beruhigen, lernte die Schläge seines Herzens vermindern, bis es wenige und fast keine mehr waren.
+## paragraph 6
+c2.022 | p | Vom Ältesten der Samanas belehrt, übte Siddhartha Entselbstung, übte Versenkung, nach neuen Samanaregeln.
+c2.023 | p | Ein Reiher flog überm Bambuswald – und Siddhartha nahm den Reiher in seine Seele auf, flog über Wald und Gebirg, war Reiher, fraß Fische, hungerte Reiherhunger, sprach Reihergekrächz, starb Reihertod.
+c2.024 | p | Ein toter Schakal lag am Sandufer, und Siddharthas Seele schlüpfte in den Leichnam hinein, war toter Schakal, lag am Strande, blähte sich, stank, verweste, ward von Hyänen zerstückt, ward von Geiern enthäutet, ward Gerippe, ward Staub, wehte ins Gefild.
+c2.025 | p | Und Siddharthas Seele kehrte zurück, war gestorben, war verwest, war zerstäubt, hatte den trüben Rausch des Kreislaufs geschmeckt, harrte in neuem Durst wie ein Jäger auf die Lücke, wo dem Kreislauf zu entrinnen wäre, wo das Ende der Ursachen, wo leidlose Ewigkeit begänne.
+c2.026 | p | Er tötete seine Sinne, er tötete seine Erinnerung, er schlüpfte aus seinem Ich in tausend fremde Gestaltungen, war Tier, war Aas, war Stein, war Holz, war Wasser, und fand sich jedesmal erwachend wieder, Sonne schien oder Mond, war wieder Ich, schwang im Kreislauf, fühlte Durst, überwand den Durst, fühlte neuen Durst.
+## paragraph 7
+c2.027 | p | Vieles lernte Siddhartha bei den Samanas, viele Wege vom Ich hinweg lernte er gehen.
+c2.028 | p | Er ging den Weg der Entselbstung durch den Schmerz, durch das freiwillige Erleiden und Überwinden des Schmerzes, des Hungers, des Dursts, der Müdigkeit.
+c2.029 | p | Er ging den Weg der Entselbstung durch Meditation, durch das Leerdenken des Sinnes von allen Vorstellungen.
+c2.030 | p | Diese und andere Wege lernte er gehen, tausendmal verließ er sein Ich, stundenlang und tagelang verharrte er im Nicht-Ich.
+c2.031 | p | Aber ob auch die Wege vom Ich hinwegführten, ihr Ende führte doch immer zum Ich zurück.
+c2.032 | p | Ob Siddhartha tausendmal dem Ich entfloh, im Nichts verweilte, im Tier, im Stein verweilte, unvermeidlich war die Rückkehr, unentrinnbar die Stunde, da er sich wiederfand, im Sonnenschein oder im Mondschein, im Schatten oder im Regen, und wieder Ich und Siddhartha war, und wieder die Qual des auferlegten Kreislaufes empfand.
+## paragraph 8
+c2.033 | p | Neben ihm lebte Govinda, sein Schatten, ging dieselben Wege, unterzog sich denselben Bemühungen.
+c2.034 | p | Selten sprachen sie anderes miteinander, als der Dienst und die Übungen erforderten.
+c2.035 | p | Zuweilen gingen sie zu zweien durch die Dörfer, um Nahrung für sich und ihre Lehrer zu betteln.
+## paragraph 9
+c2.036 | p | „Wie denkst du, Govinda,“ sprach einst auf diesem Bettelgang Siddhartha, „wie denkst du, sind wir weiter gekommen?
+c2.037 | p | Haben wir Ziele erreicht?“
+## paragraph 10
+c2.038 | p | Antwortete Govinda: „Wir haben gelernt, und wir lernen weiter.
+c2.039 | p | Du wirst ein großer Samana sein, Siddhartha.
+c2.040 | p | Schnell hast du jede Übung gelernt, oft haben die alten Samanas dich bewundert.
+c2.041 | p | Du wirst einst ein Heiliger sein, o Siddhartha.“
+## paragraph 11
+c2.042 | p | Sprach Siddhartha: „Mir will es nicht so erscheinen, mein Freund.
+c2.043 | p | Was ich bis zu diesem Tage bei den Samanas gelernt habe, das, o Govinda, hätte ich schneller und einfacher lernen können.
+c2.044 | p | In jeder Kneipe eines Hurenviertels, mein Freund, unter den Fuhrleuten und Würfelspielern hätte ich es lernen können.“
+## paragraph 12
+c2.045 | p | Sprach Govinda: „Siddhartha macht sich einen Scherz mit mir.
+c2.046 | p | Wie hättest du Versenkung, wie hättest du Anhalten des Atems, wie hättest du Unempfindsamkeit gegen Hunger und Schmerz dort bei jenen Elenden lernen sollen?“
+## paragraph 13
+c2.047 | p | Und Siddhartha sagte leise, als spräche er zu sich selber: „Was ist Versenkung?
+c2.048 | p | Was ist Verlassen des Körpers?
+c2.049 | p | Was ist Fasten?
+c2.050 | p | Was ist Anhalten des Atems?
+c2.051 | p | Es ist Flucht vor dem Ich, es ist ein kurzes Entrinnen aus der Qual des Ichseins, es ist eine kurze Betäubung gegen den Schmerz und die Unsinnigkeit des Lebens.
+c2.052 | p | Dieselbe Flucht, dieselbe kurze Betäubung findet der Ochsentreiber in der Herberge, wenn er einige Schalen Reiswein trinkt oder gegorene Kokosmilch.
+c2.053 | p | Dann fühlt er sein Selbst nicht mehr, dann fühlt er die Schmerzen des Lebens nicht mehr, dann findet er kurze Betäubung.
+c2.054 | p | Er findet, über seiner Schale mit Reiswein eingeschlummert, dasselbe, was Siddhartha und Govinda finden, wenn sie in langen Übungen aus ihrem Körper entweichen, im Nicht-Ich verweilen.
+c2.055 | p | So ist es, o Govinda.“
+## paragraph 14
+c2.056 | p | Sprach Govinda: „So sagst du, o Freund, und weißt doch, daß Siddhartha kein Ochsentreiber ist und ein Samana kein Trunkenbold.
+c2.057 | p | Wohl findet der Trinker Betäubung, wohl findet er kurze Flucht und Rast, aber er kehrt zurück aus dem Wahn und findet alles beim alten, ist nicht weiser geworden, hat nicht Erkenntnis gesammelt, ist nicht um Stufen höher gestiegen.“
+## paragraph 15
+c2.058 | p | Und Siddhartha sprach mit Lächeln: „Ich weiß es nicht, ich bin nie ein Trinker gewesen.
+c2.059 | p | Aber daß ich, Siddhartha, in meinen Übungen und Versenkungen nur kurze Betäubung finde und ebenso weit von der Weisheit, von der Erlösung entfernt bin wie als Kind im Mutterleibe, das weiß ich, o Govinda, das weiß ich.“
+## paragraph 16
+c2.060 | p | Und wieder ein anderes Mal, da Siddhartha mit Govinda den Wald verließ, um im Dorfe etwas Nahrung für ihre Brüder und Lehrer zu betteln, begann Siddhartha zu sprechen und sagte: „Wie nun, o Govinda, sind wir wohl auf dem rechten Wege?
+c2.061 | p | Nähern wir uns wohl der Erkenntnis?
+c2.062 | p | Nähern wir uns wohl der Erlösung?
+c2.063 | p | Oder gehen wir nicht vielleicht im Kreise – wir, die wir doch dem Kreislauf zu entrinnen dachten?“
+## paragraph 17
+c2.064 | p | Sprach Govinda: „Viel haben wir gelernt, Siddhartha, viel bleibt noch zu lernen.
+c2.065 | p | Wir gehen nicht im Kreise, wir gehen nach oben, der Kreis ist eine Spirale, manche Stufe sind wir schon gestiegen.“
+## paragraph 18
+c2.066 | p | Antwortete Siddhartha: „Wie alt wohl, meinst du, ist unser ältester Samana, unser ehrwürdiger Lehrer?“
+## paragraph 19
+c2.067 | p | Sprach Govinda: „Vielleicht sechzig Jahre mag unser Ältester zählen.“
+## paragraph 20
+c2.068 | p | Und Siddhartha: „Sechzig Jahre ist er alt geworden und hat Nirwana nicht erreicht.
+c2.069 | p | Er wird siebzig werden und achtzig, und du und ich, wir werden ebenso alt werden und werden uns üben, und werden fasten, und werden meditieren.
+c2.070 | p | Aber Nirwana werden wir nicht erreichen, er nicht, wir nicht.
+c2.071 | p | O Govinda, ich glaube, von allen Samanas, die es gibt, wird vielleicht nicht einer, nicht einer Nirwana erreichen.
+c2.072 | p | Wir finden Tröstungen, wir finden Betäubungen, wir lernen Kunstfertigkeiten, mit denen wir uns täuschen.
+c2.073 | p | Das Wesentliche aber, den Weg der Wege finden wir nicht.“
+## paragraph 21
+c2.074 | p | „Mögest du doch,“ sprach Govinda, „nicht so erschreckende Worte aussprechen, Siddhartha!
+c2.075 | p | Wie sollte denn unter so vielen gelehrten Männern, unter so viel Brahmanen, unter so vielen strengen und ehrwürdigen Samanas, unter so viel suchenden, so viel innig beflissenen, so viel heiligen Männern keiner den Weg der Wege finden?“
+## paragraph 22
+c2.076 | p | Siddhartha aber sagte mit einer Stimme, welche so viel Trauer wie Spott enthielt, mit einer leisen, einer etwas traurigen, einer etwas spöttischen Stimme: „Bald, Govinda, wird dein Freund diesen Pfad der Samanas verlassen, den er so lang mit dir gegangen ist.
+c2.077 | p | Ich leide Durst, o Govinda, und auf diesem langen Samanawege ist mein Durst um nichts kleiner geworden.
+c2.078 | p | Immer habe ich nach Erkenntnis gedürstet, immer bin ich voll von Fragen gewesen.
+c2.079 | p | Ich habe die Brahmanen befragt, Jahr um Jahr, und habe die heiligen Vedas befragt, Jahr um Jahr, und habe die frommen Samanas befragt, Jahr um Jahr.
+c2.080 | p | Vielleicht, o Govinda, wäre es ebenso gut, wäre es ebenso klug und ebenso heilsam gewesen, wenn ich den Nashornvogel oder den Schimpansen befragt hätte.
+c2.081 | p | Lange Zeit habe ich gebraucht und bin noch nicht damit zu Ende, um dies zu lernen, o Govinda: daß man nichts lernen kann!
+c2.082 | p | Es gibt, so glaube ich, in der Tat jenes Ding nicht, das wir ‚Lernen‘ nennen.
+c2.083 | p | Es gibt, o mein Freund, nur ein Wissen, das ist überall, das ist Atman, das ist in mir und in dir und in jedem Wesen.
+c2.084 | p | Und so beginne ich zu glauben dies Wissen hat keinen ärgeren Feind als das Wissenwollen, als das Lernen.“
+## paragraph 23
+c2.085 | p | Da blieb Govinda auf dem Wege stehen, erhob die Hände und sprach: „Mögest du, Siddhartha, deinen Freund doch nicht mit solchen Reden beängstigen!
+c2.086 | p | Wahrlich, Angst erwecken deine Worte in meinem Herzen.
+c2.087 | p | Und denke doch nur: wo bliebe die Heiligkeit der Gebete, wo bliebe die Ehrwürdigkeit des Brahmanenstandes, wo die Heiligkeit der Samanas, wenn es so wäre wie du sagst, wenn es kein Lernen gäbe?!
+c2.088 | p | Was, o Siddhartha, was würde dann aus alledem werden, was auf Erden heilig, was wertvoll, was ehrwürdig ist?!“
+## paragraph 24
+c2.089 | p | Und Govinda murmelte einen Vers vor sich hin, einen Vers aus einer Upanishad:
+## paragraph 25
+c2.090 | p | Wer nachsinnend, geläuterten Geistes, in Atman sich versenkt, Unaussprechlich durch Worte ist seines Herzens Seligkeit.
+## paragraph 26
+c2.091 | p | Siddhartha aber schwieg.
+c2.092 | p | Er dachte der Worte, welche Govinda zu ihm gesagt hatte, und dachte die Worte bis an ihr Ende.
+## paragraph 27
+c2.093 | p | Ja, dachte er, gesenkten Hauptes stehend, was bliebe noch übrig von allem, was uns heilig schien?
+c2.094 | p | Was bleibt?
+c2.095 | p | Was bewährt sich?
+c2.096 | p | Und er schüttelte den Kopf.
+## paragraph 28
+c2.097 | p | Einstmals, als die beiden Jünglinge gegen drei Jahre bei den Samanas gelebt und ihre Übungen geteilt hatten, da erreichte sie auf mancherlei Wegen und Umwegen eine Kunde, ein Gerücht, eine Sage: Einer sei erschienen, Gotama genannt, der Erhabene, der Buddha, der habe in sich das Leid der Welt überwunden und das Rad der Wiedergeburten zum Stehen gebracht.
+c2.098 | p | Lehrend ziehe er, von Jüngern umgeben, durch das Land, besitzlos, heimatlos, weiblos, im gelben Mantel eines Asketen, aber mit heiterer Stirn, ein Seliger, und Brahmanen und Fürsten beugten sich vor ihm und würden seine Schüler.
+## paragraph 29
+c2.099 | p | Diese Sage, dies Gerücht, dies Märchen klang auf, duftete empor, hier und dort, in den Städten sprachen die Brahmanen davon, im Wald die Samanas, immer wieder drang der Name Gotamas, des Buddha, zu den Ohren der Jünglinge, im Guten und im Bösen, in Lobpreisung und in Schmähung.
+## paragraph 30
+c2.100 | p | Wie wenn in einem Lande die Pest herrscht, und es erhebt sich die Kunde, da und dort sei ein Mann, ein Weiser, ein Kundiger, dessen Wort und Anhauch genüge, um jeden von der Seuche Befallenen zu heilen, und wie dann diese Kunde das Land durchläuft und jedermann davon spricht, viele glauben, viele zweifeln, viele aber sich alsbald auf den Weg machen, um den Weisen, den Helfer aufzusuchen, so durchlief das Land jene Sage, jene duftende Sage von Gotama, dem Buddha, dem Weisen aus dem Geschlecht der Sakya.
+c2.101 | p | Ihm war, so sprachen die Gläubigen, höchste Erkenntnis zu eigen, er erinnerte sich seiner vormaligen Leben, er hatte Nirwana erreicht und kehrte nie mehr in den Kreislauf zurück, tauchte nie mehr in den trüben Strom der Gestaltungen unter.
+c2.102 | p | Vieles Herrliche und Unglaubliche wurde von ihm berichtet, er hatte Wunder getan, hatte den Teufel überwunden, hatte mit den Göttern gesprochen.
+c2.103 | p | Seine Feinde und Ungläubigen aber sagten, dieser Gotama sei ein eitler Verführer, er bringe seine Tage in Wohlleben hin, verachte die Opfer, sei ohne Gelehrsamkeit und kenne weder Übung noch Kasteiung.
+## paragraph 31
+c2.104 | p | Süß klang die Sage von Buddha, Zauber duftete aus diesen Berichten.
+c2.105 | p | Krank war ja die Welt, schwer zu ertragen war das Leben – und siehe, hier schien eine Quelle zu springen, hier schien ein Botenruf zu tönen, trostvoll, mild, edler Versprechungen voll.
+c2.106 | p | Überall, wohin das Gerücht vom Buddha erscholl, überall in den Ländern Indiens horchten die Jünglinge auf, fühlten Sehnsucht, fühlten Hoffnung, und unter den Brahmanensöhnen der Städte und Dörfer war jeder Pilger und Fremdling willkommen, wenn er Kunde von ihm, dem Erhabenen, dem Sakyamuni, brachte.
+## paragraph 32
+c2.107 | p | Auch zu den Samanas im Walde, auch zu Siddhartha, auch zu Govinda war die Sage gedrungen, langsam, in Tropfen, jeder Tropfen schwer von Hoffnung, jeder Tropfen schwer von Zweifel.
+c2.108 | p | Sie sprachen wenig davon, denn der Älteste der Samanas war kein Freund dieser Sage.
+c2.109 | p | Er hatte vernommen, daß jener angebliche Buddha vormals Asket gewesen und im Walde gelebt, sich dann aber zu Wohlleben und Weltlust zurückgewendet habe, und er hielt nichts von diesem Gotama.
+## paragraph 33
+c2.110 | p | „O Siddhartha“, sprach einst Govinda zu seinem Freunde.
+c2.111 | p | „Heute war ich im Dorf, und ein Brahmane lud mich ein, in sein Haus zu treten, und in seinem Hause war ein Brahmanensohn aus Magadha, dieser hat mit seinen eigenen Augen den Buddha gesehen und hat ihn lehren hören.
+c2.112 | p | Wahrlich, da schmerzte mich der Atem in der Brust, und ich dachte bei mir: Möchte doch auch ich, möchten doch auch wir beide, Siddhartha und ich, die Stunde erleben, da wir die Lehre aus dem Munde jenes Vollendeten vernehmen!
+c2.113 | p | Sprich, Freund, wollen wir nicht auch dorthin gehen und die Lehre aus dem Munde des Buddha anhören?“
+## paragraph 34
+c2.114 | p | Sprach Siddhartha: „Immer, o Govinda, hatte ich gedacht, Govinda würde bei den Samanas bleiben, immer hatte ich geglaubt, es wäre sein Ziel, sechzig und siebzig Jahre alt zu werden und immer weiter die Künste und Übungen zu treiben, welche den Samana zieren.
+c2.115 | p | Aber sieh, ich hatte Govinda zu wenig gekannt, wenig wußte ich von seinem Herzen.
+c2.116 | p | Nun also willst du, Teuerster, einen neuen Pfad einschlagen und dorthin gehen, wo der Buddha seine Lehre verkündet.“
+## paragraph 35
+c2.117 | p | Sprach Govinda: „Dir beliebt es zu spotten.
+c2.118 | p | Mögest du immerhin spotten, Siddhartha!
+c2.119 | p | Ist aber nicht auch in dir ein Verlangen, eine Lust erwacht, diese Lehre zu hören?
+c2.120 | p | Und hast du nicht einst zu mir gesagt, nicht lange mehr werdest du den Weg der Samanas gehen?“
+## paragraph 36
+c2.121 | p | Da lachte Siddhartha, auf seine Weise, wobei der Ton seiner Stimme einen Schatten von Trauer und einen Schatten von Spott annahm, und sagte: „Wohl, Govinda, wohl hast du gesprochen, richtig hast du dich erinnert.
+c2.122 | p | Mögest du doch auch des andern dich erinnern, das du von mir gehört hast, daß ich nämlich mißtrauisch und müde gegen Lehre und Lernen geworden bin, und daß mein Glaube klein ist an Worte, die von Lehrern zu uns kommen.
+c2.123 | p | Aber wohlan, Lieber, ich bin bereit, jene Lehre zu hören – obschon ich im Herzen glaube, daß wir die beste Frucht jener Lehre schon gekostet haben.“
+## paragraph 37
+c2.124 | p | Sprach Govinda: „Deine Bereitschaft erfreut mein Herz.
+c2.125 | p | Aber sage, wie sollte das möglich sein?
+c2.126 | p | Wie sollte die Lehre des Gotama, noch ehe wir sie vernommen, uns schon ihre beste Frucht erschlossen haben?“
+## paragraph 38
+c2.127 | p | Sprach Siddhartha: „Laß diese Frucht uns genießen und das weitere abwarten, o Govinda!
+c2.128 | p | Diese Frucht aber, die wir schon jetzt dem Gotama verdanken, besteht darin, daß er uns von den Samanas hinwegruft!
+c2.129 | p | Ob er uns noch anderes und Besseres zu geben hat, o Freund, darauf laß uns ruhigen Herzens warten.“
+## paragraph 39
+c2.130 | p | An diesem selben Tage gab Siddhartha dem Ältesten der Samanas seinen Entschluß zu wissen, daß er ihn verlassen wollte.
+c2.131 | p | Er gab ihn dem Ältesten zu wissen mit der Höflichkeit und Bescheidenheit, welche dem Jüngeren und Schüler ziemt.
+c2.132 | p | Der Samana aber geriet in Zorn, daß die beiden Jünglinge ihn verlassen wollten, und redete laut und brauchte grobe Schimpfworte.
+## paragraph 40
+c2.133 | p | Govinda erschrak und kam in Verlegenheit, Siddhartha aber neigte den Mund zu Govindas Ohr und flüsterte ihm zu: „Nun will ich dem Alten zeigen, daß ich etwas bei ihm gelernt habe.“
+## paragraph 41
+c2.134 | p | Indem er sich nahe vor dem Samana aufstellte, mit gesammelter Seele, fing er den Blick des Alten mit seinen Blicken ein, bannte ihn, machte ihn stumm, machte ihn willenlos, unterwarf ihn seinem Willen, befahl ihm, lautlos zu tun, was er von ihm verlangte.
+c2.135 | p | Der alte Mann wurde stumm, sein Auge wurde starr, sein Wille gelähmt, seine Arme hingen herab, machtlos war er Siddharthas Bezauberung erlegen.
+c2.136 | p | Siddharthas Gedanken aber bemächtigten sich des Samana, er mußte vollführen, was sie befahlen.
+c2.137 | p | Und so verneigte sich der Alte mehrmals, vollzog segnende Gebärden, sprach stammelnd einen frommen Reisewunsch.
+c2.138 | p | Und die Jünglinge erwiderten dankend die Verneigungen, erwiderten den Wunsch, zogen grüßend von dannen.
+## paragraph 42
+c2.139 | p | Unterwegs sagte Govinda: „O Siddhartha, du hast bei den Samanas mehr gelernt, als ich wußte.
+c2.140 | p | Es ist schwer, es ist sehr schwer, einen alten Samana zu bezaubern.
+c2.141 | p | Wahrlich, wärest du dort geblieben, du hättest bald gelernt, auf dem Wasser zu gehen.“
+## paragraph 43
+c2.142 | p | „Ich begehre nicht, auf dem Wasser zu gehen“, sagte Siddhartha.
+c2.143 | p | „Mögen alte Samanas mit solchen Künsten sich zufrieden geben!“

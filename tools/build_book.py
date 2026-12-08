@@ -1,41 +1,21 @@
-"""Merge the German sentences and the English translation into the app's data files.
+"""Merge a book's German sentences and English translation into the app's data files.
 
-Reads  data/build/rilke-briefe.de.json, data/build/en/<section>.json
-Writes data/books/rilke-briefe.json, data/library.json
+Usage: python tools/build_book.py [book]   (default rilke-briefe; books are in tools/books.py)
+Reads  <build>/<book>.de.json, <build>/en/<section>.json
+Writes data/books/<book>.json, and the book's entry in data/library.json
 """
 import json
-import pathlib
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-BUILD = ROOT / 'data' / 'build'
+from books import ROOT, from_argv
 
-BOOK = {
-    'id': 'rilke-briefe',
-    'title': 'Briefe an einen jungen Dichter',
-    'titleEn': 'Letters to a Young Poet',
-    'author': 'Rainer Maria Rilke',
-    'years': '1903–1908',
-    'lang': 'de',
-    'about': 'German text from the Insel-Verlag edition, Leipzig 1929, with its original spelling. '
-             'The English translation and word notes were made for this app.',
-    'source': {
-        'edition': 'Insel-Verlag, Leipzig, 1929 (Insel-Bücherei 406), printing of the 101st–120th thousand',
-        'url': 'https://monoskop.org/images/5/57/Rilke_Rainer_Maria_Briefe_an_einen_jungen_Dichter.pdf',
-        'fetched': '2026-12-05',
-        'crossCheck': 'https://www.rilke.de/briefe/',
-    },
-}
-
-LIBRARY_EXTRA = {
-    'authorShort': 'Rilke',
-    'year': 1929,
-    'blurb': 'Kappus’s introduction and ten letters',
-}
+BOOK_ID, CFG, BUILD = from_argv()
+BOOK = {'id': BOOK_ID, **CFG['meta'], 'lang': 'de'}
+LIBRARY_EXTRA = CFG['library']
 
 
 def main():
-    de = json.loads((BUILD / 'rilke-briefe.de.json').read_text(encoding='utf-8'))
+    de = json.loads((BUILD / f'{BOOK_ID}.de.json').read_text(encoding='utf-8'))
     allow_missing = '--allow-missing' in sys.argv
     sections = []
     for sec in de['sections']:
@@ -56,7 +36,7 @@ def main():
         sections.append({**meta, 'blocks': blocks})
 
     # Recordings from tools/tts_render.py, if they've been made: the file and each sentence's start and end.
-    timings = BUILD / 'audio' / f'{BOOK["id"]}.timings.json'
+    timings = ROOT / 'data' / 'build' / 'audio' / f'{BOOK_ID}.timings.json'
     if timings.exists():
         audio = json.loads(timings.read_text(encoding='utf-8'))
         for sec in sections:
@@ -74,8 +54,13 @@ def main():
         'lang': BOOK['lang'], **LIBRARY_EXTRA, 'sections': len(sections), 'sectionLabels': labels,
     }
     lib_path = ROOT / 'data' / 'library.json'
-    others = [b for b in json.loads(lib_path.read_text(encoding='utf-8')) if b['id'] != BOOK['id']] if lib_path.exists() else []
-    lib_path.write_text(json.dumps([entry] + others, ensure_ascii=False, indent=1), encoding='utf-8')
+    lib = json.loads(lib_path.read_text(encoding='utf-8')) if lib_path.exists() else []
+    ids = [b['id'] for b in lib]
+    if BOOK['id'] in ids:
+        lib[ids.index(BOOK['id'])] = entry
+    else:  # after the other German books
+        lib.insert(sum(1 for b in lib if b.get('kind') != 'plain'), entry)
+    lib_path.write_text(json.dumps(lib, ensure_ascii=False, indent=1), encoding='utf-8')
     n = sum(len(b['sentences']) for s in sections for b in s['blocks'])
     print(f'wrote {out.relative_to(ROOT)} ({out.stat().st_size // 1024} KB, {n} sentences) and data/library.json')
 

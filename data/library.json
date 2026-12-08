@@ -24,6 +24,31 @@
   }
  },
  {
+  "id": "siddhartha",
+  "title": "Siddhartha",
+  "titleEn": "Siddhartha: An Indian Poem",
+  "author": "Hermann Hesse",
+  "lang": "de",
+  "authorShort": "Hesse",
+  "year": 1922,
+  "blurb": "Twelve chapters in two parts",
+  "sections": 12,
+  "sectionLabels": {
+   "c1": "The Son of the Brahmin",
+   "c2": "With the Samanas",
+   "c3": "Gotama",
+   "c4": "Awakening",
+   "c5": "Kamala",
+   "c6": "With the Child People",
+   "c7": "Sansara",
+   "c8": "By the River",
+   "c9": "The Ferryman",
+   "c10": "The Son",
+   "c11": "Om",
+   "c12": "Govinda"
+  }
+ },
+ {
   "id": "odyssey",
   "kind": "plain",
   "lang": "en",

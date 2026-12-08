@@ -1,0 +1,127 @@
+# c7  Sansara (Sansara), Zweiter Teil
+# id | block type | German
+## paragraph 1
+c7.001 | p | Lange Zeit hatte Siddhartha das Leben der Welt und der Lüste gelebt, ohne ihm doch anzugehören.
+c7.002 | p | Seine Sinne, die er in heißen Samana-Jahren ertötet hatte, waren wieder erwacht, er hatte Reichtum gekostet, hatte Wollust gekostet, hatte Macht gekostet; dennoch war er lange Zeit im Herzen noch ein Samana geblieben, dies hatte Kamala, die Kluge, richtig erkannt.
+c7.003 | p | Immer noch war es die Kunst des Denkens, des Wartens, des Fastens, von welcher sein Leben gelenkt wurde, immer noch waren die Menschen der Welt, die Kindermenschen, ihm fremd geblieben, wie er ihnen fremd war.
+## paragraph 2
+c7.004 | p | Die Jahre liefen dahin, in Wohlergehen eingehüllt fühlte Siddhartha ihr Schwinden kaum.
+c7.005 | p | Er war reich geworden, er besaß längst ein eigenes Haus und eigene Dienerschaft, und einen Garten vor der Stadt am Flusse.
+c7.006 | p | Die Menschen hatten ihn gerne, sie kamen zu ihm, wenn sie Geld oder Rat brauchten, niemand aber stand ihm nahe, außer Kamala.
+## paragraph 3
+c7.007 | p | Jenes hohe, helle Wachsein, welches er einst, auf der Höhe seiner Jugend, erlebt hatte, in den Tagen nach Gotamas Predigt, nach der Trennung von Govinda, jene gespannte Erwartung, jenes stolze Alleinstehen ohne Lehren und ohne Lehrer, jene geschmeidige Bereitschaft, die göttliche Stimme im eigenen Herzen zu hören, war allmählich Erinnerung geworden, war vergänglich gewesen; fern und leise rauschte die heilige Quelle, die einst nahe gewesen war, die einst in ihm selber gerauscht hatte.
+c7.008 | p | Vieles zwar, das er von den Samanas gelernt, das er von Gotama gelernt, das er von seinem Vater, dem Brahmanen, gelernt hatte, war noch lange Zeit in ihm geblieben: mäßiges Leben, Freude am Denken, Stunden der Versenkung, heimliches Wissen vom Selbst, vom ewigen Ich, das nicht Körper noch Bewußtsein ist.
+c7.009 | p | Manches davon war in ihm geblieben, eines ums andre aber war untergesunken und hatte sich mit Staub bedeckt.
+c7.010 | p | Wie die Scheibe des Töpfers, einmal angetrieben, sich noch lange dreht und nur langsam ermüdet und ausschwingt, so hatte in Siddharthas Seele das Rad der Askese, das Rad des Denkens, das Rad der Unterscheidung lange weiter geschwungen, schwang immer noch, aber es schwang langsam und zögernd und war dem Stillstand nahe.
+c7.011 | p | Langsam, wie Feuchtigkeit in den absterbenden Baumstrunk dringt, ihn langsam füllt und faulen macht, war Welt und Trägheit in Siddharthas Seele gedrungen, langsam füllte sie seine Seele, machte sie schwer, machte sie müde, schläferte sie ein.
+c7.012 | p | Dafür waren seine Sinne lebendig geworden, viel hatten sie gelernt, viel erfahren.
+## paragraph 4
+c7.013 | p | Siddhartha hatte gelernt, Handel zu treiben, Macht über Menschen auszuüben, sich mit dem Weibe zu vergnügen, er hatte gelernt, schöne Kleider zu tragen, Dienern zu befehlen, sich in wohlriechenden Wassern zu baden.
+c7.014 | p | Er hatte gelernt, zart und sorgfältig bereitete Speisen zu essen, auch den Fisch, auch Fleisch und Vogel, Gewürze und Süßigkeiten, und den Wein zu trinken, der träge und vergessen macht.
+c7.015 | p | Er hatte gelernt, mit Würfeln und auf dem Schachbrette zu spielen, Tänzerinnen zuzusehen, sich in der Sänfte tragen zu lassen, auf einem weichen Bett zu schlafen.
+c7.016 | p | Aber immer noch hatte er sich von den andern verschieden und ihnen überlegen gefühlt, immer hatte er ihnen mit ein wenig Spott zugesehen, mit ein wenig spöttischer Verachtung, mit eben jener Verachtung, wie sie ein Samana stets für Weltleute fühlt.
+c7.017 | p | Wenn Kamaswami kränklich war, wenn er ärgerlich war, wenn er sich beleidigt fühlte, wenn er von seinen Kaufmannssorgen geplagt wurde, immer hatte Siddhartha es mit Spott angesehen.
+c7.018 | p | Langsam und unmerklich nur, mit den dahingehenden Erntezeiten und Regenzeiten, war sein Spott müder geworden, war seine Überlegenheit stiller geworden.
+c7.019 | p | Langsam nur, zwischen seinen wachsenden Reichtümern, hatte Siddhartha selbst etwas von der Art der Kindermenschen angenommen, etwas von ihrer Kindlichkeit und von ihrer Ängstlichkeit.
+c7.020 | p | Und doch beneidete er sie, beneidete sie desto mehr, je ähnlicher er ihnen wurde.
+c7.021 | p | Er beneidete sie um das Eine, was ihm fehlte und was sie hatten, um die Wichtigkeit, welche sie ihrem Leben beizulegen vermochten, um die Leidenschaftlichkeit ihrer Freuden und Ängste, um das bange aber süße Glück ihrer ewigen Verliebtheit.
+c7.022 | p | In sich selbst, in Frauen, in ihre Kinder, in Ehre oder Geld, in Pläne oder Hoffnungen verliebt waren diese Menschen immerzu.
+c7.023 | p | Er aber lernte dies nicht von ihnen, gerade dies nicht, diese Kinderfreude und Kindertorheit; er lernte von ihnen gerade das Unangenehme, was er selbst verachtete.
+c7.024 | p | Es geschah immer öfter, daß er am Morgen nach einem geselligen Abend lange liegen blieb und sich dumpf und müde fühlte.
+c7.025 | p | Es geschah, daß er ärgerlich und ungeduldig wurde, wenn Kamaswami ihn mit seinen Sorgen langweilte.
+c7.026 | p | Es geschah, daß er allzu laut lachte, wenn er im Würfelspiel verlor.
+c7.027 | p | Sein Gesicht war noch immer klüger und geistiger als andre, aber es lachte selten, und nahm einen um den andern jene Züge an, die man im Gesicht reicher Leute so häufig findet, jene Züge der Unzufriedenheit, der Kränklichkeit, des Mißmutes, der Trägheit, der Lieblosigkeit.
+c7.028 | p | Langsam ergriff ihn die Seelenkrankheit der Reichen.
+## paragraph 5
+c7.029 | p | Wie ein Schleier, wie ein dünner Nebel senkte sich Müdigkeit über Siddhartha, langsam, jeden Tag ein wenig dichter, jeden Monat ein wenig trüber, jedes Jahr ein wenig schwerer.
+c7.030 | p | Wie ein neues Kleid mit der Zeit alt wird, mit der Zeit seine schöne Farbe verliert, Flecken bekommt, Falten bekommt, an den Säumen abgestoßen wird und hier und dort blöde, fädige Stellen zu zeigen beginnt, so war Siddharthas neues Leben, das er nach seiner Trennung von Govinda begonnen hatte, alt geworden, so verlor es mit den hinrinnenden Jahren Farbe und Glanz, so sammelten sich Falten und Flecken auf ihm, und im Grunde verborgen, hier und dort schon häßlich hervorblickend, wartete Enttäuschung und Ekel.
+c7.031 | p | Siddhartha merkte es nicht.
+c7.032 | p | Er merkte nur, daß jene helle und sichere Stimme seines Innern, die einst in ihm erwacht war und ihn in seinen glänzenden Zeiten je und je geleitet hatte, schweigsam geworden war.
+## paragraph 6
+c7.033 | p | Die Welt hatte ihn eingefangen, die Lust, die Begehrlichkeit, die Trägheit, und zuletzt auch noch jenes Laster, das er als das törichteste stets am meisten verachtet und gehöhnt hatte: die Habgier.
+c7.034 | p | Auch das Eigentum, der Besitz und Reichtum hatte ihn schließlich eingefangen, war ihm kein Spiel und Tand mehr, war Kette und Last geworden.
+c7.035 | p | Auf einem seltsamen und listigen Wege war Siddhartha in diese letzte und schnödeste Abhängigkeit geraten, durch das Würfelspiel.
+c7.036 | p | Seit der Zeit nämlich, da er im Herzen aufgehört hatte, ein Samana zu sein, begann Siddhartha das Spiel um Geld und Kostbarkeiten, das er sonst lächelnd und lässig als eine Sitte der Kindermenschen mitgemacht hatte, mit einer zunehmenden Wut und Leidenschaft zu treiben.
+c7.037 | p | Er war ein gefürchteter Spieler, wenige wagten es mit ihm, so hoch und frech waren seine Einsätze.
+c7.038 | p | Er trieb das Spiel aus der Not seines Herzens, das Verspielen und Verschleudern des elenden Geldes schuf ihm eine zornige Freude, auf keine andre Weise konnte er seine Verachtung des Reichtums, des Götzen der Kaufleute, deutlicher und höhnischer zeigen.
+c7.039 | p | So spielte er hoch und schonungslos, sich selbst hassend, sich selbst verhöhnend, strich Tausende ein, warf Tausende weg, verspielte Geld, verspielte Schmuck, verspielte ein Landhaus, gewann wieder, verspielte wieder.
+c7.040 | p | Jene Angst, jene furchtbare und beklemmende Angst, welche er während des Würfelns, während des Bangens um hohe Einsätze empfand, jene Angst liebte er und suchte sie immer zu erneuern, immer zu steigern, immer höher zu kitzeln, denn in diesem Gefühl allein noch fühlte er etwas wie Glück, etwas wie Rausch, etwas wie erhöhtes Leben inmitten seines gesättigten, lauen, faden Lebens.
+## paragraph 7
+c7.041 | p | Und nach jedem großen Verluste sann er auf neuen Reichtum, ging eifriger dem Handel nach, zwang strenger seine Schuldner zum Zahlen, denn er wollte weiter spielen, er wollte weiter vergeuden, weiter dem Reichtum seine Verachtung zeigen.
+c7.042 | p | Siddhartha verlor die Gelassenheit bei Verlusten, er verlor die Geduld gegen säumige Zahler, verlor die Gutmütigkeit gegen Bettler, verlor die Lust am Verschenken und Wegleihen des Geldes an Bittende.
+c7.043 | p | Er, der zehntausend auf einen Wurf verspielte und dazu lachte, wurde im Handel strenger und kleinlicher, träumte nachts zuweilen von Geld!
+c7.044 | p | Und so oft er aus dieser häßlichen Bezauberung erwachte, so oft er sein Gesicht im Spiegel an der Schlafzimmerwand gealtert und häßlicher geworden sah, so oft Scham und Ekel ihn überfiel, floh er weiter, floh in neues Glücksspiel, floh in Betäubungen der Wollust, des Weines, und von da zurück in den Trieb des Häufens und Erwerbens.
+c7.045 | p | In diesem sinnlosen Kreislauf lief er sich müde, lief er sich alt, lief sich krank.
+## paragraph 8
+c7.046 | p | Da mahnte ihn einst ein Traum.
+c7.047 | p | Er war die Abendstunden bei Kamala gewesen, in ihrem schönen Lustgarten.
+c7.048 | p | Sie waren unter den Bäumen gesessen, im Gespräch, und Kamala hatte nachdenkliche Worte gesagt, Worte, hinter welchen sich eine Trauer und Müdigkeit verbarg.
+c7.049 | p | Von Gotama hatte sie ihn gebeten zu erzählen, und konnte nicht genug von ihm hören, wie rein sein Auge, wie still und schön sein Mund, wie gütig sein Lächeln, wie friedevoll sein Gang gewesen.
+c7.050 | p | Lange hatte er ihr vom erhabenen Buddha erzählen müssen, und Kamala hatte geseufzt, und hatte gesagt: „Einst, vielleicht bald, werde auch ich diesem Buddha folgen.
+c7.051 | p | Ich werde ihm meinen Lustgarten schenken, und werde meine Zuflucht zu seiner Lehre nehmen.“
+c7.052 | p | Darauf aber hatte sie ihn gereizt, und ihn im Liebesspiel mit schmerzlicher Inbrunst an sich gefesselt, unter Bissen und unter Tränen, als wolle sie noch einmal aus dieser eiteln, vergänglichen Lust den letzten süßen Tropfen pressen.
+c7.053 | p | Nie war es Siddhartha so seltsam klar geworden, wie nahe die Wollust dem Tode verwandt ist.
+c7.054 | p | Dann war er an ihrer Seite gelegen, und Kamalas Antlitz war ihm nahe gewesen, und unter ihren Augen und neben ihren Mundwinkeln hatte er, deutlich wie noch niemals, eine bange Schrift gelesen, eine Schrift von feinen Linien, von leisen Furchen, eine Schrift, die an den Herbst und an das Alter erinnerte, wie denn auch Siddhartha selbst, der erst in den Vierzigen stand, schon hier und dort ergraute Haare zwischen seinen schwarzen bemerkt hatte.
+c7.055 | p | Müdigkeit stand auf Kamalas schönem Gesicht geschrieben, Müdigkeit vom Gehen eines langen Weges, der kein frohes Ziel hat, Müdigkeit und beginnende Welke, und verheimlichte, noch nicht gesagte, vielleicht noch nicht einmal gewußte Bangigkeit: Furcht vor dem Alter, Furcht vor dem Herbste, Furcht vor dem Sterbenmüssen.
+c7.056 | p | Seufzend hatte er von ihr Abschied genommen, die Seele voll Unlust, und voll verheimlichter Bangigkeit.
+## paragraph 9
+c7.057 | p | Dann hatte Siddhartha die Nacht in seinem Hause mit Tänzerinnen beim Weine zugebracht, hatte gegen seine Standesgenossen den Überlegenen gespielt, welcher er nicht mehr war, hatte viel Wein getrunken und spät nach Mitternacht sein Lager aufgesucht, müde und dennoch erregt, dem Weinen und der Verzweiflung nahe, und hatte lang vergeblich den Schlaf gesucht, das Herz voll eines Elendes, das er nicht mehr ertragen zu können meinte, voll eines Ekels, von dem er sich durchdrungen fühlte wie vom lauen, widerlichen Geschmack des Weines, der allzu süßen, öden Musik, dem allzu weichen Lächeln der Tänzerinnen, dem allzu süßen Duft ihrer Haare und Brüste.
+c7.058 | p | Mehr aber als vor allem anderen ekelte ihm vor sich selbst, vor seinen duftenden Haaren, vor dem Weingeruch seines Mundes, vor der schlaffen Müdigkeit und Unlust seiner Haut.
+c7.059 | p | Wie wenn einer, der allzuviel gegessen oder getrunken hat, es unter Qualen wieder erbricht und doch der Erleichterung froh ist, so wünschte sich der Schlaflose, in einem ungeheuren Schwall von Ekel sich dieser Genüsse, dieser Gewohnheiten, dieses ganzen sinnlosen Lebens und seiner selbst zu entledigen.
+c7.060 | p | Erst beim Schein des Morgens und dem Erwachen der ersten Geschäftigkeit auf der Straße vor seinem Stadthause war er eingeschlummert, hatte für wenige Augenblicke eine halbe Betäubung, eine Ahnung von Schlaf gefunden.
+c7.061 | p | In diesen Augenblicken hatte er einen Traum:
+## paragraph 10
+c7.062 | p | Kamala besaß in einem goldenen Käfig einen kleinen seltenen Singvogel.
+c7.063 | p | Von diesem Vogel träumte er.
+c7.064 | p | Er träumte: dieser Vogel war stumm geworden, der sonst stets in der Morgenstunde sang, und da dies ihm auffiel, trat er vor den Käfig und blickte hinein, da war der kleine Vogel tot und lag steif am Boden.
+c7.065 | p | Er nahm ihn heraus, wog ihn einen Augenblick in der Hand und warf ihn dann weg, auf die Gasse hinaus, und im gleichen Augenblick erschrak er furchtbar, und das Herz tat ihm weh, so, als habe er mit diesem toten Vogel allen Wert und alles Gute von sich geworfen.
+## paragraph 11
+c7.066 | p | Aus diesem Traum auffahrend, fühlte er sich von tiefer Traurigkeit umfangen.
+c7.067 | p | Wertlos, so schien ihm, wertlos und sinnlos hatte er sein Leben dahingeführt; nichts Lebendiges, nichts irgendwie Köstliches oder Behaltenswertes war ihm in Händen geblieben.
+c7.068 | p | Allein stand er und leer, wie ein Schiffbrüchiger am Ufer.
+## paragraph 12
+c7.069 | p | Finster begab sich Siddhartha in einen Lustgarten, der ihm gehörte, verschloß die Pforte, setzte sich unter einem Mangobaum nieder, fühlte den Tod im Herzen und das Grauen in der Brust, saß und spürte, wie es in ihm starb, in ihm welkte, in ihm zu Ende ging.
+c7.070 | p | Allmählich sammelte er seine Gedanken, und ging im Geiste nochmals den ganzen Weg seines Lebens, von den ersten Tagen an, auf welche er sich besinnen konnte.
+c7.071 | p | Wann denn hatte er ein Glück erlebt, eine wahre Wonne gefühlt?
+c7.072 | p | O ja, mehrere Male hatte er solches erlebt.
+c7.073 | p | In den Knabenjahren hatte er es gekostet, wenn er von den Brahmanen Lob errungen hatte er es in seinem Herzen gefühlt: „Ein Weg liegt vor dem Hersagen der heiligen Verse, im Disput mit den Gelehrten, als Gehilfe beim Opfer ausgezeichnet hatte.“
+c7.074 | p | Da hatte er es in seinem Herzen gefühlt: „Ein Weg liegt vor dir, zu dem du berufen bist, auf dich warten die Götter.“
+c7.075 | p | Und wieder als Jüngling, da ihn das immer höher emporfliehende Ziel alles Nachdenkens aus der Schar Gleichstrebender heraus- und hinangerissen hatte, da er in Schmerzen um den Sinn des Brahman rang, da jedes erreichte Wissen nur neuen Durst in ihm entfachte, da wieder hatte er, mitten im Durst, mitten im Schmerze dieses selbe gefühlt: „Weiter!
+c7.076 | p | Weiter!
+c7.077 | p | Du bist berufen!“
+c7.078 | p | Diese Stimme hatte er vernommen, als er seine Heimat verlassen und das Leben des Samana gewählt hatte, und wieder, als er von den Samanas hinweg zu jenem Vollendeten, und auch von ihm hinweg ins Ungewisse gegangen war.
+c7.079 | p | Wie lange hatte er diese Stimme nicht mehr gehört, wie lange keine Höhe mehr erreicht, wie eben und öde war sein Weg dahingegangen, viele lange Jahre, ohne hohes Ziel, ohne Durst, ohne Erhebung, mit kleinen Lüsten zufrieden und dennoch nie begnügt!
+c7.080 | p | Alle diese Jahre hatte er, ohne es selbst zu wissen, sich bemüht und danach gesehnt, ein Mensch wie diese vielen zu werden, wie diese Kinder, und dabei war sein Leben viel elender und ärmer gewesen als das ihre, denn ihre Ziele waren nicht die seinen, noch ihre Sorgen, diese ganze Welt der Kamaswami-Menschen war ihm ja nur ein Spiel gewesen, ein Tanz, dem man zusieht, eine Komödie.
+c7.081 | p | Einzig Kamala war ihm lieb, war ihm wertvoll gewesen – aber war sie es noch?
+c7.082 | p | Brauchte er sie noch, oder sie ihn?
+c7.083 | p | Spielten sie nicht ein Spiel ohne Ende?
+c7.084 | p | War es notwendig, dafür zu leben?
+c7.085 | p | Nein, es war nicht notwendig!
+c7.086 | p | Dieses Spiel hieß Sansara, ein Spiel für Kinder, ein Spiel, vielleicht hold zu spielen, einmal, zweimal, zehnmal – aber immer und immer wieder?
+## paragraph 13
+c7.087 | p | Da wußte Siddhartha, daß das Spiel zu Ende war, daß er es nicht mehr spielen könne.
+c7.088 | p | Ein Schauder lief ihm über den Leib, in seinem Innern, so fühlte er, war etwas gestorben.
+## paragraph 14
+c7.089 | p | Jenen ganzen Tag saß er unter dem Mangobaume, seines Vaters gedenkend, Govindas gedenkend, Gotamas gedenkend.
+c7.090 | p | Hatte er diese verlassen müssen, um ein Kamaswami zu werden?
+c7.091 | p | Er saß noch, als die Nacht angebrochen war.
+c7.092 | p | Als er aufschauend die Sterne erblickte, dachte er: „Hier sitze ich unter meinem Mangobaume, in meinem Lustgarten.“
+c7.093 | p | Er lächelte ein wenig – war es denn notwendig, war es richtig, war es nicht ein törichtes Spiel, daß er einen Mangobaum, daß er einen Garten besaß?
+## paragraph 15
+c7.094 | p | Auch damit schloß er ab, auch das starb in ihm.
+c7.095 | p | Er erhob sich, nahm Abschied vom Mangobaum, Abschied vom Lustgarten.
+c7.096 | p | Da er den Tag ohne Speise geblieben war, fühlte er heftigen Hunger, und gedachte an sein Haus in der Stadt, an sein Gemach und Bett, an den Tisch mit den Speisen.
+c7.097 | p | Er lächelte müde, schüttelte sich und nahm Abschied von diesen Dingen.
+## paragraph 16
+c7.098 | p | In derselben Nachtstunde verließ Siddhartha seinen Garten, verließ die Stadt und kam niemals wieder.
+c7.099 | p | Lange ließ Kamaswami nach ihm suchen, der ihn in Räuberhand gefallen glaubte.
+c7.100 | p | Kamala ließ nicht nach ihm suchen.
+c7.101 | p | Als sie erfuhr, daß Siddhartha verschwunden sei, wunderte sie sich nicht.
+c7.102 | p | Hatte sie es nicht immer erwartet? war er nicht ein Samana, ein Heimloser, ein Pilger?
+c7.103 | p | Und am meisten hatte sie dies beim letzten Zusammensein gefühlt, und sie freute sich mitten im Schmerz des Verlustes, daß sie ihn dieses letzte Mal noch so innig an ihr Herz gezogen, sich noch einmal so ganz von ihm besessen und durchdrungen gefühlt hatte.
+## paragraph 17
+c7.104 | p | Als sie die erste Nachricht von Siddharthas Verschwinden bekam, trat sie ans Fenster, wo sie in einem goldenen Käfig einen seltenen Singvogel gefangen hielt.
+c7.105 | p | Sie öffnete die Tür des Käfigs, nahm den Vogel heraus und ließ ihn fliegen.
+c7.106 | p | Lange sah sie ihm nach, dem fliegenden Vogel.
+c7.107 | p | Sie empfing von diesem Tage an keine Besucher mehr, und hielt ihr Haus verschlossen.
+c7.108 | p | Nach einiger Zeit aber ward sie inne, daß sie von dem letzten Zusammensein mit Siddhartha schwanger sei.

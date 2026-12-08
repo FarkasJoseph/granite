@@ -1,0 +1,2718 @@
+{
+  "section": "c10",
+  "sentences": [
+    {
+      "id": "c10.001",
+      "en": "Shy and weeping, the boy had attended his mother’s funeral, gloomy and shy he had listened to Siddhartha, who greeted him as his son and welcomed him into his home in Vasudeva’s hut.",
+      "glosses": [
+        {
+          "text": "Knabe",
+          "lemma": "Knabe",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Knaben",
+          "meaning": "boy",
+          "note": "Literary, old-fashioned word for Junge; Hesse uses it throughout."
+        },
+        {
+          "text": "beigewohnt",
+          "lemma": "beiwohnen",
+          "pos": "verb",
+          "meaning": "attended, been present at",
+          "note": "Takes the dative: der Bestattung beiwohnen = attend the funeral."
+        },
+        {
+          "text": "willkommen hieß",
+          "lemma": "willkommen heißen",
+          "pos": "phrase",
+          "meaning": "welcomed",
+          "note": "heißen here = call, declare: to bid someone welcome."
+        }
+      ]
+    },
+    {
+      "id": "c10.002",
+      "en": "Pale, he sat for days on end by the hill of the dead, would not eat, shut off his gaze, shut off his heart, resisted and bristled against fate.",
+      "glosses": [
+        {
+          "text": "Toten",
+          "lemma": "Tote",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Toten",
+          "meaning": "the dead woman (or: the dead)",
+          "note": "der Toten can be singular (his mother) or plural (all the dead burned on that hill). Hesse leaves it open."
+        },
+        {
+          "text": "verschloß",
+          "lemma": "verschließen",
+          "pos": "verb",
+          "meaning": "shut off, closed",
+          "note": "Old spelling of verschloss."
+        },
+        {
+          "text": "sträubte sich",
+          "lemma": "sich sträuben",
+          "pos": "verb",
+          "meaning": "bristled, struggled",
+          "note": "sich goes with both verbs: sich wehren and sich sträuben, both ‘resist’."
+        }
+      ]
+    },
+    {
+      "id": "c10.003",
+      "en": "Siddhartha treated him gently and let him do as he liked, he honored his grief.",
+      "glosses": [
+        {
+          "text": "schonte",
+          "lemma": "schonen",
+          "pos": "verb",
+          "meaning": "treated gently, spared"
+        },
+        {
+          "text": "ließ ihn gewähren",
+          "lemma": "jemanden gewähren lassen",
+          "pos": "phrase",
+          "meaning": "let him do as he liked"
+        }
+      ]
+    },
+    {
+      "id": "c10.004",
+      "en": "Siddhartha understood that his son did not know him, that he could not love him as a father.",
+      "glosses": [
+        {
+          "text": "daß",
+          "lemma": "dass",
+          "pos": "conj",
+          "meaning": "that",
+          "note": "Old spelling of dass. Before 1996 ß also followed short vowels: muß = muss, Fluß = Fluss, wußte = wusste."
+        },
+        {
+          "text": "kenne",
+          "lemma": "kennen",
+          "pos": "verb",
+          "meaning": "knew",
+          "note": "Subjunctive I (kenne, könne): Siddhartha’s thought reported indirectly."
+        }
+      ]
+    },
+    {
+      "id": "c10.005",
+      "en": "Slowly he also saw and understood that the eleven-year-old was a spoiled boy, a mother’s boy, and had grown up in the habits of wealth, used to finer food, to a soft bed, used to giving orders to servants.",
+      "glosses": [
+        {
+          "text": "Elfjährige",
+          "lemma": "Elfjährige",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Elfjährigen",
+          "meaning": "eleven-year-old",
+          "note": "Adjective used as a noun: der Elfjährige."
+        },
+        {
+          "text": "Mutterkind",
+          "lemma": "Mutterkind",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Mutterkinder",
+          "meaning": "mother’s boy, a child tied to its mother"
+        }
+      ]
+    },
+    {
+      "id": "c10.006",
+      "en": "Siddhartha understood that the grieving, spoiled boy could not suddenly and willingly be content in a strange place and in poverty.",
+      "glosses": [
+        {
+          "text": "Trauernde",
+          "lemma": "Trauernde",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Trauernden",
+          "meaning": "the grieving one",
+          "note": "Participle used as a noun (trauern = grieve); likewise der Verwöhnte, the spoiled one."
+        },
+        {
+          "text": "in der Fremde",
+          "lemma": "die Fremde",
+          "pos": "phrase",
+          "meaning": "in a strange place, far from home"
+        },
+        {
+          "text": "sich zufrieden geben",
+          "lemma": "sich zufriedengeben",
+          "pos": "verb",
+          "meaning": "be content, settle for"
+        }
+      ]
+    },
+    {
+      "id": "c10.007",
+      "en": "He did not force him, he did many a task for him, always picked out the best morsel for him.",
+      "glosses": [
+        {
+          "text": "Bissen",
+          "lemma": "Bissen",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Bissen",
+          "meaning": "bite, morsel"
+        }
+      ]
+    },
+    {
+      "id": "c10.008",
+      "en": "He hoped to win him over slowly, through kind patience.",
+      "glosses": [
+        {
+          "text": "gewinnen",
+          "lemma": "gewinnen",
+          "pos": "verb",
+          "meaning": "win over (someone’s heart)"
+        }
+      ]
+    },
+    {
+      "id": "c10.009",
+      "en": "He had called himself rich and happy when the boy had come to him.",
+      "glosses": []
+    },
+    {
+      "id": "c10.010",
+      "en": "As time flowed on, however, and the boy remained strange and sullen, as he showed a proud and defiant heart, would not do any work, showed the old men no reverence, robbed Vasudeva’s fruit trees, then Siddhartha began to understand that with his son it was not happiness and peace that had come to him, but suffering and worry.",
+      "glosses": [
+        {
+          "text": "indessen",
+          "lemma": "indessen",
+          "pos": "adv",
+          "meaning": "however; meanwhile",
+          "note": "Literary. Here: ‘as time, however, flowed on’."
+        },
+        {
+          "text": "hinfloß",
+          "lemma": "hinfließen",
+          "pos": "verb",
+          "meaning": "flowed on, passed",
+          "note": "Old spelling of hinfloss."
+        },
+        {
+          "text": "Ehrfurcht erwies",
+          "lemma": "jemandem Ehrfurcht erweisen",
+          "pos": "phrase",
+          "meaning": "showed reverence",
+          "note": "Takes the dative: den Alten = to the old men (dative plural)."
+        }
+      ]
+    },
+    {
+      "id": "c10.011",
+      "en": "But he loved him, and the suffering and worry of love were dearer to him than happiness and joy without the boy had been.",
+      "glosses": [
+        {
+          "text": "lieber war ihm",
+          "lemma": "jemandem lieber sein",
+          "pos": "phrase",
+          "meaning": "was dearer to him",
+          "note": "lieber is the comparative of gern: X ist mir lieber als Y = I prefer X to Y."
+        }
+      ]
+    },
+    {
+      "id": "c10.012",
+      "en": "Since young Siddhartha had been in the hut, the old men had divided the work between them.",
+      "glosses": [
+        {
+          "text": "sich in die Arbeit geteilt",
+          "lemma": "sich in etwas teilen",
+          "pos": "phrase",
+          "meaning": "divided the work between them"
+        }
+      ]
+    },
+    {
+      "id": "c10.013",
+      "en": "Vasudeva had once again taken over the ferryman’s duties alone, and Siddhartha, so as to be with his son, the work in hut and field.",
+      "glosses": [
+        {
+          "text": "Amt",
+          "lemma": "Amt",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Ämter",
+          "meaning": "office, duties"
+        },
+        {
+          "text": "Sohne",
+          "lemma": "Sohn",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Söhne",
+          "meaning": "son",
+          "note": "Old dative ending -e (dem Sohne, am Flusse, im Walde), common in Hesse; today dem Sohn."
+        }
+      ]
+    },
+    {
+      "id": "c10.014",
+      "en": "For a long time, for long months, Siddhartha waited for his son to understand him, for him to accept his love, for him perhaps to return it.",
+      "glosses": [
+        {
+          "text": "wartete … darauf",
+          "lemma": "warten auf",
+          "pos": "verb",
+          "meaning": "waited for",
+          "note": "darauf points ahead to the three daß clauses."
+        },
+        {
+          "text": "erwidere",
+          "lemma": "erwidern",
+          "pos": "verb",
+          "meaning": "return (a feeling)"
+        }
+      ]
+    },
+    {
+      "id": "c10.015",
+      "en": "For long months Vasudeva waited, watching, waited and kept silent.",
+      "glosses": [
+        {
+          "text": "schwieg",
+          "lemma": "schweigen",
+          "pos": "verb",
+          "meaning": "kept silent",
+          "note": "schweigen, schwieg, geschwiegen."
+        }
+      ]
+    },
+    {
+      "id": "c10.016",
+      "en": "One day, when young Siddhartha had again tormented his father badly with defiance and moods and had broken both his rice bowls, Vasudeva took his friend aside in the evening and spoke with him.",
+      "glosses": [
+        {
+          "text": "Siddhartha der Junge",
+          "lemma": "Siddhartha der Junge",
+          "pos": "phrase",
+          "meaning": "young Siddhartha, the son",
+          "note": "der Junge: ‘the young one’, and also ‘the boy’."
+        },
+        {
+          "text": "Trotz",
+          "lemma": "Trotz",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "defiance"
+        }
+      ]
+    },
+    {
+      "id": "c10.017",
+      "en": "“Forgive me,” he said, “I speak to you out of a kind heart.",
+      "glosses": [
+        {
+          "text": "aus freundlichem Herzen",
+          "lemma": "aus freundlichem Herzen",
+          "pos": "phrase",
+          "meaning": "out of a kind heart, in friendship"
+        }
+      ]
+    },
+    {
+      "id": "c10.018",
+      "en": "I see that you are tormenting yourself, I see that you are troubled.",
+      "glosses": [
+        {
+          "text": "Kummer",
+          "lemma": "Kummer",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "sorrow, trouble",
+          "note": "Kummer haben = be troubled, grieve."
+        }
+      ]
+    },
+    {
+      "id": "c10.019",
+      "en": "Your son, my dear, causes you worry, and he causes me worry too.",
+      "glosses": [
+        {
+          "text": "Lieber",
+          "lemma": "lieb",
+          "pos": "adj",
+          "meaning": "my dear",
+          "note": "Adjective used as a noun to address a man: Lieber = my dear."
+        },
+        {
+          "text": "macht dir Sorge",
+          "lemma": "jemandem Sorge machen",
+          "pos": "phrase",
+          "meaning": "causes you worry"
+        }
+      ]
+    },
+    {
+      "id": "c10.020",
+      "en": "The young bird is used to another life, to another nest.",
+      "glosses": [
+        {
+          "text": "An … gewöhnt",
+          "lemma": "an etwas gewöhnt sein",
+          "pos": "phrase",
+          "meaning": "used to",
+          "note": "Hesse puts the two an-phrases first for weight."
+        }
+      ]
+    },
+    {
+      "id": "c10.021",
+      "en": "He has not, like you, run away from wealth and the city out of disgust and weariness, he has had to leave all this behind against his will.",
+      "glosses": [
+        {
+          "text": "Überdruß",
+          "lemma": "Überdruss",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "weariness, being fed up",
+          "note": "Old spelling of Überdruss."
+        },
+        {
+          "text": "wider",
+          "lemma": "wider",
+          "pos": "prep",
+          "meaning": "against",
+          "note": "Literary for gegen; takes the accusative."
+        },
+        {
+          "text": "dahinten lassen",
+          "lemma": "dahinten lassen",
+          "pos": "phrase",
+          "meaning": "leave behind",
+          "note": "Older for zurücklassen."
+        }
+      ]
+    },
+    {
+      "id": "c10.022",
+      "en": "I asked the river, O friend, many times I have asked it.",
+      "glosses": [
+        {
+          "text": "Fluß",
+          "lemma": "Fluss",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Flüsse",
+          "meaning": "river",
+          "note": "Old spelling of Fluss. It is masculine, so German says er/ihn where English says it."
+        },
+        {
+          "text": "vielemale",
+          "lemma": "viele Male",
+          "pos": "adv",
+          "meaning": "many times",
+          "note": "Old spelling; today vielmals or viele Male."
+        }
+      ]
+    },
+    {
+      "id": "c10.023",
+      "en": "But the river laughs, it laughs at me, at me and at you it laughs, and shakes with laughter at our folly.",
+      "glosses": [
+        {
+          "text": "lacht mich aus",
+          "lemma": "auslachen",
+          "pos": "verb",
+          "meaning": "laughs at me, mocks me"
+        },
+        {
+          "text": "schüttelt sich",
+          "lemma": "sich schütteln",
+          "pos": "verb",
+          "meaning": "shakes (with laughter)"
+        },
+        {
+          "text": "Torheit",
+          "lemma": "Torheit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Torheiten",
+          "meaning": "folly, foolishness",
+          "note": "From der Tor, fool; töricht = foolish."
+        }
+      ]
+    },
+    {
+      "id": "c10.024",
+      "en": "Water wants to go to water, youth wants to go to youth, your son is not in the place where he can thrive.",
+      "glosses": [
+        {
+          "text": "will zu",
+          "lemma": "wollen zu",
+          "pos": "phrase",
+          "meaning": "wants to go to",
+          "note": "The verb of motion is left out after wollen, as often in German."
+        },
+        {
+          "text": "gedeihen",
+          "lemma": "gedeihen",
+          "pos": "verb",
+          "meaning": "thrive, flourish"
+        }
+      ]
+    },
+    {
+      "id": "c10.025",
+      "en": "You too, ask the river, you too, listen to it!”",
+      "glosses": [
+        {
+          "text": "höre … auf",
+          "lemma": "hören auf",
+          "pos": "verb",
+          "meaning": "listen to",
+          "note": "hören auf + accusative = listen to, heed."
+        }
+      ]
+    },
+    {
+      "id": "c10.026",
+      "en": "Troubled, Siddhartha looked into his kind face, in whose many wrinkles a constant serenity lived.",
+      "glosses": [
+        {
+          "text": "ihm in das freundliche Gesicht",
+          "lemma": "jemandem ins Gesicht blicken",
+          "pos": "phrase",
+          "meaning": "into his kind face",
+          "note": "The dative ihm shows whose face it is; German often marks the owner of a body part this way."
+        },
+        {
+          "text": "Heiterkeit",
+          "lemma": "Heiterkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "serenity, cheerful calm",
+          "note": "A key word for Hesse: a bright, untroubled calm."
+        }
+      ]
+    },
+    {
+      "id": "c10.027",
+      "en": "“Can I really part from him?” he said quietly, ashamed.",
+      "glosses": [
+        {
+          "text": "denn",
+          "lemma": "denn",
+          "pos": "particle",
+          "meaning": "really, then",
+          "note": "In questions denn adds urgency or surprise; it does not mean ‘because’ here."
+        },
+        {
+          "text": "trennen",
+          "lemma": "sich trennen von",
+          "pos": "verb",
+          "meaning": "part from, separate from"
+        }
+      ]
+    },
+    {
+      "id": "c10.028",
+      "en": "“Give me a little more time, my dear!",
+      "glosses": [
+        {
+          "text": "Laß",
+          "lemma": "lassen",
+          "pos": "verb",
+          "meaning": "let, give",
+          "note": "Old spelling of lass (imperative). Laß mir Zeit = give me time."
+        }
+      ]
+    },
+    {
+      "id": "c10.029",
+      "en": "Look, I am fighting for him, I am courting his heart, with love and with kind patience I want to catch it.",
+      "glosses": [
+        {
+          "text": "Sieh",
+          "lemma": "sehen",
+          "pos": "verb",
+          "meaning": "look",
+          "note": "Imperative of sehen, used to draw attention."
+        },
+        {
+          "text": "werbe um",
+          "lemma": "werben um",
+          "pos": "verb",
+          "meaning": "woo, court"
+        }
+      ]
+    },
+    {
+      "id": "c10.030",
+      "en": "To him too the river shall speak one day, he too is called.”",
+      "glosses": [
+        {
+          "text": "einst",
+          "lemma": "einst",
+          "pos": "adv",
+          "meaning": "one day",
+          "note": "einst can point to the past (once) or, as here, to the future (some day)."
+        },
+        {
+          "text": "berufen",
+          "lemma": "berufen",
+          "pos": "adj",
+          "meaning": "called (to a calling)",
+          "note": "Religious sense: chosen, called by a higher power."
+        }
+      ]
+    },
+    {
+      "id": "c10.031",
+      "en": "Vasudeva’s smile blossomed more warmly.",
+      "glosses": [
+        {
+          "text": "blühte",
+          "lemma": "blühen",
+          "pos": "verb",
+          "meaning": "blossomed, bloomed"
+        }
+      ]
+    },
+    {
+      "id": "c10.032",
+      "en": "“Oh yes, he too is called, he too is of eternal life.",
+      "glosses": [
+        {
+          "text": "ist vom ewigen Leben",
+          "lemma": "von etwas sein",
+          "pos": "phrase",
+          "meaning": "is of eternal life, belongs to it",
+          "note": "vom = von dem."
+        }
+      ]
+    },
+    {
+      "id": "c10.033",
+      "en": "But do we know, you and I, what he is called to, to which path, to which deeds, to which sufferings?",
+      "glosses": [
+        {
+          "text": "wozu",
+          "lemma": "wozu",
+          "pos": "adv",
+          "meaning": "to what, for what"
+        }
+      ]
+    },
+    {
+      "id": "c10.034",
+      "en": "His suffering will not be small, for his heart is proud and hard; such people must suffer much, err much, do much wrong, load much sin upon themselves.",
+      "glosses": [
+        {
+          "text": "ja",
+          "lemma": "ja",
+          "pos": "particle",
+          "meaning": "after all, as you know",
+          "note": "Unstressed ja marks something as obvious; it does not mean ‘yes’ here."
+        },
+        {
+          "text": "irren",
+          "lemma": "irren",
+          "pos": "verb",
+          "meaning": "err, go astray"
+        },
+        {
+          "text": "sich … aufladen",
+          "lemma": "sich etwas aufladen",
+          "pos": "verb",
+          "meaning": "load upon oneself, take on"
+        }
+      ]
+    },
+    {
+      "id": "c10.035",
+      "en": "Tell me, my dear: you do not discipline your son?",
+      "glosses": [
+        {
+          "text": "erziehst",
+          "lemma": "erziehen",
+          "pos": "verb",
+          "meaning": "bring up; here: discipline, correct",
+          "note": "Erziehung = upbringing, education."
+        }
+      ]
+    },
+    {
+      "id": "c10.036",
+      "en": "You do not force him?",
+      "glosses": []
+    },
+    {
+      "id": "c10.037",
+      "en": "Do not beat him?",
+      "glosses": [
+        {
+          "text": "Schlägst",
+          "lemma": "schlagen",
+          "pos": "verb",
+          "meaning": "hit, beat",
+          "note": "The subject du is left out, as in speech."
+        }
+      ]
+    },
+    {
+      "id": "c10.038",
+      "en": "Do not punish him?”",
+      "glosses": [
+        {
+          "text": "Strafst",
+          "lemma": "strafen",
+          "pos": "verb",
+          "meaning": "punish"
+        }
+      ]
+    },
+    {
+      "id": "c10.039",
+      "en": "“No, Vasudeva, I do none of that.”",
+      "glosses": [
+        {
+          "text": "das tue ich alles nicht",
+          "lemma": "alles nicht tun",
+          "pos": "phrase",
+          "meaning": "I do none of that",
+          "note": "Literally ‘all that I do not do’."
+        }
+      ]
+    },
+    {
+      "id": "c10.040",
+      "en": "“I knew it.",
+      "glosses": [
+        {
+          "text": "wußte",
+          "lemma": "wissen",
+          "pos": "verb",
+          "meaning": "knew",
+          "note": "Old spelling of wusste."
+        }
+      ]
+    },
+    {
+      "id": "c10.041",
+      "en": "You do not force him, do not beat him, do not give him orders, because you know that soft is stronger than hard, water stronger than rock, love stronger than violence.",
+      "glosses": [
+        {
+          "text": "befiehlst",
+          "lemma": "befehlen",
+          "pos": "verb",
+          "meaning": "order, command",
+          "note": "Takes the dative: ihm befehlen."
+        },
+        {
+          "text": "Weich",
+          "lemma": "weich",
+          "pos": "adj",
+          "meaning": "soft (here: the soft)",
+          "note": "Hesse capitalizes Weich and Hart, using the adjectives as nouns."
+        },
+        {
+          "text": "Gewalt",
+          "lemma": "Gewalt",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Gewalten",
+          "meaning": "violence, force"
+        }
+      ]
+    },
+    {
+      "id": "c10.042",
+      "en": "Very good, I praise you.",
+      "glosses": []
+    },
+    {
+      "id": "c10.043",
+      "en": "But is it not a mistake on your part to think that you do not force him, do not punish him?",
+      "glosses": [
+        {
+          "text": "Irrtum",
+          "lemma": "Irrtum",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Irrtümer",
+          "meaning": "error, mistake"
+        },
+        {
+          "text": "zwingest",
+          "lemma": "zwingen",
+          "pos": "verb",
+          "meaning": "force",
+          "note": "Subjunctive I of indirect speech, like strafest."
+        }
+      ]
+    },
+    {
+      "id": "c10.044",
+      "en": "Do you not bind him in bonds with your love?",
+      "glosses": [
+        {
+          "text": "Bande",
+          "lemma": "Band",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Bande",
+          "meaning": "bonds, ties",
+          "note": "das Band has two plurals: Bande (bonds, ties) and Bänder (ribbons, tapes)."
+        }
+      ]
+    },
+    {
+      "id": "c10.045",
+      "en": "Do you not shame him every day, and make it still harder for him, with your goodness and patience?",
+      "glosses": [
+        {
+          "text": "Beschämst",
+          "lemma": "beschämen",
+          "pos": "verb",
+          "meaning": "put to shame, humble"
+        },
+        {
+          "text": "Güte",
+          "lemma": "Güte",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "goodness, kindness"
+        }
+      ]
+    },
+    {
+      "id": "c10.046",
+      "en": "Do you not force him, the arrogant and spoiled boy, to live in a hut with two old banana-eaters, to whom even rice is a delicacy, whose thoughts cannot be his, whose heart is old and quiet and keeps a different pace from his?",
+      "glosses": [
+        {
+          "text": "Bananenessern",
+          "lemma": "Bananenesser",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Bananenesser",
+          "meaning": "banana-eaters",
+          "note": "Vasudeva’s joking word for two poor old men who live on fruit. Dative plural -n."
+        },
+        {
+          "text": "schon",
+          "lemma": "schon",
+          "pos": "adv",
+          "meaning": "even",
+          "note": "Here schon = even: for whom even rice is a treat."
+        },
+        {
+          "text": "Leckerbissen",
+          "lemma": "Leckerbissen",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Leckerbissen",
+          "meaning": "treat, delicacy"
+        },
+        {
+          "text": "Gang",
+          "lemma": "Gang",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Gänge",
+          "meaning": "pace, way of going"
+        }
+      ]
+    },
+    {
+      "id": "c10.047",
+      "en": "With all this, is he not forced, not punished?”",
+      "glosses": [
+        {
+          "text": "alledem",
+          "lemma": "alledem",
+          "pos": "pron",
+          "meaning": "all that",
+          "note": "mit alledem = with all that."
+        }
+      ]
+    },
+    {
+      "id": "c10.048",
+      "en": "Taken aback, Siddhartha looked at the ground.",
+      "glosses": [
+        {
+          "text": "Betroffen",
+          "lemma": "betroffen",
+          "pos": "adj",
+          "meaning": "taken aback, dismayed"
+        }
+      ]
+    },
+    {
+      "id": "c10.049",
+      "en": "Quietly he asked: “What, do you think, should I do?”",
+      "glosses": []
+    },
+    {
+      "id": "c10.050",
+      "en": "Vasudeva said: “Take him to the city, take him to his mother’s house, there will still be servants there, give him to them.",
+      "glosses": [
+        {
+          "text": "Sprach Vasudeva",
+          "lemma": "sprechen",
+          "pos": "phrase",
+          "meaning": "Vasudeva said",
+          "note": "Verb first before a quotation is an old narrative style; normal order: Vasudeva sprach."
+        },
+        {
+          "text": "seiner Mutter Haus",
+          "lemma": "Haus",
+          "pos": "phrase",
+          "meaning": "his mother’s house",
+          "note": "Older order with the genitive first; today das Haus seiner Mutter."
+        },
+        {
+          "text": "denen gib ihn",
+          "lemma": "geben",
+          "pos": "phrase",
+          "meaning": "give him to them",
+          "note": "denen (to them) is a demonstrative pronoun, put first for weight."
+        }
+      ]
+    },
+    {
+      "id": "c10.051",
+      "en": "And if there are none left there, then take him to a teacher, not for the sake of the teaching, but so that he may come among other boys, and girls, and into the world, which is his own.",
+      "glosses": [
+        {
+          "text": "der Lehre wegen",
+          "lemma": "wegen",
+          "pos": "phrase",
+          "meaning": "for the sake of the teaching",
+          "note": "wegen can follow its genitive noun, as here."
+        },
+        {
+          "text": "komme",
+          "lemma": "kommen",
+          "pos": "verb",
+          "meaning": "may come",
+          "note": "Subjunctive I of purpose: daß er komme = so that he may come."
+        },
+        {
+          "text": "die seine",
+          "lemma": "der/die/das seine",
+          "pos": "pron",
+          "meaning": "his own",
+          "note": "Older possessive pronoun: welche die seine ist = which is his."
+        }
+      ]
+    },
+    {
+      "id": "c10.052",
+      "en": "Have you never thought of that?”",
+      "glosses": []
+    },
+    {
+      "id": "c10.053",
+      "en": "“You see into my heart,” Siddhartha said sadly.",
+      "glosses": []
+    },
+    {
+      "id": "c10.054",
+      "en": "“I have often thought of it.",
+      "glosses": []
+    },
+    {
+      "id": "c10.055",
+      "en": "But look, how am I to send him, who has no gentle heart as it is, into this world?",
+      "glosses": [
+        {
+          "text": "ohnehin",
+          "lemma": "ohnehin",
+          "pos": "adv",
+          "meaning": "anyway, as it is"
+        },
+        {
+          "text": "sanftes",
+          "lemma": "sanft",
+          "pos": "adj",
+          "meaning": "gentle"
+        }
+      ]
+    },
+    {
+      "id": "c10.056",
+      "en": "Will he not become self-indulgent, will he not lose himself in pleasure and power, will he not repeat all his father’s errors, will he not perhaps be lost altogether in Sansara?”",
+      "glosses": [
+        {
+          "text": "üppig",
+          "lemma": "üppig",
+          "pos": "adj",
+          "meaning": "self-indulgent, given to luxury",
+          "note": "Older sense: wanton, grown arrogant through plenty."
+        },
+        {
+          "text": "sich an Lust und Macht verlieren",
+          "lemma": "sich an etwas verlieren",
+          "pos": "phrase",
+          "meaning": "lose himself in pleasure and power"
+        },
+        {
+          "text": "Sansara",
+          "lemma": "Sansara",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "the round of worldly life and rebirth",
+          "note": "Hesse’s spelling of samsara: the cycle of birth, desire and suffering."
+        }
+      ]
+    },
+    {
+      "id": "c10.057",
+      "en": "The ferryman’s smile lit up brightly; he gently touched Siddhartha’s arm and said: “Ask the river about that, friend!",
+      "glosses": [
+        {
+          "text": "strahlte … auf",
+          "lemma": "aufstrahlen",
+          "pos": "verb",
+          "meaning": "lit up, beamed"
+        }
+      ]
+    },
+    {
+      "id": "c10.058",
+      "en": "Hear it laugh at that!",
+      "glosses": []
+    },
+    {
+      "id": "c10.059",
+      "en": "Do you really believe that you committed your follies in order to spare your son from them?",
+      "glosses": [
+        {
+          "text": "begangen",
+          "lemma": "begehen",
+          "pos": "verb",
+          "meaning": "committed",
+          "note": "Used for follies, mistakes, crimes."
+        },
+        {
+          "text": "ersparen",
+          "lemma": "ersparen",
+          "pos": "verb",
+          "meaning": "spare (someone something)",
+          "note": "jemandem etwas ersparen: the person in the dative."
+        }
+      ]
+    },
+    {
+      "id": "c10.060",
+      "en": "And can you really protect your son from Sansara?",
+      "glosses": [
+        {
+          "text": "schützen",
+          "lemma": "schützen vor",
+          "pos": "verb",
+          "meaning": "protect from",
+          "note": "vor + dative."
+        }
+      ]
+    },
+    {
+      "id": "c10.061",
+      "en": "How, then?",
+      "glosses": []
+    },
+    {
+      "id": "c10.062",
+      "en": "Through teaching, through prayer, through admonition?",
+      "glosses": [
+        {
+          "text": "Ermahnung",
+          "lemma": "Ermahnung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Ermahnungen",
+          "meaning": "admonition, warning"
+        }
+      ]
+    },
+    {
+      "id": "c10.063",
+      "en": "My dear, have you then quite forgotten that story, that instructive story of the Brahmin’s son Siddhartha, which you once told me here, in this very place?",
+      "glosses": [
+        {
+          "text": "Brahmanensohn",
+          "lemma": "Brahmanensohn",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Brahmanensöhne",
+          "meaning": "Brahmin’s son",
+          "note": "The Brahmins are the priest caste."
+        }
+      ]
+    },
+    {
+      "id": "c10.064",
+      "en": "Who kept the Samana Siddhartha from Sansara, from sin, from greed, from folly?",
+      "glosses": [
+        {
+          "text": "Samana",
+          "lemma": "Samana",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Samanas",
+          "meaning": "wandering ascetic",
+          "note": "Siddhartha lived as one in his youth."
+        },
+        {
+          "text": "Habsucht",
+          "lemma": "Habsucht",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "greed"
+        }
+      ]
+    },
+    {
+      "id": "c10.065",
+      "en": "Could his father’s piety, his teachers’ admonition, could his own knowledge, his own seeking keep him safe?",
+      "glosses": [
+        {
+          "text": "Frömmigkeit",
+          "lemma": "Frömmigkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "piety"
+        },
+        {
+          "text": "bewahren können",
+          "lemma": "bewahren können",
+          "pos": "phrase",
+          "meaning": "been able to keep safe",
+          "note": "hat … bewahren können: a modal in the perfect takes the infinitive können, not gekonnt."
+        }
+      ]
+    },
+    {
+      "id": "c10.066",
+      "en": "What father, what teacher was able to keep him from living life himself, from dirtying himself with life, from loading guilt upon himself, from drinking the bitter drink himself, from finding his way himself?",
+      "glosses": [
+        {
+          "text": "davor",
+          "lemma": "davor",
+          "pos": "adv",
+          "meaning": "from it",
+          "note": "Points ahead to the five zu-infinitives that follow."
+        },
+        {
+          "text": "Trank",
+          "lemma": "Trank",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Tränke",
+          "meaning": "drink, potion"
+        }
+      ]
+    },
+    {
+      "id": "c10.067",
+      "en": "Do you really believe, my dear, that this path is perhaps spared anyone at all?",
+      "glosses": [
+        {
+          "text": "bleibe … erspart",
+          "lemma": "erspart bleiben",
+          "pos": "verb",
+          "meaning": "is spared",
+          "note": "Takes the dative of the person: jemandem erspart bleiben. bleibe is subjunctive I."
+        },
+        {
+          "text": "irgend jemandem",
+          "lemma": "irgendjemand",
+          "pos": "pron",
+          "meaning": "anyone at all",
+          "note": "Old spelling of irgendjemandem (dative)."
+        }
+      ]
+    },
+    {
+      "id": "c10.068",
+      "en": "Your little son, perhaps, because you love him, because you would gladly spare him suffering and pain and disappointment?",
+      "glosses": [
+        {
+          "text": "Söhnchen",
+          "lemma": "Söhnchen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Söhnchen",
+          "meaning": "little son",
+          "note": "The ending -chen makes it neuter, so the pronoun is es."
+        }
+      ]
+    },
+    {
+      "id": "c10.069",
+      "en": "But even if you died for him ten times over, you would not be able to lift the smallest part of his fate from him by doing so.”",
+      "glosses": [
+        {
+          "text": "stürbest",
+          "lemma": "sterben",
+          "pos": "verb",
+          "meaning": "died, were to die",
+          "note": "Old subjunctive II of sterben; today usually würdest sterben."
+        },
+        {
+          "text": "abnehmen",
+          "lemma": "abnehmen",
+          "pos": "verb",
+          "meaning": "lift from, relieve of",
+          "note": "jemandem etwas abnehmen = relieve someone of something."
+        }
+      ]
+    },
+    {
+      "id": "c10.070",
+      "en": "Never before had Vasudeva spoken so many words.",
+      "glosses": [
+        {
+          "text": "Noch niemals",
+          "lemma": "noch nie",
+          "pos": "phrase",
+          "meaning": "never before"
+        }
+      ]
+    },
+    {
+      "id": "c10.071",
+      "en": "Siddhartha thanked him kindly, went into the hut troubled, for a long time found no sleep.",
+      "glosses": [
+        {
+          "text": "bekümmert",
+          "lemma": "bekümmert",
+          "pos": "adj",
+          "meaning": "troubled, distressed"
+        }
+      ]
+    },
+    {
+      "id": "c10.072",
+      "en": "Vasudeva had told him nothing that he had not already thought and known himself.",
+      "glosses": [
+        {
+          "text": "hätte",
+          "lemma": "haben",
+          "pos": "verb",
+          "meaning": "had",
+          "note": "Subjunctive II after a negative (nichts, das …); English uses the plain past perfect."
+        }
+      ]
+    },
+    {
+      "id": "c10.073",
+      "en": "But it was a knowledge he could not act on, stronger than the knowledge was his love for the boy, stronger his tenderness, his fear of losing him.",
+      "glosses": [
+        {
+          "text": "das er nicht tun konnte",
+          "lemma": "tun",
+          "pos": "phrase",
+          "meaning": "that he could not act on",
+          "note": "Hesse’s unusual phrase: a knowledge he could not turn into deeds."
+        },
+        {
+          "text": "Zärtlichkeit",
+          "lemma": "Zärtlichkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Zärtlichkeiten",
+          "meaning": "tenderness"
+        }
+      ]
+    },
+    {
+      "id": "c10.074",
+      "en": "Had he ever lost his heart so completely to anything, had he ever loved any person like this, so blindly, so painfully, so fruitlessly, and yet so happily?",
+      "glosses": [
+        {
+          "text": "an … sein Herz verloren",
+          "lemma": "sein Herz an etwas verlieren",
+          "pos": "phrase",
+          "meaning": "lost his heart to"
+        },
+        {
+          "text": "irgend etwas",
+          "lemma": "irgendetwas",
+          "pos": "pron",
+          "meaning": "anything at all",
+          "note": "Old spelling of irgendetwas."
+        }
+      ]
+    },
+    {
+      "id": "c10.075",
+      "en": "Siddhartha could not follow his friend’s advice, he could not give up his son.",
+      "glosses": [
+        {
+          "text": "hergeben",
+          "lemma": "hergeben",
+          "pos": "verb",
+          "meaning": "give up, let go of"
+        }
+      ]
+    },
+    {
+      "id": "c10.076",
+      "en": "He let himself be ordered about by the boy, he let himself be scorned by him.",
+      "glosses": [
+        {
+          "text": "ließ sich … befehlen",
+          "lemma": "sich befehlen lassen",
+          "pos": "phrase",
+          "meaning": "let himself be ordered about",
+          "note": "sich lassen + infinitive = let oneself be (done to)."
+        },
+        {
+          "text": "mißachten",
+          "lemma": "missachten",
+          "pos": "verb",
+          "meaning": "disregard, scorn",
+          "note": "Old spelling of missachten."
+        }
+      ]
+    },
+    {
+      "id": "c10.077",
+      "en": "He kept silent and waited, began each day the mute struggle of kindness, the soundless war of patience.",
+      "glosses": []
+    },
+    {
+      "id": "c10.078",
+      "en": "Vasudeva too kept silent and waited, kindly, knowing, long-suffering.",
+      "glosses": [
+        {
+          "text": "langmütig",
+          "lemma": "langmütig",
+          "pos": "adj",
+          "meaning": "patient, long-suffering"
+        }
+      ]
+    },
+    {
+      "id": "c10.079",
+      "en": "In patience they were both masters.",
+      "glosses": []
+    },
+    {
+      "id": "c10.080",
+      "en": "Once, when the boy’s face reminded him very much of Kamala, Siddhartha suddenly could not help recalling a word that Kamala had once said to him long ago, in the days of youth.",
+      "glosses": [
+        {
+          "text": "mußte … gedenken",
+          "lemma": "gedenken",
+          "pos": "phrase",
+          "meaning": "could not help remembering",
+          "note": "gedenken takes the genitive: eines Wortes gedenken = remember a word."
+        },
+        {
+          "text": "vor Zeiten",
+          "lemma": "vor Zeiten",
+          "pos": "phrase",
+          "meaning": "long ago"
+        }
+      ]
+    },
+    {
+      "id": "c10.081",
+      "en": "“You cannot love,” she had said to him, and he had agreed with her and had compared himself to a star, but the child people to falling leaves, and yet he had also sensed a reproach in that word.",
+      "glosses": [
+        {
+          "text": "ihr Recht gegeben",
+          "lemma": "jemandem Recht geben",
+          "pos": "phrase",
+          "meaning": "agreed with her"
+        },
+        {
+          "text": "Kindermenschen",
+          "lemma": "Kindermensch",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Kindermenschen",
+          "meaning": "child people",
+          "note": "Siddhartha’s word for ordinary people of the world."
+        },
+        {
+          "text": "Vorwurf",
+          "lemma": "Vorwurf",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Vorwürfe",
+          "meaning": "reproach"
+        }
+      ]
+    },
+    {
+      "id": "c10.082",
+      "en": "Indeed, he had never been able to lose and give himself wholly to another person, to forget himself, to commit follies of love for the sake of another; never had he been able to do that, and this, as it seemed to him then, had been the great difference that separated him from the child people.",
+      "glosses": [
+        {
+          "text": "hingeben",
+          "lemma": "sich hingeben",
+          "pos": "verb",
+          "meaning": "give oneself up, devote oneself"
+        },
+        {
+          "text": "gekonnt",
+          "lemma": "können",
+          "pos": "verb",
+          "meaning": "been able to (do)",
+          "note": "Participle of können used as a full verb: das gekonnt = been able to do that."
+        }
+      ]
+    },
+    {
+      "id": "c10.083",
+      "en": "But now, since his son had been there, now he too, Siddhartha, had wholly become a child person, suffering for the sake of a person, loving a person, lost to a love, become a fool for the sake of a love.",
+      "glosses": [
+        {
+          "text": "vollends",
+          "lemma": "vollends",
+          "pos": "adv",
+          "meaning": "completely, wholly"
+        },
+        {
+          "text": "Tor",
+          "lemma": "Tor",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Toren",
+          "meaning": "fool",
+          "note": "der Tor (fool) is a different word from das Tor (gate)."
+        }
+      ]
+    },
+    {
+      "id": "c10.084",
+      "en": "Now he too felt, late, once in his life, this strongest and strangest passion, suffered from it, suffered miserably, and yet was blissful, yet was in some way renewed, in some way richer.",
+      "glosses": [
+        {
+          "text": "kläglich",
+          "lemma": "kläglich",
+          "pos": "adv",
+          "meaning": "miserably, pitifully"
+        },
+        {
+          "text": "beseligt",
+          "lemma": "beseligt",
+          "pos": "adj",
+          "meaning": "blissful, filled with bliss",
+          "note": "Literary."
+        }
+      ]
+    },
+    {
+      "id": "c10.085",
+      "en": "He sensed, indeed, that this love, this blind love for his son, was a passion, something very human, that it was Sansara, a murky spring, a dark water.",
+      "glosses": [
+        {
+          "text": "Wohl",
+          "lemma": "wohl",
+          "pos": "adv",
+          "meaning": "indeed, certainly",
+          "note": "Concedes a point before the ‘yet’ of the next sentence."
+        },
+        {
+          "text": "trübe",
+          "lemma": "trübe",
+          "pos": "adj",
+          "meaning": "murky, cloudy"
+        }
+      ]
+    },
+    {
+      "id": "c10.086",
+      "en": "And yet, so he felt at the same time, it was not worthless, it was necessary, it came from his own being.",
+      "glosses": [
+        {
+          "text": "Wesen",
+          "lemma": "Wesen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Wesen",
+          "meaning": "being, nature"
+        }
+      ]
+    },
+    {
+      "id": "c10.087",
+      "en": "This pleasure too wanted to be atoned for, these pains too wanted to be tasted, these follies too committed.",
+      "glosses": [
+        {
+          "text": "gebüßt",
+          "lemma": "büßen",
+          "pos": "verb",
+          "meaning": "atoned for, paid for"
+        },
+        {
+          "text": "wollten",
+          "lemma": "wollen",
+          "pos": "verb",
+          "meaning": "wanted (to be)",
+          "note": "wollen + passive infinitive: these things demanded to be done."
+        },
+        {
+          "text": "gekostet",
+          "lemma": "kosten",
+          "pos": "verb",
+          "meaning": "tasted",
+          "note": "kosten = taste as well as cost."
+        }
+      ]
+    },
+    {
+      "id": "c10.088",
+      "en": "The son, meanwhile, let him commit his follies, let him court him, let him humble himself daily before his whims.",
+      "glosses": [
+        {
+          "text": "demütigen",
+          "lemma": "sich demütigen",
+          "pos": "verb",
+          "meaning": "humble oneself"
+        },
+        {
+          "text": "Launen",
+          "lemma": "Laune",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Launen",
+          "meaning": "moods, whims"
+        }
+      ]
+    },
+    {
+      "id": "c10.089",
+      "en": "This father had nothing that would have delighted him, and nothing that he would have feared.",
+      "glosses": [
+        {
+          "text": "entzückt",
+          "lemma": "entzücken",
+          "pos": "verb",
+          "meaning": "(would have) delighted",
+          "note": "The hätte at the end serves both clauses: was ihn entzückt (hätte)."
+        }
+      ]
+    },
+    {
+      "id": "c10.090",
+      "en": "He was a good man, this father, a good, kind, gentle man, perhaps a very pious man, perhaps a saint – none of these were qualities that could win the boy over.",
+      "glosses": [
+        {
+          "text": "Heiliger",
+          "lemma": "Heilige",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Heiligen",
+          "meaning": "saint",
+          "note": "Adjective used as a noun: ein Heiliger, der Heilige."
+        },
+        {
+          "text": "Eigenschaften",
+          "lemma": "Eigenschaft",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Eigenschaften",
+          "meaning": "qualities"
+        }
+      ]
+    },
+    {
+      "id": "c10.091",
+      "en": "Boring to him was this father, who kept him captive there in his wretched hut, boring he was to him, and that he answered every rudeness with a smile, every insult with kindness, every act of malice with goodness, that precisely was the most hateful trick of this old sneak.",
+      "glosses": [
+        {
+          "text": "Unart",
+          "lemma": "Unart",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Unarten",
+          "meaning": "rudeness, naughtiness"
+        },
+        {
+          "text": "verhaßteste",
+          "lemma": "verhasst",
+          "pos": "adj",
+          "meaning": "most hated, most hateful",
+          "note": "Superlative; old spelling of verhassteste."
+        },
+        {
+          "text": "List",
+          "lemma": "List",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Listen",
+          "meaning": "trick, ruse",
+          "note": "Not English ‘list’."
+        },
+        {
+          "text": "Schleichers",
+          "lemma": "Schleicher",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schleicher",
+          "meaning": "sneak",
+          "note": "From schleichen, to creep."
+        }
+      ]
+    },
+    {
+      "id": "c10.092",
+      "en": "The boy would much rather have been threatened by him, mistreated by him.",
+      "glosses": [
+        {
+          "text": "wäre … worden",
+          "lemma": "werden",
+          "pos": "phrase",
+          "meaning": "would have been",
+          "note": "Subjunctive II of the passive: wäre … bedroht worden = would have been threatened."
+        },
+        {
+          "text": "mißhandelt",
+          "lemma": "misshandeln",
+          "pos": "verb",
+          "meaning": "mistreated",
+          "note": "Old spelling of misshandelt."
+        }
+      ]
+    },
+    {
+      "id": "c10.093",
+      "en": "A day came on which young Siddhartha’s temper broke out and turned openly against his father.",
+      "glosses": [
+        {
+          "text": "Sinn",
+          "lemma": "Sinn",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Sinne",
+          "meaning": "mind, temper"
+        },
+        {
+          "text": "zum Ausbruch kam",
+          "lemma": "zum Ausbruch kommen",
+          "pos": "phrase",
+          "meaning": "broke out, erupted"
+        }
+      ]
+    },
+    {
+      "id": "c10.094",
+      "en": "The father had given him a task, he had told him to gather brushwood.",
+      "glosses": [
+        {
+          "text": "Der",
+          "lemma": "der",
+          "pos": "pron",
+          "meaning": "he (the father)",
+          "note": "Demonstrative pronoun pointing back to the father."
+        },
+        {
+          "text": "Reisig",
+          "lemma": "Reisig",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "brushwood, kindling"
+        },
+        {
+          "text": "geheißen",
+          "lemma": "heißen",
+          "pos": "verb",
+          "meaning": "told, ordered",
+          "note": "Older use: jemanden etwas tun heißen = tell someone to do something."
+        }
+      ]
+    },
+    {
+      "id": "c10.095",
+      "en": "But the boy did not go out of the hut, he stood there defiant and furious, stamped on the ground, clenched his fists, and in a tremendous outburst screamed hatred and contempt into his father’s face.",
+      "glosses": [
+        {
+          "text": "blieb … stehen",
+          "lemma": "stehen bleiben",
+          "pos": "verb",
+          "meaning": "stood there, stayed standing"
+        },
+        {
+          "text": "Verachtung",
+          "lemma": "Verachtung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "contempt"
+        }
+      ]
+    },
+    {
+      "id": "c10.096",
+      "en": "“Fetch your brushwood yourself!” he shouted, foaming, “I am not your servant.",
+      "glosses": [
+        {
+          "text": "schäumend",
+          "lemma": "schäumen",
+          "pos": "verb",
+          "meaning": "foaming (with rage)"
+        },
+        {
+          "text": "Knecht",
+          "lemma": "Knecht",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Knechte",
+          "meaning": "servant, farmhand"
+        }
+      ]
+    },
+    {
+      "id": "c10.097",
+      "en": "I know very well that you do not hit me, you do not dare to; I know very well that with your piety and your indulgence you want to punish me constantly and make me small.",
+      "glosses": [
+        {
+          "text": "wagst",
+          "lemma": "wagen",
+          "pos": "verb",
+          "meaning": "dare"
+        },
+        {
+          "text": "Nachsicht",
+          "lemma": "Nachsicht",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "indulgence, leniency"
+        }
+      ]
+    },
+    {
+      "id": "c10.098",
+      "en": "You want me to become like you, just as pious, just as gentle, just as wise!",
+      "glosses": [
+        {
+          "text": "auch so",
+          "lemma": "auch so",
+          "pos": "phrase",
+          "meaning": "just as, equally"
+        }
+      ]
+    },
+    {
+      "id": "c10.099",
+      "en": "But I, listen, I would rather, to spite you, become a highway robber and murderer and go to hell than become like you!",
+      "glosses": [
+        {
+          "text": "dir zu Leide",
+          "lemma": "jemandem zuleide",
+          "pos": "phrase",
+          "meaning": "to spite you, to hurt you",
+          "note": "Today written zuleide: jemandem etwas zuleide tun = do someone harm."
+        },
+        {
+          "text": "lieber",
+          "lemma": "lieber … als",
+          "pos": "adv",
+          "meaning": "rather (than)",
+          "note": "Pairs with als later in the sentence."
+        },
+        {
+          "text": "Straßenräuber",
+          "lemma": "Straßenräuber",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Straßenräuber",
+          "meaning": "highway robber"
+        }
+      ]
+    },
+    {
+      "id": "c10.100",
+      "en": "I hate you, you are not my father, even if you have been my mother’s lover ten times over!”",
+      "glosses": [
+        {
+          "text": "und wenn",
+          "lemma": "und wenn",
+          "pos": "conj",
+          "meaning": "even if"
+        },
+        {
+          "text": "Buhle",
+          "lemma": "Buhle",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Buhlen",
+          "meaning": "lover",
+          "note": "Archaic, and contemptuous in the boy’s mouth."
+        }
+      ]
+    },
+    {
+      "id": "c10.101",
+      "en": "Anger and grief overflowed in him, foamed out at his father in a hundred wild and wicked words.",
+      "glosses": [
+        {
+          "text": "Gram",
+          "lemma": "Gram",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "grief, sorrow",
+          "note": "Literary."
+        },
+        {
+          "text": "liefen … über",
+          "lemma": "überlaufen",
+          "pos": "verb",
+          "meaning": "overflowed"
+        }
+      ]
+    },
+    {
+      "id": "c10.102",
+      "en": "Then the boy ran away and did not come back until late in the evening.",
+      "glosses": [
+        {
+          "text": "erst",
+          "lemma": "erst",
+          "pos": "adv",
+          "meaning": "not until",
+          "note": "erst spät = only late, not before late."
+        }
+      ]
+    },
+    {
+      "id": "c10.103",
+      "en": "But the next morning he had vanished.",
+      "glosses": [
+        {
+          "text": "Am andern Morgen",
+          "lemma": "am anderen Morgen",
+          "pos": "phrase",
+          "meaning": "the next morning"
+        }
+      ]
+    },
+    {
+      "id": "c10.104",
+      "en": "Vanished too was a small basket, woven of two-colored bast, in which the ferrymen kept the copper and silver coins they received as fares.",
+      "glosses": [
+        {
+          "text": "Kupfer- und Silbermünzen",
+          "lemma": "Münze",
+          "pos": "phrase",
+          "meaning": "copper and silver coins",
+          "note": "The hyphen stands for the shared second half: Kupfermünzen und Silbermünzen."
+        },
+        {
+          "text": "Fährlohn",
+          "lemma": "Fährlohn",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Fährlöhne",
+          "meaning": "ferry fare"
+        }
+      ]
+    },
+    {
+      "id": "c10.105",
+      "en": "Vanished too was the boat, Siddhartha saw it lying on the far bank.",
+      "glosses": [
+        {
+          "text": "jenseitigen",
+          "lemma": "jenseitig",
+          "pos": "adj",
+          "meaning": "far, on the other side"
+        }
+      ]
+    },
+    {
+      "id": "c10.106",
+      "en": "The boy had run away.",
+      "glosses": []
+    },
+    {
+      "id": "c10.107",
+      "en": "“I must follow him,” said Siddhartha, who had been trembling with misery since the boy’s abusive speeches of the day before.",
+      "glosses": [
+        {
+          "text": "Schimpfreden",
+          "lemma": "Schimpfrede",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Schimpfreden",
+          "meaning": "abusive speeches, tirades"
+        },
+        {
+          "text": "vor Jammer",
+          "lemma": "Jammer",
+          "pos": "phrase",
+          "meaning": "with misery",
+          "note": "vor + a feeling gives the cause: vor Angst zittern = tremble with fear."
+        }
+      ]
+    },
+    {
+      "id": "c10.108",
+      "en": "“A child cannot go through the forest alone.",
+      "glosses": []
+    },
+    {
+      "id": "c10.109",
+      "en": "He will perish.",
+      "glosses": [
+        {
+          "text": "umkommen",
+          "lemma": "umkommen",
+          "pos": "verb",
+          "meaning": "perish, die"
+        }
+      ]
+    },
+    {
+      "id": "c10.110",
+      "en": "We must build a raft, Vasudeva, to get across the water.”",
+      "glosses": [
+        {
+          "text": "Floß",
+          "lemma": "Floß",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Flöße",
+          "meaning": "raft",
+          "note": "Not floß, past of fließen; ß after a long o stays in modern spelling."
+        }
+      ]
+    },
+    {
+      "id": "c10.111",
+      "en": "“We will build a raft,” said Vasudeva, “to fetch back our boat, which the boy has carried off.",
+      "glosses": [
+        {
+          "text": "wieder zu holen",
+          "lemma": "wieder holen",
+          "pos": "phrase",
+          "meaning": "to fetch back",
+          "note": "Written apart: fetch again. Not wiederholen, ‘repeat’."
+        },
+        {
+          "text": "entführt",
+          "lemma": "entführen",
+          "pos": "verb",
+          "meaning": "carried off, abducted"
+        }
+      ]
+    },
+    {
+      "id": "c10.112",
+      "en": "But you should let him go, friend, he is no longer a child, he knows how to look after himself.",
+      "glosses": [
+        {
+          "text": "laufen lassen",
+          "lemma": "laufen lassen",
+          "pos": "phrase",
+          "meaning": "let go"
+        },
+        {
+          "text": "weiß sich zu helfen",
+          "lemma": "sich zu helfen wissen",
+          "pos": "phrase",
+          "meaning": "knows how to manage"
+        }
+      ]
+    },
+    {
+      "id": "c10.113",
+      "en": "He is looking for the way to the city, and he is right, do not forget that.",
+      "glosses": [
+        {
+          "text": "vergiß",
+          "lemma": "vergessen",
+          "pos": "verb",
+          "meaning": "forget",
+          "note": "Old spelling of the imperative vergiss."
+        }
+      ]
+    },
+    {
+      "id": "c10.114",
+      "en": "He is doing what you yourself failed to do.",
+      "glosses": [
+        {
+          "text": "versäumt",
+          "lemma": "versäumen",
+          "pos": "verb",
+          "meaning": "failed to do, neglected"
+        }
+      ]
+    },
+    {
+      "id": "c10.115",
+      "en": "He is taking care of himself, he is going his own way.",
+      "glosses": [
+        {
+          "text": "Bahn",
+          "lemma": "Bahn",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Bahnen",
+          "meaning": "path, course",
+          "note": "seine Bahn gehen = go one’s own way."
+        }
+      ]
+    },
+    {
+      "id": "c10.116",
+      "en": "Ah, Siddhartha, I see you suffering, but you are suffering pains that one would like to laugh at, that you yourself will soon laugh at.”",
+      "glosses": [
+        {
+          "text": "möchte",
+          "lemma": "mögen",
+          "pos": "verb",
+          "meaning": "would like to",
+          "note": "Subjunctive II of mögen."
+        }
+      ]
+    },
+    {
+      "id": "c10.117",
+      "en": "Siddhartha did not answer.",
+      "glosses": []
+    },
+    {
+      "id": "c10.118",
+      "en": "He was already holding the axe in his hands, and began to make a raft of bamboo, and Vasudeva helped him to tie the stems together with grass ropes.",
+      "glosses": [
+        {
+          "text": "Beil",
+          "lemma": "Beil",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Beile",
+          "meaning": "axe, hatchet"
+        }
+      ]
+    },
+    {
+      "id": "c10.119",
+      "en": "Then they crossed over, were swept far downstream, pulled the raft upriver along the far bank.",
+      "glosses": [
+        {
+          "text": "abgetrieben",
+          "lemma": "abtreiben",
+          "pos": "verb",
+          "meaning": "carried off course, swept away"
+        },
+        {
+          "text": "flußauf",
+          "lemma": "flussauf",
+          "pos": "adv",
+          "meaning": "upriver, upstream",
+          "note": "Old spelling of flussauf."
+        }
+      ]
+    },
+    {
+      "id": "c10.120",
+      "en": "“Why did you bring the axe?” asked Siddhartha.",
+      "glosses": []
+    },
+    {
+      "id": "c10.121",
+      "en": "Vasudeva said: “It could be that the oar of our boat has been lost.”",
+      "glosses": [
+        {
+          "text": "Ruder",
+          "lemma": "Ruder",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Ruder",
+          "meaning": "oar",
+          "note": "Also ‘rudder’."
+        },
+        {
+          "text": "verloren gegangen wäre",
+          "lemma": "verloren gehen",
+          "pos": "phrase",
+          "meaning": "might have been lost",
+          "note": "Subjunctive II: a polite guess."
+        }
+      ]
+    },
+    {
+      "id": "c10.122",
+      "en": "But Siddhartha knew what his friend was thinking.",
+      "glosses": []
+    },
+    {
+      "id": "c10.123",
+      "en": "He was thinking that the boy would have thrown away or broken the oar, to take revenge and to keep them from pursuing him.",
+      "glosses": [
+        {
+          "text": "werde … haben",
+          "lemma": "werden",
+          "pos": "phrase",
+          "meaning": "would have (done)",
+          "note": "Future perfect in reported speech: a guess about what has already happened."
+        },
+        {
+          "text": "hindern",
+          "lemma": "hindern an",
+          "pos": "verb",
+          "meaning": "keep from, prevent",
+          "note": "jemanden an etwas hindern; Verfolgung = pursuit."
+        }
+      ]
+    },
+    {
+      "id": "c10.124",
+      "en": "And indeed there was no longer any oar in the boat.",
+      "glosses": []
+    },
+    {
+      "id": "c10.125",
+      "en": "Vasudeva pointed at the bottom of the boat, and looked at his friend with a smile, as if he wanted to say: “Do you not see what your son wants to tell you?",
+      "glosses": [
+        {
+          "text": "wies auf",
+          "lemma": "weisen auf",
+          "pos": "verb",
+          "meaning": "pointed at"
+        },
+        {
+          "text": "als wollte er",
+          "lemma": "als ob",
+          "pos": "phrase",
+          "meaning": "as if he wanted",
+          "note": "als + verb first works like als ob + verb last."
+        }
+      ]
+    },
+    {
+      "id": "c10.126",
+      "en": "Do you not see that he does not want to be followed?”",
+      "glosses": []
+    },
+    {
+      "id": "c10.127",
+      "en": "But he did not say this in words.",
+      "glosses": []
+    },
+    {
+      "id": "c10.128",
+      "en": "He set about fashioning a new oar.",
+      "glosses": [
+        {
+          "text": "machte sich daran",
+          "lemma": "sich daranmachen",
+          "pos": "phrase",
+          "meaning": "set about"
+        },
+        {
+          "text": "zimmern",
+          "lemma": "zimmern",
+          "pos": "verb",
+          "meaning": "make from wood",
+          "note": "Carpenter’s word; Zimmermann = carpenter."
+        }
+      ]
+    },
+    {
+      "id": "c10.129",
+      "en": "But Siddhartha took his leave, to search for the runaway.",
+      "glosses": [
+        {
+          "text": "nahm Abschied",
+          "lemma": "Abschied nehmen",
+          "pos": "phrase",
+          "meaning": "took his leave"
+        },
+        {
+          "text": "Entflohenen",
+          "lemma": "Entflohene",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Entflohenen",
+          "meaning": "runaway, fugitive",
+          "note": "Participle of entfliehen (flee) used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c10.130",
+      "en": "Vasudeva did not stop him.",
+      "glosses": []
+    },
+    {
+      "id": "c10.131",
+      "en": "When Siddhartha had already been on his way through the forest for a long time, the thought came to him that his searching was useless.",
+      "glosses": [
+        {
+          "text": "unterwegs",
+          "lemma": "unterwegs",
+          "pos": "adv",
+          "meaning": "on the way"
+        }
+      ]
+    },
+    {
+      "id": "c10.132",
+      "en": "Either, so he thought, the boy was long since ahead and had already reached the city, or, if he should still be on the way, he would keep himself hidden from him, his pursuer.",
+      "glosses": [
+        {
+          "text": "längst",
+          "lemma": "längst",
+          "pos": "adv",
+          "meaning": "long since"
+        },
+        {
+          "text": "sich verborgen halten",
+          "lemma": "sich verborgen halten",
+          "pos": "phrase",
+          "meaning": "keep himself hidden"
+        }
+      ]
+    },
+    {
+      "id": "c10.133",
+      "en": "As he thought further, he also found that he himself was not worried about his son, that in his innermost heart he knew the boy had neither perished, nor was any danger threatening him in the forest.",
+      "glosses": [
+        {
+          "text": "Da",
+          "lemma": "da",
+          "pos": "conj",
+          "meaning": "as, when",
+          "note": "With the verb at the end, da is a conjunction, not ‘there’."
+        },
+        {
+          "text": "im Innersten",
+          "lemma": "das Innerste",
+          "pos": "phrase",
+          "meaning": "in his innermost heart"
+        },
+        {
+          "text": "weder … noch",
+          "lemma": "weder … noch",
+          "pos": "conj",
+          "meaning": "neither … nor"
+        }
+      ]
+    },
+    {
+      "id": "c10.134",
+      "en": "Nevertheless he walked on without rest, no longer to save him, only out of yearning, only perhaps to see him once more.",
+      "glosses": [
+        {
+          "text": "lief",
+          "lemma": "laufen",
+          "pos": "verb",
+          "meaning": "walked, went on foot",
+          "note": "In Hesse’s southern German, laufen often means walk, not run."
+        },
+        {
+          "text": "Rast",
+          "lemma": "Rast",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Rasten",
+          "meaning": "rest, pause"
+        },
+        {
+          "text": "Verlangen",
+          "lemma": "Verlangen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "yearning, desire"
+        }
+      ]
+    },
+    {
+      "id": "c10.135",
+      "en": "And he walked right up to the city.",
+      "glosses": [
+        {
+          "text": "bis vor",
+          "lemma": "bis vor",
+          "pos": "prep",
+          "meaning": "right up to (the front of)"
+        }
+      ]
+    },
+    {
+      "id": "c10.136",
+      "en": "When, near the city, he came onto the broad road, he stopped, at the entrance of the beautiful pleasure garden that had once belonged to Kamala, where he had once seen her for the first time, in her sedan chair.",
+      "glosses": [
+        {
+          "text": "Lustgartens",
+          "lemma": "Lustgarten",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Lustgärten",
+          "meaning": "pleasure garden"
+        },
+        {
+          "text": "Sänfte",
+          "lemma": "Sänfte",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Sänften",
+          "meaning": "sedan chair, litter"
+        },
+        {
+          "text": "zum erstenmal",
+          "lemma": "zum ersten Mal",
+          "pos": "phrase",
+          "meaning": "for the first time",
+          "note": "Old spelling of zum ersten Mal."
+        }
+      ]
+    },
+    {
+      "id": "c10.137",
+      "en": "That former time rose up in his soul, again he saw himself standing there, young, a bearded naked Samana, his hair full of dust.",
+      "glosses": [
+        {
+          "text": "Das Damalige",
+          "lemma": "das Damalige",
+          "pos": "phrase",
+          "meaning": "what was then, that former time",
+          "note": "Adjective noun from damals, ‘back then’."
+        },
+        {
+          "text": "stand … auf",
+          "lemma": "aufstehen",
+          "pos": "verb",
+          "meaning": "rose up"
+        }
+      ]
+    },
+    {
+      "id": "c10.138",
+      "en": "For a long time Siddhartha stood and looked through the open gate into the garden, he saw monks in yellow robes walking under the beautiful trees.",
+      "glosses": [
+        {
+          "text": "offne",
+          "lemma": "offen",
+          "pos": "adj",
+          "meaning": "open",
+          "note": "Shortened form of offene."
+        },
+        {
+          "text": "Tor",
+          "lemma": "Tor",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Tore",
+          "meaning": "gate",
+          "note": "das Tor (gate); der Tor (fool) is another word."
+        },
+        {
+          "text": "Kutten",
+          "lemma": "Kutte",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Kutten",
+          "meaning": "monk’s robes, habits"
+        }
+      ]
+    },
+    {
+      "id": "c10.139",
+      "en": "For a long time he stood, reflecting, seeing images, listening to the story of his life.",
+      "glosses": [
+        {
+          "text": "lauschend",
+          "lemma": "lauschen",
+          "pos": "verb",
+          "meaning": "listening",
+          "note": "Takes the dative: der Geschichte lauschen."
+        }
+      ]
+    },
+    {
+      "id": "c10.140",
+      "en": "For a long time he stood, looked toward the monks, saw instead of them the young Siddhartha, saw the young Kamala walking under the tall trees.",
+      "glosses": [
+        {
+          "text": "statt ihrer",
+          "lemma": "statt",
+          "pos": "phrase",
+          "meaning": "instead of them",
+          "note": "statt takes the genitive; ihrer = genitive of sie (them)."
+        }
+      ]
+    },
+    {
+      "id": "c10.141",
+      "en": "Clearly he saw himself, how he was entertained by Kamala, how he received her first kiss, how he looked back, proud and scornful, on his Brahminhood, and, proud and full of desire, began his life in the world.",
+      "glosses": [
+        {
+          "text": "bewirtet",
+          "lemma": "bewirten",
+          "pos": "verb",
+          "meaning": "entertained (as a guest)",
+          "note": "Serve a guest food and drink."
+        },
+        {
+          "text": "ward",
+          "lemma": "werden",
+          "pos": "verb",
+          "meaning": "was",
+          "note": "Old form of wurde."
+        },
+        {
+          "text": "Brahmanentum",
+          "lemma": "Brahmanentum",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "Brahminhood, being a Brahmin"
+        }
+      ]
+    },
+    {
+      "id": "c10.142",
+      "en": "He saw Kamaswami, saw the servants, the banquets, the dice players, the musicians, saw Kamala’s songbird in its cage, lived all this once more, breathed Sansara, was once more old and tired, felt once more the disgust, felt once more the wish to extinguish himself, was healed once more by the holy Om.",
+      "glosses": [
+        {
+          "text": "Gelage",
+          "lemma": "Gelage",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Gelage",
+          "meaning": "banquets, carousing"
+        },
+        {
+          "text": "genas",
+          "lemma": "genesen",
+          "pos": "verb",
+          "meaning": "was healed, recovered",
+          "note": "genesen, genas, genesen. am = an dem: by, through."
+        },
+        {
+          "text": "Om",
+          "lemma": "Om",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "Om, the sacred syllable",
+          "note": "The holy syllable of Hinduism, spoken in meditation."
+        }
+      ]
+    },
+    {
+      "id": "c10.143",
+      "en": "After he had stood at the garden gate for a long time, Siddhartha realized that the yearning which had driven him to this place was foolish, that he could not help his son, that he must not cling to him.",
+      "glosses": [
+        {
+          "text": "gestanden war",
+          "lemma": "stehen",
+          "pos": "phrase",
+          "meaning": "had stood",
+          "note": "Southern German forms the perfect of stehen with sein; standard is hatte gestanden."
+        },
+        {
+          "text": "sah … ein",
+          "lemma": "einsehen",
+          "pos": "verb",
+          "meaning": "realized"
+        },
+        {
+          "text": "sich … an ihn hängen",
+          "lemma": "sich an jemanden hängen",
+          "pos": "phrase",
+          "meaning": "cling to him",
+          "note": "nicht dürfen = must not."
+        }
+      ]
+    },
+    {
+      "id": "c10.144",
+      "en": "Deeply he felt the love for the runaway in his heart, like a wound, and felt at the same time that the wound had not been given to him to dig about in, that it must turn into a blossom and shine.",
+      "glosses": [
+        {
+          "text": "wühlen",
+          "lemma": "wühlen",
+          "pos": "verb",
+          "meaning": "dig about, root around"
+        },
+        {
+          "text": "zur Blüte werden",
+          "lemma": "zu etwas werden",
+          "pos": "phrase",
+          "meaning": "turn into a blossom",
+          "note": "zu + dative names what something becomes."
+        }
+      ]
+    },
+    {
+      "id": "c10.145",
+      "en": "That the wound did not yet blossom at this hour, did not yet shine, made him sad.",
+      "glosses": []
+    },
+    {
+      "id": "c10.146",
+      "en": "In place of the wished-for goal, which had drawn him here and after his runaway son, there now stood emptiness.",
+      "glosses": [
+        {
+          "text": "Wunschzieles",
+          "lemma": "Wunschziel",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Wunschziele",
+          "meaning": "the goal of his wishes"
+        },
+        {
+          "text": "nachgezogen",
+          "lemma": "nachziehen",
+          "pos": "verb",
+          "meaning": "drawn after",
+          "note": "Takes the dative: dem Sohne nachziehen."
+        }
+      ]
+    },
+    {
+      "id": "c10.147",
+      "en": "Sadly he sat down, felt something die in his heart, felt emptiness, saw no more joy, no goal.",
+      "glosses": [
+        {
+          "text": "empfand",
+          "lemma": "empfinden",
+          "pos": "verb",
+          "meaning": "felt, sensed"
+        }
+      ]
+    },
+    {
+      "id": "c10.148",
+      "en": "He sat absorbed, and waited.",
+      "glosses": [
+        {
+          "text": "versunken",
+          "lemma": "versinken",
+          "pos": "verb",
+          "meaning": "absorbed, sunk in thought",
+          "note": "Same root as Versenkung, absorption."
+        }
+      ]
+    },
+    {
+      "id": "c10.149",
+      "en": "This he had learned by the river, this one thing: to wait, to have patience, to listen.",
+      "glosses": [
+        {
+          "text": "dies eine",
+          "lemma": "dies eine",
+          "pos": "phrase",
+          "meaning": "this one thing"
+        }
+      ]
+    },
+    {
+      "id": "c10.150",
+      "en": "And he sat and listened, in the dust of the road, listened to his heart, how it beat, tired and sad, waited for a voice.",
+      "glosses": [
+        {
+          "text": "müd",
+          "lemma": "müde",
+          "pos": "adj",
+          "meaning": "tired",
+          "note": "Shortened form of müde."
+        }
+      ]
+    },
+    {
+      "id": "c10.151",
+      "en": "Many an hour he crouched, listening, saw no more images, sank into the emptiness, let himself sink, without seeing a path.",
+      "glosses": [
+        {
+          "text": "Manche Stunde",
+          "lemma": "manche Stunde",
+          "pos": "phrase",
+          "meaning": "many an hour",
+          "note": "Accusative of time: for many an hour."
+        },
+        {
+          "text": "kauerte",
+          "lemma": "kauern",
+          "pos": "verb",
+          "meaning": "crouched"
+        }
+      ]
+    },
+    {
+      "id": "c10.152",
+      "en": "And when he felt the wound burning, he spoke the Om soundlessly, filled himself with Om.",
+      "glosses": []
+    },
+    {
+      "id": "c10.153",
+      "en": "The monks in the garden saw him, and since he crouched for many hours, and the dust gathered on his gray hair, one of them came over and laid two bananas down before him.",
+      "glosses": [
+        {
+          "text": "kam einer gegangen",
+          "lemma": "gegangen kommen",
+          "pos": "phrase",
+          "meaning": "one of them came over",
+          "note": "kommen + participle of a motion verb: kam gegangen = came walking."
+        },
+        {
+          "text": "Pisangfrüchte",
+          "lemma": "Pisangfrucht",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Pisangfrüchte",
+          "meaning": "bananas",
+          "note": "Pisang is an older word for banana."
+        }
+      ]
+    },
+    {
+      "id": "c10.154",
+      "en": "The old man did not see him.",
+      "glosses": []
+    },
+    {
+      "id": "c10.155",
+      "en": "From this torpor he was woken by a hand that touched his shoulder.",
+      "glosses": [
+        {
+          "text": "Erstarrung",
+          "lemma": "Erstarrung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Erstarrungen",
+          "meaning": "torpor, rigidity",
+          "note": "From erstarren, to go stiff."
+        }
+      ]
+    },
+    {
+      "id": "c10.156",
+      "en": "At once he recognized this touch, the gentle, bashful one, and came to himself.",
+      "glosses": [
+        {
+          "text": "Alsbald",
+          "lemma": "alsbald",
+          "pos": "adv",
+          "meaning": "at once",
+          "note": "Literary."
+        },
+        {
+          "text": "schamhafte",
+          "lemma": "schamhaft",
+          "pos": "adj",
+          "meaning": "bashful, modest"
+        }
+      ]
+    },
+    {
+      "id": "c10.157",
+      "en": "He rose and greeted Vasudeva, who had followed him.",
+      "glosses": [
+        {
+          "text": "nachgegangen",
+          "lemma": "nachgehen",
+          "pos": "verb",
+          "meaning": "followed",
+          "note": "Takes the dative: ihm nachgehen."
+        }
+      ]
+    },
+    {
+      "id": "c10.158",
+      "en": "And as he looked into Vasudeva’s kind face, into the small wrinkles that seemed filled with nothing but smiling, into the serene eyes, he too smiled.",
+      "glosses": [
+        {
+          "text": "lauter",
+          "lemma": "lauter",
+          "pos": "adj",
+          "meaning": "nothing but, pure",
+          "note": "Never changes its ending. Not ‘louder’ here."
+        },
+        {
+          "text": "Falten",
+          "lemma": "Falte",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Falten",
+          "meaning": "wrinkles, creases"
+        },
+        {
+          "text": "heiteren",
+          "lemma": "heiter",
+          "pos": "adj",
+          "meaning": "serene, cheerful"
+        }
+      ]
+    },
+    {
+      "id": "c10.159",
+      "en": "Now he saw the bananas lying in front of him, picked them up, gave one to the ferryman, ate the other himself.",
+      "glosses": [
+        {
+          "text": "hob … auf",
+          "lemma": "aufheben",
+          "pos": "verb",
+          "meaning": "picked up"
+        }
+      ]
+    },
+    {
+      "id": "c10.160",
+      "en": "Then he went back into the forest in silence with Vasudeva, returned home to the ferry.",
+      "glosses": [
+        {
+          "text": "kehrte … heim",
+          "lemma": "heimkehren",
+          "pos": "verb",
+          "meaning": "returned home"
+        }
+      ]
+    },
+    {
+      "id": "c10.161",
+      "en": "Neither spoke of what had happened today, neither said the boy’s name, neither spoke of his flight, neither spoke of the wound.",
+      "glosses": [
+        {
+          "text": "Keiner",
+          "lemma": "keiner",
+          "pos": "pron",
+          "meaning": "neither, no one",
+          "note": "Of two people: neither."
+        }
+      ]
+    },
+    {
+      "id": "c10.162",
+      "en": "In the hut Siddhartha lay down on his bed, and when after a while Vasudeva came over to him to offer him a bowl of coconut milk, he found him already asleep.",
+      "glosses": [
+        {
+          "text": "Lager",
+          "lemma": "Lager",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Lager",
+          "meaning": "bed, place to lie",
+          "note": "Also camp or store; here a simple bed."
+        },
+        {
+          "text": "anzubieten",
+          "lemma": "anbieten",
+          "pos": "verb",
+          "meaning": "to offer"
+        }
+      ]
+    }
+  ]
+}

@@ -91,7 +91,7 @@ function openSettings(anchor) {
     seg('Theme', 'theme', [['auto', 'Auto'], ['light', 'Light', swatch(THEME_BG.light)], ['sepia', 'Sepia', swatch(THEME_BG.sepia)], ['dark', 'Dark', swatch(THEME_BG.dark)]]),
     !plain && h('label', { class: 'toggle', for: 'opt-gloss' }, h('span', {}, 'Underline words with notes'), gloss),
     matchMedia('(hover: hover) and (pointer: fine)').matches &&
-      h('p', { class: 'set-foot' }, plain ? 'Keys: [ and ] change chapter, Esc closes.' : 'Keys: ↑ ↓ move between sentences, Enter shows the English, [ and ] change letter, Esc closes.'));
+      h('p', { class: 'set-foot' }, plain ? 'Keys: [ and ] change chapter, Esc closes.' : 'Keys: ↑ ↓ move between sentences, Enter shows the English, [ and ] change chapter, Esc closes.'));
   content.addEventListener('click', () => requestAnimationFrame(paintFallback));
   paintFallback();
   showOverlay(content, { anchor, label: 'Reading settings', kind: window.innerWidth >= 600 ? 'popover' : 'sheet-tall' });
@@ -168,16 +168,20 @@ function tocList(book, { current, compact } = {}) {
     }
     return h('ol', { class: 'toc grouped' }, items);
   }
-  return h('ol', { class: 'toc' }, book.sections.map(sec => {
+  // A book in parts (Siddhartha) has no numerals, so it drops the numeral column like the grouped English books.
+  const parts = book.sections.some(s => s.part);
+  return h('ol', { class: parts ? 'toc grouped' : 'toc' }, book.sections.flatMap((sec, i) => {
     const state = stateOf(sec);
-    return h('li', {},
+    const en = sec.numeral ? sec.dateEn : sec.titleEn === sec.title ? '' : `${sec.titleEn}${compact || !sec.by ? '' : ` by ${sec.by}`}`;
+    const part = sec.part && sec.part !== book.sections[i - 1]?.part && h('li', { class: 'grp', lang: 'de' }, sec.part);
+    return [part, h('li', {},
       h('a', { href: `#/b/${book.id}/${sec.id}`, 'aria-current': sec.id === current ? 'page' : null },
-        h('span', { class: 'num', 'aria-hidden': 'true' }, sec.numeral),
+        !parts && h('span', { class: 'num', 'aria-hidden': 'true' }, sec.numeral),
         h('span', { class: 'where' },
           sec.numeral ? h('span', { class: 'vh' }, `${sectionLabel(sec)}: `) : null,
           sec.numeral ? sec.place : h('span', { lang: 'de' }, sec.title),
-          h('span', { class: 'when' }, sec.numeral ? sec.dateEn : `${sec.titleEn}${compact ? '' : ` by ${sec.by}`}`)),
-        state));
+          en && h('span', { class: 'when' }, en)),
+        state))].filter(Boolean);
   }));
 }
 
@@ -233,7 +237,7 @@ async function showToc(bookId) {
       h('p', {}, plain ? (book.translator ? `Translated by ${book.translator}` : '') : `${book.titleEn} · ${book.years}`)),
     tocList(book, { current: place && place.section }),
     h('p', { class: 'about' }, book.about, ' ',
-      h('a', { href: book.source.url, rel: 'noopener' }, plain ? 'Standard Ebooks page' : 'Scan of the 1929 edition'), '.')));
+      h('a', { href: book.source.url, rel: 'noopener' }, plain ? 'Standard Ebooks page' : book.source.label), '.')));
 }
 
 async function showReader(bookId, sectionId, focusId) {
@@ -249,7 +253,7 @@ async function showReader(bookId, sectionId, focusId) {
   setBar({
     left: [sidebarButton(), backLink(`#/b/${book.id}`, 'Contents')],
     title: plain || section.numeral ? sectionLabel(section) : h('span', { lang: 'de' }, section.title),
-    sub: plain ? book.title : section.numeral ? section.dateEn : section.by,
+    sub: plain ? book.title : section.numeral ? section.dateEn : section.by || (section.titleEn !== section.title && section.titleEn),
     right: [!plain && (section.audio || 'speechSynthesis' in window) && speak, settingsButton()],
   });
   sidebar.replaceChildren(h('div', { class: 'side-h' }, book.titleEn || book.title), tocList(book, { current: section.id, compact: true }));
@@ -269,7 +273,7 @@ function showSaved() {
     return;
   }
   const exp = h('button', { class: 'btn primary', type: 'button', html: icon.download + '<span>Export for Anki (.csv)</span>' });
-  exp.addEventListener('click', () => exportCSV(store.saved.all()));
+  exp.addEventListener('click', () => getLibrary().then(lib => exportCSV(store.saved.all(), lib)));
   page.append(h('p', { class: 'page-sub' }, `${list.length} word${list.length === 1 ? '' : 's'}. The export has the word, its meaning and the sentence it came from.`), h('div', { class: 'actions' }, exp));
   const ul = h('ul', { class: 'saved-list' });
   for (const w of list) {
@@ -300,8 +304,9 @@ function markWord(sentence, text, tag = 'mark') {
   return out;
 }
 
-function exportCSV(list) {
+function exportCSV(list, lib) {
   const q = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+  const bookName = id => { const b = lib.find(x => x.id === id); return b ? `${b.authorShort}, ${b.title}` : id; };
   const rows = ['#separator:Comma', '#html:true', '#columns:German;English;Context;Translation;Source;Tags'];
   for (const w of list) {
     rows.push([
@@ -309,7 +314,7 @@ function exportCSV(list) {
       esc(w.meaning) + (w.note ? `<br><small>${esc(w.note)}</small>` : ''),
       markWord(w.de, w.text, 'b'),
       esc(w.en),
-      esc(`Rilke, Briefe an einen jungen Dichter, ${w.where}`),
+      esc(`${bookName(w.book)}, ${w.where}`),
       'granite ' + w.book,
     ].map(q).join(','));
   }

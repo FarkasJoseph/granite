@@ -413,6 +413,7 @@ body.with-side .bar-r { grid-column: 4; }
 .para { text-align: left; }
 .dateline { text-align: right; font-style: italic; color: var(--muted); margin-bottom: .4em; }
 .salutation { font-variant-caps: small-caps; letter-spacing: .02em; margin-bottom: .7em; }
+.dedication { text-align: center; font-style: italic; color: var(--muted); margin-bottom: 2em; }
 .closing { text-align: right; margin: 1.2em 0 1.6em; }
 .closing .s { display: block; }
 .closing .s:last-child .de { font-variant-caps: small-caps; letter-spacing: .03em; }
@@ -455,6 +456,7 @@ body.with-side .bar-r { grid-column: 4; }
 .s.open > .en { display: block; }
 .verse .en, .closing .en, .dateline .en { margin-bottom: .45em; }
 .closing .en { text-align: right; border-left: 0; padding-left: 0; }
+.dedication .en { text-align: center; border-left: 0; padding-left: 0; }
 
 /* Interleaved */
 .m-interleaved .en { display: block; border-left-color: var(--line); }

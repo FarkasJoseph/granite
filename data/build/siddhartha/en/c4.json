@@ -1,0 +1,986 @@
+{
+  "section": "c4",
+  "sentences": [
+    {
+      "id": "c4.001",
+      "en": "When Siddhartha left the grove in which the Buddha, the Perfected One, stayed behind, in which Govinda stayed behind, he felt that in this grove his life until now also stayed behind him and parted from him.",
+      "glosses": [
+        {
+          "text": "da",
+          "lemma": "da",
+          "pos": "adv",
+          "meaning": "then",
+          "note": "Picks up the als-clause (als …, da …); not translated in English."
+        },
+        {
+          "text": "daß",
+          "lemma": "dass",
+          "pos": "conj",
+          "meaning": "that",
+          "note": "Old spelling of dass. Before the 1996 reform ß was also written after a short vowel: muß = muss."
+        },
+        {
+          "text": "bisheriges",
+          "lemma": "bisherig",
+          "pos": "adj",
+          "meaning": "previous, up to now",
+          "note": "From bisher, until now."
+        }
+      ]
+    },
+    {
+      "id": "c4.002",
+      "en": "He pondered this feeling, which filled him completely, as he walked slowly along.",
+      "glosses": [
+        {
+          "text": "sann … nach",
+          "lemma": "nachsinnen",
+          "pos": "verb",
+          "meaning": "pondered, reflected on",
+          "note": "Takes the dative (dieser Empfindung). sinnen, sann, gesonnen."
+        },
+        {
+          "text": "im langsamen Dahingehen",
+          "lemma": "dahingehen",
+          "pos": "phrase",
+          "meaning": "while walking slowly along",
+          "note": "Infinitive used as a noun: das Dahingehen = the walking along."
+        }
+      ]
+    },
+    {
+      "id": "c4.003",
+      "en": "Deeply he pondered, as though through deep water he let himself down to the bottom of this feeling, down to where the causes lie, for to recognize causes, so it seemed to him, that is what thinking is, and through this alone feelings become insights and are not lost, but become real in their being and begin to radiate what is in them.",
+      "glosses": [
+        {
+          "text": "ließ … sich … hinab",
+          "lemma": "sich hinablassen",
+          "pos": "verb",
+          "meaning": "let himself down",
+          "note": "sich hinablassen = lower oneself; hinab = down."
+        },
+        {
+          "text": "das eben ist Denken",
+          "lemma": "eben",
+          "pos": "phrase",
+          "meaning": "that is exactly what thinking is",
+          "note": "eben = precisely. Picks up the infinitive Ursachen erkennen."
+        },
+        {
+          "text": "wesenhaft",
+          "lemma": "wesenhaft",
+          "pos": "adj",
+          "meaning": "real in their being, substantial",
+          "note": "From Wesen (essence, being). Rare, philosophical."
+        }
+      ]
+    },
+    {
+      "id": "c4.004",
+      "en": "As he walked slowly along, Siddhartha reflected.",
+      "glosses": []
+    },
+    {
+      "id": "c4.005",
+      "en": "He realized that he was no longer a young man, but had become a man.",
+      "glosses": [
+        {
+          "text": "stellte … fest",
+          "lemma": "feststellen",
+          "pos": "verb",
+          "meaning": "realized, established"
+        }
+      ]
+    },
+    {
+      "id": "c4.006",
+      "en": "He realized that something had left him, as the snake is left by its old skin, that something was no longer present in him that had gone with him and belonged to him all through his youth: the wish to have teachers and to hear teachings.",
+      "glosses": [
+        {
+          "text": "eines",
+          "lemma": "eines",
+          "pos": "pron",
+          "meaning": "one thing, something"
+        },
+        {
+          "text": "vorhanden",
+          "lemma": "vorhanden",
+          "pos": "adj",
+          "meaning": "present, there"
+        }
+      ]
+    },
+    {
+      "id": "c4.007",
+      "en": "The last teacher who had appeared to him on his way, him too, the highest and wisest teacher, the holiest, Buddha, he had left, had had to part from him, had not been able to accept his teaching.",
+      "glosses": [
+        {
+          "text": "Den letzten Lehrer",
+          "lemma": "Lehrer",
+          "pos": "phrase",
+          "meaning": "the last teacher",
+          "note": "Accusative object placed first; the subject er comes much later (hatte er verlassen)."
+        },
+        {
+          "text": "hatte sich von ihm trennen müssen",
+          "lemma": "sich trennen",
+          "pos": "phrase",
+          "meaning": "had had to part from him",
+          "note": "Double infinitive: with modal verbs the pluperfect is hatte … trennen müssen, not gemusst."
+        }
+      ]
+    },
+    {
+      "id": "c4.008",
+      "en": "The thinker walked on more slowly and asked himself: “But what is it now that you had wanted to learn from teachings and from teachers, and that they, who taught you much, still could not teach you?”",
+      "glosses": [
+        {
+          "text": "der Denkende",
+          "lemma": "der Denkende",
+          "pos": "phrase",
+          "meaning": "the thinker, the one thinking",
+          "note": "Participle of denken used as a noun."
+        },
+        {
+          "text": "hattest lernen wollen",
+          "lemma": "lernen wollen",
+          "pos": "phrase",
+          "meaning": "had wanted to learn",
+          "note": "Double infinitive with the modal wollen."
+        }
+      ]
+    },
+    {
+      "id": "c4.009",
+      "en": "And he found: “It was the self whose meaning and essence I wanted to learn.",
+      "glosses": [
+        {
+          "text": "Ich",
+          "lemma": "Ich",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Ichs",
+          "meaning": "the self, the ego",
+          "note": "The pronoun ich used as a noun: das Ich."
+        }
+      ]
+    },
+    {
+      "id": "c4.010",
+      "en": "It was the self that I wanted to get free of, that I wanted to overcome.",
+      "glosses": [
+        {
+          "text": "loskommen",
+          "lemma": "loskommen",
+          "pos": "verb",
+          "meaning": "get free (of), get away (from)",
+          "note": "von etwas loskommen."
+        }
+      ]
+    },
+    {
+      "id": "c4.011",
+      "en": "But I could not overcome it, could only deceive it, could only flee from it, only hide from it.",
+      "glosses": []
+    },
+    {
+      "id": "c4.012",
+      "en": "Truly, no thing in the world has occupied my thoughts so much as this self of mine, this riddle that I live, that I am one and separated and set apart from all others, that I am Siddhartha!",
+      "glosses": [
+        {
+          "text": "dieses mein Ich",
+          "lemma": "Ich",
+          "pos": "phrase",
+          "meaning": "this self of mine",
+          "note": "Demonstrative and possessive together, an old emphatic pattern."
+        }
+      ]
+    },
+    {
+      "id": "c4.013",
+      "en": "And about no thing in the world do I know less than about me, about Siddhartha!”",
+      "glosses": []
+    },
+    {
+      "id": "c4.014",
+      "en": "The one who was thinking as he walked slowly along stopped, seized by this thought, and at once another thought sprang out of this thought, a new thought, which went: “That I know nothing about myself, that Siddhartha has remained so foreign and unknown to me, that comes from one cause, a single one: I was afraid of myself, I was fleeing from myself!",
+      "glosses": [
+        {
+          "text": "Der im langsamen Dahingehen Denkende",
+          "lemma": "der Denkende",
+          "pos": "phrase",
+          "meaning": "the one thinking as he walked slowly along",
+          "note": "Extended participle: everything between Der and Denkende describes him."
+        },
+        {
+          "text": "erfaßt",
+          "lemma": "erfassen",
+          "pos": "verb",
+          "meaning": "seized, gripped",
+          "note": "Old spelling of erfasst."
+        },
+        {
+          "text": "lautete",
+          "lemma": "lauten",
+          "pos": "verb",
+          "meaning": "went, ran (of words)",
+          "note": "Not laut (loud): lauten = to read, to go (der Satz lautet …)."
+        }
+      ]
+    },
+    {
+      "id": "c4.015",
+      "en": "Atman I sought, Brahman I sought, I was determined to break my self into pieces and peel it apart, to find in its unknown innermost part the kernel of all the shells, the Atman, life, the divine, the ultimate.",
+      "glosses": [
+        {
+          "text": "Atman",
+          "lemma": "Atman",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "Atman, the inner Self",
+          "note": "In Hindu thought the self that is one with Brahman."
+        },
+        {
+          "text": "Brahman",
+          "lemma": "Brahman",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "Brahman, the world-soul",
+          "note": "Not a person; keep apart from Brahmane (Brahmin, priest)."
+        },
+        {
+          "text": "zerstücken",
+          "lemma": "zerstücken",
+          "pos": "verb",
+          "meaning": "break into pieces",
+          "note": "Rare; today zerstückeln."
+        }
+      ]
+    },
+    {
+      "id": "c4.016",
+      "en": "But in doing so I myself was lost to me.”",
+      "glosses": [
+        {
+          "text": "ging mir … verloren",
+          "lemma": "verlorengehen",
+          "pos": "phrase",
+          "meaning": "was lost to me",
+          "note": "jemandem verlorengehen = get lost to someone."
+        }
+      ]
+    },
+    {
+      "id": "c4.017",
+      "en": "Siddhartha opened his eyes and looked around him, a smile filled his face, and a deep feeling of awakening from long dreams streamed through him down to his toes.",
+      "glosses": [
+        {
+          "text": "schlug … auf",
+          "lemma": "aufschlagen",
+          "pos": "verb",
+          "meaning": "opened (the eyes)",
+          "note": "die Augen aufschlagen = open one’s eyes; also used of a book."
+        }
+      ]
+    },
+    {
+      "id": "c4.018",
+      "en": "And at once he walked on again, walked quickly, like a man who knows what he has to do.",
+      "glosses": [
+        {
+          "text": "lief",
+          "lemma": "laufen",
+          "pos": "verb",
+          "meaning": "walked",
+          "note": "laufen often just means ‘walk’, not ‘run’."
+        }
+      ]
+    },
+    {
+      "id": "c4.019",
+      "en": "“Oh,” he thought, drawing a deep breath of relief, “now I will not let Siddhartha slip away from me anymore!",
+      "glosses": [
+        {
+          "text": "aufatmend",
+          "lemma": "aufatmen",
+          "pos": "verb",
+          "meaning": "breathing a sigh of relief"
+        },
+        {
+          "text": "entschlüpfen",
+          "lemma": "entschlüpfen",
+          "pos": "verb",
+          "meaning": "slip away, escape",
+          "note": "mir … entschlüpfen lassen = let slip away from me."
+        }
+      ]
+    },
+    {
+      "id": "c4.020",
+      "en": "No longer will I begin my thinking and my life with Atman and with the suffering of the world.",
+      "glosses": []
+    },
+    {
+      "id": "c4.021",
+      "en": "I will no longer kill myself and break myself into pieces to find a secret behind the ruins.",
+      "glosses": [
+        {
+          "text": "Trümmern",
+          "lemma": "Trümmer",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Trümmer",
+          "meaning": "ruins, rubble, wreckage",
+          "note": "Used in the plural only (dative Trümmern); the rare singular is das Trumm."
+        }
+      ]
+    },
+    {
+      "id": "c4.022",
+      "en": "No more shall Yoga-Veda teach me, nor Atharva-Veda, nor the ascetics, nor any teaching at all.",
+      "glosses": [
+        {
+          "text": "Yoga-Veda",
+          "lemma": "Yoga-Veda",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "teaching on yoga",
+          "note": "Hesse’s name; not one of the four classical Vedas, the sacred Hindu texts."
+        },
+        {
+          "text": "noch",
+          "lemma": "noch",
+          "pos": "conj",
+          "meaning": "nor",
+          "note": "nicht … noch … noch = neither … nor … nor."
+        },
+        {
+          "text": "Atharva-Veda",
+          "lemma": "Atharva-Veda",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "the Atharva Veda",
+          "note": "The fourth of the Vedas, with hymns and spells."
+        }
+      ]
+    },
+    {
+      "id": "c4.023",
+      "en": "From myself I want to learn, I want to be a pupil, I want to get to know myself, the secret that is Siddhartha.”",
+      "glosses": [
+        {
+          "text": "Bei mir selbst",
+          "lemma": "bei",
+          "pos": "phrase",
+          "meaning": "from myself",
+          "note": "bei jemandem lernen = learn from someone, study under someone."
+        },
+        {
+          "text": "das Geheimnis Siddhartha",
+          "lemma": "Geheimnis",
+          "pos": "phrase",
+          "meaning": "the secret that is Siddhartha",
+          "note": "Apposition to mich: he himself is the secret."
+        }
+      ]
+    },
+    {
+      "id": "c4.024",
+      "en": "He looked around him as if he were seeing the world for the first time.",
+      "glosses": [
+        {
+          "text": "als sähe er",
+          "lemma": "sehen",
+          "pos": "phrase",
+          "meaning": "as if he were seeing",
+          "note": "als + subjunctive II, verb straight after als = als ob er … sähe."
+        }
+      ]
+    },
+    {
+      "id": "c4.025",
+      "en": "Beautiful was the world, colorful was the world, strange and full of riddles was the world!",
+      "glosses": [
+        {
+          "text": "rätselhaft",
+          "lemma": "rätselhaft",
+          "pos": "adj",
+          "meaning": "puzzling, mysterious",
+          "note": "From Rätsel, riddle."
+        }
+      ]
+    },
+    {
+      "id": "c4.026",
+      "en": "Here was blue, here was yellow, here was green, sky and river flowed, forest and mountains stood stark, all beautiful, all mysterious and magical, and in the midst of it he, Siddhartha, the awakening one, on the way to himself.",
+      "glosses": [
+        {
+          "text": "Himmel floß und Fluß",
+          "lemma": "fließen",
+          "pos": "phrase",
+          "meaning": "sky and river flowed",
+          "note": "Two subjects split around the verb; the same in Wald starrte und Gebirg. floß, Fluß: old spellings of floss, Fluss."
+        },
+        {
+          "text": "starrte",
+          "lemma": "starren",
+          "pos": "verb",
+          "meaning": "stood stark, stood rigid",
+          "note": "Usually ‘stare’; here ‘be stiff, bristle’."
+        },
+        {
+          "text": "Gebirg",
+          "lemma": "Gebirge",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Gebirge",
+          "meaning": "mountains, mountain range",
+          "note": "Shortened old form of Gebirge."
+        }
+      ]
+    },
+    {
+      "id": "c4.027",
+      "en": "All of this, all this yellow and blue, river and forest, entered into Siddhartha through the eye for the first time, was no longer Mara’s magic, was no longer the veil of Maya, was no longer the meaningless and accidental multiplicity of the world of appearances, contemptible to the deeply thinking Brahmin, who scorns multiplicity, who seeks unity.",
+      "glosses": [
+        {
+          "text": "ging … ein",
+          "lemma": "eingehen",
+          "pos": "verb",
+          "meaning": "entered",
+          "note": "in etwas eingehen = enter into, pass into."
+        },
+        {
+          "text": "Maras",
+          "lemma": "Mara",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "Mara’s",
+          "note": "Mara: in Buddhism the tempter, lord of desire and death. Genitive with -s."
+        },
+        {
+          "text": "Maya",
+          "lemma": "Maya",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "Maya, illusion",
+          "note": "In Hindu thought the veil of illusion over the world of appearances."
+        }
+      ]
+    },
+    {
+      "id": "c4.028",
+      "en": "Blue was blue, river was river, and even if the One and divine lived hidden in the blue and the river, in Siddhartha, it was still precisely the nature and the meaning of the divine to be yellow here, blue here, sky there, forest there and Siddhartha here.",
+      "glosses": [
+        {
+          "text": "wenn auch",
+          "lemma": "wenn auch",
+          "pos": "conj",
+          "meaning": "even if, although",
+          "note": "Answered by so … doch in the main clause: even if …, still …"
+        },
+        {
+          "text": "das Eine",
+          "lemma": "das Eine",
+          "pos": "phrase",
+          "meaning": "the One",
+          "note": "The single divine principle behind all things."
+        }
+      ]
+    },
+    {
+      "id": "c4.029",
+      "en": "Meaning and essence were not somewhere behind things, they were in them, in everything.",
+      "glosses": [
+        {
+          "text": "Sinn und Wesen war",
+          "lemma": "sein",
+          "pos": "phrase",
+          "meaning": "meaning and essence were",
+          "note": "Singular verb: the pair is felt as one idea. The next clause switches to plural sie waren."
+        }
+      ]
+    },
+    {
+      "id": "c4.030",
+      "en": "“How deaf and dull I have been!” thought the man walking quickly along.",
+      "glosses": [
+        {
+          "text": "der rasch dahin Wandelnde",
+          "lemma": "der Wandelnde",
+          "pos": "phrase",
+          "meaning": "the one walking quickly along",
+          "note": "Participle of dahinwandeln used as a noun, with rasch in front of it."
+        }
+      ]
+    },
+    {
+      "id": "c4.031",
+      "en": "“When someone reads a text whose meaning he wants to find, he does not despise the signs and letters and call them illusion, chance and worthless shell, but he reads them, he studies and loves them, letter by letter.",
+      "glosses": [
+        {
+          "text": "Schrift",
+          "lemma": "Schrift",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Schriften",
+          "meaning": "piece of writing, text",
+          "note": "Also ‘script, handwriting’; die Heilige Schrift = scripture."
+        },
+        {
+          "text": "Täuschung",
+          "lemma": "Täuschung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Täuschungen",
+          "meaning": "illusion, deception"
+        }
+      ]
+    },
+    {
+      "id": "c4.032",
+      "en": "But I, who wanted to read the book of the world and the book of my own being, I have, for the sake of a meaning I had guessed at in advance, despised the signs and letters, I called the world of appearances illusion, called my eye and my tongue accidental and worthless appearances.",
+      "glosses": [
+        {
+          "text": "der ich",
+          "lemma": "der",
+          "pos": "pron",
+          "meaning": "who (I)",
+          "note": "After ich the relative pronoun takes ich again: ich, der ich … wollte = I, who wanted."
+        },
+        {
+          "text": "einem … zuliebe",
+          "lemma": "zuliebe",
+          "pos": "prep",
+          "meaning": "for the sake of",
+          "note": "Takes the dative and follows its noun: einem … Sinn zuliebe."
+        },
+        {
+          "text": "im voraus",
+          "lemma": "im Voraus",
+          "pos": "phrase",
+          "meaning": "in advance",
+          "note": "Today written im Voraus."
+        }
+      ]
+    },
+    {
+      "id": "c4.033",
+      "en": "No, that is over, I have awakened, I have indeed awakened and have only today been born.”",
+      "glosses": [
+        {
+          "text": "heute erst",
+          "lemma": "erst",
+          "pos": "phrase",
+          "meaning": "only today, not until today"
+        }
+      ]
+    },
+    {
+      "id": "c4.034",
+      "en": "As Siddhartha thought this thought, he stopped once again, suddenly, as if a snake lay before him on the path.",
+      "glosses": [
+        {
+          "text": "abermals",
+          "lemma": "abermals",
+          "pos": "adv",
+          "meaning": "once again",
+          "note": "Formal for wieder, noch einmal."
+        },
+        {
+          "text": "als läge",
+          "lemma": "liegen",
+          "pos": "phrase",
+          "meaning": "as if (a snake) lay",
+          "note": "als + subjunctive II, verb straight after als."
+        }
+      ]
+    },
+    {
+      "id": "c4.035",
+      "en": "For suddenly this too had become clear to him: he, who was indeed like one awakened or newborn, he had to begin his life anew and completely from the beginning.",
+      "glosses": [
+        {
+          "text": "Erwachter",
+          "lemma": "Erwachte",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Erwachten",
+          "meaning": "one who has awakened",
+          "note": "Participle of erwachen used as a noun; so too Neugeborener."
+        },
+        {
+          "text": "von vorn",
+          "lemma": "von vorn",
+          "pos": "phrase",
+          "meaning": "from the beginning, from scratch"
+        }
+      ]
+    },
+    {
+      "id": "c4.036",
+      "en": "When he had left the grove of Jetavana that same morning, the grove of that Exalted One, already awakening, already on the way to himself, it had been his intention, and had seemed natural and obvious to him, that after his years of asceticism he would return to his home and to his father.",
+      "glosses": [
+        {
+          "text": "Jetavana",
+          "lemma": "Jetavana",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "Jetavana, the grove near Savathi where the Buddha stayed"
+        },
+        {
+          "text": "Asketentums",
+          "lemma": "Asketentum",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "asceticism, life as an ascetic"
+        }
+      ]
+    },
+    {
+      "id": "c4.037",
+      "en": "But now, only in this moment, as he stood still as if a snake lay on his path, he woke to this realization too: “I am, after all, no longer who I was, I am no longer an ascetic, I am no longer a priest, I am no longer a Brahmin.",
+      "glosses": [
+        {
+          "text": "Einsicht",
+          "lemma": "Einsicht",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Einsichten",
+          "meaning": "realization, understanding",
+          "note": "zu einer Einsicht erwachen = wake up to a realization."
+        },
+        {
+          "text": "ja",
+          "lemma": "ja",
+          "pos": "particle",
+          "meaning": "after all, of course",
+          "note": "Not ‘yes’: unstressed ja marks something as obvious."
+        },
+        {
+          "text": "der ich war",
+          "lemma": "der",
+          "pos": "phrase",
+          "meaning": "who I was",
+          "note": "Relative der + ich, as in ich, der ich …"
+        }
+      ]
+    },
+    {
+      "id": "c4.038",
+      "en": "What, then, am I to do at home and with my father?",
+      "glosses": [
+        {
+          "text": "denn",
+          "lemma": "denn",
+          "pos": "particle",
+          "meaning": "then, really",
+          "note": "In a question denn is not ‘because’; it adds weight or doubt."
+        }
+      ]
+    },
+    {
+      "id": "c4.039",
+      "en": "Study?",
+      "glosses": []
+    },
+    {
+      "id": "c4.040",
+      "en": "Make offerings?",
+      "glosses": [
+        {
+          "text": "Opfern",
+          "lemma": "opfern",
+          "pos": "verb",
+          "meaning": "make offerings, sacrifice",
+          "note": "Brahmins performed ritual offerings to the gods."
+        }
+      ]
+    },
+    {
+      "id": "c4.041",
+      "en": "Practice absorption?",
+      "glosses": [
+        {
+          "text": "Versenkung",
+          "lemma": "Versenkung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Versenkungen",
+          "meaning": "absorption",
+          "note": "Sinking into oneself in meditation."
+        },
+        {
+          "text": "pflegen",
+          "lemma": "pflegen",
+          "pos": "verb",
+          "meaning": "practice, cultivate",
+          "note": "Otherwise ‘look after, care for’."
+        }
+      ]
+    },
+    {
+      "id": "c4.042",
+      "en": "All this is over, after all, all this no longer lies on my path.”",
+      "glosses": []
+    },
+    {
+      "id": "c4.043",
+      "en": "Motionless, Siddhartha stood still, and for the space of a moment and a breath his heart froze, he felt it freezing inside his chest like a small animal, a bird or a hare, when he saw how alone he was.",
+      "glosses": [
+        {
+          "text": "einen Augenblick und Atemzug lang",
+          "lemma": "lang",
+          "pos": "phrase",
+          "meaning": "for the space of a moment and a breath",
+          "note": "Accusative of time + lang: einen Augenblick lang = for a moment."
+        },
+        {
+          "text": "fror",
+          "lemma": "frieren",
+          "pos": "verb",
+          "meaning": "froze, was cold",
+          "note": "frieren, fror, gefroren. Of people it means ‘feel cold’."
+        },
+        {
+          "text": "sei",
+          "lemma": "sein",
+          "pos": "verb",
+          "meaning": "was",
+          "note": "Subjunctive I in reported thought: wie allein er sei."
+        }
+      ]
+    },
+    {
+      "id": "c4.044",
+      "en": "For years he had been without a home and had not felt it.",
+      "glosses": [
+        {
+          "text": "heimatlos",
+          "lemma": "heimatlos",
+          "pos": "adj",
+          "meaning": "without a home, homeless",
+          "note": "Heimat is home in the sense of where one belongs, not just a house."
+        }
+      ]
+    },
+    {
+      "id": "c4.045",
+      "en": "Now he felt it.",
+      "glosses": []
+    },
+    {
+      "id": "c4.046",
+      "en": "All along, even in the most distant absorption, he had been his father’s son, had been a Brahmin, of high rank, a man of the spirit.",
+      "glosses": [
+        {
+          "text": "Immer noch",
+          "lemma": "immer noch",
+          "pos": "phrase",
+          "meaning": "all along, still"
+        },
+        {
+          "text": "hohen Standes",
+          "lemma": "Stand",
+          "pos": "phrase",
+          "meaning": "of high rank",
+          "note": "Genitive of quality. Stand = social rank, estate."
+        },
+        {
+          "text": "Geistiger",
+          "lemma": "Geistige",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Geistigen",
+          "meaning": "a man of the spirit, an intellectual",
+          "note": "Adjective geistig used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c4.047",
+      "en": "Now he was only Siddhartha, the awakened one, nothing else anymore.",
+      "glosses": [
+        {
+          "text": "nur noch",
+          "lemma": "nur noch",
+          "pos": "phrase",
+          "meaning": "now only, nothing but",
+          "note": "Implies that something else used to be there."
+        }
+      ]
+    },
+    {
+      "id": "c4.048",
+      "en": "Deeply he drew in his breath, and for a moment he was cold and shuddered.",
+      "glosses": [
+        {
+          "text": "sog … ein",
+          "lemma": "einsaugen",
+          "pos": "verb",
+          "meaning": "drew in, sucked in",
+          "note": "saugen, sog, gesogen."
+        }
+      ]
+    },
+    {
+      "id": "c4.049",
+      "en": "No one was as alone as he.",
+      "glosses": []
+    },
+    {
+      "id": "c4.050",
+      "en": "No nobleman who did not belong to the nobles, no craftsman who did not belong to the craftsmen and find refuge with them, share their life, speak their language.",
+      "glosses": [
+        {
+          "text": "Adliger",
+          "lemma": "Adlige",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Adligen",
+          "meaning": "nobleman",
+          "note": "The sentence has no main verb: Kein Adliger, der nicht … = there was no nobleman who did not …"
+        }
+      ]
+    },
+    {
+      "id": "c4.051",
+      "en": "No Brahmin who was not counted among the Brahmins and did not live with them, no ascetic who did not find his refuge in the order of the Samanas, and even the most forlorn hermit in the forest was not one and alone, he too was surrounded by belonging, he too belonged to an order that was home to him.",
+      "glosses": [
+        {
+          "text": "Stande",
+          "lemma": "Stand",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Stände",
+          "meaning": "order, estate, class",
+          "note": "Old dative ending -e. A social group or rank one belongs to."
+        },
+        {
+          "text": "Samanas",
+          "lemma": "Samana",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Samanas",
+          "meaning": "Samanas, wandering ascetics",
+          "note": "Homeless ascetics of ancient India; Siddhartha lived with them for years."
+        },
+        {
+          "text": "Zugehörigkeit",
+          "lemma": "Zugehörigkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "belonging, membership"
+        },
+        {
+          "text": "gehörte … an",
+          "lemma": "angehören",
+          "pos": "verb",
+          "meaning": "belonged to",
+          "note": "Takes the dative: einem Stande angehören."
+        }
+      ]
+    },
+    {
+      "id": "c4.052",
+      "en": "Govinda had become a monk, and a thousand monks were his brothers, wore his robe, believed his belief, spoke his language.",
+      "glosses": [
+        {
+          "text": "Kleid",
+          "lemma": "Kleid",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Kleider",
+          "meaning": "garment, robe",
+          "note": "Here not ‘dress’ but clothing in general."
+        }
+      ]
+    },
+    {
+      "id": "c4.053",
+      "en": "But he, Siddhartha, where did he belong?",
+      "glosses": [
+        {
+          "text": "zugehörig",
+          "lemma": "zugehörig",
+          "pos": "adj",
+          "meaning": "belonging"
+        }
+      ]
+    },
+    {
+      "id": "c4.054",
+      "en": "Whose life would he share?",
+      "glosses": []
+    },
+    {
+      "id": "c4.055",
+      "en": "Whose language would he speak?",
+      "glosses": []
+    },
+    {
+      "id": "c4.056",
+      "en": "Out of this moment, when the world all around him melted away, when he stood alone like a star in the sky, out of this moment of coldness and despondency Siddhartha rose up, more self than before, more firmly concentrated.",
+      "glosses": [
+        {
+          "text": "Verzagtheit",
+          "lemma": "Verzagtheit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "despondency, loss of heart"
+        },
+        {
+          "text": "tauchte … empor",
+          "lemma": "emportauchen",
+          "pos": "verb",
+          "meaning": "rose up, surfaced",
+          "note": "Like a diver coming up out of water."
+        },
+        {
+          "text": "geballt",
+          "lemma": "ballen",
+          "pos": "verb",
+          "meaning": "concentrated, clenched",
+          "note": "die Faust ballen = clench the fist; geballte Kraft = concentrated force."
+        }
+      ]
+    },
+    {
+      "id": "c4.057",
+      "en": "He felt: this had been the last shudder of awakening, the last spasm of birth.",
+      "glosses": [
+        {
+          "text": "Krampf",
+          "lemma": "Krampf",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Krämpfe",
+          "meaning": "spasm, cramp",
+          "note": "Here the pangs of birth."
+        }
+      ]
+    },
+    {
+      "id": "c4.058",
+      "en": "And at once he strode out again, began to walk quickly and impatiently, no longer homeward, no longer to his father, no longer back.",
+      "glosses": [
+        {
+          "text": "schritt … aus",
+          "lemma": "ausschreiten",
+          "pos": "verb",
+          "meaning": "strode out, stepped out"
+        }
+      ]
+    }
+  ]
+}

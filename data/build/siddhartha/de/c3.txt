@@ -1,0 +1,198 @@
+# c3  Gotama (Gotama), Erster Teil
+# id | block type | German
+## paragraph 1
+c3.001 | p | In der Stadt Savathi kannte jedes Kind den Namen des Erhabenen Buddha, und jedes Haus war gerüstet, den Jüngern Gotamas, den schweigend Bittenden, die Almosenschale zu füllen.
+c3.002 | p | Nahe bei der Stadt lag Gotamas liebster Aufenthalt, der Hain Jetavana, welchen der reiche Kaufherr Anathapindika, ein ergebener Verehrer des Erhabenen, ihm und den Seinen zum Geschenk gemacht hatte.
+## paragraph 2
+c3.003 | p | Nach dieser Gegend hatten alle Erzählungen und Antworten hingewiesen, welche den beiden jungen Asketen auf der Suche nach Gotamas Aufenthalt zuteil wurden.
+c3.004 | p | Und da sie in Savathi ankamen, ward ihnen gleich im ersten Hause, vor dessen Tür sie bittend stehen blieben, Speise angeboten, und sie nahmen Speise an, und Siddhartha fragte die Frau, welche ihnen die Speise reichte:
+## paragraph 3
+c3.005 | p | „Gerne, du Mildtätige, gerne möchten wir erfahren, wo der Buddha weilt, der Ehrwürdigste, denn wir sind zwei Samanas aus dem Walde, und sind gekommen, um ihn, den Vollendeten, zu sehen und die Lehre aus seinem Munde zu vernehmen.“
+## paragraph 4
+c3.006 | p | Sprach die Frau: „Am richtigen Orte wahrlich seid Ihr hier abgestiegen, Ihr Samanas aus dem Walde.
+c3.007 | p | Wisset, in Jetavana, im Garten Anathapindikas, weilt der Erhabene.
+c3.008 | p | Dort möget Ihr, Pilger, die Nacht verbringen, denn genug Raum ist daselbst für die Unzähligen, die herbeiströmen, um aus seinem Munde die Lehre zu hören.“
+## paragraph 5
+c3.009 | p | Da freute sich Govinda, und voll Freude rief er: „Wohl denn, so ist unser Ziel erreicht und unser Weg zu Ende!
+c3.010 | p | Aber sage uns, du Mutter der Pilgernden, kennst du ihn, den Buddha, hast du ihn mit deinen Augen gesehen?“
+## paragraph 6
+c3.011 | p | Sprach die Frau: „Viele Male habe ich ihn gesehen, den Erhabenen.
+c3.012 | p | An vielen Tagen habe ich ihn gesehen, wie er durch die Gassen geht, schweigend, im gelben Mantel, wie er schweigend an den Haustüren seine Almosenschale darreicht, wie er die gefüllte Schale von dannen trägt.“
+## paragraph 7
+c3.013 | p | Entzückt lauschte Govinda und wollte noch vieles fragen und hören.
+c3.014 | p | Aber Siddhartha mahnte zum Weitergehen.
+c3.015 | p | Sie sagten Dank und gingen und brauchten kaum nach dem Wege zu fragen, denn nicht wenige Pilger und auch Mönche aus Gotamas Gemeinschaft waren nach dem Jetavana unterwegs.
+c3.016 | p | Und da sie in der Nacht dort anlangten, war daselbst ein beständiges Ankommen, Rufen und Reden von solchen, welche Herberge heischten und bekamen.
+c3.017 | p | Die beiden Samanas, des Lebens im Walde gewohnt, fanden schnell und geräuschlos einen Unterschlupf und ruhten da bis zum Morgen.
+## paragraph 8
+c3.018 | p | Beim Aufgang der Sonne sahen sie mit Erstaunen, welch große Schar, Gläubige und Neugierige, hier genächtigt hatte.
+c3.019 | p | In allen Wegen des herrlichen Haines wandelten Mönche im gelben Gewand, unter den Bäumen saßen sie hier und dort, in Betrachtung versenkt – oder im geistlichen Gespräch, wie eine Stadt waren die schattigen Gärten zu sehen, voll von Menschen, wimmelnd wie Bienen.
+c3.020 | p | Die Mehrzahl der Mönche zog mit der Almosenschale aus, um in der Stadt Nahrung für die Mittagsmahlzeit, die einzige des Tages, zu sammeln.
+c3.021 | p | Auch der Buddha selbst, der Erleuchtete, pflegte am Morgen den Bettelgang zu tun.
+## paragraph 9
+c3.022 | p | Siddhartha sah ihn, und er erkannte ihn alsbald, als hätte ihm ein Gott ihn gezeigt.
+c3.023 | p | Er sah ihn, einen schlichten Mann in gelber Kutte, die Almosenschale in der Hand tragend, still dahin gehen.
+## paragraph 10
+c3.024 | p | „Sieh hier!“ sagte Siddhartha leise zu Govinda.
+c3.025 | p | „Dieser hier ist der Buddha.“
+## paragraph 11
+c3.026 | p | Aufmerksam blickte Govinda den Mönch in der gelben Kutte an, der sich in nichts von den Hunderten der Mönche zu unterscheiden schien.
+c3.027 | p | Und bald erkannte auch Govinda: Dieser ist es.
+c3.028 | p | Und sie folgten ihm nach und betrachteten ihn.
+## paragraph 12
+c3.029 | p | Der Buddha ging seines Weges bescheiden und in Gedanken versunken, sein stilles Gesicht war weder fröhlich noch traurig, es schien leise nach innen zu lächeln.
+c3.030 | p | Mit einem verborgenen Lächeln, still, ruhig, einem gesunden Kinde nicht unähnlich, wandelte der Buddha, trug das Gewand und setzte den Fuß gleich wie alle seine Mönche, nach genauer Vorschrift.
+c3.031 | p | Aber sein Gesicht und sein Schritt, sein still gesenkter Blick, seine still herabhängende Hand, und noch jeder Finger an seiner still herabhängenden Hand sprach Friede, sprach Vollkommenheit, suchte nicht, ahmte nicht nach, atmete sanft in einer unverwelklichen Ruhe, in einem unverwelklichen Licht, einem unantastbaren Frieden.
+## paragraph 13
+c3.032 | p | So wandelte Gotama, der Stadt entgegen, um Almosen zu sammeln, und die beiden Samanas erkannten ihn einzig an der Vollkommenheit seiner Ruhe, an der Stille seiner Gestalt, in welcher kein Suchen, kein Wollen, kein Nachahmen, kein Bemühen zu erkennen war, nur Licht und Frieden.
+## paragraph 14
+c3.033 | p | „Heute werden wir die Lehre aus seinem Munde vernehmen,“ sagte Govinda.
+## paragraph 15
+c3.034 | p | Siddhartha gab nicht Antwort.
+c3.035 | p | Er war wenig neugierig auf die Lehre, er glaubte nicht, daß sie ihn Neues lehren werde, hatte er doch, ebenso wie Govinda, wieder und wieder den Inhalt dieser Buddhalehre vernommen, wenn schon aus Berichten von zweiter und dritter Hand.
+c3.036 | p | Aber er blickte aufmerksam auf Gotamas Haupt, auf seine Schultern, auf seine Füße, auf seine still herabhängende Hand, und ihm schien, jedes Glied an jedem Finger dieser Hand war Lehre, sprach, atmete, duftete, glänzte Wahrheit.
+c3.037 | p | Dieser Mann, dieser Buddha, war wahrhaftig bis in die Gebärde seines letzten Fingers.
+c3.038 | p | Dieser Mann war heilig.
+c3.039 | p | Nie hatte Siddhartha einen Menschen so verehrt, nie hatte er einen Menschen so geliebt wie diesen.
+## paragraph 16
+c3.040 | p | Die beiden folgten dem Buddha bis zur Stadt und kehrten schweigend zurück, denn sie selbst gedachten diesen Tag sich der Speise zu enthalten.
+c3.041 | p | Sie sahen Gotama wiederkehren, sahen ihn im Kreise seiner Jünger die Mahlzeit einnehmen – was er aß, hätte keinen Vogel satt gemacht – und sahen ihn sich zurückziehen in den Schatten der Mangobäume.
+## paragraph 17
+c3.042 | p | Am Abend aber, als die Hitze sich legte und alles im Lager lebendig ward und sich versammelte, hörten sie den Buddha lehren.
+c3.043 | p | Sie hörten seine Stimme, und auch sie war vollkommen, war von vollkommener Ruhe, war voll von Frieden.
+c3.044 | p | Gotama lehrte die Lehre vom Leiden, von der Herkunft des Leidens, vom Weg zur Aufhebung des Leidens.
+c3.045 | p | Ruhig floß und klar seine stille Rede.
+c3.046 | p | Leiden war das Leben, voll Leid war die Welt, aber Erlösung vom Leid war gefunden: Erlösung fand, wer den Weg des Buddha ging.
+c3.047 | p | Mit sanfter, doch fester Stimme sprach der Erhabene, lehrte die vier Hauptsätze, lehrte den achtfachen Pfad, geduldig ging er den gewohnten Weg der Lehre, der Beispiele, der Wiederholungen, hell und still schwebte seine Stimme über den Hörenden, wie ein Licht, wie ein Sternhimmel.
+## paragraph 18
+c3.048 | p | Als der Buddha – es war schon Nacht geworden – seine Rede schloß, traten manche Pilger hervor und baten um Aufnahme in die Gemeinschaft, nahmen ihre Zuflucht zur Lehre.
+c3.049 | p | Und Gotama nahm sie auf, indem er sprach: „Wohl habt ihr die Lehre vernommen, wohl ist sie verkündigt.
+c3.050 | p | Tretet denn herzu und wandelt in Heiligkeit, allem Leid ein Ende zu bereiten.“
+## paragraph 19
+c3.051 | p | Siehe, da trat auch Govinda hervor, der Schüchterne, und sprach: „Auch ich nehme meine Zuflucht zum Erhabenen und zu seiner Lehre,“ und bat um Aufnahme in die Jüngerschaft, und ward aufgenommen.
+## paragraph 20
+c3.052 | p | Gleich darauf, da sich der Buddha zur Nachtruhe zurückgezogen hatte, wendete sich Govinda zu Siddhartha und sprach eifrig: „Siddhartha, nicht steht es mir zu, dir einen Vorwurf zu machen.
+c3.053 | p | Beide haben wir den Erhabenen gehört, beide haben wir die Lehre vernommen.
+c3.054 | p | Govinda hat die Lehre gehört, er hat seine Zuflucht zu ihr genommen.
+c3.055 | p | Du aber, Verehrter, willst denn nicht auch du den Pfad der Erlösung gehen?
+c3.056 | p | Willst du zögern, willst du noch warten?“
+## paragraph 21
+c3.057 | p | Siddhartha erwachte wie aus einem Schlafe, als er Govindas Worte vernahm.
+c3.058 | p | Lange blickte er in Govindas Gesicht.
+c3.059 | p | Dann sprach er leise, mit einer Stimme ohne Spott: „Govinda, mein Freund, nun hast du den Schritt getan, nun hast du den Weg erwählt.
+c3.060 | p | Immer, o Govinda, bist du mein Freund gewesen, immer bist du einen Schritt hinter mir gegangen.
+c3.061 | p | Oft habe ich gedacht: Wird Govinda nicht auch einmal einen Schritt allein tun, ohne mich, aus der eigenen Seele?
+c3.062 | p | Siehe, nun bist du ein Mann geworden und wählst selber deinen Weg.
+c3.063 | p | Mögest du ihn zu Ende gehen, o mein Freund!
+c3.064 | p | Mögest du Erlösung finden!“
+## paragraph 22
+c3.065 | p | Govinda, welcher noch nicht völlig verstand, wiederholte mit einem Ton von Ungeduld seine Frage: „Sprich doch, ich bitte dich, mein Lieber!
+c3.066 | p | Sage mir, wie es ja nicht anders sein kann, daß auch du, mein gelehrter Freund, deine Zuflucht zum erhabenen Buddha nehmen wirst!“
+## paragraph 23
+c3.067 | p | Siddhartha legte seine Hand auf die Schulter Govindas: „Du hast meinen Segenswunsch überhört, o Govinda.
+c3.068 | p | Ich wiederhole ihn: Mögest du diesen Weg zu Ende gehen!
+c3.069 | p | Mögest du Erlösung finden!“
+## paragraph 24
+c3.070 | p | In diesem Augenblick erkannte Govinda, daß sein Freund ihn verlassen habe, und er begann zu weinen.
+## paragraph 25
+c3.071 | p | „Siddhartha!“ rief er klagend.
+## paragraph 26
+c3.072 | p | Siddhartha sprach freundlich zu ihm: „Vergiß nicht, Govinda, daß du nun zu den Samanas des Buddha gehörst!
+c3.073 | p | Abgesagt hast du Heimat und Eltern, abgesagt Herkunft und Eigentum, abgesagt deinem eigenen Willen, abgesagt der Freundschaft.
+c3.074 | p | So will es die Lehre, so will es der Erhabene.
+c3.075 | p | So hast du selbst es gewollt.
+c3.076 | p | Morgen, o Govinda, werde ich dich verlassen.“
+## paragraph 27
+c3.077 | p | Lange noch wandelten die Freunde im Gehölz, lange lagen sie und fanden nicht den Schlaf.
+c3.078 | p | Und immer von neuem drang Govinda in seinen Freund, er möge ihm sagen, warum er nicht seine Zuflucht zu Gotamas Lehre nehmen wolle, welchen Fehler denn er in dieser Lehre finde.
+c3.079 | p | Siddhartha aber wies ihn jedesmal zurück und sagte: „Gib dich zufrieden, Govinda!
+c3.080 | p | Sehr gut ist des Erhabenen Lehre, wie sollte ich einen Fehler an ihr finden?“
+## paragraph 28
+c3.081 | p | Am frühesten Morgen ging ein Nachfolger Buddhas, einer seiner ältesten Mönche, durch den Garten und rief alle jene zu sich, welche als Neulinge ihre Zuflucht zur Lehre genommen hatten, um ihnen das gelbe Gewand anzulegen und sie in den ersten Lehren und Pflichten ihres Standes zu unterweisen.
+c3.082 | p | Da riß Govinda sich los, umarmte noch einmal den Freund seiner Jugend und schloß sich dem Zuge der Novizen an.
+## paragraph 29
+c3.083 | p | Siddhartha aber wandelte in Gedanken durch den Hain.
+## paragraph 30
+c3.084 | p | Da begegnete ihm Gotama, der Erhabene, und als er ihn mit Ehrfurcht begrüßte und der Blick des Buddha so voll Güte und Stille war, faßte der Jüngling Mut und bat den Ehrwürdigen um Erlaubnis, zu ihm zu sprechen.
+c3.085 | p | Schweigend nickte der Erhabene Gewährung.
+## paragraph 31
+c3.086 | p | Sprach Siddhartha: „Gestern, o Erhabener, war es mir vergönnt, deine wundersame Lehre zu hören.
+c3.087 | p | Zusammen mit meinem Freunde kam ich aus der Ferne her, um die Lehre zu hören.
+c3.088 | p | Und nun wird mein Freund bei den Deinen bleiben, zu dir hat er seine Zuflucht genommen.
+c3.089 | p | Ich aber trete meine Pilgerschaft aufs neue an.“
+## paragraph 32
+c3.090 | p | „Wie es dir beliebt“, sprach der Ehrwürdige höflich.
+## paragraph 33
+c3.091 | p | „Allzu kühn ist meine Rede,“ fuhr Siddhartha fort, „aber ich möchte den Erhabenen nicht verlassen, ohne ihm meine Gedanken in Aufrichtigkeit mitgeteilt zu haben.
+c3.092 | p | Will mir der Ehrwürdige noch einen Augenblick Gehör schenken?“
+## paragraph 34
+c3.093 | p | Schweigend nickte der Buddha Gewährung.
+## paragraph 35
+c3.094 | p | Sprach Siddhartha: „Eines, o Ehrwürdigster, habe ich an deiner Lehre vor allem bewundert.
+c3.095 | p | Alles in deiner Lehre ist vollkommen klar, ist bewiesen; als eine vollkommene, als eine nie und nirgends unterbrochene Kette zeigst du die Welt als eine ewige Kette, gefügt aus Ursachen und Wirkungen.
+c3.096 | p | Niemals ist dies so klar gesehen, nie so unwiderleglich dargestellt worden; höher wahrlich muß jedem Brahmanen das Herz im Leibe schlagen, wenn er, durch deine Lehre hindurch, die Welt erblickt als vollkommenen Zusammenhang, lückenlos, klar wie ein Kristall, nicht vom Zufall abhängig, nicht von Göttern abhängig.
+c3.097 | p | Ob sie gut oder böse, ob das Leben in ihr Leid oder Freude sei, möge dahingestellt bleiben, es mag vielleicht sein, daß dies nicht wesentlich ist – aber die Einheit der Welt, der Zusammenhang alles Geschehens, das Umschlossensein alles Großen und Kleinen vom selben Strome, vom selben Gesetz der Ursachen, des Werdens und des Sterbens, dies leuchtet hell aus deiner erhabenen Lehre, o Vollendeter.
+c3.098 | p | Nun aber ist, deiner selben Lehre nach, diese Einheit und Folgerichtigkeit aller Dinge dennoch an einer Stelle unterbrochen, durch eine kleine Lücke strömt in diese Welt der Einheit etwas Fremdes, etwas Neues, etwas, das vorher nicht war, und das nicht gezeigt und nicht bewiesen werden kann: das ist deine Lehre von der Überwindung der Welt, von der Erlösung.
+c3.099 | p | Mit dieser kleinen Lücke, mit dieser kleinen Durchbrechung aber ist das ganze ewige und einheitliche Weltgesetz wieder zerbrochen und aufgehoben.
+c3.100 | p | Mögest du mir verzeihen, wenn ich diesen Einwand ausspreche.“
+## paragraph 36
+c3.101 | p | Still hatte Gotama ihm zugehört, unbewegt.
+c3.102 | p | Mit seiner gütigen, mit seiner höflichen und klaren Stimme sprach er nun, der Vollendete: „Du hast die Lehre gehört, o Brahmanensohn, und wohl dir, daß du über sie so tief nachgedacht hast.
+c3.103 | p | Du hast eine Lücke in ihr gefunden, einen Fehler.
+c3.104 | p | Mögest du weiter darüber nachdenken.
+c3.105 | p | Laß dich aber warnen, du Wißbegieriger, vor dem Dickicht der Meinungen und vor dem Streit um Worte.
+c3.106 | p | Es ist an Meinungen nichts gelegen, sie mögen schön oder häßlich, klug oder töricht sein, jeder kann ihnen anhängen oder sie verwerfen.
+c3.107 | p | Die Lehre aber, die du von mir gehört hast, ist nicht eine Meinung, und ihr Ziel ist nicht, die Welt für Wißbegierige zu erklären.
+c3.108 | p | Ihr Ziel ist ein anderes; ihr Ziel ist Erlösung vom Leiden.
+c3.109 | p | Diese ist es, welche Gotama lehrt, nichts anderes.“
+## paragraph 37
+c3.110 | p | „Mögest du mir, o Erhabener, nicht zürnen“, sagte der Jüngling.
+c3.111 | p | „Nicht um Streit mit dir zu suchen, Streit um Worte, habe ich so zu dir gesprochen.
+c3.112 | p | Du hast wahrlich recht, wenig ist an Meinungen gelegen.
+c3.113 | p | Aber laß mich dies eine noch sagen: Nicht einen Augenblick habe ich an dir gezweifelt.
+c3.114 | p | Ich habe nicht einen Augenblick gezweifelt, daß du Buddha bist, daß du das Ziel erreicht hast, das höchste, nach welchem so viel tausend Brahmanen und Brahmanensöhne unterwegs sind.
+c3.115 | p | Du hast die Erlösung vom Tode gefunden.
+c3.116 | p | Sie ist dir geworden aus deinem eigenen Suchen, auf deinem eigenen Wege, durch Gedanken, durch Versenkung, durch Erkenntnis, durch Erleuchtung.
+c3.117 | p | Nicht ist sie dir geworden durch Lehre!
+c3.118 | p | Und – so ist mein Gedanke, o Erhabener – keinem wird Erlösung zu teil durch Lehre!
+c3.119 | p | Keinem, o Ehrwürdiger, wirst du in Worten und durch Lehre mitteilen und sagen können, was dir geschehen ist in der Stunde deiner Erleuchtung!
+c3.120 | p | Vieles enthält die Lehre des erleuchteten Buddha, viele lehrt sie, rechtschaffen zu leben, Böses zu meiden.
+c3.121 | p | Eines aber enthält die so klare, die so ehrwürdige Lehre nicht: sie enthält nicht das Geheimnis dessen, was der Erhabene selbst erlebt hat, er allein unter den Hunderttausenden.
+c3.122 | p | Dies ist es, was ich gedacht und erkannt habe, als ich die Lehre hörte.
+c3.123 | p | Dies ist es, weswegen ich meine Wanderschaft fortsetze – nicht um eine andere, eine bessere Lehre zu suchen, denn ich weiß, es gibt keine, sondern um alle Lehren und alle Lehrer zu verlassen und allein mein Ziel zu erreichen oder zu sterben.
+c3.124 | p | Oftmals aber werde ich dieses Tages denken, o Erhabener, und dieser Stunde, da meine Augen einen Heiligen sahen.“
+## paragraph 38
+c3.125 | p | Die Augen des Buddha blickten still zu Boden, still in vollkommenem Gleichmut strahlte sein unerforschliches Gesicht.
+## paragraph 39
+c3.126 | p | „Mögen deine Gedanken,“ sprach der Ehrwürdige langsam, „keine Irrtümer sein!
+c3.127 | p | Mögest du ans Ziel kommen!
+c3.128 | p | Aber sage mir: Hast du die Schar meiner Samanas gesehen, meiner vielen Brüder, welche ihre Zuflucht zur Lehre genommen haben?
+c3.129 | p | Und glaubst du, fremder Samana, glaubst du, daß es diesen allen besser wäre, die Lehre zu verlassen und in das Leben der Welt und der Lüste zurückzukehren?“
+## paragraph 40
+c3.130 | p | „Fern ist ein solcher Gedanke von mir“, rief Siddhartha.
+c3.131 | p | „Mögen sie alle bei der Lehre bleiben, mögen sie ihr Ziel erreichen!
+c3.132 | p | Nicht steht mir zu, über eines andern Leben zu urteilen.
+c3.133 | p | Einzig für mich, für mich allein muß ich urteilen, muß ich wählen, muß ich ablehnen.
+c3.134 | p | Erlösung vom Ich suchen wir Samanas, o Erhabener.
+c3.135 | p | Wäre ich nun einer deiner Jünger, o Ehrwürdiger, so fürchte ich, es möchte mir geschehen, daß nur scheinbar, nur trügerisch mein Ich zur Ruhe käme und erlöst würde, daß es aber in Wahrheit weiterlebte und groß würde, denn ich hätte dann die Lehre, hätte meine Nachfolge, hätte meine Liebe zu dir, hätte die Gemeinschaft der Mönche zu meinem Ich gemacht!“
+## paragraph 41
+c3.136 | p | Mit halbem Lächeln, mit einer unerschütterten Helle und Freundlichkeit sah Gotama dem Fremdling ins Auge und verabschiedete ihn mit einer kaum sichtbaren Gebärde.
+## paragraph 42
+c3.137 | p | „Klug bist du, o Samana“, sprach der Ehrwürdige.
+## paragraph 43
+c3.138 | p | „Klug weißt du zu reden, mein Freund.
+c3.139 | p | Hüte dich vor allzu großer Klugheit!“
+## paragraph 44
+c3.140 | p | Hinweg wandelte der Buddha, und sein Blick und halbes Lächeln blieb für immer in Siddharthas Gedächtnis eingegraben.
+## paragraph 45
+c3.141 | p | So habe ich noch keinen Menschen blicken und lächeln, sitzen und schreiten sehen, dachte er, so wahrlich wünsche auch ich blicken und lächeln, sitzen und schreiten zu können, so frei, so ehrwürdig, so verborgen, so offen, so kindlich und geheimnisvoll.
+c3.142 | p | So wahrlich blickt und schreitet nur der Mensch, der ins Innerste seines Selbst gedrungen ist.
+c3.143 | p | Wohl, auch ich werde ins Innerste meines Selbst zu dringen suchen.
+## paragraph 46
+c3.144 | p | Einen Menschen sah ich, dachte Siddhartha, einen einzigen, vor dem ich meine Augen niederschlagen mußte.
+c3.145 | p | Vor keinem andern mehr will ich meine Augen niederschlagen, vor keinem mehr.
+c3.146 | p | Keine Lehre mehr wird mich verlocken, da dieses Menschen Lehre mich nicht verlockt hat.
+## paragraph 47
+c3.147 | p | Beraubt hat mich der Buddha, dachte Siddhartha, beraubt hat er mich, und mehr noch hat er mich beschenkt.
+c3.148 | p | Beraubt hat er mich meines Freundes, dessen, der an mich glaubte und der nun an ihn glaubt, der mein Schatten war und nun Gotamas Schatten ist.
+c3.149 | p | Geschenkt aber hat er mir Siddhartha, mich selbst.

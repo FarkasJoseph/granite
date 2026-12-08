@@ -1,0 +1,289 @@
+# c9  Der Fährmann (The Ferryman), Zweiter Teil
+# id | block type | German
+## paragraph 1
+c9.001 | p | An diesem Fluß will ich bleiben, dachte Siddhartha, es ist derselbe, über den ich einstmals auf dem Wege zu den Kindermenschen gekommen bin, ein freundlicher Fährmann hat mich damals geführt, zu ihm will ich gehen, von seiner Hütte aus führte mich einst mein Weg in ein neues Leben, das nun alt geworden und tot ist – möge auch mein jetziger Weg, mein jetziges neues Leben dort seinen Ausgang nehmen!
+## paragraph 2
+c9.002 | p | Zärtlich blickte er in das strömende Wasser, in das durchsichtige Grün, in die kristallenen Linien seiner geheimnisreichen Zeichnung.
+c9.003 | p | Lichte Perlen sah er aus der Tiefe steigen, stille Luftblasen auf dem Spiegel schwimmen, Himmelsbläue darin abgebildet.
+c9.004 | p | Mit tausend Augen blickte der Fluß ihn an, mit grünen, mit weißen, mit kristallnen, mit himmelblauen.
+c9.005 | p | Wie liebte er dies Wasser, wie entzückte es ihn, wie war er ihm dankbar!
+c9.006 | p | Im Herzen hörte er die Stimme sprechen, die neu erwachte, und sie sagte ihm: Liebe dies Wasser!
+c9.007 | p | Bleibe bei ihm!
+c9.008 | p | Lerne von ihm!
+c9.009 | p | O ja, er wollte von ihm lernen, er wollte ihm zuhören.
+c9.010 | p | Wer dies Wasser und seine Geheimnisse verstünde, so schien ihm, der würde auch viel anderes verstehen, viele Geheimnisse, alle Geheimnisse.
+## paragraph 3
+c9.011 | p | Von den Geheimnissen des Flusses aber sah er heute nur eines, das ergriff seine Seele.
+c9.012 | p | Er sah: dies Wasser lief und lief, immerzu lief es, und war doch immer da, war immer und allezeit dasselbe und doch jeden Augenblick neu!
+c9.013 | p | O wer dies faßte, dies verstünde!
+c9.014 | p | Er verstand und faßte es nicht, fühlte nur Ahnung sich regen, ferne Erinnerung, göttliche Stimmen.
+## paragraph 4
+c9.015 | p | Siddhartha erhob sich, unerträglich wurde das Treiben des Hungers in seinem Leibe.
+c9.016 | p | Hingenommen wanderte er weiter, den Uferpfad hinan, dem Strom entgegen, lauschte auf die Strömung, lauschte auf den knurrenden Hunger in seinem Leibe.
+## paragraph 5
+c9.017 | p | Als er die Fähre erreichte, lag eben das Boot bereit, und derselbe Fährmann, welcher einst den jungen Samana über den Fluß gesetzt hatte, stand im Boot, Siddhartha erkannte ihn wieder, auch er war stark gealtert.
+## paragraph 6
+c9.018 | p | „Willst du mich übersetzen?“ fragte er.
+## paragraph 7
+c9.019 | p | Der Fährmann, erstaunt, einen so vornehmen Mann allein und zu Fuße wandern zu sehen, nahm ihn ins Boot und stieß ab.
+## paragraph 8
+c9.020 | p | „Ein schönes Leben hast du dir erwählt,“ sprach der Gast.
+c9.021 | p | „Schön muß es sein, jeden Tag an diesem Wasser zu leben und auf ihm zu fahren.“
+## paragraph 9
+c9.022 | p | Lächelnd wiegte sich der Ruderer: „Es ist schön, Herr, es ist, wie du sagst.
+c9.023 | p | Aber ist nicht jedes Leben, ist nicht jede Arbeit schön?“
+## paragraph 10
+c9.024 | p | „Es mag wohl sein.
+c9.025 | p | Dich aber beneide ich um die Deine.“
+## paragraph 11
+c9.026 | p | „Ach, du möchtest bald die Lust an ihr verlieren.
+c9.027 | p | Das ist nichts für Leute in feinen Kleidern.“
+## paragraph 12
+c9.028 | p | Siddhartha lachte.
+c9.029 | p | „Schon einmal bin ich heute um meiner Kleider willen betrachtet worden, mit Mißtrauen betrachtet.
+c9.030 | p | Willst du nicht, Fährmann, diese Kleider, die mir lästig sind, von mir annehmen?
+c9.031 | p | Denn du mußt wissen, ich habe kein Geld, dir einen Fährlohn zu zahlen.“
+## paragraph 13
+c9.032 | p | „Der Herr scherzt,“ lachte der Fährmann.
+## paragraph 14
+c9.033 | p | „Ich scherze nicht, Freund.
+c9.034 | p | Sieh, schon einmal hast du mich in deinem Boot über dies Wasser gefahren, um Gotteslohn.
+c9.035 | p | So tue es auch heute, und nimm meine Kleider dafür an.“
+## paragraph 15
+c9.036 | p | „Und will der Herr ohne Kleider weiterreisen?“
+## paragraph 16
+c9.037 | p | „Ach, am liebsten wollte ich gar nicht weiterreisen.
+c9.038 | p | Am liebsten wäre es mir, Fährmann, wenn du mir eine alte Schürze gäbest und behieltest mich als deinen Gehilfen bei dir, vielmehr als deinen Lehrling, denn erst muß ich lernen, mit dem Boot umzugehen.“
+## paragraph 17
+c9.039 | p | Lange blickte der Fährmann den Fremden an, suchend.
+## paragraph 18
+c9.040 | p | „Jetzt erkenne ich dich,“ sagte er endlich.
+c9.041 | p | „Einst hast du in meiner Hütte geschlafen, lange ist es her, wohl mehr als zwanzig Jahre mag das her sein, und bist von mir über den Fluß gebracht worden, und wir nahmen Abschied voneinander wie gute Freunde.
+c9.042 | p | Warst du nicht ein Samana?
+c9.043 | p | Deines Namens kann ich mich nicht mehr entsinnen.“
+## paragraph 19
+c9.044 | p | „Ich heiße Siddhartha, und ich war ein Samana, als du mich zuletzt gesehen hast.“
+## paragraph 20
+c9.045 | p | „So sei willkommen, Siddhartha.
+c9.046 | p | Ich heiße Vasudeva.
+c9.047 | p | Du wirst, so hoffe ich, auch heute mein Gast sein und in meiner Hütte schlafen, und mir erzählen, woher du kommst, und warum deine schönen Kleider dir so lästig sind.“
+## paragraph 21
+c9.048 | p | Sie waren in die Mitte des Flusses gelangt, und Vasudeva legte sich stärker ins Ruder, um gegen die Strömung anzukommen.
+c9.049 | p | Ruhig arbeitete er, den Blick auf der Bootspitze, mit kräftigen Armen.
+c9.050 | p | Siddhartha saß und sah ihm zu, und erinnerte sich, wie schon einstmals, an jenem letzten Tage seiner Samana-Zeit, Liebe zu diesem Manne sich in seinem Herzen geregt hatte.
+c9.051 | p | Dankbar nahm er Vasudevas Einladung an.
+c9.052 | p | Als sie am Ufer anlegten, half er ihm das Boot an den Pflöcken festbinden, darauf bat ihn der Fährmann, in die Hütte zu treten, bot ihm Brot und Wasser, und Siddhartha aß mit Lust, und aß mit Lust auch von den Mangofrüchten, die ihm Vasudeva anbot.
+## paragraph 22
+c9.053 | p | Danach setzten sie sich, es ging gegen Sonnenuntergang, auf einem Baumstamm am Ufer, und Siddhartha erzählte dem Fährmann seine Herkunft und sein Leben, wie er es heute, in jener Stunde der Verzweiflung, vor seinen Augen gesehen hatte.
+c9.054 | p | Bis tief in die Nacht währte sein Erzählen.
+## paragraph 23
+c9.055 | p | Vasudeva hörte mit großer Aufmerksamkeit zu.
+c9.056 | p | Alles nahm er lauschend in sich auf, Herkunft und Kindheit, all das Lernen, all das Suchen, alle Freude, alle Not.
+c9.057 | p | Dies war unter des Fährmanns Tugenden eine der größten: er verstand wie wenige das Zuhören.
+c9.058 | p | Ohne daß er ein Wort gesprochen hätte, empfand der Sprechende, wie Vasudeva seine Worte in sich einließ, still, offen, wartend, wie er keines verlor, keines mit Ungeduld erwartete, nicht Lob noch Tadel daneben stellte, nur zuhörte.
+c9.059 | p | Siddhartha empfand, welches Glück es ist, einem solchen Zuhörer sich zu bekennen, in sein Herz das eigene Leben zu versenken, das eigene Suchen, das eigene Leiden.
+## paragraph 24
+c9.060 | p | Gegen das Ende von Siddharthas Erzählung aber, als er von dem Baum am Flusse sprach, und von seinem tiefen Fall, vom heiligen Om, und wie er nach seinem Schlummer eine solche Liebe zu dem Flusse gefühlt hatte, da lauschte der Fährmann mit verdoppelter Aufmerksamkeit, ganz und völlig hingegeben, mit geschloßnem Auge.
+## paragraph 25
+c9.061 | p | Als aber Siddhartha schwieg, und eine lange Stille gewesen war, da sagte Vasudeva: „Es ist so, wie ich dachte.
+c9.062 | p | Der Fluß hat zu dir gesprochen.
+c9.063 | p | Auch dir ist er Freund, auch zu dir spricht er.
+c9.064 | p | Das ist gut, das ist sehr gut.
+c9.065 | p | Bleibe bei mir, Siddhartha, mein Freund.
+c9.066 | p | Ich hatte einst eine Frau, ihr Lager war neben dem meinen, doch ist sie schon lange gestorben, lange habe ich allein gelebt.
+c9.067 | p | Lebe nun du mit mir, es ist Raum und Essen für beide vorhanden.“
+## paragraph 26
+c9.068 | p | „Ich danke dir,“ sagte Siddhartha, „ich danke dir und nehme an.
+c9.069 | p | Und auch dafür danke ich dir, Vasudeva, daß du mir so gut zugehört hast!
+c9.070 | p | Selten sind die Menschen, welche das Zuhören verstehen, und keinen traf ich, der es verstand wie du.
+c9.071 | p | Auch hierin werde ich von dir lernen.“
+## paragraph 27
+c9.072 | p | „Du wirst es lernen,“ sprach Vasudeva, „aber nicht von mir.
+c9.073 | p | Das Zuhören hat mich der Fluß gelehrt, von ihm wirst auch du es lernen.
+c9.074 | p | Er weiß alles, der Fluß, alles kann man von ihm lernen.
+c9.075 | p | Sieh, auch das hast du schon vom Wasser gelernt, daß es gut ist, nach unten zu streben, zu sinken, die Tiefe zu suchen.
+c9.076 | p | Der reiche und vornehme Siddhartha wird ein Ruderknecht, der gelehrte Brahmane Siddhartha wird ein Fährmann: auch dies ist dir vom Fluß gesagt worden.
+c9.077 | p | Du wirst auch das andere von ihm lernen.“
+## paragraph 28
+c9.078 | p | Sprach Siddhartha, nach einer langen Pause: „Welches andere, Vasudeva?“
+## paragraph 29
+c9.079 | p | Vasudeva erhob sich.
+c9.080 | p | „Spät ist es geworden,“ sagte er, „laß uns schlafen gehen.
+c9.081 | p | Ich kann dir das andere nicht sagen, o Freund.
+c9.082 | p | Du wirst es lernen, vielleicht auch weißt du es schon.
+c9.083 | p | Sieh, ich bin kein Gelehrter, ich verstehe nicht zu sprechen, ich verstehe auch nicht zu denken.
+c9.084 | p | Ich verstehe nur zuzuhören und fromm zu sein, sonst habe ich nichts gelernt.
+c9.085 | p | Könnte ich es sagen und lehren, so wäre ich vielleicht ein Weiser, so aber bin ich nur ein Fährmann, und meine Aufgabe ist es, Menschen über diesen Fluß zu setzen.
+c9.086 | p | Viele habe ich übergesetzt, Tausende, und ihnen allen ist mein Fluß nichts anderes gewesen als ein Hindernis auf ihren Reisen.
+c9.087 | p | Sie reisten nach Geld und Geschäften, und zu Hochzeiten, und zu Wallfahrten, und der Fluß war ihnen im Wege, und der Fährmann war dazu da, sie schnell über das Hindernis hinweg zu bringen.
+c9.088 | p | Einige unter den Tausenden aber, einige wenige, vier oder fünf, denen hat der Fluß aufgehört, ein Hindernis zu sein, sie haben seine Stimme gehört, sie haben ihm zugehört, und der Fluß ist ihnen heilig geworden, wie er es mir geworden ist.
+c9.089 | p | Laß uns nun zur Ruhe gehen, Siddhartha.“
+## paragraph 30
+c9.090 | p | Siddhartha blieb bei dem Fährmann und lernte das Boot bedienen, und wenn nichts an der Fähre zu tun war, arbeitete er mit Vasudeva im Reisfelde, sammelte Holz, pflückte die Früchte der Pisangbäume.
+c9.091 | p | Er lernte ein Ruder zimmern, und lernte das Boot ausbessern, und Körbe flechten, und war fröhlich über alles, was er lernte, und die Tage und Monate liefen schnell hinweg.
+c9.092 | p | Mehr aber, als Vasudeva ihn lehren konnte, lehrte ihn der Fluß.
+c9.093 | p | Von ihm lernte er unaufhörlich.
+c9.094 | p | Vor allem lernte er von ihm das Zuhören, das Lauschen mit stillem Herzen, mit wartender, geöffneter Seele, ohne Leidenschaft, ohne Wunsch, ohne Urteil, ohne Meinung.
+## paragraph 31
+c9.095 | p | Freundlich lebte er neben Vasudeva, und zuweilen tauschten sie Worte miteinander, wenige und lang bedachte Worte.
+c9.096 | p | Vasudeva war kein Freund der Worte, selten gelang es Siddhartha, ihn zum Sprechen zu bewegen.
+## paragraph 32
+c9.097 | p | „Hast du,“ so fragte er ihn einst, „hast auch du vom Flusse jenes Geheime gelernt: daß es keine Zeit gibt?“
+## paragraph 33
+c9.098 | p | Vasudevas Gesicht überzog sich mit hellem Lächeln.
+## paragraph 34
+c9.099 | p | „Ja, Siddhartha,“ sprach er.
+c9.100 | p | „Es ist doch dieses, was du meinst: daß der Fluß überall zugleich ist, am Ursprung und an der Mündung, am Wasserfall, an der Fähre, an der Stromschnelle, im Meer, im Gebirge, überall, zugleich, und daß es für ihn nur Gegenwart gibt, nicht den Schatten Vergangenheit, nicht den Schatten Zukunft?“
+## paragraph 35
+c9.101 | p | „Dies ist es,“ sagte Siddhartha.
+c9.102 | p | „Und als ich es gelernt hatte, da sah ich mein Leben an, und es war auch ein Fluß, und es war der Knabe Siddhartha vom Manne Siddhartha und vom Greis Siddhartha nur durch Schatten getrennt, nicht durch Wirkliches.
+c9.103 | p | Es waren auch Siddharthas frühere Geburten keine Vergangenheit, und sein Tod und seine Rückkehr zu Brahma keine Zukunft.
+c9.104 | p | Nichts war, nichts wird sein; alles ist, alles hat Wesen und Gegenwart.“
+## paragraph 36
+c9.105 | p | Siddhartha sprach mit Entzücken, tief hatte diese Erleuchtung ihn beglückt.
+c9.106 | p | O, war denn nicht alles Leiden Zeit, war nicht alles Sichquälen und Sichfürchten Zeit, war nicht alles Schwere, alles Feindliche in der Welt weg und überwunden, sobald man die Zeit überwunden hatte, sobald man die Zeit wegdenken konnte?
+c9.107 | p | Entzückt hatte er gesprochen, Vasudeva aber lächelte ihn strahlend an und nickte Bestätigung, schweigend nickte er, strich mit der Hand über Siddharthas Schulter, wandte sich zu seiner Arbeit zurück.
+## paragraph 37
+c9.108 | p | Und wieder einmal, als eben der Fluß in der Regenzeit geschwollen war und mächtig rauschte, da sagte Siddhartha: „Nicht wahr, o Freund, der Fluß hat viele Stimmen, sehr viele Stimmen?
+c9.109 | p | Hat er nicht die Stimme eines Königs, und eines Kriegers, und eines Stieres, und eines Nachtvogels, und einer Gebärenden, und eines Seufzenden, und noch tausend andere Stimmen?“
+## paragraph 38
+c9.110 | p | „Es ist so,“ nickte Vasudeva, „alle Stimmen der Geschöpfe sind in seiner Stimme.“
+## paragraph 39
+c9.111 | p | „Und weißt du,“ fuhr Siddhartha fort, „welches Wort er spricht, wenn es dir gelingt, alle seine zehntausend Stimmen zugleich zu hören?“
+## paragraph 40
+c9.112 | p | Glücklich lachte Vasudevas Gesicht, er neigte sich gegen Siddhartha und sprach ihm das heilige Om ins Ohr.
+c9.113 | p | Und eben dies war es, was auch Siddhartha gehört hatte.
+## paragraph 41
+c9.114 | p | Und von Mal zu Mal ward sein Lächeln dem des Fährmanns ähnlicher, ward beinahe ebenso strahlend, beinahe ebenso von Glück durchglänzt, ebenso aus tausend kleinen Falten leuchtend, ebenso kindlich, ebenso greisenhaft.
+c9.115 | p | Viele Reisende, wenn sie die beiden Fährmänner sahen, hielten sie für Brüder.
+c9.116 | p | Oft saßen sie am Abend gemeinsam beim Ufer auf dem Baumstamm, schwiegen und hörten beide dem Wasser zu, welches für sie kein Wasser war, sondern die Stimme des Lebens, die Stimme des Seienden, des ewig Werdenden.
+c9.117 | p | Und es geschah zuweilen, daß beide beim Anhören des Flusses an dieselben Dinge dachten, an ein Gespräch von vorgestern, an einen ihrer Reisenden, dessen Gesicht und Schicksal sie beschäftigte, an den Tod, an ihre Kindheit, und daß sie beide im selben Augenblick, wenn der Fluß ihnen etwas Gutes gesagt hatte, einander anblickten, beide genau dasselbe denkend, beide beglückt über dieselbe Antwort auf dieselbe Frage.
+## paragraph 42
+c9.118 | p | Es ging von der Fähre und von den beiden Fährleuten etwas aus, das manche von den Reisenden spürten.
+c9.119 | p | Es geschah zuweilen, daß ein Reisender, nachdem er in das Gesicht eines der Fährmänner geblickt hatte, sein Leben zu erzählen begann, Leid erzählte, Böses bekannte, Trost und Rat erbat.
+c9.120 | p | Es geschah zuweilen, daß einer um Erlaubnis bat, einen Abend bei ihnen zu verweilen, um dem Flusse zuzuhören.
+c9.121 | p | Es geschah auch, daß Neugierige kamen, welchen erzählt worden war, an dieser Fähre lebten zwei Weise, oder Zauberer, oder Heilige.
+c9.122 | p | Die Neugierigen stellten viele Fragen, aber sie bekamen keine Antworten, und sie fanden weder Zauberer noch Weise, sie fanden nur zwei alte freundliche Männlein, welche stumm zu sein und etwas sonderbar und verblödet schienen.
+c9.123 | p | Und die Neugierigen lachten, und unterhielten sich darüber, wie töricht und leichtgläubig doch das Volk solche leere Gerüchte verbreite.
+## paragraph 43
+c9.124 | p | Die Jahre gingen hin und keiner zählte sie.
+c9.125 | p | Da kamen einst Mönche gepilgert, Anhänger des Gotama, des Buddha, welche baten, sie über den Fluß zu setzen, und von ihnen erfuhren die Fährmänner, daß sie eiligst zu ihrem großen Lehrer zurück wanderten, denn es habe sich die Nachricht verbreitet, der Erhabene sei todkrank und werde bald seinen letzten Menschentod sterben, um zur Erlösung einzugehen.
+c9.126 | p | Nicht lange, so kam eine neue Schar Mönche gepilgert, und wieder eine, und sowohl die Mönche wie die meisten der übrigen Reisenden und Wanderer sprachen von nichts anderem als von Gotama und seinem nahen Tode.
+c9.127 | p | Und wie zu einem Kriegszug oder zur Krönung eines Königs von überall und allen Seiten her die Menschen strömen und sich gleich Ameisen in Scharen sammeln, so strömten sie, wie von einem Zauber gezogen, dahin, wo der große Buddha seinen Tod erwartete, wo das Ungeheure geschehen und der große Vollendete eines Weltalters zur Herrlichkeit eingehen sollte.
+## paragraph 44
+c9.128 | p | Viel gedachte Siddhartha in dieser Zeit des sterbenden Weisen, des großen Lehrers, dessen Stimme Völker ermahnt und Hunderttausende erweckt hatte, dessen Stimme auch er einst vernommen, dessen heiliges Antlitz auch er einst mit Ehrfurcht geschaut hatte.
+c9.129 | p | Freundlich gedachte er seiner, sah seinen Weg der Vollendung vor Augen, und erinnerte sich mit Lächeln der Worte, welche er einst als junger Mann an ihn, den Erhabenen, gerichtet hatte.
+c9.130 | p | Es waren, so schien ihm, stolze und altkluge Worte gewesen, lächelnd erinnerte er sich ihrer.
+c9.131 | p | Längst wußte er sich nicht mehr von Gotama getrennt, dessen Lehre er doch nicht hatte annehmen können.
+c9.132 | p | Nein, keine Lehre konnte ein wahrhaft Suchender annehmen, einer, der wahrhaft finden wollte.
+c9.133 | p | Der aber, der gefunden hat, der konnte jede, jede Lehre gutheißen, jeden Weg, jedes Ziel, ihn trennte nichts mehr von all den tausend anderen, welche im Ewigen lebten, welche das Göttliche atmeten.
+## paragraph 45
+c9.134 | p | An einem dieser Tage, da so viele zum sterbenden Buddha pilgerten, pilgerte zu ihm auch Kamala, einst die schönste der Kurtisanen.
+c9.135 | p | Längst hatte sie sich aus ihrem vorigen Leben zurückgezogen, hatte ihren Garten den Mönchen Gotamas geschenkt, hatte ihre Zuflucht zur Lehre genommen, gehörte zu den Freundinnen und Wohltäterinnen der Pilgernden.
+c9.136 | p | Zusammen mit dem Knaben Siddhartha, ihrem Sohne, hatte sie auf die Nachricht vom nahen Tode Gotamas hin sich auf den Weg gemacht, in einfachem Kleide, zu Fuß.
+c9.137 | p | Mit ihrem Söhnlein war sie am Flusse unterwegs; der Knabe aber war bald ermüdet, begehrte nach Hause zurück, begehrte zu rasten, begehrte zu essen, wurde trotzig und weinerlich.
+## paragraph 46
+c9.138 | p | Kamala mußte häufig mit ihm rasten, er war gewohnt, seinen Willen gegen sie zu behaupten, sie mußte ihn füttern, mußte ihn trösten, mußte ihn schelten.
+c9.139 | p | Er begriff nicht, warum er mit seiner Mutter diese mühsame und traurige Pilgerschaft habe antreten müssen, an einen unbekannten Ort, zu einem fremden Manne, welcher heilig war und welcher im Sterben lag.
+c9.140 | p | Mochte er sterben, was ging dies den Knaben an?
+## paragraph 47
+c9.141 | p | Die Pilgernden waren nicht mehr ferne von Vasudevas Fähre, als der kleine Siddhartha abermals seine Mutter zu einer Rast nötigte.
+c9.142 | p | Auch sie selbst, Kamala, war ermüdet, und während der Knabe an einer Banane kaute, kauerte sie sich am Boden nieder, schloß ein wenig die Augen und ruhte.
+c9.143 | p | Plötzlich aber stieß sie einen klagenden Schrei aus, der Knabe sah sie erschrocken an und sah ihr Gesicht von Entsetzen gebleicht, und unter ihrem Kleide hervor entwich eine kleine schwarze Schlange, von welcher Kamala gebissen war.
+## paragraph 48
+c9.144 | p | Eilig liefen sie nun beide des Weges, um zu Menschen zu kommen, und kamen bis in die Nähe der Fähre, dort sank Kamala zusammen, und vermochte nicht weiter zu gehen.
+c9.145 | p | Der Knabe aber erhob ein klägliches Geschrei, dazwischen küßte und umhalste er seine Mutter, und auch sie stimmte in seine lauten Hilferufe ein, bis die Töne Vasudevas Ohr erreichten, der bei der Fähre stand.
+c9.146 | p | Schnell kam er gegangen, nahm die Frau auf die Arme, trug sie ins Boot, der Knabe lief mit, und bald kamen sie alle in der Hütte an, wo Siddhartha am Herde stand und eben Feuer machte.
+c9.147 | p | Er blickte auf und sah zuerst das Gesicht des Knaben, das ihn wunderlich erinnerte, an Vergessenes mahnte.
+c9.148 | p | Dann sah er Kamala, die er alsbald erkannte, obwohl sie besinnungslos im Arm des Fährmanns lag, und nun wußte er, daß es sein eigner Sohn sei, dessen Gesicht ihn so sehr gemahnt hatte, und das Herz bewegte sich in seiner Brust.
+## paragraph 49
+c9.149 | p | Kamalas Wunde wurde gewaschen, war aber schon schwarz und ihr Leib angeschwollen, ein Heiltrank wurde ihr eingeflößt.
+c9.150 | p | Ihr Bewußtsein kehrte zurück, sie lag auf Siddharthas Lager in der Hütte, Und über sie gebeugt stand Siddhartha, der sie einst so sehr geliebt hatte.
+c9.151 | p | Es schien ihr ein Traum zu sein, lächelnd blickte sie in ihres Freundes Gesicht, nur langsam erkannte sie ihre Lage, erinnerte sich des Bisses, rief ängstlich nach dem Knaben.
+## paragraph 50
+c9.152 | p | „Er ist bei dir, sei ohne Sorge,“ sagte Siddhartha.
+## paragraph 51
+c9.153 | p | Kamala blickte in seine Augen.
+c9.154 | p | Sie sprach mit schwerer Zunge, vom Gift gelähmt.
+c9.155 | p | „Du bist alt geworden, Lieber,“ sagte sie, „grau bist du geworden.
+c9.156 | p | Aber du gleichst dem jungen Samana, der einst ohne Kleider mit staubigen Füßen zu mir in den Garten kam.
+c9.157 | p | Du gleichst ihm viel mehr, als du ihm damals glichest, da du mich und Kamaswami verlassen hast.
+c9.158 | p | In den Augen gleichst du ihm, Siddhartha.
+c9.159 | p | Ach, auch ich bin alt geworden, alt – kanntest du mich denn noch?“
+## paragraph 52
+c9.160 | p | Siddhartha lächelte: „Sogleich kannte ich dich, Kamala, Liebe.“
+## paragraph 53
+c9.161 | p | Kamala deutete auf ihren Knaben und sagte: „Kanntest du auch ihn?
+c9.162 | p | Er ist dein Sohn.“
+## paragraph 54
+c9.163 | p | Ihre Augen wurden irr und fielen zu.
+c9.164 | p | Der Knabe weinte, Siddhartha nahm ihn auf seine Knie, ließ ihn weinen, streichelte sein Haar, und beim Anblick des Kindergesichtes fiel ein brahmanisches Gebet ihm ein, das er einst gelernt hatte, als er selbst ein kleiner Knabe war.
+c9.165 | p | Langsam, mit singender Stimme, begann er es zu sprechen, aus der Vergangenheit und Kindheit her kamen ihm die Worte geflossen.
+c9.166 | p | Und unter seinem Singsang wurde der Knabe ruhig, schluchzte noch hin und wieder auf und schlief ein.
+c9.167 | p | Siddhartha legte ihn auf Vasudevas Lager.
+c9.168 | p | Vasudeva stand am Herd und kochte Reis.
+c9.169 | p | Siddhartha warf ihm einen Blick zu, den er lächelnd erwiderte.
+## paragraph 55
+c9.170 | p | „Sie wird sterben,“ sagte Siddhartha leise.
+## paragraph 56
+c9.171 | p | Vasudeva nickte, über sein freundliches Gesicht lief der Feuerschein vom Herde.
+## paragraph 57
+c9.172 | p | Nochmals erwachte Kamala zum Bewußtsein.
+c9.173 | p | Schmerz verzog ihr Gesicht, Siddharthas Auge las das Leiden auf ihrem Munde, auf ihren erblaßten Wangen.
+c9.174 | p | Stille las er es, aufmerksam, wartend, in ihr Leiden versenkt.
+c9.175 | p | Kamala fühlte es, ihr Blick suchte sein Auge.
+## paragraph 58
+c9.176 | p | Ihn anblickend, sagte sie: „Nun sehe ich, daß auch deine Augen sich verändert haben.
+c9.177 | p | Ganz anders sind sie geworden.
+c9.178 | p | Woran doch erkenne ich noch, daß du Siddhartha bist?
+c9.179 | p | Du bist es, und bist es nicht.“
+## paragraph 59
+c9.180 | p | Siddhartha sprach nicht, still blickten seine Augen in die ihren.
+## paragraph 60
+c9.181 | p | „Du hast es erreicht?“ fragte sie.
+c9.182 | p | „Du hast Friede gefunden?“
+## paragraph 61
+c9.183 | p | Er lächelte, und legte seine Hand auf ihre.
+## paragraph 62
+c9.184 | p | „Ich sehe es,“ sagte sie, „ich sehe es.
+c9.185 | p | Auch ich werde Friede finden.“
+## paragraph 63
+c9.186 | p | „Du hast ihn gefunden,“ sprach Siddhartha flüsternd.
+## paragraph 64
+c9.187 | p | Kamala blickte ihm unverwandt in die Augen.
+c9.188 | p | Sie dachte daran, daß sie zu Gotama hatte pilgern wollen, um das Gesicht eines Vollendeten zu sehen, um seinen Frieden zu atmen, und daß sie statt seiner nun ihn gefunden, und daß es gut war, ebenso gut, als wenn sie jenen gesehen hätte.
+c9.189 | p | Sie wollte es ihm sagen, aber die Zunge gehorchte ihrem Willen nicht mehr.
+c9.190 | p | Schweigend sah sie ihn an, und er sah in ihren Augen das Leben erlöschen.
+c9.191 | p | Als der letzte Schmerz ihr Auge erfüllte und brach, als der letzte Schauder über ihre Glieder lief, schloß sein Finger ihre Lider.
+## paragraph 65
+c9.192 | p | Lange saß er und blickte auf ihr entschlafnes Gesicht.
+c9.193 | p | Lange betrachtete er ihren Mund, ihren alten, müden Mund mit den schmal gewordenen Lippen, und erinnerte sich, daß er einst, im Frühling seiner Jahre, diesen Mund einer frisch aufgebrochenen Feige verglichen hatte.
+c9.194 | p | Lange saß er, las in dem bleichen Gesicht, in den müden Falten, füllte sich mit dem Anblick, sah sein eigenes Gesicht ebenso liegen, ebenso weiß, ebenso erloschen, und sah zugleich sein Gesicht und das ihre jung, mit den roten Lippen, mit dem brennenden Auge, und das Gefühl der Gegenwart und Gleichzeitigkeit durchdrang ihn völlig, das Gefühl der Ewigkeit.
+c9.195 | p | Tief empfand er, tiefer als jemals, in dieser Stunde die Unzerstörbarkeit jedes Lebens, die Ewigkeit jedes Augenblicks.
+## paragraph 66
+c9.196 | p | Da er sich erhob, hatte Vasudeva Reis für ihn bereitet.
+c9.197 | p | Doch aß Siddhartha nicht.
+c9.198 | p | Im Stall, wo ihre Ziege stand, machten sich die beiden Alten eine Streu zurecht, und Vasudeva legte sich schlafen.
+c9.199 | p | Siddhartha aber ging hinaus und saß die Nacht vor der Hütte, dem Flusse lauschend, von Vergangenheit umspült, von allen Zeiten seines Lebens zugleich berührt und umfangen.
+c9.200 | p | Zuweilen aber erhob er sich, trat an die Hüttentür und lauschte, ob der Knabe schlafe.
+## paragraph 67
+c9.201 | p | Früh am Morgen, noch ehe die Sonne sichtbar ward, kam Vasudeva aus dem Stalle und trat zu seinem Freunde.
+## paragraph 68
+c9.202 | p | „Du hast nicht geschlafen,“ sagte er.
+## paragraph 69
+c9.203 | p | „Nein, Vasudeva.
+c9.204 | p | Ich saß hier, ich hörte dem Flusse zu.
+c9.205 | p | Viel hat er mir gesagt, tief hat er mich mit dem heilsamen Gedanken erfüllt, mit dem Gedanken der Einheit.“
+## paragraph 70
+c9.206 | p | „Du hast Leid erfahren, Siddhartha, doch ich sehe, es ist keine Traurigkeit in dein Herz gekommen.“
+## paragraph 71
+c9.207 | p | „Nein, Lieber, wie sollte ich denn traurig sein?
+c9.208 | p | Ich, der ich reich und glücklich war, bin jetzt noch reicher und glücklicher geworden.
+c9.209 | p | Mein Sohn ist mir geschenkt worden.“
+## paragraph 72
+c9.210 | p | „Willkommen sei dein Sohn auch mir.
+c9.211 | p | Nun aber, Siddhartha, laß uns an die Arbeit gehen, viel ist zu tun.
+c9.212 | p | Auf demselben Lager ist Kamala gestorben, auf welchem einst mein Weib gestorben ist.
+c9.213 | p | Auf demselben Hügel auch wollen wir Kamalas Scheiterhaufen bauen, auf welchem ich einst meines Weibes Scheiterhaufen gebaut habe.“
+## paragraph 73
+c9.214 | p | Während der Knabe noch schlief, bauten sie den Scheiterhaufen.

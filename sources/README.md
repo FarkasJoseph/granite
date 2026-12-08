@@ -1,5 +1,7 @@
 # Sources: Rilke, *Briefe an einen jungen Dichter*
 
+Hesse's *Siddhartha* has its own notes in [`fischer-1922/README.md`](fischer-1922/README.md).
+
 ## Primary: scan of the Insel-Verlag edition
 
 - **Edition:** Rainer Maria Rilke, *Briefe an einen jungen Dichter*, Insel-Verlag, Leipzig (Insel-Bücherei
