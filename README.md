@@ -17,7 +17,7 @@ Dostoevsky, Dante and Cervantes, in public domain translations.
 
 ## Rights
 
-Rilke died in 1926 and the book was published in 1929, so the German text is in the public domain in the
+The book was published in 1929, so the German text is in the public domain in the
 US. The English translation and notes in this repository are new work. The Standard Ebooks texts and covers
 are public domain in the US, and Standard Ebooks dedicates its own work on them to the public domain (CC0).
 
