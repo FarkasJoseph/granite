@@ -74,7 +74,7 @@ export function sectionLabel(sec) {
 const speech = { token: 0, el: null, bar: null, paused: false, keepAlive: 0, audio: null, blobs: new Map() };
 // A silent clip played on the tap itself, so iOS lets the same audio element play the real file a moment later.
 const SILENT = 'data:audio/wav;base64,UklGRiwAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQgAAACAgICAgICAgA==';
-const RATES = [1, 0.85, 0.7];
+const RATES = [0.75, 0.85, 1, 1.25, 1.5];
 
 function germanVoice() {
   if (!('speechSynthesis' in window)) return null;
@@ -525,7 +525,7 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
     });
     let speed = null;
     if (section.audio) {
-      // Slower speeds for following along; the pitch stays the same.
+      // Each tap goes one step faster, wrapping round to the slowest. The pitch stays the same.
       const label = r => `${String(r).replace('0.', '.')}×`;
       speed = h('button', { class: 'ib rate', type: 'button', 'aria-label': 'Reading speed', title: 'Reading speed' }, label(store.load('rate', 1)));
       speed.addEventListener('click', () => {
