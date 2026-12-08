@@ -60,7 +60,7 @@ def main():
         lib[ids.index(BOOK['id'])] = entry
     else:  # after the other German books
         lib.insert(sum(1 for b in lib if b.get('kind') != 'plain'), entry)
-    lib_path.write_text(json.dumps(lib, ensure_ascii=False, indent=1), encoding='utf-8')
+    lib_path.write_text(json.dumps(lib, ensure_ascii=False, indent=1), encoding='utf-8', newline='\n')
     n = sum(len(b['sentences']) for s in sections for b in s['blocks'])
     print(f'wrote {out.relative_to(ROOT)} ({out.stat().st_size // 1024} KB, {n} sentences) and data/library.json')
 
