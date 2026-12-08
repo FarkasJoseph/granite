@@ -33,3 +33,23 @@ Issues found by looking at the Playwright screenshots (`node tools/qa.mjs`) and 
 | Letter I, gloss on "meiner … gedenkt" | Found by the independent translation check: the app underlines the first whole-word match, and "meiner" occurs twice in that sentence ("dieser meiner Empfindung" … "daß er meiner noch gedenkt"), so the wrong word was underlined with a note that didn't fit it. | Gloss text is now "meiner noch gedenkt", which can only match the intended words. Scanned all 812 glosses for the same pattern: 15 more have a repeated word, and in all of them the app already picks the intended one (or both occurrences mean the same). |
 | Gloss cards for nouns | "das das Endliche", "das Halbzerschlagenes": the card adds the article itself, so lemmas must not include it and adjectival nouns need the weak form. | Lemmas corrected (Endliche, Halbzerschlagene). |
 | iPhone landscape (844x390): settings and gloss cards | At 844 wide the settings panel and gloss notes open as anchored cards, but the screen is only 390 tall. Settings (448px) ran off the bottom, hiding the theme picker; a gloss card near the bottom covered its own "Save word" button. | Cards now go on whichever side of the word has room; if neither side fits, they take the roomier side, cap their height and scroll inside. Re-checked: both stay on screen. |
+
+## Round 4 (English shelf, Granite)
+
+Six reviewers each took a group of devices and looked at the library, the top of a letter and the four new English-book shots. A second reviewer re-opened each flagged image and tried to argue it away. 36 of 46 findings held up; most were the same problem seen on several devices.
+
+| Where | Issue | Fix |
+| --- | --- | --- |
+| Library, iPad and desktop | One column of wide, mostly empty cards. The two-column grid could never start: it needed 720px and the page was capped at 704px. | Library page widens to 66rem from 900px, so cards sit two across. Unopened books no longer show an empty progress track and "Not started". |
+| Contents, grouped books | "Book I: The History of a Family" was grey italic and smaller than the chapters under it, boxed by the same rules, so it read like a disabled row. | Group headings are full-colour semibold, larger than the chapters, with no rule between a heading and its first chapter. |
+| Contents and sidebar | Titles wrapped early ("The Deputy Procureur du / Roi") because every row kept an empty 42px column for a progress figure. | The progress column only takes space when it has something to show. |
+| Hamlet | Names inside stage directions fell back to browser bold and were the darkest marks on the page; the scene setting ("A room in Polonius' house.") was upright like dialogue. | Names take the weight of their line; the setting line is italic like the other directions. |
+| Chapter headings | "Scene  III", "Canto  I": a double gap, from a margin I added on top of the space already in the text. | Margin removed. |
+| Note popovers | On short landscape phones the card had about 215px and cut long notes off mid-quote; on taller screens a long note was cut at the card's edge with nothing to say it scrolls. Quotes inside notes had 40px indents on both sides. | Landscape phones get a bottom sheet. A card that scrolls fades out at the bottom until you reach the end. Quote indent matches the reader. |
+| iPhone SE, note sheet | The sheet covered the note number that was tapped. | Opening a sheet scrolls the page just enough to keep the tapped word above it (applies to German word notes too). |
+| German and English text | Hyphenation split short words ("er- / reicht", "ta- / ble") and stacked hyphens on consecutive lines. | At least 3 letters on each side of a break, words under 6 letters never split, at most 2 hyphens in a row (Safari). Both engines support this (checked in Playwright WebKit and Chromium). |
+| Top bar with sidebar open | Title centred on the whole window, about 150px left of the text column under it. | With the sidebar open the title is centred over the text. |
+| Sidebar after scrolling | The top bar tucks away, but the sidebar kept a blank band where the bar had been. | Sidebar moves up with the bar. |
+| Library copy | Single words alone on the last line ("words.", "Ebooks."). | Balanced line breaks for short copy. |
+| Test script | Two shots caught the previous page: the helper waited for "any page that isn't Loading", which the old page already was. The 1920 prose shot showed the Divine Comedy; the SE one was never scrolled. | The helper marks the old page and waits for a new one. |
+| English prose, iPhone | Flagged as a deep ragged right edge. Measured: lines reach the margin, average 29px short at about 33 characters a line. | Normal for ragged-right text at phone width. No change. |

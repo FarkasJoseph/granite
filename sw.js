@@ -1,6 +1,7 @@
-// Precaches the app shell, fonts and book data so the reader works offline.
+// Precaches the app shell, fonts and the German books so the reader works offline. English books, covers and
+// recordings are saved the first time they're opened, in a cache that survives deploys.
 // tools/stamp_sw.py rewrites VERSION and ASSETS before each deploy.
-const VERSION = '577c5264eb';
+const VERSION = '1982519783';
 const ASSETS = [
   './',
   'css/app.css',
@@ -24,7 +25,8 @@ const ASSETS = [
   'js/ui.js',
   'manifest.webmanifest',
 ];
-const CACHE = 'parallel-reader-' + VERSION;
+const CACHE = 'granite-' + VERSION;
+const RUNTIME = 'granite-runtime';
 
 self.addEventListener('install', event => {
   event.waitUntil(
@@ -37,7 +39,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys()
-      .then(keys => Promise.all(keys.filter(k => k.startsWith('parallel-reader-') && k !== CACHE).map(k => caches.delete(k))))
+      .then(keys => Promise.all(keys.filter(k => /^(granite|parallel-reader)-/.test(k) && k !== CACHE && k !== RUNTIME).map(k => caches.delete(k))))
       .then(() => self.clients.claim()),
   );
 });
@@ -45,16 +47,20 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const req = event.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
-  event.respondWith(
-    caches.match(req, { ignoreSearch: true }).then(hit => {
-      if (hit) return hit;
-      return fetch(req).then(res => {
-        if (res.ok && res.type === 'basic') {
-          const copy = res.clone();
-          caches.open(CACHE).then(c => c.put(req, copy));
-        }
-        return res;
-      }).catch(() => (req.mode === 'navigate' ? caches.match('index.html') : Response.error()));
-    }),
-  );
+  event.respondWith((async () => {
+    const shell = await caches.open(CACHE).then(c => c.match(req, { ignoreSearch: true }));
+    if (shell) return shell;
+    // Anything else: answer from the saved copy if there is one, and refresh that copy in the background.
+    const runtime = await caches.open(RUNTIME);
+    const saved = await runtime.match(req, { ignoreSearch: true });
+    const fresh = fetch(req, { cache: 'no-cache' }).then(res => {
+      if (res.ok && res.type === 'basic') runtime.put(req, res.clone());
+      return res;
+    });
+    if (saved) {
+      fresh.catch(() => {});
+      return saved;
+    }
+    return fresh.catch(() => (req.mode === 'navigate' ? caches.match('index.html') : Response.error()));
+  })());
 });

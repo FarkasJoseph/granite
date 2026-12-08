@@ -8,3 +8,6 @@ qa/contact-sheet.html
 qa/last-run.txt
 qa/demo/
 .claude/
+data/build/audio/chunks/
+data/build/audio/*.log
+data/build/audio/check.json

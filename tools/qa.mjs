@@ -15,7 +15,7 @@ const DO_CHECKS = args.has('--checks') || !args.has('--shots');
 const BOOK = 'rilke-briefe';
 
 // ---------- static server ----------
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.jpg': 'image/jpeg', '.m4a': 'audio/mp4' };
 const server = createServer(async (req, res) => {
   try {
     let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
@@ -67,8 +67,10 @@ async function newPage(dev, settings = {}, { scheme = 'light' } = {}) {
 }
 
 async function go(page, hash) {
+  // Mark the current page so a hash change waits for the new one, not the old one still on screen.
+  await page.evaluate(h => { const c = document.querySelector('main > *'); if (c && location.hash !== h) c.dataset.stale = '1'; }, hash).catch(() => {});
   await page.goto(BASE + hash);
-  await page.waitForSelector('main > :not(.loading)');
+  await page.waitForSelector('main > :not(.loading):not([data-stale])');
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(120);
 }
@@ -174,6 +176,21 @@ async function shootDevice(dev, theme) {
     await scrollToSentence(page, 'l4.020', 0.2);
     await shot(page, dir, `10-mode-${mode}`);
   }
+  // English books: grouped contents, a play, verse with an endnote open, prose further down a chapter
+  await go(page, '#/b/brothers-karamazov');
+  await shot(page, dir, '11-en-contents');
+  await go(page, '#/b/hamlet/s4');
+  await shot(page, dir, '12-en-play');
+  await go(page, '#/b/divine-comedy/s3');
+  await page.locator('.nref').nth(1).click();
+  await page.waitForTimeout(250);
+  await shot(page, dir, '13-en-note');
+  await checkOverlayInViewport(page, dev.name + ' endnote');
+  await page.keyboard.press('Escape');
+  await go(page, '#/b/monte-cristo/s5');
+  await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight * 0.4));
+  await page.waitForTimeout(250);
+  await shot(page, dir, '14-en-prose');
   await ctx.close();
 }
 
@@ -196,7 +213,7 @@ async function layoutChecks(dev) {
         if (theme !== 'light' && (size !== 0 || mode !== 'reveal')) continue;
         const where = `${dev.name} ${theme} size${size} ${mode}`;
         const { ctx, page } = await newPage(dev, { theme, size, mode });
-        for (const hash of ['#/', `#/b/${BOOK}`, `#/b/${BOOK}/l8`, '#/saved']) {
+        for (const hash of ['#/', `#/b/${BOOK}`, `#/b/${BOOK}/l8`, '#/saved', '#/b/brothers-karamazov', '#/b/hamlet/s3', '#/b/divine-comedy/s3']) {
           await go(page, hash);
           if (hash.includes('/l8')) {
             await page.evaluate(() => document.querySelectorAll('.s').forEach((s, i) => { if (i % 3 === 0) s.click(); }));
@@ -296,6 +313,24 @@ async function interactionChecks(dev) {
   await page.goBack();
   await page.waitForTimeout(400);
   if (!page.url().endsWith(`#/b/${BOOK}`)) note(where, `back went to ${page.url()}`);
+  // English book: place survives a resize and a reload
+  await go(page, '#/b/monte-cristo/s3');
+  await page.evaluate(() => { const p = document.querySelectorAll('.plain p')[40]; window.scrollTo(0, scrollY + p.getBoundingClientRect().top - 120); });
+  await page.waitForTimeout(600);
+  const topAnchor = () => page.evaluate(() => {
+    const top = document.getElementById('bar').offsetHeight + 6;
+    return [...document.querySelectorAll('.plain [data-id]')].find(e => e.getBoundingClientRect().bottom > top)?.dataset.id;
+  });
+  const en = await page.evaluate(() => JSON.parse(localStorage.getItem('pr:v1:place:monte-cristo')).anchor);
+  await page.setViewportSize({ width: dev.h, height: dev.w });
+  await page.waitForTimeout(400);
+  if ((await topAnchor()) !== en) note(where, `English book lost place on rotate: ${await topAnchor()}, expected ${en}`);
+  await page.setViewportSize({ width: dev.w, height: dev.h });
+  await page.waitForTimeout(400);
+  await page.reload();
+  await page.waitForSelector('.plain');
+  await page.waitForTimeout(500);
+  if ((await topAnchor()) !== en) note(where, `English book reload restored ${await topAnchor()}, expected ${en}`);
   await ctx.close();
 }
 
@@ -326,11 +361,11 @@ async function contactSheet() {
       `<figure><a href="screenshots/${d}/${f}"><img loading="lazy" src="screenshots/${d}/${f}" alt="${d} ${f}"></a><figcaption>${f.slice(3, -4)}</figcaption></figure>`).join('')}</div></section>`);
   }
   await writeFile(join(ROOT, 'qa', 'contact-sheet.html'), `<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Parallel Reader: screenshots</title>
+<title>Granite: screenshots</title>
 <style>body{font:14px system-ui,sans-serif;margin:24px;background:#eee;color:#222}h2{font-size:15px;margin:28px 0 8px}
 .row{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px}figure{margin:0;flex:none}img{height:340px;display:block;border:1px solid #ccc;background:#fff}
 figcaption{font-size:12px;color:#555;margin-top:4px}</style>
-<h1>Parallel Reader: screenshots</h1><p>WebKit for Apple sizes, Chromium for Android and desktop. Click an image for full size.</p>
+<h1>Granite: screenshots</h1><p>WebKit for Apple sizes, Chromium for Android and desktop. Click an image for full size.</p>
 ${sections.join('\n')}`);
   console.log(`contact sheet: ${dirs.length} device/theme sets`);
 }

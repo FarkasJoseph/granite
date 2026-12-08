@@ -81,16 +81,17 @@ function openSettings(anchor) {
     fallback.hidden = !(view && view.name === 'reader' && settings.mode === 'parallel' && document.body.dataset.effectiveMode !== 'parallel');
   };
   const swatch = c => `<span class="sw-theme" style="background:${c}"></span>`;
+  const plain = view && view.plain;
   const content = h('div', { class: 'set' },
     h('h2', {}, 'Reading settings'),
-    seg('Show English', 'mode', [['reveal', 'On tap'], ['interleaved', 'Under each'], ['parallel', 'Side by side']]),
-    fallback,
+    !plain && seg('Show English', 'mode', [['reveal', 'On tap'], ['interleaved', 'Under each'], ['parallel', 'Side by side']]),
+    !plain && fallback,
     h('div', { class: 'set-row' }, h('div', { class: 'lab' }, 'Text size'), h('div', { class: 'size-row' }, minus, sizeLabel, plus)),
     seg('Typeface', 'face', [['garamond', 'Garamond'], ['source', 'Source Serif']]),
     seg('Theme', 'theme', [['auto', 'Auto'], ['light', 'Light', swatch(THEME_BG.light)], ['sepia', 'Sepia', swatch(THEME_BG.sepia)], ['dark', 'Dark', swatch(THEME_BG.dark)]]),
-    h('label', { class: 'toggle', for: 'opt-gloss' }, h('span', {}, 'Underline words with notes'), gloss),
+    !plain && h('label', { class: 'toggle', for: 'opt-gloss' }, h('span', {}, 'Underline words with notes'), gloss),
     matchMedia('(hover: hover) and (pointer: fine)').matches &&
-      h('p', { class: 'set-foot' }, 'Keys: ↑ ↓ move between sentences, Enter shows the English, [ and ] change letter, Esc closes.'));
+      h('p', { class: 'set-foot' }, plain ? 'Keys: [ and ] change chapter, Esc closes.' : 'Keys: ↑ ↓ move between sentences, Enter shows the English, [ and ] change letter, Esc closes.'));
   content.addEventListener('click', () => requestAnimationFrame(paintFallback));
   paintFallback();
   showOverlay(content, { anchor, label: 'Reading settings', kind: window.innerWidth >= 600 ? 'popover' : 'sheet-tall' });
@@ -122,7 +123,7 @@ function savedButton() {
 }
 
 function sidebarButton() {
-  const b = iconButton('side', 'Show letters', { class: 'ib side-toggle', 'aria-pressed': String(settings.sidebar) });
+  const b = iconButton('side', 'Show contents', { class: 'ib side-toggle', 'aria-pressed': String(settings.sidebar) });
   b.addEventListener('click', () => {
     updateSettings({ sidebar: !settings.sidebar });
     b.setAttribute('aria-pressed', String(settings.sidebar));
@@ -135,20 +136,40 @@ function wideEnoughForSidebar() {
 }
 
 function updateSidebar() {
-  const show = view && view.name === 'reader' && wideEnoughForSidebar() && settings.sidebar && settings.mode !== 'parallel';
+  const sideBySide = settings.mode === 'parallel' && !(view && view.plain);
+  const show = view && view.name === 'reader' && wideEnoughForSidebar() && settings.sidebar && !sideBySide;
   const had = document.body.classList.contains('with-side');
   document.body.classList.toggle('with-side', !!show);
   sidebar.hidden = !show;
   const t = bar.querySelector('.side-toggle');
-  if (t) t.hidden = !(wideEnoughForSidebar() && settings.mode !== 'parallel');
+  if (t) t.hidden = !(wideEnoughForSidebar() && !sideBySide);
   if (had !== !!show && reader) reader.relayout();
 }
 
 function tocList(book, { current, compact } = {}) {
   const prog = store.progress.get(book.id);
-  return h('ol', { class: 'toc' }, book.sections.map(sec => {
+  const stateOf = sec => {
     const p = prog[sec.id] || 0;
-    const state = p >= 0.97 ? h('span', { class: 'state done', 'aria-label': 'read' }, '✓') : p > 0.02 ? h('span', { class: 'state' }, `${Math.round(p * 100)}%`) : h('span', { class: 'state' });
+    return p >= 0.97 ? h('span', { class: 'state done', 'aria-label': 'read' }, '✓') : p > 0.02 ? h('span', { class: 'state' }, `${Math.round(p * 100)}%`) : h('span', { class: 'state' });
+  };
+  if (book.kind === 'plain') {
+    // Chapters under their part and book headings ("Part I", "Book I: The History of a Family").
+    const items = [];
+    let prev = [];
+    for (const sec of book.sections) {
+      const path = sec.path || [];
+      let i = 0;
+      while (i < path.length && path[i] === prev[i]) i++;
+      for (; i < path.length; i++) items.push(h('li', { class: `grp lv${i}` }, path[i]));
+      prev = path;
+      items.push(h('li', {},
+        h('a', { href: `#/b/${book.id}/${sec.id}`, 'aria-current': sec.id === current ? 'page' : null },
+          h('span', { class: 'where' }, sec.title), stateOf(sec))));
+    }
+    return h('ol', { class: 'toc grouped' }, items);
+  }
+  return h('ol', { class: 'toc' }, book.sections.map(sec => {
+    const state = stateOf(sec);
     return h('li', {},
       h('a', { href: `#/b/${book.id}/${sec.id}`, 'aria-current': sec.id === current ? 'page' : null },
         h('span', { class: 'num', 'aria-hidden': 'true' }, sec.numeral),
@@ -163,59 +184,75 @@ function tocList(book, { current, compact } = {}) {
 // ---------- Views ----------
 
 async function showLibrary() {
+  const v = view;
   const lib = await getLibrary();
+  if (view !== v) return;
   setBar({ title: '', right: [savedButton(), settingsButton()] });
-  const cards = [];
-  for (const b of lib) {
-    const prog = store.progress.get(b.id);
-    const done = Object.values(prog).filter(p => p >= 0.97).length;
-    const mean = b.sections ? Object.values(prog).reduce((a, p) => a + p, 0) / b.sections : 0;
-    const place = store.place.get(b.id);
-    const cont = place && place.section && b.sectionLabels && b.sectionLabels[place.section];
-    cards.push(h('div', { class: 'book' },
-      h('a', { class: 'cover', href: `#/b/${b.id}`, 'aria-hidden': 'true', tabindex: '-1' }, h('b', {}, b.authorShort || b.author), h('i', { lang: b.lang }, b.title)),
-      h('div', {},
-        h('div', { class: 'book-a' }, b.author),
-        h('h2', { class: 'book-t', lang: b.lang }, h('a', { href: `#/b/${b.id}`, style: 'text-decoration:none' }, b.title)),
-        h('div', { class: 'book-en' }, b.titleEn),
-        h('div', { class: 'book-meta' }, `${b.year} · ${b.blurb}`),
-        h('div', { class: 'bar-mini', style: `--p:${mean.toFixed(3)}`, 'aria-hidden': 'true' }, h('i')),
-        h('div', { class: 'book-meta' }, done ? `${done} of ${b.sections} read` : 'Not started'),
-        h('a', { class: 'book-go', href: cont ? `#/b/${b.id}/${place.section}` : `#/b/${b.id}` },
-          cont ? `Continue: ${cont}` : 'Open', h('span', { html: icon.next, style: 'display:inline-flex' })))));
-  }
-  main.replaceChildren(h('div', { class: 'page' },
+  const shelf = (title, sub, books) => books.length ? h('section', { class: 'shelf' },
+    h('h2', { class: 'shelf-h' }, title), h('p', { class: 'page-sub' }, sub), h('div', { class: 'books' }, books.map(bookCard))) : null;
+  main.replaceChildren(h('div', { class: 'page lib' },
     h('h1', { class: 'page-h' }, 'Library'),
-    h('p', { class: 'page-sub' }, 'German texts with English alongside, sentence by sentence.'),
-    h('div', { class: 'books' }, cards)));
+    shelf('German with English', 'Sentence by sentence, with notes on harder words.', lib.filter(b => b.kind !== 'plain')),
+    shelf('In English', 'Public domain translations from Standard Ebooks.', lib.filter(b => b.kind === 'plain'))));
+}
+
+function bookCard(b) {
+  const prog = store.progress.get(b.id);
+  const done = Object.values(prog).filter(p => p >= 0.97).length;
+  const mean = b.sections ? Object.values(prog).reduce((a, p) => a + p, 0) / b.sections : 0;
+  const place = store.place.get(b.id);
+  const cont = place && place.section && b.sectionLabels && b.sectionLabels[place.section];
+  const cover = b.cover
+    ? h('a', { class: 'cover img', href: `#/b/${b.id}`, 'aria-hidden': 'true', tabindex: '-1' }, h('img', { src: b.cover, alt: '', loading: 'lazy' }))
+    : h('a', { class: 'cover', href: `#/b/${b.id}`, 'aria-hidden': 'true', tabindex: '-1' }, h('b', {}, b.authorShort || b.author), h('i', { lang: b.lang }, b.title));
+  return h('div', { class: 'book' },
+    cover,
+    h('div', {},
+      h('div', { class: 'book-a' }, b.author),
+      h('h3', { class: 'book-t', lang: b.lang }, h('a', { href: `#/b/${b.id}`, style: 'text-decoration:none' }, b.title)),
+      b.titleEn && h('div', { class: 'book-en' }, b.titleEn),
+      h('div', { class: 'book-meta' }, b.year ? `${b.year} · ${b.blurb}` : b.blurb),
+      mean > 0 && h('div', { class: 'bar-mini', style: `--p:${mean.toFixed(3)}`, 'aria-hidden': 'true' }, h('i')),
+      done > 0 && h('div', { class: 'book-meta' }, `${done} of ${b.sections} read`),
+      h('a', { class: 'book-go', href: cont ? `#/b/${b.id}/${place.section}` : `#/b/${b.id}` },
+        cont ? `Continue: ${cont}` : 'Open', h('span', { html: icon.next, style: 'display:inline-flex' }))));
 }
 
 async function showToc(bookId) {
+  const v = view;
   const book = await getBook(bookId);
+  if (view !== v) return;
+  view.plain = book.kind === 'plain';
   setBar({ left: [backLink('#/', 'Library')], title: 'Contents', right: [settingsButton()] });
   const place = store.place.get(book.id);
+  const plain = book.kind === 'plain';
   main.replaceChildren(h('div', { class: 'page' },
     h('header', { class: 'toc-head' },
       h('span', { class: 'book-a' }, book.author),
-      h('h1', { lang: 'de' }, book.title),
-      h('p', {}, `${book.titleEn} · ${book.years}`)),
+      h('h1', { lang: book.lang }, book.title),
+      h('p', {}, plain ? (book.translator ? `Translated by ${book.translator}` : '') : `${book.titleEn} · ${book.years}`)),
     tocList(book, { current: place && place.section }),
-    h('p', { class: 'about' }, book.about, ' ', h('a', { href: book.source.url, rel: 'noopener' }, 'Scan of the 1929 edition'), '.')));
+    h('p', { class: 'about' }, book.about, ' ',
+      h('a', { href: book.source.url, rel: 'noopener' }, plain ? 'Standard Ebooks page' : 'Scan of the 1929 edition'), '.')));
 }
 
 async function showReader(bookId, sectionId, focusId) {
+  const v = view;
   const book = await getBook(bookId);
+  if (view !== v) return;
   const section = book.sections.find(s => s.id === sectionId);
   if (!section) { location.replace(`#/b/${bookId}`); return; }
+  const plain = book.kind === 'plain';
+  view.plain = plain;
   const speak = iconButton('speak', 'Read aloud', { 'aria-pressed': 'false' });
   speak.addEventListener('click', () => reader && reader.toggleSpeech());
   setBar({
     left: [sidebarButton(), backLink(`#/b/${book.id}`, 'Contents')],
-    title: section.numeral ? sectionLabel(section) : h('span', { lang: 'de' }, section.title),
-    sub: section.numeral ? section.dateEn : section.by,
-    right: ['speechSynthesis' in window && speak, settingsButton()],
+    title: plain || section.numeral ? sectionLabel(section) : h('span', { lang: 'de' }, section.title),
+    sub: plain ? book.title : section.numeral ? section.dateEn : section.by,
+    right: [!plain && (section.audio || 'speechSynthesis' in window) && speak, settingsButton()],
   });
-  sidebar.replaceChildren(h('div', { class: 'side-h' }, book.titleEn), tocList(book, { current: section.id, compact: true }));
+  sidebar.replaceChildren(h('div', { class: 'side-h' }, book.titleEn || book.title), tocList(book, { current: section.id, compact: true }));
   updateSidebar();
   reader = openReader(main, { book, section, settings, focusId });
   const cur = sidebar.querySelector('[aria-current="page"]');
@@ -273,7 +310,7 @@ function exportCSV(list) {
       markWord(w.de, w.text, 'b'),
       esc(w.en),
       esc(`Rilke, Briefe an einen jungen Dichter, ${w.where}`),
-      'parallel-reader ' + w.book,
+      'granite ' + w.book,
     ].map(q).join(','));
   }
   const blob = new Blob([rows.join('\r\n') + '\r\n'], { type: 'text/csv;charset=utf-8' });
@@ -291,28 +328,33 @@ async function route() {
   if (reader) { reader.destroy(); reader = null; }
   stopSpeech();
   const hash = location.hash || '#/';
+  const v = view = {};
+  // A big English book can take a few seconds on a phone the first time; say so rather than look stuck.
+  const slow = setTimeout(() => { if (view === v) main.replaceChildren(h('p', { class: 'loading' }, 'Loading…')); }, 400);
   let m;
   try {
     if ((m = hash.match(/^#\/b\/([\w-]+)\/([\w-]+)(?:\/([\w.-]+))?$/))) {
-      view = { name: 'reader' };
+      v.name = 'reader';
       await showReader(m[1], m[2], m[3]);
     } else if ((m = hash.match(/^#\/b\/([\w-]+)\/?$/))) {
-      view = { name: 'toc' };
+      v.name = 'toc';
       updateSidebar();
       await showToc(m[1]);
-      window.scrollTo(0, 0);
     } else if (hash === '#/saved') {
-      view = { name: 'saved' };
+      v.name = 'saved';
       updateSidebar();
       showSaved();
-      window.scrollTo(0, 0);
     } else {
-      view = { name: 'library' };
+      v.name = 'library';
       updateSidebar();
       await showLibrary();
-      window.scrollTo(0, 0);
     }
+    clearTimeout(slow);
+    if (view !== v) return; // the reader moved on while this page was loading
+    if (v.name !== 'reader') window.scrollTo(0, 0);
   } catch (e) {
+    clearTimeout(slow);
+    if (view !== v) return;
     console.error(e);
     main.replaceChildren(h('p', { class: 'empty' }, 'Couldn’t load this page. If you’re offline, open the app once while online so it can save the books.'));
   }

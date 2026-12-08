@@ -1,0 +1,7 @@
+{
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "language": "German",
+ "instruct": "Ein ruhiger, warmer Männerstimme, etwa fünfzig Jahre alt, akzentfreies Hochdeutsch. Er liest einen Brief langsam und nachdenklich vor, wie ein erfahrener Hörbuchsprecher, leise und eindringlich.",
+ "seed": 7,
+ "text": "Ich weiß keinen Rat für Sie als diesen: in sich zu gehen und die Tiefen zu prüfen, in die Ihr Leben entspringt; an seiner Quelle werden Sie die Antwort auf die Frage finden, ob Sie schaffen müssen."
+}

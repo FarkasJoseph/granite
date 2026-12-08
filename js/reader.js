@@ -66,12 +66,15 @@ function blockEl(b) {
 }
 
 export function sectionLabel(sec) {
-  return sec.numeral ? `Letter ${sec.numeral}` : sec.titleEn || sec.title;
+  return sec.numeral ? `Letter ${sec.numeral}` : sec.label || sec.titleEn || sec.title;
 }
 
 // ---------- Read aloud ----------
 
-const speech = { token: 0, el: null, bar: null, paused: false, keepAlive: 0 };
+const speech = { token: 0, el: null, bar: null, paused: false, keepAlive: 0, audio: null, blobs: new Map() };
+// A silent clip played on the tap itself, so iOS lets the same audio element play the real file a moment later.
+const SILENT = 'data:audio/wav;base64,UklGRiwAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQgAAACAgICAgICAgA==';
+const RATES = [1, 0.85, 0.7];
 
 function germanVoice() {
   if (!('speechSynthesis' in window)) return null;
@@ -82,6 +85,7 @@ function germanVoice() {
 export function stopSpeech() {
   speech.token++;
   if ('speechSynthesis' in window) speechSynthesis.cancel();
+  if (speech.audio) { speech.audio.pause(); speech.audio.ontimeupdate = speech.audio.onended = speech.audio.onplay = speech.audio.onpause = null; }
   clearInterval(speech.keepAlive);
   document.querySelectorAll('.s.speaking').forEach(e => e.classList.remove('speaking'));
   speech.bar && speech.bar.remove();
@@ -92,6 +96,15 @@ export function stopSpeech() {
 }
 
 // ---------- Reader ----------
+
+const ANCHORS = 'h1, h2, h3, h4, h5, h6, p, li, tr, dt, dd, img, .t-poem p > span, .t-verse p > span, .t-song p > span';
+
+function plainAnchors(article) {
+  const all = [...article.querySelectorAll(ANCHORS)];
+  const leaves = all.filter(el => !el.querySelector(ANCHORS));
+  leaves.forEach((el, i) => { el.dataset.id = 'p' + i; });
+  return leaves;
+}
 
 export function openReader(main, { book, section, settings, focusId, onSettingsChange }) {
   const sections = book.sections;
@@ -108,21 +121,25 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
   let raf = 0;
 
   // --- build
-  const head = section.numeral
+  const plain = book.kind === 'plain'; // English-only books: no sentences, notes instead of glosses
+  const head = plain ? null : section.numeral
     ? h('h1', { class: 'sec-head', 'aria-label': `${sectionLabel(section)}, ${section.place}, ${section.dateEn}` },
         h('span', { class: 'sec-num', 'aria-hidden': 'true' }, section.numeral))
     : h('h1', { class: 'sec-head' },
         h('span', { class: 'sec-title', lang: 'de' }, section.title),
         h('span', { class: 'sec-sub' }, `${section.titleEn} by ${section.by}`));
 
-  const article = h('article', { class: 'text', lang: 'de' }, head,
-    h('div', { class: 'cols-h', 'aria-hidden': 'true' }, h('span', {}, 'Deutsch'), h('span', {}, 'English')));
+  const article = plain
+    ? h('article', { class: 'text plain', lang: book.lang, html: section.html })
+    : h('article', { class: 'text', lang: 'de' }, head,
+      h('div', { class: 'cols-h', 'aria-hidden': 'true' }, h('span', {}, 'Deutsch'), h('span', {}, 'English')));
+  if (plain && !article.querySelector('h1, h2')) article.prepend(h('h1', {}, section.title));
   let hint = null;
-  if (!store.load('hinted', false)) {
+  if (!plain && !store.load('hinted', false)) {
     hint = h('p', { class: 'hint', lang: 'en' }, 'Tap a sentence to see the English. Underlined words have notes.');
     article.append(hint);
   }
-  for (const b of section.blocks) article.append(blockEl(b));
+  if (!plain) for (const b of section.blocks) article.append(blockEl(b));
 
   const nav = h('nav', { class: 'sec-nav', 'aria-label': 'Next and previous' },
     prev && h('a', { class: 'prev', href: `#/b/${book.id}/${prev.id}` }, h('small', {}, '← Previous'), h('span', {}, sectionLabel(prev))),
@@ -130,13 +147,14 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
     !next && h('a', { class: 'next', href: `#/b/${book.id}` }, h('small', {}, 'Finished'), h('span', {}, 'Back to contents')));
 
   main.replaceChildren(article, nav);
-  const sents = [...article.querySelectorAll('.s')];
+  // Places to keep your spot by: sentences, or in a plain book its paragraphs, verse lines and headings.
+  const sents = plain ? plainAnchors(article) : [...article.querySelectorAll('.s')];
   const byId = new Map(sents.map(e => [e.dataset.id, e]));
-  const sentData = new Map(section.blocks.flatMap(b => b.sentences).map(s => [s.id, s]));
+  const sentData = new Map(plain ? [] : section.blocks.flatMap(b => b.sentences).map(s => [s.id, s]));
 
   // --- mode and layout
   function applyMode() {
-    let mode = settings.mode;
+    let mode = plain ? 'plain' : settings.mode;
     if (mode === 'parallel') {
       const fs = parseFloat(getComputedStyle(article).fontSize);
       const perChar = settings.face === 'garamond' ? 0.38 : 0.45;
@@ -145,7 +163,7 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
       const col = (w - 2.4 * fs) / 2;
       if (col / (fs * perChar) < 45) mode = 'interleaved';
     }
-    document.body.classList.remove('m-reveal', 'm-interleaved', 'm-parallel');
+    document.body.classList.remove('m-reveal', 'm-interleaved', 'm-parallel', 'm-plain');
     document.body.classList.add('m-' + mode);
     document.body.dataset.effectiveMode = mode;
     return mode;
@@ -153,7 +171,7 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
 
   // --- position
   const topOffset = () => bar.offsetHeight + 6;
-  const box = el => el.firstChild.getBoundingClientRect();
+  const box = plain ? el => el.getBoundingClientRect() : el => el.firstChild.getBoundingClientRect();
 
   function findAnchor() {
     const top = topOffset();
@@ -314,9 +332,26 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
     }
   }
 
+  function openNote(n) {
+    const html = (book.notes || {})[n.dataset.n];
+    if (!html) return;
+    n.classList.add('on');
+    const short = window.innerHeight < 500; // landscape phone: a sheet has more room than a card by the number
+    const el = showOverlay(h('div', { class: 'endnote', lang: book.lang, html }), {
+      anchor: n, label: `Note ${n.textContent}`, passThrough: '.nref', onClose: () => n.classList.remove('on'),
+      kind: short ? 'sheet' : 'auto',
+    });
+    if (el.classList.contains('sheet') && !short) el.style.maxHeight = '60dvh';
+  }
+
   // --- events
   function onClick(e) {
     if (String(getSelection() || '').trim()) return;
+    if (plain) {
+      const n = e.target.closest('.nref');
+      if (n) openNote(n);
+      return;
+    }
     const gEl = e.target.closest('.g');
     if (gEl && !document.body.classList.contains('no-gloss')) {
       openGloss(gEl);
@@ -346,8 +381,14 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
     if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
     if (overlayOpen()) return;
     const t = e.target;
+    if (plain && t.classList && t.classList.contains('nref') && (e.key === 'Enter' || e.key === ' ')) {
+      openNote(t);
+      e.preventDefault();
+      return;
+    }
     const inControl = t.closest && t.closest('input, select, textarea, button, a, [contenteditable="true"]');
     if (inControl) return;
+    if (plain && !['[', ']', 'Escape'].includes(e.key)) return; // let arrows and space scroll the page
     switch (e.key) {
       case 'ArrowDown': case 'ArrowRight': case 'j':
         step(1); e.preventDefault(); break;
@@ -378,6 +419,7 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
 
   // --- read aloud
   function speakFrom(el) {
+    if (section.audio) { playFrom(el); return; }
     if (!('speechSynthesis' in window)) { toast('Read aloud isn’t available in this browser.'); return; }
     speech.token++;
     speechSynthesis.cancel();
@@ -410,18 +452,92 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
     }
   }
 
+  // Recorded reading: one file per letter, with the start and end time of each sentence.
+  const spans = section.audio ? Object.entries(section.audio.spans).map(([id, [a, b]]) => ({ id, a, b })) : [];
+
+  function markPlaying(t) {
+    const sp = spans.find(x => t < x.b + 0.2) || spans[spans.length - 1];
+    const el = sp && byId.get(sp.id);
+    if (!el || el === speech.el) return;
+    document.querySelectorAll('.s.speaking').forEach(x => x.classList.remove('speaking'));
+    speech.el = el;
+    el.classList.add('speaking');
+    ensureVisible(el);
+  }
+
+  async function playFrom(el) {
+    const tok = ++speech.token;
+    const a = speech.audio || (speech.audio = new Audio());
+    const start = section.audio.spans[el.dataset.id][0];
+    if (!speech.bar) showSpeechBar();
+    speech.paused = false;
+    paintPause();
+    const go = () => {
+      if (tok !== speech.token) return;
+      a.playbackRate = store.load('rate', 1);
+      a.ontimeupdate = () => { if (tok === speech.token) markPlaying(a.currentTime); };
+      a.onended = () => { if (tok === speech.token) stopSpeech(); };
+      // Lock screen and headphone controls pause and play the element directly; keep the button in step.
+      a.onplay = a.onpause = () => { if (tok === speech.token) { speech.paused = a.paused; paintPause(); } };
+      a.currentTime = start;
+      markPlaying(start);
+      if (!speech.paused) a.play().catch(() => { if (tok === speech.token) stopSpeech(); });
+    };
+    const ready = speech.blobs.get(section.audio.src);
+    if (ready && a.src === ready) { go(); return; }
+    a.src = SILENT;
+    a.play().catch(() => {});
+    if (!ready) {
+      const lbl = speech.bar.querySelector('.lbl');
+      lbl.textContent = 'Loading…';
+      try {
+        // Fetched whole (so the service worker keeps a copy for offline), then played from memory.
+        const blob = await fetch(section.audio.src).then(r => { if (!r.ok) throw new Error(r.status); return r.blob(); });
+        if (!speech.blobs.has(section.audio.src)) speech.blobs.set(section.audio.src, URL.createObjectURL(blob));
+      } catch {
+        if (tok === speech.token) { stopSpeech(); toast('Couldn’t load the recording. Try again when you’re online.'); }
+        return;
+      }
+      if (tok !== speech.token) return;
+      lbl.textContent = 'Reading aloud';
+    }
+    a.addEventListener('loadedmetadata', go, { once: true });
+    a.src = speech.blobs.get(section.audio.src);
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.metadata = new MediaMetadata({ title: sectionLabel(section), artist: book.author, album: book.title });
+    }
+  }
+
+  let paintPause = () => {};
+
   function showSpeechBar() {
     const pause = iconButton('pause', 'Pause');
-    pause.addEventListener('click', () => {
-      speech.paused = !speech.paused;
-      if (speech.paused) speechSynthesis.pause(); else speechSynthesis.resume();
+    paintPause = () => {
       pause.innerHTML = speech.paused ? icon.play : icon.pause;
       pause.setAttribute('aria-label', speech.paused ? 'Resume' : 'Pause');
       pause.title = pause.getAttribute('aria-label');
+    };
+    pause.addEventListener('click', () => {
+      speech.paused = !speech.paused;
+      if (section.audio) speech.paused ? speech.audio.pause() : speech.audio.play().catch(() => {});
+      else if (speech.paused) speechSynthesis.pause(); else speechSynthesis.resume();
+      paintPause();
     });
+    let speed = null;
+    if (section.audio) {
+      // Slower speeds for following along; the pitch stays the same.
+      const label = r => `${String(r).replace('0.', '.')}×`;
+      speed = h('button', { class: 'ib rate', type: 'button', 'aria-label': 'Reading speed', title: 'Reading speed' }, label(store.load('rate', 1)));
+      speed.addEventListener('click', () => {
+        const r = RATES[(RATES.indexOf(store.load('rate', 1)) + 1) % RATES.length];
+        store.save('rate', r);
+        if (speech.audio) speech.audio.playbackRate = r;
+        speed.textContent = label(r);
+      });
+    }
     const stop = iconButton('close', 'Stop reading');
     stop.addEventListener('click', stopSpeech);
-    speech.bar = h('div', { class: 'speak-bar', role: 'region', 'aria-label': 'Read aloud' }, h('span', { class: 'lbl' }, 'Reading aloud'), pause, stop);
+    speech.bar = h('div', { class: 'speak-bar', role: 'region', 'aria-label': 'Read aloud' }, h('span', { class: 'lbl' }, 'Reading aloud'), speed, pause, stop);
     document.body.append(speech.bar);
     bar.classList.remove('tucked');
     document.dispatchEvent(new CustomEvent('speech', { detail: true }));
@@ -484,7 +600,7 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('resize', onResize);
       bar.classList.remove('tucked');
-      document.body.classList.remove('m-reveal', 'm-interleaved', 'm-parallel');
+      document.body.classList.remove('m-reveal', 'm-interleaved', 'm-parallel', 'm-plain');
       delete document.body.dataset.effectiveMode;
     },
   };

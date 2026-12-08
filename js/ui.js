@@ -89,6 +89,11 @@ export function showOverlay(content, { anchor, label, onClose, kind = 'auto', pa
     el.append(h('span', { class: 'arrow' }));
     reposition();
     window.addEventListener('scroll', reposition, true);
+    body.addEventListener('scroll', () => el.classList.toggle('at-end', body.scrollTop + body.clientHeight >= body.scrollHeight - 4), { passive: true });
+  } else if (anchor) {
+    // keep what was tapped in sight above the sheet
+    const hidden = anchorRect(anchor).bottom + 12 - (window.innerHeight - el.offsetHeight);
+    if (hidden > 0) window.scrollBy(0, hidden);
   }
   el.focus({ preventScroll: true });
   return el;
@@ -119,6 +124,7 @@ function reposition(e) {
   const below = ht <= roomBelow || (ht > roomAbove && roomBelow >= roomAbove);
   const room = Math.max(below ? roomBelow : roomAbove, 120);
   body.style.maxHeight = ht > room ? `${room - chrome}px` : '';
+  el.classList.toggle('scrolls', ht > room);
   const top = below ? r.bottom + gap : r.top - gap - Math.min(ht, room);
   const left = Math.min(Math.max(12, r.left + r.width / 2 - w / 2), vw - w - 12);
   el.style.top = `${Math.round(top)}px`;

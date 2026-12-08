@@ -1,16 +1,20 @@
 # Progress
 
-**Live:** https://farkasjoseph.github.io/parallel-reader/
+**Live:** https://farkasjoseph.github.io/granite/
+
+The app is called Granite now. The old address (`/parallel-reader/`) stops working once the repo is renamed, so
+add the new one to your Home Screen and delete the old icon.
+
+- Android: your place in each book and your saved words carry over, because Chrome stores them per site.
+- iPhone and iPad: each Home Screen icon keeps its own storage, so Granite starts fresh. If you saved words in
+  the old one, open it first (it still runs from its offline copy), go to Saved words and export them for Anki.
+  I haven't checked this on a real device.
 
 To add it to the Home Screen:
 
 - iPhone or iPad, in Safari: open the link, tap Share, then "Add to Home Screen". It opens full screen
   from there, and works offline after the first visit.
 - Android, in Chrome: open the link, tap ⋮, then "Add to Home screen".
-
-Please try it on your iPad Pro and iPhone. I tested in WebKit (Safari's engine) at those screen sizes, but
-three things only show up on a real device: the status bar colour when opened from the Home Screen,
-whether Read aloud finds a German voice, and how tapping sentences and underlined words feels.
 
 Screenshots of every size and theme: open `qa/contact-sheet.html` on the laptop. Problems found and fixed:
 `qa/ux-log.md`.
@@ -31,6 +35,15 @@ Screenshots of every size and theme: open `qa/contact-sheet.html` on the laptop.
 - [x] Device QA: 18 screen sizes in WebKit and Chromium, all themes, text sizes and modes. Checks for
       sideways scrolling, tap target size, accessibility, keeping your place through rotation and resizing,
       reload, keyboard, back button and offline.
-- [x] Deployed to GitHub Pages (repo: FarkasJoseph/parallel-reader).
-- [ ] Your check on a real iPad and iPhone.
-- [ ] Next books from your reading list (paste the titles; I'll check each is public domain first).
+- [x] Deployed to GitHub Pages.
+- [x] Your check on iPad and Android: looks good.
+- [x] English shelf: the 12 Standard Ebooks EPUBs from `public-domain-epubs` (Odyssey, Iliad, Hamlet, Divine
+      Comedy, Karamazov, Monte Cristo and the rest), converted by `tools/import_epub.py`. Same reader, contents
+      and saved place, no translation or word notes. Footnote numbers open the note in a popover.
+- [x] Renamed to Granite (site title, Home Screen name, repo).
+- [x] Read aloud with a recorded voice, Letter I only. Qwen3-TTS (an open speech model) ran on this laptop's GPU,
+      and every clip was transcribed back with Whisper and compared with the text. One take had added a word to
+      "ob Sie schaffen müssen" and was redone. The other letters still use your phone's built-in voice.
+- [ ] Record the other letters: about 6 hours on this laptop (`tools/tts_render.py`, see README).
+- [ ] Next German books: your Notion list has Siddhartha (Hesse, 1922) and Beyond Good and Evil (Nietzsche,
+      1886). Both are public domain in the US.

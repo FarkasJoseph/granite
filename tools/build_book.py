@@ -55,17 +55,27 @@ def main():
         meta = {k: v for k, v in sec.items() if k != 'blocks'}
         sections.append({**meta, 'blocks': blocks})
 
+    # Recordings from tools/tts_render.py, if they've been made: the file and each sentence's start and end.
+    timings = BUILD / 'audio' / f'{BOOK["id"]}.timings.json'
+    if timings.exists():
+        audio = json.loads(timings.read_text(encoding='utf-8'))
+        for sec in sections:
+            if sec['id'] in audio:
+                sec['audio'] = audio[sec['id']]
+
     book = {**BOOK, 'emendations': de['emendations'], 'sections': sections}
     out = ROOT / 'data' / 'books' / f'{BOOK["id"]}.json'
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(book, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
     labels = {s['id']: (f'Letter {s["numeral"]}' if s['numeral'] else s['titleEn']) for s in sections}
-    lib = [{
+    entry = {
         'id': BOOK['id'], 'title': BOOK['title'], 'titleEn': BOOK['titleEn'], 'author': BOOK['author'],
         'lang': BOOK['lang'], **LIBRARY_EXTRA, 'sections': len(sections), 'sectionLabels': labels,
-    }]
-    (ROOT / 'data' / 'library.json').write_text(json.dumps(lib, ensure_ascii=False, indent=1), encoding='utf-8')
+    }
+    lib_path = ROOT / 'data' / 'library.json'
+    others = [b for b in json.loads(lib_path.read_text(encoding='utf-8')) if b['id'] != BOOK['id']] if lib_path.exists() else []
+    lib_path.write_text(json.dumps([entry] + others, ensure_ascii=False, indent=1), encoding='utf-8')
     n = sum(len(b['sentences']) for s in sections for b in s['blocks'])
     print(f'wrote {out.relative_to(ROOT)} ({out.stat().st_size // 1024} KB, {n} sentences) and data/library.json')
 

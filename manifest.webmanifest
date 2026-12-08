@@ -1,7 +1,7 @@
 {
-  "name": "Parallel Reader",
-  "short_name": "Parallel",
-  "description": "German literature with English alongside, sentence by sentence.",
+  "name": "Granite",
+  "short_name": "Granite",
+  "description": "German books with English alongside, sentence by sentence, and classics in English.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
