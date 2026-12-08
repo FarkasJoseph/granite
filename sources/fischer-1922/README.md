@@ -25,11 +25,12 @@
   split by letter-spacing) was filtered by checking whether the OCR word occurs in the text at all. Every
   difference left over (57 words and 16 punctuation marks), and a dozen noisy spots that could hide a real
   difference, was looked up on the page image.
-- **Result:** Gutenberg differs from the print in 29 places. They are listed in `CORRECTIONS` in
+- **Result:** Gutenberg differs from the print in 32 places. They are listed in `CORRECTIONS` in
   `tools/assemble_siddhartha.py` and corrected to the print, for example *Jungeren* → *jüngeren*,
   *Erdbodene* → *Erdboden*, *alt zu worden* → *alt zu werden*, *der All-Eine* → *der Alleine*,
   *kennengelernt* → *kennen gelernt*, *unser Torheit* → *unsre Torheit*, *sagen;* → *sagen:*. A few, such as
-  *All-Eine*, look like readings from a later edition rather than typos.
+  *All-Eine*, look like readings from a later edition rather than typos. Three of the 32, all commas
+  (*gezogen sich*, *schon, lange*, *besitzlos?“,*), got past the diff and were caught during translation.
 - **Not compared word by word:** quote and dash characters. Gutenberg has straight quotes and `--`; the
   print's „…“, ‚…‘ and dashes are restored by the script. Where the print puts a comma inside or outside a
   closing quote, Gutenberg follows it (spot-checked).
@@ -45,17 +46,25 @@
 
 ## Emendations (printer's errors corrected in the reading text)
 
-In each case Gutenberg already has the corrected reading.
+Gutenberg already has the corrected reading, except for *Siddharta* and *zuzammen*, which it keeps.
 
 | Where | Printed | Reading | Why |
 |---|---|---|---|
 | Der Sohn des Brahmanen, PDF p. 11 | zu nähren, Er hatte | zu nähren. Er hatte | comma before a new sentence |
 | Sansara, PDF p. 78 | Er merkte nur, das jene | Er merkte nur, daß jene | *das* for *daß* |
+| Am Flusse, PDF p. 97 | Ich lobe dich, Siddharta, | Ich lobe dich, Siddhartha, | the name's only misspelling in the book |
 | Am Flusse, PDF p. 99 | die Lehre, die Sinnlosigkeit | die Leere, die Sinnlosigkeit | a list of states (Ekel, Leere, Sinnlosigkeit); *Lehre* (teaching) doesn't fit |
 | Der Fährmann, PDF p. 102 | Siddhartha saß und und sah | Siddhartha saß und sah | *und* printed twice across a line break |
+| Der Sohn, PDF p. 122 | mit Grasseilen zu-zammen | mit Grasseilen zusammen | *zusammen* misspelled across a line break |
 | Govinda, PDF p. 134 | entfernt vom Flusse wohne | entfernt vom Hain am Flusse wohne | a ferryman who lives a day away from the river; the grove was just mentioned |
 
 The last one is the least certain: the print's reading is odd but not impossible.
+
+One printer's error is left as printed. In Sansara (PDF p. 83), the sentence *In den Knabenjahren hatte er es
+gekostet, …* repeats part of a line from the next sentence (*hatte er es in seinem Herzen gefühlt: „Ein Weg
+liegt vor*) in place of a line that is lost. Rebuilding the lost words would be a guess, so the German keeps
+the print (plus Gutenberg's closing quote). A gloss on that sentence points out the error, and the English
+gives the evident sense.
 
 ## Rights
 

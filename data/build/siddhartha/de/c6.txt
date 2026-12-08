@@ -13,7 +13,7 @@ c6.006 | p | „Nein,“ sagte Siddhartha, „ich bin nicht in Not geraten und b
 c6.007 | p | Wisse, daß ich von den Samanas komme, bei welchen ich lange Zeit gelebt habe.“
 ## paragraph 5
 c6.008 | p | „Wenn du von den Samanas kommst, wie solltest du da nicht in Not sein?
-c6.009 | p | Sind nicht die Samanas völlig besitzlos?“,
+c6.009 | p | Sind nicht die Samanas völlig besitzlos?“
 ## paragraph 6
 c6.010 | p | „Besitzlos bin ich,“ sagte Siddhartha, „wenn es das ist, was du meinst.
 c6.011 | p | Gewiß bin ich besitzlos.

@@ -118,7 +118,7 @@ c7.099 | p | Lange ließ Kamaswami nach ihm suchen, der ihn in Räuberhand gefal
 c7.100 | p | Kamala ließ nicht nach ihm suchen.
 c7.101 | p | Als sie erfuhr, daß Siddhartha verschwunden sei, wunderte sie sich nicht.
 c7.102 | p | Hatte sie es nicht immer erwartet? war er nicht ein Samana, ein Heimloser, ein Pilger?
-c7.103 | p | Und am meisten hatte sie dies beim letzten Zusammensein gefühlt, und sie freute sich mitten im Schmerz des Verlustes, daß sie ihn dieses letzte Mal noch so innig an ihr Herz gezogen sich noch einmal so ganz von ihm besessen und durchdrungen gefühlt hatte.
+c7.103 | p | Und am meisten hatte sie dies beim letzten Zusammensein gefühlt, und sie freute sich mitten im Schmerz des Verlustes, daß sie ihn dieses letzte Mal noch so innig an ihr Herz gezogen, sich noch einmal so ganz von ihm besessen und durchdrungen gefühlt hatte.
 ## paragraph 17
 c7.104 | p | Als sie die erste Nachricht von Siddharthas Verschwinden bekam, trat sie ans Fenster, wo sie in einem goldenen Käfig einen seltenen Singvogel gefangen hielt.
 c7.105 | p | Sie öffnete die Tür des Käfigs, nahm den Vogel heraus und ließ ihn fliegen.

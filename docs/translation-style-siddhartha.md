@@ -31,8 +31,9 @@ translate it again from the German.
   Nirwana -> Nirvana, Upanishaden -> Upanishads, Chandogya-Upanishad -> Chandogya Upanishad.
 - Brahmane -> Brahmin (the priest caste); Brahman -> Brahman (the world-soul). Keep them apart.
 - Om and OM as printed. Atman, Samana, Sansara unchanged.
-- Gloss an Indian word or name the first time it appears in a chapter, with a few words of explanation
-  (pos `noun`, with gender and plural like any noun).
+- Gloss an Indian word the first time it appears in a chapter, with a few words of explanation (pos
+  `noun`, with gender and plural like any noun). Gloss a character's name only where it first appears in
+  the book, or where its form needs explaining.
 
 ## Fixed renderings
 

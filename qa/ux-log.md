@@ -53,3 +53,15 @@ Six reviewers each took a group of devices and looked at the library, the top of
 | Library copy | Single words alone on the last line ("words.", "Ebooks."). | Balanced line breaks for short copy. |
 | Test script | Two shots caught the previous page: the helper waited for "any page that isn't Loading", which the old page already was. The 1920 prose shot showed the Divine Comedy; the SE one was never scrolled. | The helper marks the old page and waits for a new one. |
 | English prose, iPhone | Flagged as a deep ragged right edge. Measured: lines reach the margin, average 29px short at about 33 characters a line. | Normal for ragged-right text at phone width. No change. |
+
+## Round 5 (Siddhartha)
+
+I read Erwachen (chapter 4, all 58 sentences) in the app with the English under each sentence, opened word notes, and looked at the two new Siddhartha shots on a phone, an iPad and the desktop.
+
+| Where | Issue | Fix |
+| --- | --- | --- |
+| Contents | Every chapter sat behind an empty column kept for Rilke's roman numerals. Chapters with the same name in both languages showed it twice ("Gotama / Gotama", "Sansara / Sansara"). | A book in parts uses the English shelf's grouped layout, with no numeral column. The English title is left out when it matches the German, in the contents, the top bar and the chapter heading. |
+| Reading settings | The keyboard hint said "[ and ] change letter" in a book of chapters. | It says "change chapter" for every book, as the English shelf already did. |
+| Word notes on adjectival nouns | 51 notes had lemmas like "der Erhabene", or "Heiliger" with the plural "Heilige". The card adds the article itself, so it would show "der der Erhabene" and "der Heiliger, plural die Heilige". | No article in the lemma, and the form that follows "der", with the plural in -en: "der Heilige, plural die Heiligen". Checked on the card for Geistiger in chapter 4. |
+| Word notes on repeated words | 80 notes on a word that occurs twice in its sentence. The app underlines the first one. | Reviewers checked each. Five landed on the wrong word. In chapter 1, sentence 81, the note "someone" on "einer" underlined "auf einer Matte". Those now name a longer phrase. In the rest, both occurrences mean the same. |
+| Names | Siddhartha, Govinda, Kamala and the rest were underlined at their first mention in every chapter, with notes like "Siddhartha: Siddhartha". | Kept only where each name first appears in the book. 33 removed. |

@@ -144,7 +144,7 @@ c10.115 | p | Er sorgt für sich, er geht seine Bahn.
 c10.116 | p | Ach, Siddhartha, ich sehe dich leiden, aber du leidest Schmerzen, über die man lachen möchte, über die du selbst bald lachen wirst.“
 ## paragraph 27
 c10.117 | p | Siddhartha antwortete nicht.
-c10.118 | p | Er hielt schon das Beil in Händen, und begann ein Floß aus Bambus zu machen, und Vasudeva half ihm, die Stämme mit Grasseilen zuzammen zu binden.
+c10.118 | p | Er hielt schon das Beil in Händen, und begann ein Floß aus Bambus zu machen, und Vasudeva half ihm, die Stämme mit Grasseilen zusammen zu binden.
 c10.119 | p | Dann fuhren sie hinüber, wurden weit abgetrieben, zogen das Floß am jenseitigen Ufer flußauf.
 ## paragraph 28
 c10.120 | p | „Warum hast du das Beil mitgenommen?“ fragte Siddhartha.

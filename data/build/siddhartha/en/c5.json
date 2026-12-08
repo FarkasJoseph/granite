@@ -1,0 +1,4249 @@
+{
+  "section": "c5",
+  "sentences": [
+    {
+      "id": "c5.001",
+      "en": "Dedicated to Wilhelm Gundert, my cousin in Japan",
+      "glosses": [
+        {
+          "text": "Vetter",
+          "lemma": "Vetter",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Vettern",
+          "meaning": "cousin (male)",
+          "note": "meinem Vetter is dative: to my cousin."
+        },
+        {
+          "text": "gewidmet",
+          "lemma": "widmen",
+          "pos": "verb",
+          "meaning": "dedicated",
+          "note": "jemandem etwas widmen: dedicate something to someone. The participle comes last, as usual in dedications."
+        }
+      ]
+    },
+    {
+      "id": "c5.002",
+      "en": "Siddhartha learned something new at every step of his way, for the world was transformed, and his heart was enchanted.",
+      "glosses": [
+        {
+          "text": "Neues",
+          "lemma": "Neues",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "something new, new things",
+          "note": "Adjective used as a noun, without article."
+        },
+        {
+          "text": "bezaubert",
+          "lemma": "bezaubern",
+          "pos": "verb",
+          "meaning": "enchanted, charmed"
+        }
+      ]
+    },
+    {
+      "id": "c5.003",
+      "en": "He saw the sun rise over the wooded mountains and set over the distant beach of palms.",
+      "glosses": [
+        {
+          "text": "überm",
+          "lemma": "über dem",
+          "pos": "prep",
+          "meaning": "over the",
+          "note": "Contraction of über dem, common in Hesse."
+        },
+        {
+          "text": "Waldgebirge",
+          "lemma": "Waldgebirge",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Waldgebirge",
+          "meaning": "wooded mountains"
+        },
+        {
+          "text": "Palmenstrande",
+          "lemma": "Palmenstrand",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Palmenstrände",
+          "meaning": "palm beach, shore lined with palms",
+          "note": "Old dative ending -e (dem Strande = dem Strand)."
+        }
+      ]
+    },
+    {
+      "id": "c5.004",
+      "en": "At night he saw the stars set in order in the sky, and the crescent moon floating like a boat in the blue.",
+      "glosses": [
+        {
+          "text": "geordnet",
+          "lemma": "ordnen",
+          "pos": "verb",
+          "meaning": "arranged, set in order"
+        },
+        {
+          "text": "Sichelmond",
+          "lemma": "Sichelmond",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Sichelmonde",
+          "meaning": "crescent moon",
+          "note": "Literally ‘sickle moon’."
+        },
+        {
+          "text": "im Blauen",
+          "lemma": "das Blaue",
+          "pos": "phrase",
+          "meaning": "in the blue (of the sky)",
+          "note": "Adjective used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c5.005",
+      "en": "He saw trees, stars, animals, clouds, rainbows, rocks, herbs, flowers, brook and river, the flash of dew in the morning bushes, distant high mountains blue and pale, birds sang and bees, wind blew silver in the rice field.",
+      "glosses": [
+        {
+          "text": "Fluß",
+          "lemma": "Fluss",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Flüsse",
+          "meaning": "river",
+          "note": "Old spelling of Fluss."
+        },
+        {
+          "text": "Taublitz",
+          "lemma": "Taublitz",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "flash of dew, glittering dew",
+          "note": "Hesse’s compound: Tau (dew) + Blitz (flash)."
+        },
+        {
+          "text": "Gesträuch",
+          "lemma": "Gesträuch",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "bushes, shrubs",
+          "note": "Collective noun from Strauch (bush)."
+        },
+        {
+          "text": "bleich",
+          "lemma": "bleich",
+          "pos": "adj",
+          "meaning": "pale"
+        }
+      ]
+    },
+    {
+      "id": "c5.006",
+      "en": "All this, thousandfold and colorful, had always been there, always the sun and moon had shone, always rivers had rushed and bees had hummed, but in earlier times all this had been nothing to Siddhartha but a fleeting and deceptive veil before his eye, looked on with distrust, destined to be pierced and destroyed by thought, since it was not essence, since essence lay beyond the visible.",
+      "glosses": [
+        {
+          "text": "tausendfalt",
+          "lemma": "tausendfältig",
+          "pos": "adj",
+          "meaning": "thousandfold, manifold",
+          "note": "Poetic short form of tausendfältig."
+        },
+        {
+          "text": "Schleier",
+          "lemma": "Schleier",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schleier",
+          "meaning": "veil"
+        },
+        {
+          "text": "durchdrungen",
+          "lemma": "durchdringen",
+          "pos": "verb",
+          "meaning": "pierced, penetrated",
+          "note": "Inseparable here (stress on -drin-), so no ge- in the participle."
+        },
+        {
+          "text": "Wesen",
+          "lemma": "Wesen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Wesen",
+          "meaning": "essence, true being",
+          "note": "The philosophical sense, not ‘creature’. Sichtbarkeit (visibility) means the visible world."
+        }
+      ]
+    },
+    {
+      "id": "c5.007",
+      "en": "But now his freed eye stayed on this side, it saw and recognized the visible, sought a home in this world, did not seek essence, aimed at no beyond.",
+      "glosses": [
+        {
+          "text": "weilte",
+          "lemma": "weilen",
+          "pos": "verb",
+          "meaning": "stayed, lingered",
+          "note": "Literary."
+        },
+        {
+          "text": "diesseits",
+          "lemma": "diesseits",
+          "pos": "adv",
+          "meaning": "on this side (in this world)",
+          "note": "Opposite of jenseits, beyond."
+        },
+        {
+          "text": "Jenseits",
+          "lemma": "Jenseits",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "a beyond, the other world"
+        }
+      ]
+    },
+    {
+      "id": "c5.008",
+      "en": "Beautiful was the world, when one looked at it in this way, so without seeking, so simply, so childlike.",
+      "glosses": [
+        {
+          "text": "kinderhaft",
+          "lemma": "kinderhaft",
+          "pos": "adj",
+          "meaning": "childlike",
+          "note": "Rare; the usual words are kindlich or kindhaft."
+        }
+      ]
+    },
+    {
+      "id": "c5.009",
+      "en": "Beautiful were moon and stars, beautiful were brook and bank, forest and rock, goat and gold beetle, flower and butterfly.",
+      "glosses": [
+        {
+          "text": "Gestirn",
+          "lemma": "Gestirn",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Gestirne",
+          "meaning": "the stars, heavenly bodies",
+          "note": "Singular war with two subjects: each pair is felt as one thing."
+        },
+        {
+          "text": "Goldkäfer",
+          "lemma": "Goldkäfer",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Goldkäfer",
+          "meaning": "gold beetle, a shiny green-gold beetle"
+        }
+      ]
+    },
+    {
+      "id": "c5.010",
+      "en": "Beautiful and lovely it was to go through the world like this, so like a child, so awake, so open to what was near, so free of distrust.",
+      "glosses": [
+        {
+          "text": "lieblich",
+          "lemma": "lieblich",
+          "pos": "adj",
+          "meaning": "lovely, delightful"
+        },
+        {
+          "text": "dem Nahen aufgetan",
+          "lemma": "auftun",
+          "pos": "phrase",
+          "meaning": "open to what is near",
+          "note": "aufgetan is the participle of auftun (open, literary); dem Nahen is an adjective used as a noun, dative."
+        },
+        {
+          "text": "Mißtrauen",
+          "lemma": "Misstrauen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "distrust, suspicion",
+          "note": "Old spelling of Misstrauen."
+        }
+      ]
+    },
+    {
+      "id": "c5.011",
+      "en": "The sun burned differently on his head, the forest shade cooled differently, brook and cistern tasted different, and so did gourd and banana.",
+      "glosses": [
+        {
+          "text": "Haupt",
+          "lemma": "Haupt",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Häupter",
+          "meaning": "head",
+          "note": "Literary for Kopf."
+        },
+        {
+          "text": "Zisterne",
+          "lemma": "Zisterne",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Zisternen",
+          "meaning": "cistern, water tank"
+        },
+        {
+          "text": "Kürbis",
+          "lemma": "Kürbis",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Kürbisse",
+          "meaning": "gourd, pumpkin"
+        }
+      ]
+    },
+    {
+      "id": "c5.012",
+      "en": "Short were the days, short the nights, every hour fled swiftly away like a sail on the sea, under the sail a ship full of treasures, full of joys.",
+      "glosses": [
+        {
+          "text": "floh … hinweg",
+          "lemma": "hinwegfliehen",
+          "pos": "verb",
+          "meaning": "fled away"
+        },
+        {
+          "text": "Schätzen",
+          "lemma": "Schatz",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schätze",
+          "meaning": "treasures",
+          "note": "Dative plural after voll von."
+        }
+      ]
+    },
+    {
+      "id": "c5.013",
+      "en": "Siddhartha saw a troop of monkeys traveling in the high vault of the forest, high in the branches, and heard their wild, greedy song.",
+      "glosses": [
+        {
+          "text": "Affenvolk",
+          "lemma": "Affenvolk",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Affenvölker",
+          "meaning": "troop of monkeys",
+          "note": "Volk (people, tribe) used for a group of animals."
+        },
+        {
+          "text": "Waldgewölbe",
+          "lemma": "Waldgewölbe",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Waldgewölbe",
+          "meaning": "vault of the forest, canopy"
+        },
+        {
+          "text": "Geäst",
+          "lemma": "Geäst",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "branches",
+          "note": "Collective noun from Ast (branch)."
+        }
+      ]
+    },
+    {
+      "id": "c5.014",
+      "en": "Siddhartha saw a ram pursue a sheep and mate with it.",
+      "glosses": [
+        {
+          "text": "Schafbock",
+          "lemma": "Schafbock",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schafböcke",
+          "meaning": "ram"
+        },
+        {
+          "text": "begatten",
+          "lemma": "begatten",
+          "pos": "verb",
+          "meaning": "mate with, mount"
+        }
+      ]
+    },
+    {
+      "id": "c5.015",
+      "en": "He saw in a reedy lake the pike hunting in its evening hunger, ahead of it the young fish shot out of the water in shoals, fearfully, fluttering and flashing; strength and passion gave off an urgent scent from the hasty swirls of water that the impetuous hunter drew.",
+      "glosses": [
+        {
+          "text": "Schilfsee",
+          "lemma": "Schilfsee",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schilfseen",
+          "meaning": "reedy lake",
+          "note": "der See = lake; die See = sea."
+        },
+        {
+          "text": "Hecht",
+          "lemma": "Hecht",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Hechte",
+          "meaning": "pike (a predatory fish)"
+        },
+        {
+          "text": "schnellten",
+          "lemma": "schnellen",
+          "pos": "verb",
+          "meaning": "shot, leapt"
+        },
+        {
+          "text": "der ungestüm Jagende",
+          "lemma": "der Jagende",
+          "pos": "phrase",
+          "meaning": "the impetuous hunter",
+          "note": "Participle used as a noun: ‘the one hunting impetuously’."
+        }
+      ]
+    },
+    {
+      "id": "c5.016",
+      "en": "All this had always been, and he had not seen it; he had not been present.",
+      "glosses": [
+        {
+          "text": "dabei gewesen",
+          "lemma": "dabei sein",
+          "pos": "phrase",
+          "meaning": "been present, been part of it"
+        }
+      ]
+    },
+    {
+      "id": "c5.017",
+      "en": "Now he was present, he belonged to it.",
+      "glosses": [
+        {
+          "text": "gehörte dazu",
+          "lemma": "dazugehören",
+          "pos": "verb",
+          "meaning": "belonged, was part of it"
+        }
+      ]
+    },
+    {
+      "id": "c5.018",
+      "en": "Through his eye ran light and shadow, through his heart ran star and moon.",
+      "glosses": [
+        {
+          "text": "lief",
+          "lemma": "laufen",
+          "pos": "verb",
+          "meaning": "ran, passed",
+          "note": "Singular verb with two subjects: each pair is felt as one."
+        }
+      ]
+    },
+    {
+      "id": "c5.019",
+      "en": "On the way Siddhartha also remembered everything he had experienced in the garden Jetavana, the teaching he had heard there, the divine Buddha, the parting from Govinda, the conversation with the Exalted One.",
+      "glosses": [
+        {
+          "text": "erinnerte sich",
+          "lemma": "sich erinnern",
+          "pos": "verb",
+          "meaning": "remembered",
+          "note": "Here with the genitive (alles dessen, der Lehre, des Buddha …), literary; today sich an etwas erinnern."
+        },
+        {
+          "text": "Erhabenen",
+          "lemma": "Erhabene",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Erhabenen",
+          "meaning": "the Exalted One (the Buddha)",
+          "note": "Adjective used as a noun, so it takes adjective endings."
+        }
+      ]
+    },
+    {
+      "id": "c5.020",
+      "en": "His own words, which he had spoken to the Exalted One, he remembered again, every word, and with astonishment he became aware that he had said things there which at the time he did not yet really know at all.",
+      "glosses": [
+        {
+          "text": "Seiner eigenen Worte",
+          "lemma": "Wort",
+          "pos": "phrase",
+          "meaning": "his own words",
+          "note": "Genitive object of sich erinnern, put first for emphasis; jedes Wortes repeats it."
+        },
+        {
+          "text": "wurde … dessen inne",
+          "lemma": "einer Sache innewerden",
+          "pos": "phrase",
+          "meaning": "became aware of it",
+          "note": "Literary; dessen points ahead to the daß clause."
+        },
+        {
+          "text": "daß",
+          "lemma": "dass",
+          "pos": "conj",
+          "meaning": "that",
+          "note": "Old spelling of dass. Before the 1996 reform ß was also written after a short vowel: wußte = wusste, Fluß = Fluss."
+        }
+      ]
+    },
+    {
+      "id": "c5.021",
+      "en": "What he had said to Gotama: that his, the Buddha’s, treasure and secret was not the teaching but the inexpressible and unteachable that he had once experienced in the hour of his enlightenment – this was the very thing he was now setting out to experience, what he was now beginning to experience.",
+      "glosses": [
+        {
+          "text": "sei",
+          "lemma": "sein",
+          "pos": "verb",
+          "meaning": "was",
+          "note": "Subjunctive I for reported speech; erlebt habe is the same."
+        },
+        {
+          "text": "Unaussprechliche",
+          "lemma": "Unaussprechliche",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "the inexpressible",
+          "note": "Adjective used as a noun; nicht Lehrbare (unteachable) is built the same way."
+        },
+        {
+          "text": "auszog",
+          "lemma": "ausziehen",
+          "pos": "verb",
+          "meaning": "set out, went out (into the world)",
+          "note": "Not ‘undress’ here. was zu erleben er auszog: the infinitive phrase comes first."
+        }
+      ]
+    },
+    {
+      "id": "c5.022",
+      "en": "Himself he now had to experience.",
+      "glosses": [
+        {
+          "text": "Sich selbst",
+          "lemma": "sich selbst",
+          "pos": "pron",
+          "meaning": "himself",
+          "note": "Object put first for emphasis."
+        }
+      ]
+    },
+    {
+      "id": "c5.023",
+      "en": "He had indeed long known that his Self was Atman, of the same eternal essence as Brahman.",
+      "glosses": [
+        {
+          "text": "Wohl",
+          "lemma": "wohl",
+          "pos": "particle",
+          "meaning": "indeed, admittedly",
+          "note": "Concedes a point; the next sentence answers with Aber."
+        },
+        {
+          "text": "Selbst",
+          "lemma": "Selbst",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "the Self",
+          "note": "The deep self that is Atman, kept apart from das Ich (the self)."
+        },
+        {
+          "text": "Atman",
+          "lemma": "Atman",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "Atman, the inmost self",
+          "note": "Sanskrit; in the Upanishads it is one with Brahman."
+        },
+        {
+          "text": "Brahman",
+          "lemma": "Brahman",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "Brahman, the world-soul",
+          "note": "Not Brahmane (Brahmin, the priest caste)."
+        }
+      ]
+    },
+    {
+      "id": "c5.024",
+      "en": "But he had never really found this Self, because he had wanted to catch it with the net of thought.",
+      "glosses": [
+        {
+          "text": "dies",
+          "lemma": "dieser",
+          "pos": "pron",
+          "meaning": "this",
+          "note": "Short form of dieses."
+        },
+        {
+          "text": "hatte fangen wollen",
+          "lemma": "fangen wollen",
+          "pos": "phrase",
+          "meaning": "had wanted to catch",
+          "note": "Double infinitive: in a subordinate clause hatte moves in front of the two infinitives."
+        }
+      ]
+    },
+    {
+      "id": "c5.025",
+      "en": "Though the body was certainly not the Self, nor the play of the senses, yet it was not thinking either, not the intellect, not learned wisdom, not the learned art of drawing conclusions and spinning new thoughts out of what had already been thought.",
+      "glosses": [
+        {
+          "text": "War auch gewiß",
+          "lemma": "auch wenn",
+          "pos": "phrase",
+          "meaning": "even if (it) certainly was",
+          "note": "Verb first + auch makes a concessive clause; so … doch answers it. gewiß = gewiss."
+        },
+        {
+          "text": "Verstand",
+          "lemma": "Verstand",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "intellect, reason"
+        },
+        {
+          "text": "Schlüsse zu ziehen",
+          "lemma": "Schlüsse ziehen",
+          "pos": "phrase",
+          "meaning": "to draw conclusions"
+        },
+        {
+          "text": "aus schon Gedachtem",
+          "lemma": "das Gedachte",
+          "pos": "phrase",
+          "meaning": "from what has already been thought",
+          "note": "Participle used as a noun, dative."
+        }
+      ]
+    },
+    {
+      "id": "c5.026",
+      "en": "No, this world of thought too was still on this side, and it led to no goal if one killed the accidental self of the senses but fattened instead the accidental self of thoughts and learning.",
+      "glosses": [
+        {
+          "text": "Ich",
+          "lemma": "Ich",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Ichs",
+          "meaning": "the self, the ego",
+          "note": "das Ich, the pronoun used as a noun."
+        },
+        {
+          "text": "mästete",
+          "lemma": "mästen",
+          "pos": "verb",
+          "meaning": "fattened",
+          "note": "Used of fattening livestock."
+        },
+        {
+          "text": "Gelehrsamkeiten",
+          "lemma": "Gelehrsamkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Gelehrsamkeiten",
+          "meaning": "learning, erudition",
+          "note": "The plural is unusual: ‘pieces of learning’."
+        }
+      ]
+    },
+    {
+      "id": "c5.027",
+      "en": "Both, thoughts as well as senses, were pretty things, behind both the ultimate meaning lay hidden, both were to be heard, both to be played with, both neither to be despised nor to be overrated, from both the secret voices of the innermost were to be caught by listening.",
+      "glosses": [
+        {
+          "text": "der letzte Sinn",
+          "lemma": "Sinn",
+          "pos": "phrase",
+          "meaning": "the ultimate meaning",
+          "note": "Sinn means both ‘sense’ and ‘meaning’; Hesse plays on die Sinne, the senses."
+        },
+        {
+          "text": "galt es zu",
+          "lemma": "es gilt zu",
+          "pos": "phrase",
+          "meaning": "it was necessary to, one had to",
+          "note": "es gilt + zu-infinitive: the task is to."
+        },
+        {
+          "text": "Innersten",
+          "lemma": "Innerste",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "the innermost (self)",
+          "note": "Superlative of inner used as a noun."
+        },
+        {
+          "text": "erlauschen",
+          "lemma": "erlauschen",
+          "pos": "verb",
+          "meaning": "catch by listening, overhear",
+          "note": "From lauschen (listen) with er-: get something by listening."
+        }
+      ]
+    },
+    {
+      "id": "c5.028",
+      "en": "He wanted to strive after nothing except what the voice commanded him to strive after, to linger over nothing except where the voice advised it.",
+      "glosses": [
+        {
+          "text": "trachten",
+          "lemma": "trachten",
+          "pos": "verb",
+          "meaning": "strive",
+          "note": "nach etwas trachten: strive for something. Literary."
+        },
+        {
+          "text": "beföhle",
+          "lemma": "befehlen",
+          "pos": "verb",
+          "meaning": "would command",
+          "note": "Old subjunctive II; today befähle or würde befehlen."
+        },
+        {
+          "text": "verweilen",
+          "lemma": "verweilen",
+          "pos": "verb",
+          "meaning": "linger, dwell"
+        },
+        {
+          "text": "riete",
+          "lemma": "raten",
+          "pos": "verb",
+          "meaning": "would advise",
+          "note": "Subjunctive II of raten."
+        }
+      ]
+    },
+    {
+      "id": "c5.029",
+      "en": "Why had Gotama once, in the hour of hours, sat down under the bo tree, where enlightenment struck him?",
+      "glosses": [
+        {
+          "text": "war … niedergesessen",
+          "lemma": "niedersitzen",
+          "pos": "verb",
+          "meaning": "had sat down",
+          "note": "Perfect with sein, southern German usage; standard is hatte sich niedergesetzt."
+        },
+        {
+          "text": "Bo-Baume",
+          "lemma": "Bo-Baum",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Bo-Bäume",
+          "meaning": "bo tree, the sacred fig",
+          "note": "The tree under which the Buddha was enlightened. Old dative -e."
+        }
+      ]
+    },
+    {
+      "id": "c5.030",
+      "en": "He had heard a voice, a voice in his own heart, which commanded him to seek rest under this tree, and he had not preferred self-castigation, sacrifice, bathing or prayer, not food nor drink, not sleep nor dream, he had obeyed the voice.",
+      "glosses": [
+        {
+          "text": "Rast",
+          "lemma": "Rast",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Rasten",
+          "meaning": "rest, a halt"
+        },
+        {
+          "text": "Kasteiung",
+          "lemma": "Kasteiung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Kasteiungen",
+          "meaning": "self-castigation, punishing the body"
+        },
+        {
+          "text": "vorgezogen",
+          "lemma": "vorziehen",
+          "pos": "verb",
+          "meaning": "preferred"
+        },
+        {
+          "text": "der Stimme gehorcht",
+          "lemma": "gehorchen",
+          "pos": "phrase",
+          "meaning": "obeyed the voice",
+          "note": "gehorchen takes the dative."
+        }
+      ]
+    },
+    {
+      "id": "c5.031",
+      "en": "To obey like this, not an outward command, only the voice, to be ready like this, that was good, that was necessary, nothing else was necessary.",
+      "glosses": [
+        {
+          "text": "äußerm",
+          "lemma": "äußere",
+          "pos": "adj",
+          "meaning": "outward, external",
+          "note": "Short for äußerem (dative, after gehorchen)."
+        }
+      ]
+    },
+    {
+      "id": "c5.032",
+      "en": "In the night when he slept in a ferryman’s straw hut by the river, Siddhartha had a dream: Govinda stood before him, in a yellow ascetic’s robe.",
+      "glosses": [
+        {
+          "text": "da",
+          "lemma": "da",
+          "pos": "conj",
+          "meaning": "when",
+          "note": "Old temporal use, = als."
+        },
+        {
+          "text": "strohernen",
+          "lemma": "strohern",
+          "pos": "adj",
+          "meaning": "made of straw"
+        },
+        {
+          "text": "Fährmanns",
+          "lemma": "Fährmann",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Fährleute",
+          "meaning": "ferryman"
+        },
+        {
+          "text": "Asketengewand",
+          "lemma": "Asketengewand",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Asketengewänder",
+          "meaning": "ascetic’s robe"
+        }
+      ]
+    },
+    {
+      "id": "c5.033",
+      "en": "Govinda looked sad, sadly he asked: Why have you left me?",
+      "glosses": [
+        {
+          "text": "sah … aus",
+          "lemma": "aussehen",
+          "pos": "verb",
+          "meaning": "looked, appeared"
+        }
+      ]
+    },
+    {
+      "id": "c5.034",
+      "en": "Then he embraced Govinda, wrapped his arms around him, and as he drew him to his breast and kissed him, it was no longer Govinda but a woman, and from the woman’s robe swelled a full breast, at which Siddhartha lay and drank; sweet and strong tasted the milk of this breast.",
+      "glosses": [
+        {
+          "text": "schlang",
+          "lemma": "schlingen",
+          "pos": "verb",
+          "meaning": "wound, wrapped"
+        },
+        {
+          "text": "indem",
+          "lemma": "indem",
+          "pos": "conj",
+          "meaning": "as, while"
+        },
+        {
+          "text": "Weib",
+          "lemma": "Weib",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Weiber",
+          "meaning": "woman",
+          "note": "Old-fashioned but neutral in 1922; today it is rude."
+        },
+        {
+          "text": "quoll",
+          "lemma": "quellen",
+          "pos": "verb",
+          "meaning": "welled out, swelled forth"
+        }
+      ]
+    },
+    {
+      "id": "c5.035",
+      "en": "It tasted of woman and man, of sun and forest, of animal and flower, of every fruit, of every pleasure.",
+      "glosses": [
+        {
+          "text": "schmeckte nach",
+          "lemma": "schmecken nach",
+          "pos": "verb",
+          "meaning": "tasted of"
+        },
+        {
+          "text": "Lust",
+          "lemma": "Lust",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Lüste",
+          "meaning": "pleasure, desire",
+          "note": "Not English ‘lust’ in most uses."
+        }
+      ]
+    },
+    {
+      "id": "c5.036",
+      "en": "It made one drunk and unconscious. –",
+      "glosses": [
+        {
+          "text": "trunken",
+          "lemma": "trunken",
+          "pos": "adj",
+          "meaning": "drunk, intoxicated",
+          "note": "Literary for betrunken."
+        },
+        {
+          "text": "bewußtlos",
+          "lemma": "bewusstlos",
+          "pos": "adj",
+          "meaning": "unconscious, senseless",
+          "note": "Old spelling of bewusstlos."
+        }
+      ]
+    },
+    {
+      "id": "c5.037",
+      "en": "When Siddhartha awoke, the pale river shimmered through the door of the hut, and in the forest a dark owl’s call sounded, deep and melodious.",
+      "glosses": [
+        {
+          "text": "wohllaut",
+          "lemma": "wohllautend",
+          "pos": "adj",
+          "meaning": "melodious, sweet-sounding",
+          "note": "Rare short form; usual is wohllautend."
+        },
+        {
+          "text": "Eulenruf",
+          "lemma": "Eulenruf",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Eulenrufe",
+          "meaning": "owl’s call"
+        }
+      ]
+    },
+    {
+      "id": "c5.038",
+      "en": "When the day began, Siddhartha asked his host, the ferryman, to take him across the river.",
+      "glosses": [
+        {
+          "text": "Gastgeber",
+          "lemma": "Gastgeber",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Gastgeber",
+          "meaning": "host"
+        },
+        {
+          "text": "über den Fluß zu setzen",
+          "lemma": "übersetzen",
+          "pos": "phrase",
+          "meaning": "to ferry across the river",
+          "note": "jemanden über den Fluss setzen: take someone across by boat."
+        }
+      ]
+    },
+    {
+      "id": "c5.039",
+      "en": "The ferryman took him across the river on his bamboo raft, the wide water shimmered reddish in the light of morning.",
+      "glosses": [
+        {
+          "text": "Bambusfloß",
+          "lemma": "Bambusfloß",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Bambusflöße",
+          "meaning": "bamboo raft",
+          "note": "Floß keeps ß today (long vowel)."
+        },
+        {
+          "text": "Morgenschein",
+          "lemma": "Morgenschein",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "morning light"
+        }
+      ]
+    },
+    {
+      "id": "c5.040",
+      "en": "“That is a beautiful river,” he said to his companion.",
+      "glosses": [
+        {
+          "text": "Begleiter",
+          "lemma": "Begleiter",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Begleiter",
+          "meaning": "companion"
+        }
+      ]
+    },
+    {
+      "id": "c5.041",
+      "en": "“Yes,” said the ferryman, “a very beautiful river, I love it above all things.",
+      "glosses": [
+        {
+          "text": "über alles",
+          "lemma": "über alles",
+          "pos": "phrase",
+          "meaning": "above all things, more than anything"
+        }
+      ]
+    },
+    {
+      "id": "c5.042",
+      "en": "Often I have listened to it, often looked into its eyes, and always I have learned from it.",
+      "glosses": [
+        {
+          "text": "ihm zugehört",
+          "lemma": "zuhören",
+          "pos": "verb",
+          "meaning": "listened to it",
+          "note": "zuhören takes the dative; ihm is the river."
+        }
+      ]
+    },
+    {
+      "id": "c5.043",
+      "en": "One can learn much from a river.”",
+      "glosses": []
+    },
+    {
+      "id": "c5.044",
+      "en": "“I thank you, my benefactor,” said Siddhartha, as he stepped onto the other bank.",
+      "glosses": [
+        {
+          "text": "Wohltäter",
+          "lemma": "Wohltäter",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Wohltäter",
+          "meaning": "benefactor"
+        }
+      ]
+    },
+    {
+      "id": "c5.045",
+      "en": "“I have no guest gift to give you, my dear, and no reward to give.",
+      "glosses": [
+        {
+          "text": "Gastgeschenk",
+          "lemma": "Gastgeschenk",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Gastgeschenke",
+          "meaning": "guest gift, a present from guest to host"
+        },
+        {
+          "text": "Lieber",
+          "lemma": "lieb",
+          "pos": "adj",
+          "meaning": "my dear",
+          "note": "Adjective used as a form of address to a man."
+        },
+        {
+          "text": "Lohn",
+          "lemma": "Lohn",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Löhne",
+          "meaning": "reward, payment"
+        }
+      ]
+    },
+    {
+      "id": "c5.046",
+      "en": "I am a homeless man, a Brahmin’s son and Samana.”",
+      "glosses": [
+        {
+          "text": "Heimatloser",
+          "lemma": "Heimatlose",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Heimatlosen",
+          "meaning": "homeless man, one without a home",
+          "note": "Adjective used as a noun."
+        },
+        {
+          "text": "Brahmanensohn",
+          "lemma": "Brahmanensohn",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Brahmanensöhne",
+          "meaning": "Brahmin’s son",
+          "note": "Brahmins are the priest caste."
+        },
+        {
+          "text": "Samana",
+          "lemma": "Samana",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Samanas",
+          "meaning": "Samana, a wandering ascetic"
+        }
+      ]
+    },
+    {
+      "id": "c5.047",
+      "en": "“I saw that well enough,” said the ferryman, “and I expected no reward from you, and no guest gift.",
+      "glosses": [
+        {
+          "text": "vor dir",
+          "lemma": "vor",
+          "pos": "phrase",
+          "meaning": "from you",
+          "note": "Unusual; one would expect von dir."
+        }
+      ]
+    },
+    {
+      "id": "c5.048",
+      "en": "You will give me the gift another time.”",
+      "glosses": []
+    },
+    {
+      "id": "c5.049",
+      "en": "“Do you think so?” said Siddhartha merrily.",
+      "glosses": [
+        {
+          "text": "lustig",
+          "lemma": "lustig",
+          "pos": "adj",
+          "meaning": "merrily, cheerfully",
+          "note": "Not ‘funny’ here."
+        }
+      ]
+    },
+    {
+      "id": "c5.050",
+      "en": "“Certainly.",
+      "glosses": [
+        {
+          "text": "Gewiß",
+          "lemma": "gewiss",
+          "pos": "adv",
+          "meaning": "certainly",
+          "note": "Old spelling of gewiss."
+        }
+      ]
+    },
+    {
+      "id": "c5.051",
+      "en": "This too I have learned from the river: everything comes back!",
+      "glosses": [
+        {
+          "text": "kommt wieder",
+          "lemma": "wiederkommen",
+          "pos": "verb",
+          "meaning": "comes back, returns"
+        }
+      ]
+    },
+    {
+      "id": "c5.052",
+      "en": "You too, Samana, will come back.",
+      "glosses": []
+    },
+    {
+      "id": "c5.053",
+      "en": "Now farewell!",
+      "glosses": [
+        {
+          "text": "lebe wohl",
+          "lemma": "lebe wohl",
+          "pos": "phrase",
+          "meaning": "farewell",
+          "note": "Imperative of wohl leben: ‘live well’."
+        }
+      ]
+    },
+    {
+      "id": "c5.054",
+      "en": "May your friendship be my reward.",
+      "glosses": [
+        {
+          "text": "Möge",
+          "lemma": "mögen",
+          "pos": "verb",
+          "meaning": "may (a wish)",
+          "note": "Subjunctive I expressing a wish."
+        }
+      ]
+    },
+    {
+      "id": "c5.055",
+      "en": "May you think of me when you sacrifice to the gods.”",
+      "glosses": [
+        {
+          "text": "meiner gedenken",
+          "lemma": "gedenken",
+          "pos": "phrase",
+          "meaning": "think of me, remember me",
+          "note": "gedenken takes the genitive; meiner is the genitive of ich. Formal."
+        },
+        {
+          "text": "opferst",
+          "lemma": "opfern",
+          "pos": "verb",
+          "meaning": "sacrifice, make offerings",
+          "note": "Takes the dative of the receiver: den Göttern opfern."
+        }
+      ]
+    },
+    {
+      "id": "c5.056",
+      "en": "Smiling, they parted from each other.",
+      "glosses": [
+        {
+          "text": "schieden",
+          "lemma": "scheiden",
+          "pos": "verb",
+          "meaning": "parted",
+          "note": "Literary; voneinander scheiden: part from each other."
+        }
+      ]
+    },
+    {
+      "id": "c5.057",
+      "en": "Smiling, Siddhartha was glad of the ferryman’s friendship and friendliness.",
+      "glosses": []
+    },
+    {
+      "id": "c5.058",
+      "en": "“He is like Govinda,” he thought, smiling, “all those I meet on my way are like Govinda.",
+      "glosses": [
+        {
+          "text": "antreffe",
+          "lemma": "antreffen",
+          "pos": "verb",
+          "meaning": "meet, come across"
+        }
+      ]
+    },
+    {
+      "id": "c5.059",
+      "en": "All are grateful, although they would themselves have a claim to thanks.",
+      "glosses": [
+        {
+          "text": "Anspruch auf Dank hätten",
+          "lemma": "Anspruch haben auf",
+          "pos": "phrase",
+          "meaning": "would have a claim to thanks",
+          "note": "hätten is subjunctive II."
+        }
+      ]
+    },
+    {
+      "id": "c5.060",
+      "en": "All are submissive, all like to be friends, like to obey, think little.",
+      "glosses": [
+        {
+          "text": "unterwürfig",
+          "lemma": "unterwürfig",
+          "pos": "adj",
+          "meaning": "submissive, servile"
+        },
+        {
+          "text": "mögen gern",
+          "lemma": "gern mögen",
+          "pos": "phrase",
+          "meaning": "like to",
+          "note": "gern also goes with gehorchen: gern gehorchen = like to obey."
+        }
+      ]
+    },
+    {
+      "id": "c5.061",
+      "en": "People are children.”",
+      "glosses": [
+        {
+          "text": "Kinder sind die Menschen",
+          "lemma": "Kinder sein",
+          "pos": "phrase",
+          "meaning": "people are children",
+          "note": "The predicate Kinder is put first for emphasis."
+        }
+      ]
+    },
+    {
+      "id": "c5.062",
+      "en": "Around midday he came through a village.",
+      "glosses": []
+    },
+    {
+      "id": "c5.063",
+      "en": "In front of the mud huts children were rolling about in the lane, playing with gourd seeds and shells, shrieking and scuffling, but they all fled shyly from the strange Samana.",
+      "glosses": [
+        {
+          "text": "Lehmhütten",
+          "lemma": "Lehmhütte",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Lehmhütten",
+          "meaning": "mud huts, clay huts"
+        },
+        {
+          "text": "wälzten sich",
+          "lemma": "sich wälzen",
+          "pos": "verb",
+          "meaning": "rolled about"
+        },
+        {
+          "text": "balgten sich",
+          "lemma": "sich balgen",
+          "pos": "verb",
+          "meaning": "scuffled, tussled"
+        },
+        {
+          "text": "scheu",
+          "lemma": "scheu",
+          "pos": "adj",
+          "meaning": "shyly, timidly"
+        }
+      ]
+    },
+    {
+      "id": "c5.064",
+      "en": "At the end of the village the path led through a brook, and at the edge of the brook a young woman knelt and washed clothes.",
+      "glosses": [
+        {
+          "text": "Rande",
+          "lemma": "Rand",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Ränder",
+          "meaning": "edge, bank",
+          "note": "Old dative ending -e: am Rande = am Rand."
+        }
+      ]
+    },
+    {
+      "id": "c5.065",
+      "en": "When Siddhartha greeted her, she raised her head and looked up at him with a smile, so that he saw the white of her eye flash.",
+      "glosses": [
+        {
+          "text": "blickte … auf",
+          "lemma": "aufblicken",
+          "pos": "verb",
+          "meaning": "looked up"
+        },
+        {
+          "text": "daß",
+          "lemma": "dass",
+          "pos": "conj",
+          "meaning": "so that",
+          "note": "Short for so dass, a result clause."
+        },
+        {
+          "text": "Weiße",
+          "lemma": "Weiße",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "the white (of the eye)",
+          "note": "Adjective used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c5.066",
+      "en": "He called a blessing across to her, as is customary among travelers, and asked how far it still was to the great city.",
+      "glosses": [
+        {
+          "text": "rief … hinüber",
+          "lemma": "hinüberrufen",
+          "pos": "verb",
+          "meaning": "called across"
+        },
+        {
+          "text": "Segensspruch",
+          "lemma": "Segensspruch",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Segenssprüche",
+          "meaning": "blessing, words of blessing"
+        }
+      ]
+    },
+    {
+      "id": "c5.067",
+      "en": "Then she stood up and came over to him, her moist mouth shimmered beautifully in her young face.",
+      "glosses": [
+        {
+          "text": "trat … her",
+          "lemma": "hertreten",
+          "pos": "verb",
+          "meaning": "stepped over, came over",
+          "note": "zu ihm her: over to him."
+        },
+        {
+          "text": "feuchter",
+          "lemma": "feucht",
+          "pos": "adj",
+          "meaning": "moist, wet"
+        }
+      ]
+    },
+    {
+      "id": "c5.068",
+      "en": "She exchanged banter with him, asked whether he had eaten yet, and whether it was true that the Samanas slept alone in the forest at night and were not allowed to have women with them.",
+      "glosses": [
+        {
+          "text": "Scherzreden",
+          "lemma": "Scherzrede",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Scherzreden",
+          "meaning": "joking talk, banter"
+        },
+        {
+          "text": "gegessen habe",
+          "lemma": "essen",
+          "pos": "verb",
+          "meaning": "had eaten",
+          "note": "Subjunctive I in a reported question, like sei after it."
+        }
+      ]
+    },
+    {
+      "id": "c5.069",
+      "en": "As she did so, she set her left foot on his right one and made a movement such as a woman makes when she invites a man to that kind of love’s pleasure which the textbooks call “climbing the tree.”",
+      "glosses": [
+        {
+          "text": "Dabei",
+          "lemma": "dabei",
+          "pos": "adv",
+          "meaning": "while doing so, at the same time"
+        },
+        {
+          "text": "Liebesgenusses",
+          "lemma": "Liebesgenuss",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Liebesgenüsse",
+          "meaning": "pleasure of love, lovemaking",
+          "note": "Old spelling Liebesgenuß; genitive here."
+        },
+        {
+          "text": "auffordert",
+          "lemma": "auffordern",
+          "pos": "verb",
+          "meaning": "invites, calls on",
+          "note": "jemanden zu etwas auffordern: invite someone to (do) something."
+        },
+        {
+          "text": "Baumbesteigen",
+          "lemma": "Baumbesteigen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "climbing the tree",
+          "note": "Name of an embrace in Indian love manuals such as the Kamasutra."
+        }
+      ]
+    },
+    {
+      "id": "c5.070",
+      "en": "Siddhartha felt his blood grow warm, and since his dream came back to him at that moment, he bent down a little to the woman and kissed with his lips the brown tip of her breast.",
+      "glosses": [
+        {
+          "text": "erwarmen",
+          "lemma": "erwarmen",
+          "pos": "verb",
+          "meaning": "grow warm",
+          "note": "Rare; today usually warm werden or sich erwärmen."
+        },
+        {
+          "text": "einfiel",
+          "lemma": "einfallen",
+          "pos": "verb",
+          "meaning": "came to mind",
+          "note": "mir fällt etwas ein: something occurs to me."
+        },
+        {
+          "text": "bückte … herab",
+          "lemma": "sich herabbücken",
+          "pos": "verb",
+          "meaning": "bent down",
+          "note": "sich bücken: bend, stoop; herab: down."
+        }
+      ]
+    },
+    {
+      "id": "c5.071",
+      "en": "Looking up, he saw her face smile full of desire and her narrowed eyes plead with longing.",
+      "glosses": [
+        {
+          "text": "Aufschauend",
+          "lemma": "aufschauen",
+          "pos": "verb",
+          "meaning": "looking up",
+          "note": "Present participle."
+        },
+        {
+          "text": "verkleinerten",
+          "lemma": "verkleinert",
+          "pos": "adj",
+          "meaning": "narrowed, made smaller"
+        },
+        {
+          "text": "flehen",
+          "lemma": "flehen",
+          "pos": "verb",
+          "meaning": "plead, beg"
+        }
+      ]
+    },
+    {
+      "id": "c5.072",
+      "en": "Siddhartha too felt longing, and the wellspring of sex stirring; but since he had never yet touched a woman, he hesitated for a moment, while his hands were already prepared to reach for her.",
+      "glosses": [
+        {
+          "text": "Quell",
+          "lemma": "Quell",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Quelle",
+          "meaning": "spring, wellspring",
+          "note": "Poetic for die Quelle."
+        },
+        {
+          "text": "Geschlechts",
+          "lemma": "Geschlecht",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Geschlechter",
+          "meaning": "sex, sexuality"
+        },
+        {
+          "text": "nach ihr zu greifen",
+          "lemma": "greifen nach",
+          "pos": "phrase",
+          "meaning": "to reach for her"
+        }
+      ]
+    },
+    {
+      "id": "c5.073",
+      "en": "And at that moment he heard, shuddering, the voice of his inner being, and the voice said No.",
+      "glosses": [
+        {
+          "text": "erschauernd",
+          "lemma": "erschauern",
+          "pos": "verb",
+          "meaning": "shuddering, trembling",
+          "note": "Present participle."
+        },
+        {
+          "text": "Innern",
+          "lemma": "Innere",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "inner being, inner self",
+          "note": "Older genitive form seines Innern = seines Inneren."
+        }
+      ]
+    },
+    {
+      "id": "c5.074",
+      "en": "Then all the enchantment left the smiling face of the young woman, he saw nothing more than the moist gaze of a female animal in heat.",
+      "glosses": [
+        {
+          "text": "wich",
+          "lemma": "weichen",
+          "pos": "verb",
+          "meaning": "gave way, left"
+        },
+        {
+          "text": "Zauber",
+          "lemma": "Zauber",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "enchantment, magic"
+        },
+        {
+          "text": "brünstigen",
+          "lemma": "brünstig",
+          "pos": "adj",
+          "meaning": "in heat, rutting"
+        },
+        {
+          "text": "Tierweibchens",
+          "lemma": "Tierweibchen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Tierweibchen",
+          "meaning": "female animal"
+        }
+      ]
+    },
+    {
+      "id": "c5.075",
+      "en": "Kindly he stroked her cheek, turned away from her and vanished light-footed from the disappointed woman into the bamboo thicket.",
+      "glosses": [
+        {
+          "text": "vor der Enttäuschten",
+          "lemma": "die Enttäuschte",
+          "pos": "phrase",
+          "meaning": "from the disappointed woman, before her eyes",
+          "note": "Adjective used as a noun, feminine."
+        },
+        {
+          "text": "leichtfüßig",
+          "lemma": "leichtfüßig",
+          "pos": "adj",
+          "meaning": "light-footed"
+        },
+        {
+          "text": "Bambusgehölze",
+          "lemma": "Bambusgehölz",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Bambusgehölze",
+          "meaning": "bamboo thicket",
+          "note": "Gehölz: a small wood, thicket. Gehölze is an older form of the word, not a case ending."
+        }
+      ]
+    },
+    {
+      "id": "c5.076",
+      "en": "On that day he reached a large city before evening, and was glad, for he longed for people.",
+      "glosses": [
+        {
+          "text": "begehrte nach",
+          "lemma": "begehren nach",
+          "pos": "verb",
+          "meaning": "longed for, desired",
+          "note": "Literary; usually begehren + accusative."
+        }
+      ]
+    },
+    {
+      "id": "c5.077",
+      "en": "For a long time he had lived in the forests, and the ferryman’s straw hut, in which he had slept that night, had been the first roof he had had over him in a long time.",
+      "glosses": [
+        {
+          "text": "in welcher",
+          "lemma": "welcher",
+          "pos": "pron",
+          "meaning": "in which",
+          "note": "welcher as a relative pronoun, more formal than in der."
+        }
+      ]
+    },
+    {
+      "id": "c5.078",
+      "en": "Outside the city, by a beautiful fenced grove, the wanderer met a small train of servants, men and women, laden with baskets.",
+      "glosses": [
+        {
+          "text": "Haine",
+          "lemma": "Hain",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Haine",
+          "meaning": "grove",
+          "note": "Old dative ending -e."
+        },
+        {
+          "text": "begegnete dem Wandernden",
+          "lemma": "begegnen",
+          "pos": "phrase",
+          "meaning": "the wanderer met",
+          "note": "begegnen takes the dative; the subject is ein kleiner Troß, which comes after."
+        },
+        {
+          "text": "Troß",
+          "lemma": "Tross",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Trosse",
+          "meaning": "train, retinue",
+          "note": "Old spelling of Tross."
+        }
+      ]
+    },
+    {
+      "id": "c5.079",
+      "en": "In their midst, in an adorned litter carried by four, there sat on red cushions under a colorful sunshade a woman, the mistress.",
+      "glosses": [
+        {
+          "text": "Sänfte",
+          "lemma": "Sänfte",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Sänften",
+          "meaning": "litter, sedan chair"
+        },
+        {
+          "text": "von Vieren",
+          "lemma": "vier",
+          "pos": "phrase",
+          "meaning": "by four (bearers)",
+          "note": "Old dative form of the number used as a noun."
+        },
+        {
+          "text": "Sonnendach",
+          "lemma": "Sonnendach",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Sonnendächer",
+          "meaning": "sunshade, canopy"
+        },
+        {
+          "text": "Herrin",
+          "lemma": "Herrin",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Herrinnen",
+          "meaning": "mistress (of the household)"
+        }
+      ]
+    },
+    {
+      "id": "c5.080",
+      "en": "Siddhartha stopped at the entrance to the pleasure grove and watched the procession, saw the servants, the maids, the baskets, saw the litter, and saw in the litter the lady.",
+      "glosses": [
+        {
+          "text": "Lusthaines",
+          "lemma": "Lusthain",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Lusthaine",
+          "meaning": "pleasure grove"
+        },
+        {
+          "text": "sah … zu",
+          "lemma": "zusehen",
+          "pos": "verb",
+          "meaning": "watched",
+          "note": "zusehen takes the dative: dem Aufzuge."
+        },
+        {
+          "text": "Aufzuge",
+          "lemma": "Aufzug",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Aufzüge",
+          "meaning": "procession",
+          "note": "Today Aufzug usually means ‘elevator’."
+        },
+        {
+          "text": "Mägde",
+          "lemma": "Magd",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Mägde",
+          "meaning": "maids, maidservants"
+        }
+      ]
+    },
+    {
+      "id": "c5.081",
+      "en": "Beneath black hair piled high he saw a very fair, very delicate, very clever face, a bright red mouth like a freshly opened fig, eyebrows groomed and painted in high arches, dark eyes clever and watchful, a fair, tall neck rising from a green and gold outer garment, resting fair hands, long and narrow, with broad gold bangles over the wrists.",
+      "glosses": [
+        {
+          "text": "hochgetürmten",
+          "lemma": "hochgetürmt",
+          "pos": "adj",
+          "meaning": "piled high, towering"
+        },
+        {
+          "text": "aufgebrochene",
+          "lemma": "aufbrechen",
+          "pos": "verb",
+          "meaning": "split open, burst open"
+        },
+        {
+          "text": "lichten",
+          "lemma": "licht",
+          "pos": "adj",
+          "meaning": "bright, light-skinned",
+          "note": "Literary for hell."
+        },
+        {
+          "text": "Goldreifen",
+          "lemma": "Goldreif",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Goldreifen",
+          "meaning": "gold bangles, gold rings"
+        }
+      ]
+    },
+    {
+      "id": "c5.082",
+      "en": "Siddhartha saw how beautiful she was, and his heart laughed.",
+      "glosses": []
+    },
+    {
+      "id": "c5.083",
+      "en": "He bowed deeply as the litter came near, and straightening up again he looked into the fair, lovely face, read for a moment in the clever, high-arched eyes, breathed in a trace of a fragrance he did not know.",
+      "glosses": [
+        {
+          "text": "verneigte er sich",
+          "lemma": "sich verneigen",
+          "pos": "verb",
+          "meaning": "he bowed"
+        },
+        {
+          "text": "sich wieder aufrichtend",
+          "lemma": "sich aufrichten",
+          "pos": "phrase",
+          "meaning": "straightening up again"
+        },
+        {
+          "text": "holde",
+          "lemma": "hold",
+          "pos": "adj",
+          "meaning": "lovely, sweet, gracious",
+          "note": "Poetic."
+        },
+        {
+          "text": "hochüberwölbten",
+          "lemma": "hochüberwölbt",
+          "pos": "adj",
+          "meaning": "high-arched (with high brows over them)"
+        }
+      ]
+    },
+    {
+      "id": "c5.084",
+      "en": "Smiling, the beautiful woman nodded, for a moment, and vanished into the grove, and behind her the servants.",
+      "glosses": []
+    },
+    {
+      "id": "c5.085",
+      "en": "So I enter this city, Siddhartha thought, under a lovely sign.",
+      "glosses": [
+        {
+          "text": "Zeichen",
+          "lemma": "Zeichen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Zeichen",
+          "meaning": "sign, omen"
+        }
+      ]
+    },
+    {
+      "id": "c5.086",
+      "en": "He felt drawn to step into the grove at once, but he thought better of it, and only now did he become aware of how the servants and maids at the entrance had looked at him, how contemptuously, how distrustfully, how dismissively.",
+      "glosses": [
+        {
+          "text": "Es zog ihn",
+          "lemma": "es zieht jemanden",
+          "pos": "phrase",
+          "meaning": "he felt drawn"
+        },
+        {
+          "text": "bedachte er sich",
+          "lemma": "sich bedenken",
+          "pos": "verb",
+          "meaning": "he thought it over, he thought better of it"
+        },
+        {
+          "text": "ward ihm bewußt",
+          "lemma": "jemandem bewusst werden",
+          "pos": "phrase",
+          "meaning": "he became aware",
+          "note": "ward is the old past tense of werden (= wurde)."
+        },
+        {
+          "text": "abweisend",
+          "lemma": "abweisend",
+          "pos": "adj",
+          "meaning": "dismissively, coldly"
+        }
+      ]
+    },
+    {
+      "id": "c5.087",
+      "en": "I am still a Samana, he thought, even now, an ascetic and beggar.",
+      "glosses": []
+    },
+    {
+      "id": "c5.088",
+      "en": "I will not be allowed to stay like this, not to enter the grove like this.",
+      "glosses": [
+        {
+          "text": "werde … bleiben dürfen",
+          "lemma": "bleiben dürfen",
+          "pos": "phrase",
+          "meaning": "will be allowed to stay",
+          "note": "Future tense with a modal verb: two infinitives at the end."
+        }
+      ]
+    },
+    {
+      "id": "c5.089",
+      "en": "And he laughed.",
+      "glosses": []
+    },
+    {
+      "id": "c5.090",
+      "en": "The next person who came along the path he asked about the grove and about the name of this woman, and learned that this was the grove of Kamala, the famous courtesan, and that besides the grove she owned a house in the city.",
+      "glosses": [
+        {
+          "text": "des Weges kam",
+          "lemma": "des Weges kommen",
+          "pos": "phrase",
+          "meaning": "came along the path, came by",
+          "note": "Old adverbial genitive of place."
+        },
+        {
+          "text": "erfuhr",
+          "lemma": "erfahren",
+          "pos": "verb",
+          "meaning": "learned, found out"
+        },
+        {
+          "text": "Kamala",
+          "lemma": "Kamala",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "Kamala, the courtesan",
+          "note": "Sanskrit for ‘lotus’. der Kamala: the article with a name is older usage."
+        }
+      ]
+    },
+    {
+      "id": "c5.091",
+      "en": "Then he entered the city.",
+      "glosses": []
+    },
+    {
+      "id": "c5.092",
+      "en": "He now had a goal.",
+      "glosses": []
+    },
+    {
+      "id": "c5.093",
+      "en": "Pursuing his goal, he let himself be sucked in by the city, drifted in the stream of the streets, stood still in squares, rested on stone steps by the river.",
+      "glosses": [
+        {
+          "text": "einschlürfen",
+          "lemma": "einschlürfen",
+          "pos": "verb",
+          "meaning": "slurp in, suck in",
+          "note": "Rare; from schlürfen, to slurp."
+        },
+        {
+          "text": "trieb",
+          "lemma": "treiben",
+          "pos": "verb",
+          "meaning": "drifted"
+        },
+        {
+          "text": "ruhte … aus",
+          "lemma": "ausruhen",
+          "pos": "verb",
+          "meaning": "rested"
+        }
+      ]
+    },
+    {
+      "id": "c5.094",
+      "en": "Toward evening he made friends with a barber’s assistant whom he had seen working in the shade of an archway, whom he found again praying in a temple of Vishnu, to whom he told stories of Vishnu and Lakshmi.",
+      "glosses": [
+        {
+          "text": "Barbiergehilfen",
+          "lemma": "Barbiergehilfe",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Barbiergehilfen",
+          "meaning": "barber’s assistant",
+          "note": "Weak noun: -n in every case but the nominative singular."
+        },
+        {
+          "text": "Gewölbes",
+          "lemma": "Gewölbe",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Gewölbe",
+          "meaning": "vault, archway, vaulted shop"
+        },
+        {
+          "text": "Vishnus",
+          "lemma": "Vishnu",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "Vishnu, a chief Hindu god, the preserver",
+          "note": "Genitive; later written Vishnu’s, an older apostrophe use."
+        },
+        {
+          "text": "Lakschmi",
+          "lemma": "Lakshmi",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "Lakshmi, Vishnu’s wife, goddess of fortune",
+          "note": "German spelling; der Lakschmi is genitive."
+        }
+      ]
+    },
+    {
+      "id": "c5.095",
+      "en": "He slept the night by the boats on the river, and early in the morning, before the first customers came into his shop, he had the barber’s assistant shave his beard and cut his hair, comb his hair and anoint it with fine oil.",
+      "glosses": [
+        {
+          "text": "ehe",
+          "lemma": "ehe",
+          "pos": "conj",
+          "meaning": "before",
+          "note": "More literary than bevor."
+        },
+        {
+          "text": "ließ",
+          "lemma": "lassen",
+          "pos": "verb",
+          "meaning": "had (something done)",
+          "note": "sich etwas machen lassen: have something done for oneself."
+        },
+        {
+          "text": "salben",
+          "lemma": "salben",
+          "pos": "verb",
+          "meaning": "anoint"
+        }
+      ]
+    },
+    {
+      "id": "c5.096",
+      "en": "Then he went to bathe in the river.",
+      "glosses": []
+    },
+    {
+      "id": "c5.097",
+      "en": "When in the late afternoon the beautiful Kamala approached her grove in her litter, Siddhartha was standing at the entrance, bowed and received the courtesan’s greeting.",
+      "glosses": [
+        {
+          "text": "sich ihrem Haine näherte",
+          "lemma": "sich nähern",
+          "pos": "phrase",
+          "meaning": "approached her grove",
+          "note": "sich nähern takes the dative."
+        },
+        {
+          "text": "empfing",
+          "lemma": "empfangen",
+          "pos": "verb",
+          "meaning": "received"
+        }
+      ]
+    },
+    {
+      "id": "c5.098",
+      "en": "But he beckoned to the servant who walked last in the procession, and asked him to tell the mistress that a young Brahmin wished to speak with her.",
+      "glosses": [
+        {
+          "text": "Demjenigen",
+          "lemma": "derjenige",
+          "pos": "pron",
+          "meaning": "that (one), the one",
+          "note": "Dative, put first: winken takes the dative."
+        },
+        {
+          "text": "melden",
+          "lemma": "melden",
+          "pos": "verb",
+          "meaning": "announce, report"
+        },
+        {
+          "text": "begehre",
+          "lemma": "begehren",
+          "pos": "verb",
+          "meaning": "wished, desired",
+          "note": "Subjunctive I in reported speech."
+        }
+      ]
+    },
+    {
+      "id": "c5.099",
+      "en": "After a while the servant came back, asked the one who was waiting to follow him, led the one following him in silence into a pavilion, where Kamala lay on a couch, and left him alone with her.",
+      "glosses": [
+        {
+          "text": "den Wartenden",
+          "lemma": "der Wartende",
+          "pos": "phrase",
+          "meaning": "the one waiting",
+          "note": "Participle used as a noun."
+        },
+        {
+          "text": "den ihm Folgenden",
+          "lemma": "der Folgende",
+          "pos": "phrase",
+          "meaning": "the one following him",
+          "note": "Participle used as a noun, with ihm (dative) inside it."
+        },
+        {
+          "text": "Ruhebette",
+          "lemma": "Ruhebett",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Ruhebetten",
+          "meaning": "couch, daybed",
+          "note": "Old dative ending -e."
+        }
+      ]
+    },
+    {
+      "id": "c5.100",
+      "en": "“Were you not already standing out there yesterday, and did you not greet me?” asked Kamala.",
+      "glosses": [
+        {
+          "text": "Bist … gestanden",
+          "lemma": "stehen",
+          "pos": "verb",
+          "meaning": "were standing, stood",
+          "note": "Perfect with sein, southern German usage; standard is hast gestanden."
+        }
+      ]
+    },
+    {
+      "id": "c5.101",
+      "en": "“Indeed, I already saw you and greeted you yesterday.”",
+      "glosses": []
+    },
+    {
+      "id": "c5.102",
+      "en": "“But did you not wear a beard yesterday, and long hair, and dust in your hair?”",
+      "glosses": []
+    },
+    {
+      "id": "c5.103",
+      "en": "“You have observed well, you have seen everything.",
+      "glosses": [
+        {
+          "text": "Wohl",
+          "lemma": "wohl",
+          "pos": "adv",
+          "meaning": "well, closely",
+          "note": "Here the adverb ‘well’, not the concessive particle."
+        }
+      ]
+    },
+    {
+      "id": "c5.104",
+      "en": "You saw Siddhartha, the Brahmin’s son, who left his home to become a Samana and was a Samana for three years.",
+      "glosses": []
+    },
+    {
+      "id": "c5.105",
+      "en": "But now I have left that path, and came into this city, and the first one I met, even before I entered the city, was you.",
+      "glosses": [
+        {
+          "text": "jenen",
+          "lemma": "jener",
+          "pos": "pron",
+          "meaning": "that",
+          "note": "Literary demonstrative, pointing to something further away."
+        },
+        {
+          "text": "noch vor dem Betreten",
+          "lemma": "das Betreten",
+          "pos": "phrase",
+          "meaning": "even before entering",
+          "note": "Betreten is the infinitive used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c5.106",
+      "en": "To say this I have come to you, O Kamala!",
+      "glosses": []
+    },
+    {
+      "id": "c5.107",
+      "en": "You are the first woman to whom Siddhartha speaks other than with lowered eyes.",
+      "glosses": [
+        {
+          "text": "niedergeschlagenen",
+          "lemma": "niedergeschlagen",
+          "pos": "adj",
+          "meaning": "lowered, cast down",
+          "note": "Also means ‘dejected’; here literal, from die Augen niederschlagen."
+        }
+      ]
+    },
+    {
+      "id": "c5.108",
+      "en": "Never again will I lower my eyes when a beautiful woman meets me.”",
+      "glosses": []
+    },
+    {
+      "id": "c5.109",
+      "en": "Kamala smiled and played with her fan of peacock feathers.",
+      "glosses": [
+        {
+          "text": "Fächer",
+          "lemma": "Fächer",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Fächer",
+          "meaning": "fan"
+        },
+        {
+          "text": "Pfauenfedern",
+          "lemma": "Pfauenfeder",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Pfauenfedern",
+          "meaning": "peacock feathers"
+        }
+      ]
+    },
+    {
+      "id": "c5.110",
+      "en": "And asked: “And only to tell me this has Siddhartha come to me?”",
+      "glosses": [
+        {
+          "text": "Und fragte",
+          "lemma": "fragen",
+          "pos": "phrase",
+          "meaning": "and (she) asked",
+          "note": "The subject Kamala carries over from the previous sentence."
+        }
+      ]
+    },
+    {
+      "id": "c5.111",
+      "en": "“To tell you this, and to thank you for being so beautiful.",
+      "glosses": []
+    },
+    {
+      "id": "c5.112",
+      "en": "And if it does not displease you, Kamala, I would like to ask you to be my friend and teacher, for I know nothing yet of the art in which you are a master.”",
+      "glosses": [
+        {
+          "text": "mißfällt",
+          "lemma": "missfallen",
+          "pos": "verb",
+          "meaning": "displeases",
+          "note": "Old spelling of missfällt; takes the dative."
+        },
+        {
+          "text": "Meisterin",
+          "lemma": "Meisterin",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Meisterinnen",
+          "meaning": "master, expert (woman)"
+        }
+      ]
+    },
+    {
+      "id": "c5.113",
+      "en": "Then Kamala laughed aloud.",
+      "glosses": []
+    },
+    {
+      "id": "c5.114",
+      "en": "“Never has it happened to me, friend, that a Samana came to me from the forest and wanted to learn from me!",
+      "glosses": [
+        {
+          "text": "ist mir das geschehen",
+          "lemma": "geschehen",
+          "pos": "phrase",
+          "meaning": "has that happened to me",
+          "note": "geschehen takes the dative of the person and forms the perfect with sein."
+        }
+      ]
+    },
+    {
+      "id": "c5.115",
+      "en": "Never has it happened to me that a Samana came to me with long hair and in an old, torn loincloth!",
+      "glosses": [
+        {
+          "text": "zerrissenen",
+          "lemma": "zerrissen",
+          "pos": "adj",
+          "meaning": "torn, ragged"
+        },
+        {
+          "text": "Schamtuche",
+          "lemma": "Schamtuch",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Schamtücher",
+          "meaning": "loincloth",
+          "note": "Old dative ending -e."
+        }
+      ]
+    },
+    {
+      "id": "c5.116",
+      "en": "Many young men come to me, and there are Brahmins’ sons among them too, but they come in beautiful clothes, they come in fine shoes, they have perfume in their hair and money in their purses.",
+      "glosses": [
+        {
+          "text": "Jünglinge",
+          "lemma": "Jüngling",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Jünglinge",
+          "meaning": "young men",
+          "note": "Literary, slightly old-fashioned."
+        },
+        {
+          "text": "Wohlgeruch",
+          "lemma": "Wohlgeruch",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Wohlgerüche",
+          "meaning": "fragrance, perfume"
+        },
+        {
+          "text": "Beuteln",
+          "lemma": "Beutel",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Beutel",
+          "meaning": "purses, pouches"
+        }
+      ]
+    },
+    {
+      "id": "c5.117",
+      "en": "That, you Samana, is what the young men are like who come to me.”",
+      "glosses": [
+        {
+          "text": "beschaffen",
+          "lemma": "beschaffen",
+          "pos": "adj",
+          "meaning": "made, constituted",
+          "note": "beschaffen sein: be like, be made a certain way."
+        }
+      ]
+    },
+    {
+      "id": "c5.118",
+      "en": "Siddhartha said: “Already I am beginning to learn from you.",
+      "glosses": [
+        {
+          "text": "Sprach Siddhartha",
+          "lemma": "sprechen",
+          "pos": "phrase",
+          "meaning": "Siddhartha said",
+          "note": "Verb-first opening, a literary narrative style; normal order is Siddhartha sprach."
+        }
+      ]
+    },
+    {
+      "id": "c5.119",
+      "en": "Even yesterday I was already learning.",
+      "glosses": []
+    },
+    {
+      "id": "c5.120",
+      "en": "Already I have shed my beard, have combed my hair, have oil in my hair.",
+      "glosses": [
+        {
+          "text": "abgelegt",
+          "lemma": "ablegen",
+          "pos": "verb",
+          "meaning": "put off, shed",
+          "note": "Usually of clothes; used playfully of the beard."
+        }
+      ]
+    },
+    {
+      "id": "c5.121",
+      "en": "There is little that I still lack, you excellent one: fine clothes, fine shoes, money in my purse.",
+      "glosses": [
+        {
+          "text": "Weniges ist, das",
+          "lemma": "weniges",
+          "pos": "phrase",
+          "meaning": "there is little that",
+          "note": "Literary; today es gibt wenig, was."
+        },
+        {
+          "text": "Vortreffliche",
+          "lemma": "Vortreffliche",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Vortrefflichen",
+          "meaning": "excellent one",
+          "note": "Adjective used as a noun, as a form of address."
+        }
+      ]
+    },
+    {
+      "id": "c5.122",
+      "en": "Know that Siddhartha has set himself harder things than such trifles, and has achieved them.",
+      "glosses": [
+        {
+          "text": "Wisse",
+          "lemma": "wissen",
+          "pos": "verb",
+          "meaning": "know (this)",
+          "note": "Imperative; solemn."
+        },
+        {
+          "text": "Schwereres",
+          "lemma": "schwer",
+          "pos": "adj",
+          "meaning": "harder things",
+          "note": "Comparative used as a noun: something harder."
+        },
+        {
+          "text": "sich vorgenommen",
+          "lemma": "sich vornehmen",
+          "pos": "verb",
+          "meaning": "set himself, resolved on"
+        }
+      ]
+    },
+    {
+      "id": "c5.123",
+      "en": "How should I not achieve what I resolved on yesterday: to be your friend and to learn the joys of love from you!",
+      "glosses": [
+        {
+          "text": "Wie sollte ich nicht",
+          "lemma": "sollen",
+          "pos": "phrase",
+          "meaning": "how could I fail to",
+          "note": "Rhetorical question; sollte is subjunctive II."
+        }
+      ]
+    },
+    {
+      "id": "c5.124",
+      "en": "You will find me a quick learner, Kamala, I have learned harder things than what you are to teach me.",
+      "glosses": [
+        {
+          "text": "gelehrig",
+          "lemma": "gelehrig",
+          "pos": "adj",
+          "meaning": "quick to learn, teachable"
+        },
+        {
+          "text": "sollst",
+          "lemma": "sollen",
+          "pos": "verb",
+          "meaning": "are to, are supposed to"
+        }
+      ]
+    },
+    {
+      "id": "c5.125",
+      "en": "And now then: Siddhartha is not enough for you, just as he is, with oil in his hair, but without clothes, without shoes, without money?”",
+      "glosses": [
+        {
+          "text": "genügt",
+          "lemma": "genügen",
+          "pos": "verb",
+          "meaning": "is enough for, satisfies",
+          "note": "Takes the dative: dir."
+        }
+      ]
+    },
+    {
+      "id": "c5.126",
+      "en": "Laughing, Kamala cried: “No, worthy one, he is not enough yet.",
+      "glosses": [
+        {
+          "text": "Werter",
+          "lemma": "wert",
+          "pos": "adj",
+          "meaning": "worthy one, my good sir",
+          "note": "Adjective used as a form of address; a little ironic here."
+        }
+      ]
+    },
+    {
+      "id": "c5.127",
+      "en": "Clothes he must have, pretty clothes, and shoes, pretty shoes, and plenty of money in his purse, and presents for Kamala.",
+      "glosses": []
+    },
+    {
+      "id": "c5.128",
+      "en": "Do you know it now, Samana from the forest?",
+      "glosses": []
+    },
+    {
+      "id": "c5.129",
+      "en": "Have you taken note of it?”",
+      "glosses": [
+        {
+          "text": "gemerkt",
+          "lemma": "sich merken",
+          "pos": "verb",
+          "meaning": "taken note of, memorized",
+          "note": "sich (dative) etwas merken: keep something in mind."
+        }
+      ]
+    },
+    {
+      "id": "c5.130",
+      "en": "“I have certainly taken note of it,” cried Siddhartha.",
+      "glosses": []
+    },
+    {
+      "id": "c5.131",
+      "en": "“How should I not take note of what comes from such a mouth!",
+      "glosses": []
+    },
+    {
+      "id": "c5.132",
+      "en": "Your mouth is like a freshly opened fig, Kamala.",
+      "glosses": [
+        {
+          "text": "Feige",
+          "lemma": "Feige",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Feigen",
+          "meaning": "fig"
+        }
+      ]
+    },
+    {
+      "id": "c5.133",
+      "en": "My mouth too is red and fresh, it will suit yours, you will see. –",
+      "glosses": [
+        {
+          "text": "passen",
+          "lemma": "passen",
+          "pos": "verb",
+          "meaning": "suit, match",
+          "note": "zu etwas passen: go well with something."
+        }
+      ]
+    },
+    {
+      "id": "c5.134",
+      "en": "But tell me, beautiful Kamala, have you no fear at all of the Samana from the forest, who has come to learn love?”",
+      "glosses": [
+        {
+          "text": "Furcht",
+          "lemma": "Furcht",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "fear",
+          "note": "Furcht vor + dative: fear of."
+        }
+      ]
+    },
+    {
+      "id": "c5.135",
+      "en": "“Why should I have any fear of a Samana, a stupid Samana from the forest, who comes from the jackals and does not even know yet what women are?”",
+      "glosses": [
+        {
+          "text": "Schakalen",
+          "lemma": "Schakal",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schakale",
+          "meaning": "jackals"
+        }
+      ]
+    },
+    {
+      "id": "c5.136",
+      "en": "“Oh, he is strong, the Samana, and he fears nothing.",
+      "glosses": []
+    },
+    {
+      "id": "c5.137",
+      "en": "He could force you, beautiful girl.",
+      "glosses": []
+    },
+    {
+      "id": "c5.138",
+      "en": "He could carry you off.",
+      "glosses": [
+        {
+          "text": "rauben",
+          "lemma": "rauben",
+          "pos": "verb",
+          "meaning": "carry off, abduct",
+          "note": "Usually ‘rob, steal’; jemanden rauben: abduct someone."
+        }
+      ]
+    },
+    {
+      "id": "c5.139",
+      "en": "He could hurt you.”",
+      "glosses": []
+    },
+    {
+      "id": "c5.140",
+      "en": "“No, Samana, I do not fear that.",
+      "glosses": []
+    },
+    {
+      "id": "c5.141",
+      "en": "Has a Samana or a Brahmin ever feared that someone might come and seize him and rob him of his learning, and his piety, and his depth of thought?",
+      "glosses": [
+        {
+          "text": "Einer",
+          "lemma": "einer",
+          "pos": "pron",
+          "meaning": "someone",
+          "note": "Capitalized in older usage."
+        },
+        {
+          "text": "packen",
+          "lemma": "packen",
+          "pos": "verb",
+          "meaning": "seize, grab"
+        },
+        {
+          "text": "Frömmigkeit",
+          "lemma": "Frömmigkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "piety"
+        },
+        {
+          "text": "Tiefsinn",
+          "lemma": "Tiefsinn",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "depth of thought, profundity"
+        }
+      ]
+    },
+    {
+      "id": "c5.142",
+      "en": "No, for these belong to him as his own, and he gives of them only what he wants to give and to whom he wants to give.",
+      "glosses": [
+        {
+          "text": "die",
+          "lemma": "der",
+          "pos": "pron",
+          "meaning": "these, they",
+          "note": "Demonstrative pronoun, pointing back to learning, piety and depth."
+        },
+        {
+          "text": "gehören ihm zu eigen",
+          "lemma": "zu eigen gehören",
+          "pos": "phrase",
+          "meaning": "belong to him as his own",
+          "note": "zu eigen: as one’s property. Literary."
+        }
+      ]
+    },
+    {
+      "id": "c5.143",
+      "en": "So it is, exactly so it is with Kamala too, and with the joys of love.",
+      "glosses": [
+        {
+          "text": "ebenso",
+          "lemma": "ebenso",
+          "pos": "adv",
+          "meaning": "just so, in the same way"
+        }
+      ]
+    },
+    {
+      "id": "c5.144",
+      "en": "Beautiful and red is Kamala’s mouth, but try to kiss it against Kamala’s will, and not one drop of sweetness will you have from it, which knows how to give so much that is sweet!",
+      "glosses": [
+        {
+          "text": "Süßigkeit",
+          "lemma": "Süßigkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Süßigkeiten",
+          "meaning": "sweetness",
+          "note": "In the plural it usually means ‘sweets, candy’."
+        },
+        {
+          "text": "Süßes",
+          "lemma": "Süße",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "something sweet, sweetness",
+          "note": "Adjective used as a noun."
+        },
+        {
+          "text": "versteht",
+          "lemma": "verstehen",
+          "pos": "verb",
+          "meaning": "knows how (to)",
+          "note": "verstehen + zu-infinitive: know how to. The subject der refers to the mouth."
+        }
+      ]
+    },
+    {
+      "id": "c5.145",
+      "en": "You are a quick learner, Siddhartha, so learn this too: love can be begged for, bought, received as a gift, found in the street, but it cannot be stolen.",
+      "glosses": [
+        {
+          "text": "erbetteln",
+          "lemma": "erbetteln",
+          "pos": "verb",
+          "meaning": "obtain by begging"
+        },
+        {
+          "text": "erkaufen",
+          "lemma": "erkaufen",
+          "pos": "verb",
+          "meaning": "buy, obtain by paying"
+        },
+        {
+          "text": "geschenkt bekommen",
+          "lemma": "geschenkt bekommen",
+          "pos": "phrase",
+          "meaning": "receive as a gift"
+        }
+      ]
+    },
+    {
+      "id": "c5.146",
+      "en": "There you have thought up the wrong way.",
+      "glosses": [
+        {
+          "text": "ausgedacht",
+          "lemma": "sich ausdenken",
+          "pos": "verb",
+          "meaning": "thought up, devised"
+        }
+      ]
+    },
+    {
+      "id": "c5.147",
+      "en": "No, it would be a pity if a handsome young man like you wanted to go about it so wrongly.”",
+      "glosses": [
+        {
+          "text": "schade",
+          "lemma": "schade",
+          "pos": "adj",
+          "meaning": "a pity, a shame"
+        },
+        {
+          "text": "angreifen",
+          "lemma": "angreifen",
+          "pos": "verb",
+          "meaning": "go about, tackle (a task)",
+          "note": "Usually ‘attack’; etwas falsch angreifen: go about something the wrong way."
+        }
+      ]
+    },
+    {
+      "id": "c5.148",
+      "en": "Siddhartha bowed, smiling.",
+      "glosses": []
+    },
+    {
+      "id": "c5.149",
+      "en": "“It would be a pity, Kamala, how very right you are!",
+      "glosses": []
+    },
+    {
+      "id": "c5.150",
+      "en": "It would be a very great pity.",
+      "glosses": [
+        {
+          "text": "Überaus",
+          "lemma": "überaus",
+          "pos": "adv",
+          "meaning": "exceedingly, extremely"
+        }
+      ]
+    },
+    {
+      "id": "c5.151",
+      "en": "No, not one drop of sweetness from your mouth shall be lost to me, nor to you from mine!",
+      "glosses": [
+        {
+          "text": "verloren gehen",
+          "lemma": "verloren gehen",
+          "pos": "phrase",
+          "meaning": "be lost"
+        },
+        {
+          "text": "dem meinen",
+          "lemma": "meiner",
+          "pos": "pron",
+          "meaning": "mine (my mouth)",
+          "note": "Literary for meinem."
+        }
+      ]
+    },
+    {
+      "id": "c5.152",
+      "en": "So it is settled: Siddhartha will come back when he has what he still lacks: clothes, shoes, money.",
+      "glosses": [
+        {
+          "text": "Es bleibt also dabei",
+          "lemma": "es bleibt dabei",
+          "pos": "phrase",
+          "meaning": "so it is settled, so that stands"
+        }
+      ]
+    },
+    {
+      "id": "c5.153",
+      "en": "But tell me, lovely Kamala, can you not give me one more little piece of advice?”",
+      "glosses": [
+        {
+          "text": "sprich",
+          "lemma": "sprechen",
+          "pos": "verb",
+          "meaning": "speak, tell me",
+          "note": "Imperative."
+        },
+        {
+          "text": "Rat",
+          "lemma": "Rat",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Ratschläge",
+          "meaning": "piece of advice",
+          "note": "einen Rat geben: give advice."
+        }
+      ]
+    },
+    {
+      "id": "c5.154",
+      "en": "“Advice?",
+      "glosses": []
+    },
+    {
+      "id": "c5.155",
+      "en": "Why not?",
+      "glosses": []
+    },
+    {
+      "id": "c5.156",
+      "en": "Who would not gladly give advice to a poor, ignorant Samana who comes from the jackals of the forest?”",
+      "glosses": [
+        {
+          "text": "wollte",
+          "lemma": "wollen",
+          "pos": "verb",
+          "meaning": "would want",
+          "note": "Subjunctive II here, in a rhetorical question."
+        },
+        {
+          "text": "unwissenden",
+          "lemma": "unwissend",
+          "pos": "adj",
+          "meaning": "ignorant"
+        }
+      ]
+    },
+    {
+      "id": "c5.157",
+      "en": "“Dear Kamala, then advise me, where should I go so that I find those three things most quickly?”",
+      "glosses": [
+        {
+          "text": "am raschesten",
+          "lemma": "rasch",
+          "pos": "phrase",
+          "meaning": "most quickly",
+          "note": "Superlative of rasch (quick)."
+        }
+      ]
+    },
+    {
+      "id": "c5.158",
+      "en": "“Friend, many would like to know that.",
+      "glosses": []
+    },
+    {
+      "id": "c5.159",
+      "en": "You must do what you have learned, and have money given to you for it, and clothes, and shoes.",
+      "glosses": [
+        {
+          "text": "dir … geben lassen",
+          "lemma": "sich etwas geben lassen",
+          "pos": "phrase",
+          "meaning": "have (something) given to you",
+          "note": "dafür: for it, in return."
+        }
+      ]
+    },
+    {
+      "id": "c5.160",
+      "en": "There is no other way for a poor man to come by money.",
+      "glosses": [
+        {
+          "text": "Anders",
+          "lemma": "anders",
+          "pos": "adv",
+          "meaning": "otherwise, in no other way"
+        },
+        {
+          "text": "kommt … zu Geld",
+          "lemma": "zu Geld kommen",
+          "pos": "phrase",
+          "meaning": "comes by money, gets money"
+        }
+      ]
+    },
+    {
+      "id": "c5.161",
+      "en": "What can you do, then?”",
+      "glosses": [
+        {
+          "text": "kannst",
+          "lemma": "können",
+          "pos": "verb",
+          "meaning": "can (do)",
+          "note": "Without another verb können means ‘be able to do, know how’."
+        }
+      ]
+    },
+    {
+      "id": "c5.162",
+      "en": "“I can think.",
+      "glosses": []
+    },
+    {
+      "id": "c5.163",
+      "en": "I can wait.",
+      "glosses": []
+    },
+    {
+      "id": "c5.164",
+      "en": "I can fast.”",
+      "glosses": [
+        {
+          "text": "fasten",
+          "lemma": "fasten",
+          "pos": "verb",
+          "meaning": "fast, go without food",
+          "note": "False friend: not ‘fasten’."
+        }
+      ]
+    },
+    {
+      "id": "c5.165",
+      "en": "“Nothing else?”",
+      "glosses": []
+    },
+    {
+      "id": "c5.166",
+      "en": "“Nothing.",
+      "glosses": []
+    },
+    {
+      "id": "c5.167",
+      "en": "Oh yes, I can also compose poems.",
+      "glosses": [
+        {
+          "text": "Doch",
+          "lemma": "doch",
+          "pos": "particle",
+          "meaning": "oh yes, after all",
+          "note": "Contradicts the negative just said (Nichts)."
+        },
+        {
+          "text": "dichten",
+          "lemma": "dichten",
+          "pos": "verb",
+          "meaning": "compose poems, write poetry"
+        }
+      ]
+    },
+    {
+      "id": "c5.168",
+      "en": "Will you give me a kiss for a poem?”",
+      "glosses": [
+        {
+          "text": "Kuß",
+          "lemma": "Kuss",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Küsse",
+          "meaning": "kiss",
+          "note": "Old spelling of Kuss."
+        }
+      ]
+    },
+    {
+      "id": "c5.169",
+      "en": "“That I will do, if your poem pleases me.",
+      "glosses": []
+    },
+    {
+      "id": "c5.170",
+      "en": "How does it go, then?”",
+      "glosses": [
+        {
+          "text": "Wie heißt es",
+          "lemma": "heißen",
+          "pos": "phrase",
+          "meaning": "how does it go, what does it say",
+          "note": "Literally ‘what is it called’."
+        }
+      ]
+    },
+    {
+      "id": "c5.171",
+      "en": "Siddhartha, after he had reflected for a moment, spoke these verses:",
+      "glosses": [
+        {
+          "text": "besonnen",
+          "lemma": "sich besinnen",
+          "pos": "verb",
+          "meaning": "reflected, collected his thoughts"
+        }
+      ]
+    },
+    {
+      "id": "c5.172",
+      "en": "Into her shady grove stepped the beautiful Kamala,",
+      "glosses": [
+        {
+          "text": "schattigen",
+          "lemma": "schattig",
+          "pos": "adj",
+          "meaning": "shady"
+        }
+      ]
+    },
+    {
+      "id": "c5.173",
+      "en": "At the grove’s entrance stood the brown Samana.",
+      "glosses": [
+        {
+          "text": "An Haines Eingang",
+          "lemma": "am Eingang des Haines",
+          "pos": "phrase",
+          "meaning": "at the grove’s entrance",
+          "note": "Poetic genitive before the noun, without article."
+        },
+        {
+          "text": "braune",
+          "lemma": "braun",
+          "pos": "adj",
+          "meaning": "brown, sunburnt"
+        }
+      ]
+    },
+    {
+      "id": "c5.174",
+      "en": "Deeply, as he caught sight of the lotus blossom,",
+      "glosses": [
+        {
+          "text": "erblickte",
+          "lemma": "erblicken",
+          "pos": "verb",
+          "meaning": "caught sight of"
+        },
+        {
+          "text": "Lotusblüte",
+          "lemma": "Lotusblüte",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Lotusblüten",
+          "meaning": "lotus blossom",
+          "note": "Kamala herself: her name means ‘lotus’."
+        }
+      ]
+    },
+    {
+      "id": "c5.175",
+      "en": "He bowed, and smiling Kamala gave thanks.",
+      "glosses": [
+        {
+          "text": "Beugte sich",
+          "lemma": "sich beugen",
+          "pos": "verb",
+          "meaning": "bowed",
+          "note": "Verb first because Tief in the line before begins the clause."
+        },
+        {
+          "text": "jener",
+          "lemma": "jener",
+          "pos": "pron",
+          "meaning": "he, that one (the Samana)",
+          "note": "Literary for er: that one, the Samana of the line before."
+        }
+      ]
+    },
+    {
+      "id": "c5.176",
+      "en": "Lovelier, thought the young man, than sacrificing to gods,",
+      "glosses": [
+        {
+          "text": "als Göttern zu opfern",
+          "lemma": "als",
+          "pos": "phrase",
+          "meaning": "than to sacrifice to gods",
+          "note": "als after a comparative (Lieblicher) means ‘than’. Göttern is dative plural."
+        }
+      ]
+    },
+    {
+      "id": "c5.177",
+      "en": "Lovelier it is to sacrifice to the beautiful Kamala.",
+      "glosses": [
+        {
+          "text": "der schönen Kamala",
+          "lemma": "die schöne Kamala",
+          "pos": "phrase",
+          "meaning": "to the beautiful Kamala",
+          "note": "Dative object, placed after the infinitive for the verse."
+        }
+      ]
+    },
+    {
+      "id": "c5.178",
+      "en": "Kamala clapped her hands loudly, so that the golden bangles rang.",
+      "glosses": [
+        {
+          "text": "klatschte … in die Hände",
+          "lemma": "in die Hände klatschen",
+          "pos": "phrase",
+          "meaning": "clapped her hands"
+        },
+        {
+          "text": "Armringe",
+          "lemma": "Armring",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Armringe",
+          "meaning": "bangles, arm rings"
+        }
+      ]
+    },
+    {
+      "id": "c5.179",
+      "en": "“Beautiful are your verses, brown Samana, and truly, I lose nothing if I give you a kiss for them.”",
+      "glosses": [
+        {
+          "text": "wahrlich",
+          "lemma": "wahrlich",
+          "pos": "adv",
+          "meaning": "truly",
+          "note": "Old-fashioned and solemn."
+        }
+      ]
+    },
+    {
+      "id": "c5.180",
+      "en": "She drew him to her with her eyes, he bent his face down to hers, and laid his mouth on the mouth that was like a freshly opened fig.",
+      "glosses": [
+        {
+          "text": "ihres",
+          "lemma": "ihrer",
+          "pos": "pron",
+          "meaning": "hers (her face)"
+        }
+      ]
+    },
+    {
+      "id": "c5.181",
+      "en": "Kamala kissed him for a long time, and with deep astonishment Siddhartha felt how she taught him, how wise she was, how she mastered him, pushed him back, lured him, and how behind this first one stood a long, a well-ordered, well-tested series of kisses, each different from the others, that still awaited him.",
+      "glosses": [
+        {
+          "text": "beherrschte",
+          "lemma": "beherrschen",
+          "pos": "verb",
+          "meaning": "mastered, controlled"
+        },
+        {
+          "text": "zurückwies",
+          "lemma": "zurückweisen",
+          "pos": "verb",
+          "meaning": "pushed back, rebuffed"
+        },
+        {
+          "text": "lockte",
+          "lemma": "locken",
+          "pos": "verb",
+          "meaning": "lured, enticed"
+        },
+        {
+          "text": "wohlerprobte",
+          "lemma": "wohlerprobt",
+          "pos": "adj",
+          "meaning": "well-tested, well-tried"
+        }
+      ]
+    },
+    {
+      "id": "c5.182",
+      "en": "Breathing deeply he stood still, and in that moment was astonished like a child at the abundance of knowledge and of things worth learning that opened up before his eyes.",
+      "glosses": [
+        {
+          "text": "Fülle",
+          "lemma": "Fülle",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "abundance, wealth"
+        },
+        {
+          "text": "Lernenswerten",
+          "lemma": "Lernenswerte",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "what is worth learning",
+          "note": "Adjective (lernenswert) used as a noun."
+        },
+        {
+          "text": "erschloß",
+          "lemma": "sich erschließen",
+          "pos": "verb",
+          "meaning": "opened up, revealed itself",
+          "note": "Old spelling of erschloss."
+        }
+      ]
+    },
+    {
+      "id": "c5.183",
+      "en": "“Your verses are very beautiful,” cried Kamala, “if I were rich, I would give you gold pieces for them.",
+      "glosses": [
+        {
+          "text": "gäbe",
+          "lemma": "geben",
+          "pos": "verb",
+          "meaning": "would give",
+          "note": "Subjunctive II, like wäre before it."
+        }
+      ]
+    },
+    {
+      "id": "c5.184",
+      "en": "But it will be hard for you to earn as much money with verses as you need.",
+      "glosses": [
+        {
+          "text": "erwerben",
+          "lemma": "erwerben",
+          "pos": "verb",
+          "meaning": "earn, acquire"
+        }
+      ]
+    },
+    {
+      "id": "c5.185",
+      "en": "For you need a lot of money if you want to be Kamala’s friend.”",
+      "glosses": []
+    },
+    {
+      "id": "c5.186",
+      "en": "“How you can kiss, Kamala!” stammered Siddhartha.",
+      "glosses": [
+        {
+          "text": "Wie kannst du küssen",
+          "lemma": "küssen",
+          "pos": "phrase",
+          "meaning": "how (well) you can kiss",
+          "note": "An exclamation, not a question."
+        },
+        {
+          "text": "stammelte",
+          "lemma": "stammeln",
+          "pos": "verb",
+          "meaning": "stammered"
+        }
+      ]
+    },
+    {
+      "id": "c5.187",
+      "en": "“Yes, that I can certainly do, and that is also why I do not lack clothes, shoes, bracelets and all beautiful things.",
+      "glosses": [
+        {
+          "text": "schon",
+          "lemma": "schon",
+          "pos": "particle",
+          "meaning": "certainly, indeed",
+          "note": "Not ‘already’ here."
+        },
+        {
+          "text": "fehlt es mir … nicht an",
+          "lemma": "es fehlt jemandem an",
+          "pos": "phrase",
+          "meaning": "I do not lack",
+          "note": "an + dative: an Kleidern."
+        }
+      ]
+    },
+    {
+      "id": "c5.188",
+      "en": "But what will become of you?",
+      "glosses": [
+        {
+          "text": "was wird aus dir werden",
+          "lemma": "werden aus",
+          "pos": "phrase",
+          "meaning": "what will become of you"
+        }
+      ]
+    },
+    {
+      "id": "c5.189",
+      "en": "Can you do nothing but think, fast, compose poems?”",
+      "glosses": []
+    },
+    {
+      "id": "c5.190",
+      "en": "“I also know the sacrificial songs,” said Siddhartha, “but I no longer want to sing them.",
+      "glosses": [
+        {
+          "text": "Opferlieder",
+          "lemma": "Opferlied",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Opferlieder",
+          "meaning": "sacrificial songs, hymns",
+          "note": "ich kann die Opferlieder: können + noun = know (by heart)."
+        }
+      ]
+    },
+    {
+      "id": "c5.191",
+      "en": "I also know magic spells, but I no longer want to speak them.",
+      "glosses": [
+        {
+          "text": "Zaubersprüche",
+          "lemma": "Zauberspruch",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Zaubersprüche",
+          "meaning": "magic spells, incantations"
+        }
+      ]
+    },
+    {
+      "id": "c5.192",
+      "en": "I have read the scriptures –”",
+      "glosses": [
+        {
+          "text": "Schriften",
+          "lemma": "Schrift",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Schriften",
+          "meaning": "scriptures, sacred writings"
+        }
+      ]
+    },
+    {
+      "id": "c5.193",
+      "en": "“Stop,” Kamala interrupted him.",
+      "glosses": [
+        {
+          "text": "unterbrach",
+          "lemma": "unterbrechen",
+          "pos": "verb",
+          "meaning": "interrupted"
+        }
+      ]
+    },
+    {
+      "id": "c5.194",
+      "en": "“You can read?",
+      "glosses": []
+    },
+    {
+      "id": "c5.195",
+      "en": "And write?”",
+      "glosses": []
+    },
+    {
+      "id": "c5.196",
+      "en": "“Certainly I can.",
+      "glosses": []
+    },
+    {
+      "id": "c5.197",
+      "en": "Some people can.”",
+      "glosses": [
+        {
+          "text": "Manche",
+          "lemma": "mancher",
+          "pos": "pron",
+          "meaning": "some (people), quite a few"
+        }
+      ]
+    },
+    {
+      "id": "c5.198",
+      "en": "“Most cannot.",
+      "glosses": []
+    },
+    {
+      "id": "c5.199",
+      "en": "I cannot either.",
+      "glosses": []
+    },
+    {
+      "id": "c5.200",
+      "en": "It is very good that you can read and write, very good.",
+      "glosses": []
+    },
+    {
+      "id": "c5.201",
+      "en": "The magic spells, too, you will still be able to use.”",
+      "glosses": [
+        {
+          "text": "brauchen können",
+          "lemma": "brauchen können",
+          "pos": "phrase",
+          "meaning": "be able to use, find useful"
+        }
+      ]
+    },
+    {
+      "id": "c5.202",
+      "en": "At that moment a maidservant came running and whispered a message in her mistress’s ear.",
+      "glosses": [
+        {
+          "text": "kam … gelaufen",
+          "lemma": "gelaufen kommen",
+          "pos": "phrase",
+          "meaning": "came running",
+          "note": "kommen + past participle of a verb of motion."
+        }
+      ]
+    },
+    {
+      "id": "c5.203",
+      "en": "“I have a visitor coming,” cried Kamala.",
+      "glosses": [
+        {
+          "text": "bekomme Besuch",
+          "lemma": "Besuch bekommen",
+          "pos": "phrase",
+          "meaning": "am getting a visitor"
+        }
+      ]
+    },
+    {
+      "id": "c5.204",
+      "en": "“Hurry and disappear, Siddhartha, no one may see you here, remember that!",
+      "glosses": []
+    },
+    {
+      "id": "c5.205",
+      "en": "Tomorrow I will see you again.”",
+      "glosses": []
+    },
+    {
+      "id": "c5.206",
+      "en": "But she ordered the maid to give the pious Brahmin a white outer robe.",
+      "glosses": [
+        {
+          "text": "Der Magd",
+          "lemma": "jemandem befehlen",
+          "pos": "phrase",
+          "meaning": "(to) the maid",
+          "note": "Dative object of befehlen, put first."
+        },
+        {
+          "text": "Obergewand",
+          "lemma": "Obergewand",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Obergewänder",
+          "meaning": "outer robe, upper garment"
+        }
+      ]
+    },
+    {
+      "id": "c5.207",
+      "en": "Without knowing what was happening to him, Siddhartha found himself pulled away by the maid, brought by roundabout ways into a garden house, presented with an outer garment, led into the bushes and urgently warned to slip away out of the grove at once, unseen.",
+      "glosses": [
+        {
+          "text": "wie ihm geschah",
+          "lemma": "wie einem geschieht",
+          "pos": "phrase",
+          "meaning": "what was happening to him"
+        },
+        {
+          "text": "sah sich",
+          "lemma": "sich sehen",
+          "pos": "phrase",
+          "meaning": "found himself",
+          "note": "Followed by a row of participles: hinweggezogen, gebracht, beschenkt, geführt, ermahnt."
+        },
+        {
+          "text": "auf Umwegen",
+          "lemma": "Umweg",
+          "pos": "phrase",
+          "meaning": "by roundabout ways"
+        },
+        {
+          "text": "alsbald",
+          "lemma": "alsbald",
+          "pos": "adv",
+          "meaning": "at once, forthwith",
+          "note": "Old-fashioned. sich aus dem Hain verlieren: slip away out of the grove."
+        }
+      ]
+    },
+    {
+      "id": "c5.208",
+      "en": "Content, he did as he had been told.",
+      "glosses": [
+        {
+          "text": "wie ihm geheißen war",
+          "lemma": "heißen",
+          "pos": "phrase",
+          "meaning": "as he had been told",
+          "note": "heißen here means ‘bid, order’; old-fashioned."
+        }
+      ]
+    },
+    {
+      "id": "c5.209",
+      "en": "Used to the forest, he got himself out of the grove and over the hedge without a sound.",
+      "glosses": [
+        {
+          "text": "Des Waldes gewohnt",
+          "lemma": "gewohnt",
+          "pos": "phrase",
+          "meaning": "used to the forest",
+          "note": "gewohnt + genitive is old; today an etwas gewöhnt."
+        },
+        {
+          "text": "lautlos",
+          "lemma": "lautlos",
+          "pos": "adj",
+          "meaning": "silently, without a sound"
+        }
+      ]
+    },
+    {
+      "id": "c5.210",
+      "en": "Content, he returned to the city, carrying the rolled-up garment under his arm.",
+      "glosses": []
+    },
+    {
+      "id": "c5.211",
+      "en": "At an inn where travelers stopped, he stood at the door, silently begged for food, silently accepted a piece of rice cake.",
+      "glosses": [
+        {
+          "text": "Herberge",
+          "lemma": "Herberge",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Herbergen",
+          "meaning": "inn, hostel"
+        },
+        {
+          "text": "einkehrten",
+          "lemma": "einkehren",
+          "pos": "verb",
+          "meaning": "stopped (at an inn)"
+        },
+        {
+          "text": "nahm … an",
+          "lemma": "annehmen",
+          "pos": "verb",
+          "meaning": "accepted"
+        }
+      ]
+    },
+    {
+      "id": "c5.212",
+      "en": "Perhaps as soon as tomorrow, he thought, I will no longer ask anyone for food.",
+      "glosses": [
+        {
+          "text": "niemand mehr",
+          "lemma": "niemand",
+          "pos": "phrase",
+          "meaning": "no one any more"
+        }
+      ]
+    },
+    {
+      "id": "c5.213",
+      "en": "Pride suddenly flared up in him.",
+      "glosses": [
+        {
+          "text": "flammte … auf",
+          "lemma": "aufflammen",
+          "pos": "verb",
+          "meaning": "flared up"
+        }
+      ]
+    },
+    {
+      "id": "c5.214",
+      "en": "He was no longer a Samana, it no longer befitted him to beg.",
+      "glosses": [
+        {
+          "text": "stand … an",
+          "lemma": "anstehen",
+          "pos": "verb",
+          "meaning": "befitted, suited",
+          "note": "es steht jemandem an: it befits someone. Takes the dative."
+        }
+      ]
+    },
+    {
+      "id": "c5.215",
+      "en": "He gave the rice cake to a dog and went without food.",
+      "glosses": [
+        {
+          "text": "Speise",
+          "lemma": "Speise",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Speisen",
+          "meaning": "food, a meal",
+          "note": "More formal than Essen."
+        }
+      ]
+    },
+    {
+      "id": "c5.216",
+      "en": "“Simple is the life that one leads here in the world,” thought Siddhartha.",
+      "glosses": [
+        {
+          "text": "führt",
+          "lemma": "führen",
+          "pos": "verb",
+          "meaning": "leads",
+          "note": "ein Leben führen: lead a life."
+        }
+      ]
+    },
+    {
+      "id": "c5.217",
+      "en": "“It has no difficulties.",
+      "glosses": []
+    },
+    {
+      "id": "c5.218",
+      "en": "Everything was hard, laborious and in the end hopeless, when I was still a Samana.",
+      "glosses": [
+        {
+          "text": "mühsam",
+          "lemma": "mühsam",
+          "pos": "adj",
+          "meaning": "laborious, toilsome"
+        }
+      ]
+    },
+    {
+      "id": "c5.219",
+      "en": "Now everything is easy, easy as the lessons in kissing that Kamala gives me.",
+      "glosses": []
+    },
+    {
+      "id": "c5.220",
+      "en": "I need clothes and money, nothing else, these are small, near goals, they do not disturb one’s sleep.”",
+      "glosses": [
+        {
+          "text": "einem",
+          "lemma": "man",
+          "pos": "pron",
+          "meaning": "one’s, (for) one",
+          "note": "Dative of man: stören einem den Schlaf = disturb one’s sleep."
+        }
+      ]
+    },
+    {
+      "id": "c5.221",
+      "en": "He had long since scouted out Kamala’s town house, and there he presented himself the next day.",
+      "glosses": [
+        {
+          "text": "Längst",
+          "lemma": "längst",
+          "pos": "adv",
+          "meaning": "long since"
+        },
+        {
+          "text": "erkundet",
+          "lemma": "erkunden",
+          "pos": "verb",
+          "meaning": "scouted out, explored"
+        },
+        {
+          "text": "fand … ein",
+          "lemma": "sich einfinden",
+          "pos": "verb",
+          "meaning": "presented himself, turned up"
+        }
+      ]
+    },
+    {
+      "id": "c5.222",
+      "en": "“It is going well,” she called out to him as he came.",
+      "glosses": [
+        {
+          "text": "rief … entgegen",
+          "lemma": "entgegenrufen",
+          "pos": "verb",
+          "meaning": "called out to (someone coming)"
+        }
+      ]
+    },
+    {
+      "id": "c5.223",
+      "en": "“You are expected at Kamaswami’s, he is the richest merchant in this city.",
+      "glosses": [
+        {
+          "text": "Kamaswami",
+          "lemma": "Kamaswami",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "Kamaswami, a rich merchant",
+          "note": "Name; Kama is the Indian god of love, swami ‘master’."
+        },
+        {
+          "text": "Kaufmann",
+          "lemma": "Kaufmann",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Kaufleute",
+          "meaning": "merchant"
+        }
+      ]
+    },
+    {
+      "id": "c5.224",
+      "en": "If he likes you, he will take you into his service.",
+      "glosses": [
+        {
+          "text": "in Dienst nehmen",
+          "lemma": "in Dienst nehmen",
+          "pos": "phrase",
+          "meaning": "take into service, employ"
+        }
+      ]
+    },
+    {
+      "id": "c5.225",
+      "en": "Be clever, brown Samana.",
+      "glosses": []
+    },
+    {
+      "id": "c5.226",
+      "en": "I have had others tell him about you.",
+      "glosses": [
+        {
+          "text": "andre",
+          "lemma": "andere",
+          "pos": "pron",
+          "meaning": "others",
+          "note": "Short form of andere."
+        },
+        {
+          "text": "erzählen lassen",
+          "lemma": "erzählen lassen",
+          "pos": "phrase",
+          "meaning": "had (others) tell",
+          "note": "lassen + infinitive: have something done."
+        }
+      ]
+    },
+    {
+      "id": "c5.227",
+      "en": "Be friendly toward him, he is very powerful.",
+      "glosses": [
+        {
+          "text": "gegen",
+          "lemma": "gegen",
+          "pos": "prep",
+          "meaning": "toward",
+          "note": "Older use; today freundlich zu jemandem."
+        }
+      ]
+    },
+    {
+      "id": "c5.228",
+      "en": "But do not be too modest!",
+      "glosses": []
+    },
+    {
+      "id": "c5.229",
+      "en": "I do not want you to become his servant, you are to become his equal, otherwise I will not be pleased with you.",
+      "glosses": [
+        {
+          "text": "seinesgleichen",
+          "lemma": "seinesgleichen",
+          "pos": "pron",
+          "meaning": "his equal, one of his kind"
+        }
+      ]
+    },
+    {
+      "id": "c5.230",
+      "en": "Kamaswami is beginning to grow old and comfortable.",
+      "glosses": [
+        {
+          "text": "bequem",
+          "lemma": "bequem",
+          "pos": "adj",
+          "meaning": "comfortable, easygoing, a little lazy",
+          "note": "Of a person: fond of his comfort."
+        }
+      ]
+    },
+    {
+      "id": "c5.231",
+      "en": "If he likes you, he will entrust you with a great deal.”",
+      "glosses": [
+        {
+          "text": "Gefällst du ihm, so",
+          "lemma": "gefallen",
+          "pos": "phrase",
+          "meaning": "if you please him, then",
+          "note": "Verb first makes an if-clause; so begins the main clause."
+        },
+        {
+          "text": "anvertrauen",
+          "lemma": "anvertrauen",
+          "pos": "verb",
+          "meaning": "entrust"
+        }
+      ]
+    },
+    {
+      "id": "c5.232",
+      "en": "Siddhartha thanked her and laughed, and when she learned that he had eaten nothing yesterday or today, she had bread and fruit brought and served him as her guest.",
+      "glosses": [
+        {
+          "text": "er habe",
+          "lemma": "haben",
+          "pos": "phrase",
+          "meaning": "that he had",
+          "note": "Subjunctive I in reported speech, without dass."
+        },
+        {
+          "text": "bewirtete",
+          "lemma": "bewirten",
+          "pos": "verb",
+          "meaning": "served (food to a guest), entertained"
+        }
+      ]
+    },
+    {
+      "id": "c5.233",
+      "en": "“You have been lucky,” she said as they parted, “one door after another opens for you.",
+      "glosses": [
+        {
+          "text": "eine Tür um die andre",
+          "lemma": "eins um das andere",
+          "pos": "phrase",
+          "meaning": "one door after another"
+        },
+        {
+          "text": "tut sich dir auf",
+          "lemma": "sich auftun",
+          "pos": "phrase",
+          "meaning": "opens for you",
+          "note": "Literary for sich öffnen."
+        }
+      ]
+    },
+    {
+      "id": "c5.234",
+      "en": "How does that come about, I wonder?",
+      "glosses": [
+        {
+          "text": "wohl",
+          "lemma": "wohl",
+          "pos": "particle",
+          "meaning": "I wonder",
+          "note": "In a question, wohl adds a note of wondering."
+        }
+      ]
+    },
+    {
+      "id": "c5.235",
+      "en": "Do you have some magic?”",
+      "glosses": []
+    },
+    {
+      "id": "c5.236",
+      "en": "Siddhartha said: “Yesterday I told you I knew how to think, to wait and to fast, but you found that this was of no use.",
+      "glosses": [
+        {
+          "text": "verstünde",
+          "lemma": "verstehen",
+          "pos": "verb",
+          "meaning": "knew how (to)",
+          "note": "Old subjunctive II for reported speech; verstehen + zu: know how to."
+        },
+        {
+          "text": "zu nichts nütze",
+          "lemma": "nütze sein",
+          "pos": "phrase",
+          "meaning": "of no use, good for nothing"
+        }
+      ]
+    },
+    {
+      "id": "c5.237",
+      "en": "But it is of use for many things, Kamala, you will see.",
+      "glosses": []
+    },
+    {
+      "id": "c5.238",
+      "en": "You will see that the stupid Samanas in the forest learn and know many pretty things that you people cannot do.",
+      "glosses": [
+        {
+          "text": "viel Hübsches",
+          "lemma": "das Hübsche",
+          "pos": "phrase",
+          "meaning": "many pretty things",
+          "note": "Adjective used as a noun after viel."
+        },
+        {
+          "text": "Ihr",
+          "lemma": "ihr",
+          "pos": "pron",
+          "meaning": "you (people)",
+          "note": "Plural you: Kamala and people like her. Capitalized as in old usage."
+        },
+        {
+          "text": "könnet",
+          "lemma": "können",
+          "pos": "verb",
+          "meaning": "can (do)",
+          "note": "Old form of könnt."
+        }
+      ]
+    },
+    {
+      "id": "c5.239",
+      "en": "The day before yesterday I was still a shaggy beggar, yesterday I already kissed Kamala, and soon I will be a merchant and have money and all these things you set store by.”",
+      "glosses": [
+        {
+          "text": "Vorgestern",
+          "lemma": "vorgestern",
+          "pos": "adv",
+          "meaning": "the day before yesterday"
+        },
+        {
+          "text": "struppiger",
+          "lemma": "struppig",
+          "pos": "adj",
+          "meaning": "shaggy, unkempt"
+        },
+        {
+          "text": "Wert legst",
+          "lemma": "Wert legen auf",
+          "pos": "phrase",
+          "meaning": "set store by, value"
+        }
+      ]
+    },
+    {
+      "id": "c5.240",
+      "en": "“Well, yes,” she admitted.",
+      "glosses": [
+        {
+          "text": "gab … zu",
+          "lemma": "zugeben",
+          "pos": "verb",
+          "meaning": "admitted"
+        }
+      ]
+    },
+    {
+      "id": "c5.241",
+      "en": "“But how would things stand with you without me?",
+      "glosses": [
+        {
+          "text": "wie stünde es mit dir",
+          "lemma": "wie steht es mit",
+          "pos": "phrase",
+          "meaning": "how would it be with you",
+          "note": "stünde is subjunctive II of stehen."
+        }
+      ]
+    },
+    {
+      "id": "c5.242",
+      "en": "What would you be if Kamala did not help you?”",
+      "glosses": [
+        {
+          "text": "wärest",
+          "lemma": "sein",
+          "pos": "verb",
+          "meaning": "would be",
+          "note": "Longer form of wärst."
+        },
+        {
+          "text": "hülfe",
+          "lemma": "helfen",
+          "pos": "verb",
+          "meaning": "would help",
+          "note": "Old subjunctive II; today würde helfen."
+        }
+      ]
+    },
+    {
+      "id": "c5.243",
+      "en": "“Dear Kamala,” said Siddhartha and drew himself up tall, “when I came to you in your grove, I took the first step.",
+      "glosses": []
+    },
+    {
+      "id": "c5.244",
+      "en": "It was my resolve to learn love from this most beautiful of women.",
+      "glosses": [
+        {
+          "text": "Vorsatz",
+          "lemma": "Vorsatz",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Vorsätze",
+          "meaning": "resolve, intention"
+        }
+      ]
+    },
+    {
+      "id": "c5.245",
+      "en": "From the moment I made that resolve, I also knew that I would carry it out.",
+      "glosses": [
+        {
+          "text": "faßte",
+          "lemma": "fassen",
+          "pos": "verb",
+          "meaning": "made (a resolve)",
+          "note": "einen Vorsatz fassen: make a resolution. Old spelling of fasste."
+        },
+        {
+          "text": "ausführen",
+          "lemma": "ausführen",
+          "pos": "verb",
+          "meaning": "carry out"
+        }
+      ]
+    },
+    {
+      "id": "c5.246",
+      "en": "I knew that you would help me, at your first glance at the entrance to the grove I already knew it.”",
+      "glosses": []
+    },
+    {
+      "id": "c5.247",
+      "en": "“But if I had not wanted to?”",
+      "glosses": [
+        {
+          "text": "gewollt hätte",
+          "lemma": "wollen",
+          "pos": "verb",
+          "meaning": "had wanted (to)",
+          "note": "Past subjunctive II."
+        }
+      ]
+    },
+    {
+      "id": "c5.248",
+      "en": "“You did want to.",
+      "glosses": []
+    },
+    {
+      "id": "c5.249",
+      "en": "Look, Kamala: when you throw a stone into the water, it hurries by the quickest way to the bottom of the water.",
+      "glosses": [
+        {
+          "text": "Sieh",
+          "lemma": "sehen",
+          "pos": "verb",
+          "meaning": "look",
+          "note": "Imperative."
+        },
+        {
+          "text": "Grunde",
+          "lemma": "Grund",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Gründe",
+          "meaning": "bottom (of water)",
+          "note": "Old dative ending -e."
+        }
+      ]
+    },
+    {
+      "id": "c5.250",
+      "en": "That is how it is when Siddhartha has a goal, a resolve.",
+      "glosses": []
+    },
+    {
+      "id": "c5.251",
+      "en": "Siddhartha does nothing, he waits, he thinks, he fasts, but he passes through the things of the world like the stone through the water, without doing anything, without stirring; he is drawn, he lets himself fall.",
+      "glosses": [
+        {
+          "text": "geht … hindurch",
+          "lemma": "hindurchgehen",
+          "pos": "verb",
+          "meaning": "passes through"
+        },
+        {
+          "text": "sich zu rühren",
+          "lemma": "sich rühren",
+          "pos": "phrase",
+          "meaning": "stirring, moving"
+        },
+        {
+          "text": "läßt sich fallen",
+          "lemma": "sich fallen lassen",
+          "pos": "phrase",
+          "meaning": "lets himself fall",
+          "note": "läßt is the old spelling of lässt."
+        }
+      ]
+    },
+    {
+      "id": "c5.252",
+      "en": "His goal draws him to itself, for he lets nothing into his soul that could resist the goal.",
+      "glosses": [
+        {
+          "text": "zieht ihn an sich",
+          "lemma": "an sich ziehen",
+          "pos": "phrase",
+          "meaning": "draws him to itself"
+        },
+        {
+          "text": "läßt … ein",
+          "lemma": "einlassen",
+          "pos": "verb",
+          "meaning": "lets in"
+        },
+        {
+          "text": "widerstreben",
+          "lemma": "widerstreben",
+          "pos": "verb",
+          "meaning": "resist, go against",
+          "note": "Takes the dative: dem Ziel."
+        }
+      ]
+    },
+    {
+      "id": "c5.253",
+      "en": "That is what Siddhartha learned among the Samanas.",
+      "glosses": []
+    },
+    {
+      "id": "c5.254",
+      "en": "It is what the fools call magic and what they think is brought about by demons.",
+      "glosses": [
+        {
+          "text": "Toren",
+          "lemma": "Tor",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Toren",
+          "meaning": "fools",
+          "note": "der Tor (fool), not das Tor (gate)."
+        },
+        {
+          "text": "werde",
+          "lemma": "werden",
+          "pos": "verb",
+          "meaning": "is (being)",
+          "note": "Subjunctive I: reports what they think; werde bewirkt = is caused."
+        },
+        {
+          "text": "bewirkt",
+          "lemma": "bewirken",
+          "pos": "verb",
+          "meaning": "brought about, caused"
+        }
+      ]
+    },
+    {
+      "id": "c5.255",
+      "en": "Nothing is brought about by demons, there are no demons.",
+      "glosses": []
+    },
+    {
+      "id": "c5.256",
+      "en": "Anyone can work magic, anyone can reach his goals if he can think, if he can wait, if he can fast.”",
+      "glosses": [
+        {
+          "text": "zaubern",
+          "lemma": "zaubern",
+          "pos": "verb",
+          "meaning": "work magic, do magic"
+        }
+      ]
+    },
+    {
+      "id": "c5.257",
+      "en": "Kamala listened to him.",
+      "glosses": []
+    },
+    {
+      "id": "c5.258",
+      "en": "She loved his voice, she loved the look of his eyes.",
+      "glosses": []
+    },
+    {
+      "id": "c5.259",
+      "en": "“Perhaps it is so,” she said softly, “as you say, friend.",
+      "glosses": []
+    },
+    {
+      "id": "c5.260",
+      "en": "But perhaps it is also so that Siddhartha is a handsome man, that his look pleases women, that this is why good fortune comes to meet him.”",
+      "glosses": [
+        {
+          "text": "Glück",
+          "lemma": "Glück",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "good fortune, luck"
+        },
+        {
+          "text": "entgegenkommt",
+          "lemma": "entgegenkommen",
+          "pos": "verb",
+          "meaning": "comes to meet",
+          "note": "Takes the dative: ihm."
+        }
+      ]
+    },
+    {
+      "id": "c5.261",
+      "en": "With a kiss Siddhartha took his leave.",
+      "glosses": [
+        {
+          "text": "nahm … Abschied",
+          "lemma": "Abschied nehmen",
+          "pos": "phrase",
+          "meaning": "took his leave, said goodbye"
+        }
+      ]
+    },
+    {
+      "id": "c5.262",
+      "en": "“May it be so, my teacher.",
+      "glosses": []
+    },
+    {
+      "id": "c5.263",
+      "en": "May my look always please you, may good fortune always come to meet me from you!”",
+      "glosses": []
+    }
+  ]
+}

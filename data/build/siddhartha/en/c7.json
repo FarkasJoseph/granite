@@ -1,0 +1,1812 @@
+{
+  "section": "c7",
+  "sentences": [
+    {
+      "id": "c7.001",
+      "en": "For a long time Siddhartha had lived the life of the world and of its pleasures, without, however, belonging to it.",
+      "glosses": [
+        {
+          "text": "anzugehören",
+          "lemma": "angehören",
+          "pos": "verb",
+          "meaning": "to belong to",
+          "note": "Takes the dative: ihm = the life of the world. doch here means ‘however’."
+        }
+      ]
+    },
+    {
+      "id": "c7.002",
+      "en": "His senses, which he had deadened in ardent Samana years, had awakened again, he had tasted wealth, had tasted sensual pleasure, had tasted power; nevertheless for a long time he had remained a Samana in his heart, as Kamala, the clever one, had rightly seen.",
+      "glosses": [
+        {
+          "text": "Samana",
+          "lemma": "Samana",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Samanas",
+          "meaning": "wandering ascetic",
+          "note": "Siddhartha lived three years as a Samana before he met Gotama."
+        },
+        {
+          "text": "ertötet",
+          "lemma": "ertöten",
+          "pos": "verb",
+          "meaning": "deadened, mortified",
+          "note": "Literary: to kill off desires or senses by self-denial."
+        },
+        {
+          "text": "gekostet",
+          "lemma": "kosten",
+          "pos": "verb",
+          "meaning": "tasted",
+          "note": "kosten = to taste; not ‘to cost’ here."
+        }
+      ]
+    },
+    {
+      "id": "c7.003",
+      "en": "Still it was the art of thinking, of waiting, of fasting by which his life was steered, still the people of the world, the child people, had remained alien to him, as he was alien to them.",
+      "glosses": [
+        {
+          "text": "Kindermenschen",
+          "lemma": "Kindermensch",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Kindermenschen",
+          "meaning": "child people",
+          "note": "Siddhartha’s word for ordinary people of the world."
+        }
+      ]
+    },
+    {
+      "id": "c7.004",
+      "en": "The years ran by; wrapped in well-being, Siddhartha hardly felt them dwindling.",
+      "glosses": [
+        {
+          "text": "liefen dahin",
+          "lemma": "dahinlaufen",
+          "pos": "verb",
+          "meaning": "ran by, slipped past"
+        },
+        {
+          "text": "Wohlergehen",
+          "lemma": "Wohlergehen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "well-being, prosperity"
+        }
+      ]
+    },
+    {
+      "id": "c7.005",
+      "en": "He had become rich, he had long owned a house of his own and servants of his own, and a garden outside the city by the river.",
+      "glosses": [
+        {
+          "text": "längst",
+          "lemma": "längst",
+          "pos": "adv",
+          "meaning": "long since, for a long time already"
+        },
+        {
+          "text": "vor der Stadt",
+          "lemma": "vor der Stadt",
+          "pos": "phrase",
+          "meaning": "outside the city",
+          "note": "Literally ‘in front of the city’, beyond its walls."
+        }
+      ]
+    },
+    {
+      "id": "c7.006",
+      "en": "People liked him, they came to him when they needed money or advice, but no one was close to him, except Kamala.",
+      "glosses": [
+        {
+          "text": "stand ihm nahe",
+          "lemma": "nahestehen",
+          "pos": "verb",
+          "meaning": "was close to him",
+          "note": "Takes the dative."
+        }
+      ]
+    },
+    {
+      "id": "c7.007",
+      "en": "That high, bright wakefulness which he had once known, at the height of his youth, in the days after Gotama’s sermon, after his parting from Govinda, that tense expectation, that proud standing alone without teachings and without teachers, that supple readiness to hear the divine voice in his own heart, had gradually become memory, had been transient; far off and faint murmured the holy spring that had once been near, that had once murmured within himself.",
+      "glosses": [
+        {
+          "text": "Wachsein",
+          "lemma": "Wachsein",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "wakefulness, being awake",
+          "note": "wach (awake) + sein, used as a noun."
+        },
+        {
+          "text": "rauschte",
+          "lemma": "rauschen",
+          "pos": "verb",
+          "meaning": "murmured, rushed",
+          "note": "The sound of running water or wind. The verb comes before its subject die heilige Quelle."
+        }
+      ]
+    },
+    {
+      "id": "c7.008",
+      "en": "Much, it is true, that he had learned from the Samanas, that he had learned from Gotama, that he had learned from his father, the Brahmin, had remained in him for a long time: moderate living, joy in thinking, hours of absorption, secret knowledge of the Self, of the eternal Self, which is neither body nor consciousness.",
+      "glosses": [
+        {
+          "text": "gelernt",
+          "lemma": "lernen",
+          "pos": "verb",
+          "meaning": "(had) learned",
+          "note": "hatte is left out in the first two clauses and only appears in the third."
+        },
+        {
+          "text": "Brahmanen",
+          "lemma": "Brahmane",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Brahmanen",
+          "meaning": "Brahmin, member of the priest caste"
+        },
+        {
+          "text": "ewigen Ich",
+          "lemma": "das Ich",
+          "pos": "phrase",
+          "meaning": "the eternal Self",
+          "note": "Elsewhere das Ich is the ordinary self; here it names the same eternal Self (Atman) as Selbst, so the English capitalizes it. nicht … noch = neither … nor."
+        }
+      ]
+    },
+    {
+      "id": "c7.009",
+      "en": "Some of it had remained in him, but one thing after another had sunk under and covered itself with dust.",
+      "glosses": [
+        {
+          "text": "eines ums andre",
+          "lemma": "eins ums andere",
+          "pos": "phrase",
+          "meaning": "one thing after another"
+        }
+      ]
+    },
+    {
+      "id": "c7.010",
+      "en": "As the potter’s wheel, once set in motion, goes on turning for a long time and only slowly tires and swings to rest, so in Siddhartha’s soul the wheel of asceticism, the wheel of thinking, the wheel of discernment had long kept swinging, was swinging still, but it swung slowly and hesitantly and was close to standing still.",
+      "glosses": [
+        {
+          "text": "Scheibe des Töpfers",
+          "lemma": "Töpferscheibe",
+          "pos": "phrase",
+          "meaning": "the potter’s wheel",
+          "note": "Scheibe = disc; Töpfer = potter."
+        },
+        {
+          "text": "ausschwingt",
+          "lemma": "ausschwingen",
+          "pos": "verb",
+          "meaning": "swings to rest, swings out"
+        }
+      ]
+    },
+    {
+      "id": "c7.011",
+      "en": "Slowly, as moisture seeps into a dying tree stump, slowly fills it and makes it rot, the world and sloth had seeped into Siddhartha’s soul, slowly they filled his soul, made it heavy, made it tired, lulled it to sleep.",
+      "glosses": [
+        {
+          "text": "faulen macht",
+          "lemma": "faulen machen",
+          "pos": "phrase",
+          "meaning": "makes (it) rot",
+          "note": "machen + infinitive = to make something do something; old-fashioned."
+        },
+        {
+          "text": "Trägheit",
+          "lemma": "Trägheit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "sloth, sluggishness"
+        }
+      ]
+    },
+    {
+      "id": "c7.012",
+      "en": "In return his senses had come alive, they had learned much, experienced much.",
+      "glosses": [
+        {
+          "text": "Dafür",
+          "lemma": "dafür",
+          "pos": "adv",
+          "meaning": "in return, on the other hand"
+        }
+      ]
+    },
+    {
+      "id": "c7.013",
+      "en": "Siddhartha had learned to trade, to exercise power over people, to amuse himself with women, he had learned to wear fine clothes, to give orders to servants, to bathe in perfumed waters.",
+      "glosses": [
+        {
+          "text": "Weibe",
+          "lemma": "Weib",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Weiber",
+          "meaning": "woman",
+          "note": "Old dative ending -e. Weib is archaic but neutral here; dem Weibe = women in general."
+        },
+        {
+          "text": "Dienern zu befehlen",
+          "lemma": "befehlen",
+          "pos": "phrase",
+          "meaning": "to give orders to servants",
+          "note": "befehlen takes the dative."
+        }
+      ]
+    },
+    {
+      "id": "c7.014",
+      "en": "He had learned to eat delicately and carefully prepared dishes, fish as well, meat and fowl as well, spices and sweets, and to drink the wine that makes one sluggish and forgetful.",
+      "glosses": [
+        {
+          "text": "Vogel",
+          "lemma": "Vogel",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Vögel",
+          "meaning": "fowl, poultry",
+          "note": "Bird as food."
+        },
+        {
+          "text": "träge und vergessen macht",
+          "lemma": "machen",
+          "pos": "phrase",
+          "meaning": "makes one sluggish and forgetful",
+          "note": "Literally ‘makes sluggish and makes forget’: machen with an adjective and with an infinitive."
+        }
+      ]
+    },
+    {
+      "id": "c7.015",
+      "en": "He had learned to play with dice and on the chessboard, to watch dancers, to have himself carried in a sedan chair, to sleep on a soft bed.",
+      "glosses": [
+        {
+          "text": "Sänfte",
+          "lemma": "Sänfte",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Sänften",
+          "meaning": "sedan chair, litter"
+        }
+      ]
+    },
+    {
+      "id": "c7.016",
+      "en": "But he had still felt himself different from the others and superior to them, he had always watched them with a little mockery, with a little mocking contempt, with that very contempt which a Samana always feels for people of the world.",
+      "glosses": [
+        {
+          "text": "überlegen",
+          "lemma": "überlegen",
+          "pos": "adj",
+          "meaning": "superior",
+          "note": "Takes the dative: ihnen überlegen = superior to them."
+        },
+        {
+          "text": "Weltleute",
+          "lemma": "Weltmann",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Weltmänner",
+          "meaning": "people of the world, worldly people",
+          "note": "Hesse uses the plural Weltleute, formed like Kaufleute: people of the world, as against monks."
+        }
+      ]
+    },
+    {
+      "id": "c7.017",
+      "en": "When Kamaswami was ailing, when he was annoyed, when he felt insulted, when he was plagued by his merchant’s worries, Siddhartha had always looked on it with mockery.",
+      "glosses": [
+        {
+          "text": "geplagt",
+          "lemma": "plagen",
+          "pos": "verb",
+          "meaning": "plagued, tormented"
+        }
+      ]
+    },
+    {
+      "id": "c7.018",
+      "en": "Only slowly and imperceptibly, with the passing harvest seasons and rainy seasons, had his mockery grown more tired, had his superiority grown quieter.",
+      "glosses": [
+        {
+          "text": "unmerklich",
+          "lemma": "unmerklich",
+          "pos": "adj",
+          "meaning": "imperceptibly"
+        }
+      ]
+    },
+    {
+      "id": "c7.019",
+      "en": "Only slowly, amid his growing riches, had Siddhartha himself taken on something of the ways of the child people, something of their childlikeness and of their anxiousness.",
+      "glosses": [
+        {
+          "text": "angenommen",
+          "lemma": "annehmen",
+          "pos": "verb",
+          "meaning": "taken on, adopted"
+        },
+        {
+          "text": "Ängstlichkeit",
+          "lemma": "Ängstlichkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "anxiousness, timidity"
+        }
+      ]
+    },
+    {
+      "id": "c7.020",
+      "en": "And yet he envied them, envied them all the more, the more like them he became.",
+      "glosses": [
+        {
+          "text": "desto mehr, je",
+          "lemma": "je … desto",
+          "pos": "phrase",
+          "meaning": "all the more, the more",
+          "note": "Usually je … desto (the more … the more); here the desto part comes first."
+        }
+      ]
+    },
+    {
+      "id": "c7.021",
+      "en": "He envied them for the one thing that he lacked and that they had, for the importance they were able to attach to their lives, for the passionateness of their joys and fears, for the anxious but sweet happiness of their eternal being in love.",
+      "glosses": [
+        {
+          "text": "beneidete sie um",
+          "lemma": "jemanden um etwas beneiden",
+          "pos": "phrase",
+          "meaning": "envied them for"
+        },
+        {
+          "text": "vermochten",
+          "lemma": "vermögen",
+          "pos": "verb",
+          "meaning": "were able to",
+          "note": "Literary for können; takes a zu-infinitive."
+        }
+      ]
+    },
+    {
+      "id": "c7.022",
+      "en": "With themselves, with women, with their children, with honor or money, with plans or hopes, these people were forever in love.",
+      "glosses": [
+        {
+          "text": "verliebt",
+          "lemma": "verliebt",
+          "pos": "adj",
+          "meaning": "in love (with)",
+          "note": "verliebt in + accusative. All the in-phrases come first; verliebt arrives only at the end."
+        }
+      ]
+    },
+    {
+      "id": "c7.023",
+      "en": "But he did not learn this from them, not this of all things, this childlike joy and childlike folly; from them he learned precisely the unpleasant things that he himself despised.",
+      "glosses": [
+        {
+          "text": "gerade dies nicht",
+          "lemma": "gerade",
+          "pos": "phrase",
+          "meaning": "not this of all things",
+          "note": "gerade = precisely, of all things."
+        },
+        {
+          "text": "das Unangenehme",
+          "lemma": "unangenehm",
+          "pos": "phrase",
+          "meaning": "the unpleasant things",
+          "note": "Adjective used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c7.024",
+      "en": "It happened more and more often that, on the morning after a convivial evening, he stayed lying in bed a long time and felt dull and tired.",
+      "glosses": [
+        {
+          "text": "daß",
+          "lemma": "dass",
+          "pos": "conj",
+          "meaning": "that",
+          "note": "Old spelling of dass. Likewise wußte = wusste, häßlich = hässlich."
+        },
+        {
+          "text": "geselligen",
+          "lemma": "gesellig",
+          "pos": "adj",
+          "meaning": "convivial, sociable"
+        }
+      ]
+    },
+    {
+      "id": "c7.025",
+      "en": "It happened that he became irritated and impatient when Kamaswami bored him with his worries.",
+      "glosses": []
+    },
+    {
+      "id": "c7.026",
+      "en": "It happened that he laughed all too loudly when he lost at dice.",
+      "glosses": [
+        {
+          "text": "allzu",
+          "lemma": "allzu",
+          "pos": "adv",
+          "meaning": "all too, far too"
+        }
+      ]
+    },
+    {
+      "id": "c7.027",
+      "en": "His face was still cleverer and more spiritual than others’, but it rarely laughed, and one after another it took on those features that one so often finds in the faces of rich people, those features of discontent, of sickliness, of ill humor, of sloth, of lovelessness.",
+      "glosses": [
+        {
+          "text": "geistiger",
+          "lemma": "geistig",
+          "pos": "adj",
+          "meaning": "more spiritual, more intellectual",
+          "note": "geistig covers both mind and spirit, like Geist."
+        },
+        {
+          "text": "einen um den andern",
+          "lemma": "einer um den anderen",
+          "pos": "phrase",
+          "meaning": "one after another"
+        }
+      ]
+    },
+    {
+      "id": "c7.028",
+      "en": "Slowly the soul-sickness of the rich took hold of him.",
+      "glosses": [
+        {
+          "text": "ergriff",
+          "lemma": "ergreifen",
+          "pos": "verb",
+          "meaning": "took hold of, seized"
+        }
+      ]
+    },
+    {
+      "id": "c7.029",
+      "en": "Like a veil, like a thin mist, weariness settled over Siddhartha, slowly, every day a little denser, every month a little murkier, every year a little heavier.",
+      "glosses": [
+        {
+          "text": "Schleier",
+          "lemma": "Schleier",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schleier",
+          "meaning": "veil"
+        }
+      ]
+    },
+    {
+      "id": "c7.030",
+      "en": "As a new garment grows old with time, with time loses its beautiful color, gets stains, gets creases, becomes worn at the hems and here and there begins to show thin, threadbare spots, so Siddhartha’s new life, which he had begun after his parting from Govinda, had grown old, so it lost color and luster with the years trickling away, so creases and stains gathered on it, and hidden at the bottom, here and there already peering out in ugliness, disappointment and disgust lay waiting.",
+      "glosses": [
+        {
+          "text": "Kleid",
+          "lemma": "Kleid",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Kleider",
+          "meaning": "garment, piece of clothing",
+          "note": "Older general sense; today Kleid mostly means a dress."
+        },
+        {
+          "text": "blöde",
+          "lemma": "blöd",
+          "pos": "adj",
+          "meaning": "thin, worn",
+          "note": "Old sense ‘weak, frail’; today blöd means ‘stupid’."
+        },
+        {
+          "text": "hinrinnenden",
+          "lemma": "hinrinnen",
+          "pos": "verb",
+          "meaning": "trickling away, running by",
+          "note": "Poetic: rinnen = to trickle; hin- = away."
+        }
+      ]
+    },
+    {
+      "id": "c7.031",
+      "en": "Siddhartha did not notice it.",
+      "glosses": []
+    },
+    {
+      "id": "c7.032",
+      "en": "He noticed only that the bright and sure voice of his inner self, which had once awakened in him and had guided him again and again in his radiant times, had fallen silent.",
+      "glosses": [
+        {
+          "text": "seines Innern",
+          "lemma": "das Innere",
+          "pos": "phrase",
+          "meaning": "of his inner self, within him"
+        },
+        {
+          "text": "je und je",
+          "lemma": "je und je",
+          "pos": "phrase",
+          "meaning": "again and again, at all times",
+          "note": "Old-fashioned."
+        }
+      ]
+    },
+    {
+      "id": "c7.033",
+      "en": "The world had caught him, pleasure, craving, sloth, and in the end even that vice which he had always despised and mocked the most, as the most foolish: greed.",
+      "glosses": [
+        {
+          "text": "Begehrlichkeit",
+          "lemma": "Begehrlichkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Begehrlichkeiten",
+          "meaning": "craving, covetousness"
+        },
+        {
+          "text": "Laster",
+          "lemma": "Laster",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Laster",
+          "meaning": "vice",
+          "note": "das Laster = vice; der Laster (colloquial) = truck."
+        }
+      ]
+    },
+    {
+      "id": "c7.034",
+      "en": "Property too, possessions and wealth, had finally caught him, were no longer a game and a trifle to him, had become a chain and a burden.",
+      "glosses": [
+        {
+          "text": "Tand",
+          "lemma": "Tand",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "trifle, trinkets",
+          "note": "Old-fashioned."
+        }
+      ]
+    },
+    {
+      "id": "c7.035",
+      "en": "By a strange and cunning path Siddhartha had fallen into this last and basest dependence, through the game of dice.",
+      "glosses": [
+        {
+          "text": "schnödeste",
+          "lemma": "schnöde",
+          "pos": "adj",
+          "meaning": "basest, most contemptible"
+        },
+        {
+          "text": "geraten",
+          "lemma": "geraten in",
+          "pos": "verb",
+          "meaning": "fallen (into)",
+          "note": "in etwas geraten = to get into (a state), usually a bad one."
+        }
+      ]
+    },
+    {
+      "id": "c7.036",
+      "en": "For from the time when he had stopped being a Samana in his heart, Siddhartha began to pursue with a growing fury and passion the game for money and valuables, which before he had joined in, smiling and offhand, as a custom of the child people.",
+      "glosses": [
+        {
+          "text": "nämlich",
+          "lemma": "nämlich",
+          "pos": "adv",
+          "meaning": "for, you see",
+          "note": "Explains what came before; it never stands first."
+        },
+        {
+          "text": "lässig",
+          "lemma": "lässig",
+          "pos": "adj",
+          "meaning": "casually, offhandedly"
+        }
+      ]
+    },
+    {
+      "id": "c7.037",
+      "en": "He was a feared gambler, few dared to take him on, so high and brazen were his stakes.",
+      "glosses": [
+        {
+          "text": "wagten es mit ihm",
+          "lemma": "es mit jemandem wagen",
+          "pos": "phrase",
+          "meaning": "dared to take him on"
+        },
+        {
+          "text": "Einsätze",
+          "lemma": "Einsatz",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Einsätze",
+          "meaning": "stakes, bets"
+        }
+      ]
+    },
+    {
+      "id": "c7.038",
+      "en": "He played the game out of the need of his heart, gambling away and squandering the wretched money gave him an angry joy, in no other way could he show his contempt for wealth, the idol of the merchants, more clearly and more scornfully.",
+      "glosses": [
+        {
+          "text": "Verschleudern",
+          "lemma": "Verschleudern",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "squandering, throwing away",
+          "note": "Verb verschleudern used as a noun, like Verspielen before it."
+        },
+        {
+          "text": "Götzen",
+          "lemma": "Götze",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Götzen",
+          "meaning": "idol, false god"
+        }
+      ]
+    },
+    {
+      "id": "c7.039",
+      "en": "So he played high and ruthlessly, hating himself, mocking himself, raked in thousands, threw away thousands, gambled away money, gambled away jewelry, gambled away a country house, won again, gambled away again.",
+      "glosses": [
+        {
+          "text": "strich … ein",
+          "lemma": "einstreichen",
+          "pos": "verb",
+          "meaning": "raked in, pocketed"
+        },
+        {
+          "text": "verspielte",
+          "lemma": "verspielen",
+          "pos": "verb",
+          "meaning": "gambled away, lost at play"
+        }
+      ]
+    },
+    {
+      "id": "c7.040",
+      "en": "That fear, that terrible and oppressive fear which he felt while throwing the dice, while trembling over high stakes, that fear he loved and sought always to renew, always to heighten, always to tickle higher, for in this feeling alone he still felt something like happiness, something like intoxication, something like heightened life in the midst of his sated, lukewarm, insipid life.",
+      "glosses": [
+        {
+          "text": "beklemmende",
+          "lemma": "beklemmend",
+          "pos": "adj",
+          "meaning": "oppressive, stifling"
+        },
+        {
+          "text": "Bangens",
+          "lemma": "Bangen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "anxious trembling, dread",
+          "note": "Verb bangen (to be afraid) used as a noun; bangen um = to fear for."
+        }
+      ]
+    },
+    {
+      "id": "c7.041",
+      "en": "And after every great loss he schemed for new wealth, pursued trade more eagerly, forced his debtors more strictly to pay, for he wanted to go on gambling, he wanted to go on squandering, to go on showing wealth his contempt.",
+      "glosses": [
+        {
+          "text": "sann … auf",
+          "lemma": "sinnen auf",
+          "pos": "verb",
+          "meaning": "schemed for, set his mind on",
+          "note": "sinnen, sann, gesonnen: literary for ‘to ponder’."
+        },
+        {
+          "text": "ging … nach",
+          "lemma": "nachgehen",
+          "pos": "verb",
+          "meaning": "pursued, went after",
+          "note": "Takes the dative: dem Handel nachgehen."
+        }
+      ]
+    },
+    {
+      "id": "c7.042",
+      "en": "Siddhartha lost his composure over losses, he lost his patience with slow payers, lost his good nature toward beggars, lost his pleasure in giving away and lending out money to those who asked.",
+      "glosses": [
+        {
+          "text": "säumige",
+          "lemma": "säumig",
+          "pos": "adj",
+          "meaning": "slow, late (in paying)"
+        },
+        {
+          "text": "Bittende",
+          "lemma": "Bittende",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Bittenden",
+          "meaning": "those who ask, petitioners",
+          "note": "Participle bittend used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c7.043",
+      "en": "He, who gambled away ten thousand on one throw and laughed at it, became stricter and pettier in trade, sometimes dreamed of money at night!",
+      "glosses": [
+        {
+          "text": "Wurf",
+          "lemma": "Wurf",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Würfe",
+          "meaning": "throw (of the dice)"
+        },
+        {
+          "text": "kleinlicher",
+          "lemma": "kleinlich",
+          "pos": "adj",
+          "meaning": "pettier, more small-minded"
+        }
+      ]
+    },
+    {
+      "id": "c7.044",
+      "en": "And as often as he woke from this ugly enchantment, as often as he saw his face in the mirror on the bedroom wall grown older and uglier, as often as shame and disgust came over him, he fled onward, fled into new gambling, fled into the stupor of sensual pleasure, of wine, and from there back into the urge to heap up and acquire.",
+      "glosses": [
+        {
+          "text": "so oft",
+          "lemma": "so oft",
+          "pos": "conj",
+          "meaning": "as often as, whenever"
+        },
+        {
+          "text": "Betäubungen",
+          "lemma": "Betäubung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Betäubungen",
+          "meaning": "stupor, numbings",
+          "note": "Plural in German: the numbing effects of pleasure and wine."
+        }
+      ]
+    },
+    {
+      "id": "c7.045",
+      "en": "In this senseless cycle he ran himself tired, ran himself old, ran himself sick.",
+      "glosses": [
+        {
+          "text": "Kreislauf",
+          "lemma": "Kreislauf",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Kreisläufe",
+          "meaning": "cycle, circuit"
+        },
+        {
+          "text": "lief er sich müde",
+          "lemma": "sich müde laufen",
+          "pos": "phrase",
+          "meaning": "he ran himself tired",
+          "note": "sich + verb + adjective names the result: sich müde laufen = to run until one is tired."
+        }
+      ]
+    },
+    {
+      "id": "c7.046",
+      "en": "Then one day a dream warned him.",
+      "glosses": [
+        {
+          "text": "mahnte",
+          "lemma": "mahnen",
+          "pos": "verb",
+          "meaning": "warned, admonished"
+        }
+      ]
+    },
+    {
+      "id": "c7.047",
+      "en": "He had spent the evening hours with Kamala, in her beautiful pleasure garden.",
+      "glosses": [
+        {
+          "text": "die Abendstunden",
+          "lemma": "Abendstunde",
+          "pos": "phrase",
+          "meaning": "(through) the evening hours",
+          "note": "Accusative of time: how long, with no preposition."
+        },
+        {
+          "text": "Lustgarten",
+          "lemma": "Lustgarten",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Lustgärten",
+          "meaning": "pleasure garden"
+        }
+      ]
+    },
+    {
+      "id": "c7.048",
+      "en": "They had sat under the trees, talking, and Kamala had said thoughtful words, words behind which a sadness and weariness lay hidden.",
+      "glosses": [
+        {
+          "text": "waren … gesessen",
+          "lemma": "sitzen",
+          "pos": "verb",
+          "meaning": "had sat",
+          "note": "Southern German and Austrian form the perfect of sitzen with sein; standard German uses haben."
+        }
+      ]
+    },
+    {
+      "id": "c7.049",
+      "en": "She had asked him to tell her about Gotama, and could not hear enough about him, how pure his eye had been, how still and beautiful his mouth, how kind his smile, how peaceful his walk.",
+      "glosses": [
+        {
+          "text": "Von Gotama",
+          "lemma": "von",
+          "pos": "phrase",
+          "meaning": "about Gotama",
+          "note": "Belongs with zu erzählen; placed first for emphasis."
+        },
+        {
+          "text": "friedevoll",
+          "lemma": "friedvoll",
+          "pos": "adj",
+          "meaning": "peaceful",
+          "note": "Older form of friedvoll."
+        },
+        {
+          "text": "gewesen",
+          "lemma": "sein",
+          "pos": "verb",
+          "meaning": "had been",
+          "note": "The auxiliary (sei or war) is left out, as often in Hesse."
+        }
+      ]
+    },
+    {
+      "id": "c7.050",
+      "en": "For a long time he had had to tell her about the exalted Buddha, and Kamala had sighed, and had said: “One day, perhaps soon, I too will follow this Buddha.",
+      "glosses": [
+        {
+          "text": "hatte … erzählen müssen",
+          "lemma": "müssen",
+          "pos": "phrase",
+          "meaning": "had had to tell",
+          "note": "Perfect of a modal verb with another verb: the infinitive müssen replaces gemusst."
+        },
+        {
+          "text": "Buddha",
+          "lemma": "Buddha",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Buddhas",
+          "meaning": "the Buddha, Gotama",
+          "note": "Sanskrit ‘awakened one’."
+        }
+      ]
+    },
+    {
+      "id": "c7.051",
+      "en": "I will give him my pleasure garden, and will take my refuge in his teaching.”",
+      "glosses": [
+        {
+          "text": "Zuflucht zu seiner Lehre nehmen",
+          "lemma": "Zuflucht nehmen zu",
+          "pos": "phrase",
+          "meaning": "take refuge in his teaching",
+          "note": "Buddhist formula: to take refuge in the Buddha and his teaching."
+        }
+      ]
+    },
+    {
+      "id": "c7.052",
+      "en": "But after that she had aroused him, and in the play of love bound him to herself with painful fervor, amid bites and amid tears, as if she wanted once more to press the last sweet drop out of this vain, transient pleasure.",
+      "glosses": [
+        {
+          "text": "gereizt",
+          "lemma": "reizen",
+          "pos": "verb",
+          "meaning": "aroused, excited",
+          "note": "reizen can also mean ‘to irritate’; here ‘to stimulate’."
+        },
+        {
+          "text": "Inbrunst",
+          "lemma": "Inbrunst",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "fervor, ardor",
+          "note": "Literary."
+        },
+        {
+          "text": "eiteln",
+          "lemma": "eitel",
+          "pos": "adj",
+          "meaning": "vain, empty",
+          "note": "Older form of eitlen. Here ‘futile’, not ‘conceited’."
+        },
+        {
+          "text": "vergänglichen",
+          "lemma": "vergänglich",
+          "pos": "adj",
+          "meaning": "transient, fleeting"
+        }
+      ]
+    },
+    {
+      "id": "c7.053",
+      "en": "Never had it become so strangely clear to Siddhartha how closely sensual pleasure is related to death.",
+      "glosses": [
+        {
+          "text": "Wollust",
+          "lemma": "Wollust",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Wollüste",
+          "meaning": "sensual pleasure, lust"
+        },
+        {
+          "text": "verwandt",
+          "lemma": "verwandt",
+          "pos": "adj",
+          "meaning": "related, akin",
+          "note": "Takes the dative: dem Tode verwandt (Tode is an old dative)."
+        }
+      ]
+    },
+    {
+      "id": "c7.054",
+      "en": "Then he had lain at her side, and Kamala’s countenance had been close to him, and under her eyes and beside the corners of her mouth he had read, more clearly than ever before, an anxious script, a script of fine lines, of faint furrows, a script that called to mind autumn and old age, just as Siddhartha himself, who was only in his forties, had already noticed gray hairs here and there among his black ones.",
+      "glosses": [
+        {
+          "text": "war … gelegen",
+          "lemma": "liegen",
+          "pos": "verb",
+          "meaning": "had lain",
+          "note": "Southern German perfect with sein, like waren gesessen above."
+        },
+        {
+          "text": "Antlitz",
+          "lemma": "Antlitz",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Antlitze",
+          "meaning": "countenance, face",
+          "note": "Literary."
+        },
+        {
+          "text": "in den Vierzigen stand",
+          "lemma": "in den Vierzigen stehen",
+          "pos": "phrase",
+          "meaning": "was in his forties"
+        }
+      ]
+    },
+    {
+      "id": "c7.055",
+      "en": "Weariness was written on Kamala’s beautiful face, weariness from walking a long road that has no happy goal, weariness and the beginning of withering, and hidden, not yet spoken, perhaps not even yet known anxiety: fear of old age, fear of autumn, fear of having to die.",
+      "glosses": [
+        {
+          "text": "Bangigkeit",
+          "lemma": "Bangigkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "anxiety, apprehension"
+        },
+        {
+          "text": "Sterbenmüssen",
+          "lemma": "Sterbenmüssen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "having to die",
+          "note": "sterben + müssen made into one noun."
+        }
+      ]
+    },
+    {
+      "id": "c7.056",
+      "en": "Sighing, he had taken leave of her, his soul full of listlessness, and full of hidden anxiety.",
+      "glosses": [
+        {
+          "text": "Unlust",
+          "lemma": "Unlust",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "listlessness, lack of desire",
+          "note": "The opposite of Lust."
+        }
+      ]
+    },
+    {
+      "id": "c7.057",
+      "en": "Then Siddhartha had spent the night in his house with dancers over wine, had played the superior one toward his equals in rank, which he no longer was, had drunk much wine and sought his bed late after midnight, tired and yet agitated, close to weeping and despair, and had long sought sleep in vain, his heart full of a misery he believed he could no longer bear, full of a disgust by which he felt himself pervaded, as by the lukewarm, repulsive taste of the wine, the all too sweet, dreary music, the all too soft smile of the dancers, the all too sweet scent of their hair and breasts.",
+      "glosses": [
+        {
+          "text": "Standesgenossen",
+          "lemma": "Standesgenosse",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Standesgenossen",
+          "meaning": "equals in rank, peers",
+          "note": "Stand = social rank, class."
+        },
+        {
+          "text": "den Überlegenen gespielt",
+          "lemma": "spielen",
+          "pos": "phrase",
+          "meaning": "played the superior one",
+          "note": "den Überlegenen: adjective überlegen used as a noun."
+        },
+        {
+          "text": "durchdrungen",
+          "lemma": "durchdringen",
+          "pos": "verb",
+          "meaning": "pervaded, permeated"
+        }
+      ]
+    },
+    {
+      "id": "c7.058",
+      "en": "But more than by anything else he was disgusted by himself, by his perfumed hair, by the smell of wine from his mouth, by the limp tiredness and listlessness of his skin.",
+      "glosses": [
+        {
+          "text": "ekelte ihm vor",
+          "lemma": "sich ekeln vor",
+          "pos": "phrase",
+          "meaning": "he was disgusted by",
+          "note": "Impersonal: es ekelt mir (today mich) vor etwas = I am disgusted by something. es is left out here."
+        },
+        {
+          "text": "schlaffen",
+          "lemma": "schlaff",
+          "pos": "adj",
+          "meaning": "limp, slack"
+        }
+      ]
+    },
+    {
+      "id": "c7.059",
+      "en": "As when someone who has eaten or drunk far too much vomits it up again in torment and is yet glad of the relief, so the sleepless man wished to rid himself, in a monstrous surge of disgust, of these enjoyments, these habits, this whole senseless life and of himself.",
+      "glosses": [
+        {
+          "text": "der Erleichterung froh",
+          "lemma": "froh",
+          "pos": "phrase",
+          "meaning": "glad of the relief",
+          "note": "froh with the genitive is old style; today froh über."
+        },
+        {
+          "text": "sich dieser Genüsse … zu entledigen",
+          "lemma": "sich entledigen",
+          "pos": "verb",
+          "meaning": "to rid himself of these enjoyments",
+          "note": "sich entledigen takes the genitive: dieser Genüsse, dieser Gewohnheiten … seiner selbst."
+        }
+      ]
+    },
+    {
+      "id": "c7.060",
+      "en": "Only at the light of morning and the waking of the first bustle on the street in front of his town house had he dozed off, had found for a few moments a half stupor, an inkling of sleep.",
+      "glosses": [
+        {
+          "text": "Erst",
+          "lemma": "erst",
+          "pos": "adv",
+          "meaning": "only, not until"
+        },
+        {
+          "text": "Ahnung",
+          "lemma": "Ahnung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Ahnungen",
+          "meaning": "inkling, hint"
+        }
+      ]
+    },
+    {
+      "id": "c7.061",
+      "en": "In these moments he had a dream:",
+      "glosses": []
+    },
+    {
+      "id": "c7.062",
+      "en": "Kamala owned a small, rare songbird in a golden cage.",
+      "glosses": [
+        {
+          "text": "Käfig",
+          "lemma": "Käfig",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Käfige",
+          "meaning": "cage"
+        }
+      ]
+    },
+    {
+      "id": "c7.063",
+      "en": "Of this bird he dreamed.",
+      "glosses": []
+    },
+    {
+      "id": "c7.064",
+      "en": "He dreamed: this bird, which at other times always sang in the morning hour, had fallen mute, and when this struck him, he stepped up to the cage and looked in, and there the little bird was dead and lay stiff on the floor.",
+      "glosses": [
+        {
+          "text": "der sonst stets in der Morgenstunde sang",
+          "lemma": "der",
+          "pos": "phrase",
+          "meaning": "which at other times always sang in the morning",
+          "note": "Relative clause placed after the verb, away from its noun dieser Vogel."
+        },
+        {
+          "text": "auffiel",
+          "lemma": "auffallen",
+          "pos": "verb",
+          "meaning": "struck (him), caught his attention",
+          "note": "Takes the dative: dies fiel ihm auf."
+        }
+      ]
+    },
+    {
+      "id": "c7.065",
+      "en": "He took it out, weighed it for a moment in his hand and then threw it away, out into the lane, and in the same moment he took terrible fright, and his heart ached, as if with this dead bird he had thrown away from himself all worth and all that was good.",
+      "glosses": [
+        {
+          "text": "tat ihm weh",
+          "lemma": "wehtun",
+          "pos": "verb",
+          "meaning": "hurt him, ached",
+          "note": "Takes the dative."
+        },
+        {
+          "text": "als habe er",
+          "lemma": "als ob",
+          "pos": "phrase",
+          "meaning": "as if he had",
+          "note": "als + verb first = als ob; habe is subjunctive I."
+        }
+      ]
+    },
+    {
+      "id": "c7.066",
+      "en": "Starting up out of this dream, he felt himself enfolded in deep sadness.",
+      "glosses": [
+        {
+          "text": "auffahrend",
+          "lemma": "auffahren",
+          "pos": "verb",
+          "meaning": "starting up, waking with a start"
+        },
+        {
+          "text": "umfangen",
+          "lemma": "umfangen",
+          "pos": "verb",
+          "meaning": "enfolded, embraced",
+          "note": "Literary; past participle the same as the infinitive."
+        }
+      ]
+    },
+    {
+      "id": "c7.067",
+      "en": "Worthlessly, so it seemed to him, worthlessly and senselessly he had led his life; nothing living, nothing in any way precious or worth keeping had remained in his hands.",
+      "glosses": [
+        {
+          "text": "dahingeführt",
+          "lemma": "dahinführen",
+          "pos": "verb",
+          "meaning": "led (along)",
+          "note": "sein Leben dahinführen = to lead one’s life, with a sense of drifting."
+        },
+        {
+          "text": "Köstliches",
+          "lemma": "köstlich",
+          "pos": "adj",
+          "meaning": "precious (thing)",
+          "note": "Older sense ‘precious’; today mostly ‘delicious’."
+        }
+      ]
+    },
+    {
+      "id": "c7.068",
+      "en": "Alone he stood, and empty, like a shipwrecked man on the shore.",
+      "glosses": [
+        {
+          "text": "Schiffbrüchiger",
+          "lemma": "Schiffbrüchige",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schiffbrüchigen",
+          "meaning": "shipwrecked man, castaway",
+          "note": "Adjective schiffbrüchig used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c7.069",
+      "en": "Gloomily Siddhartha went into a pleasure garden that belonged to him, locked the gate, sat down under a mango tree, felt death in his heart and horror in his breast, sat and sensed how something was dying in him, withering in him, coming to an end in him.",
+      "glosses": [
+        {
+          "text": "begab sich",
+          "lemma": "sich begeben",
+          "pos": "verb",
+          "meaning": "went, betook himself",
+          "note": "Formal."
+        },
+        {
+          "text": "Grauen",
+          "lemma": "Grauen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "horror, dread"
+        }
+      ]
+    },
+    {
+      "id": "c7.070",
+      "en": "Gradually he gathered his thoughts, and in his mind walked once more the whole path of his life, from the first days that he could remember.",
+      "glosses": [
+        {
+          "text": "im Geiste",
+          "lemma": "Geist",
+          "pos": "phrase",
+          "meaning": "in his mind",
+          "note": "Geiste is an old dative."
+        },
+        {
+          "text": "sich besinnen",
+          "lemma": "sich besinnen auf",
+          "pos": "verb",
+          "meaning": "remember, recall",
+          "note": "auf welche … sich besinnen = which he could recall."
+        }
+      ]
+    },
+    {
+      "id": "c7.071",
+      "en": "When, then, had he known happiness, felt true delight?",
+      "glosses": [
+        {
+          "text": "Wonne",
+          "lemma": "Wonne",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Wonnen",
+          "meaning": "delight, bliss"
+        }
+      ]
+    },
+    {
+      "id": "c7.072",
+      "en": "Oh yes, several times he had known such a thing.",
+      "glosses": []
+    },
+    {
+      "id": "c7.073",
+      "en": "In his boyhood years he had tasted it, when he had won praise from the Brahmins, when he had distinguished himself in reciting the holy verses, in disputation with the scholars, as an assistant at the sacrifice.",
+      "glosses": [
+        {
+          "text": "er es in seinem Herzen gefühlt: „Ein Weg liegt vor",
+          "lemma": "Druckfehler",
+          "pos": "phrase",
+          "meaning": "(printing error)",
+          "note": "The 1922 print repeats a line of the next sentence here, and words are lost. The sense: wenn er sich im Hersagen … ausgezeichnet hatte. The quotation marks belong to the misprint."
+        },
+        {
+          "text": "Hersagen",
+          "lemma": "Hersagen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "reciting",
+          "note": "Verb hersagen (to recite) used as a noun."
+        },
+        {
+          "text": "Opfer",
+          "lemma": "Opfer",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Opfer",
+          "meaning": "sacrifice, offering",
+          "note": "Also ‘victim’ in modern use."
+        }
+      ]
+    },
+    {
+      "id": "c7.074",
+      "en": "Then he had felt it in his heart: “A path lies before you to which you are called, the gods are waiting for you.”",
+      "glosses": [
+        {
+          "text": "berufen",
+          "lemma": "berufen",
+          "pos": "adj",
+          "meaning": "called, destined",
+          "note": "zu etwas berufen sein = to be called to something."
+        }
+      ]
+    },
+    {
+      "id": "c7.075",
+      "en": "And again as a young man, when the goal of all reflection, fleeing ever higher, had torn him out of the throng of those with the same striving and drawn him upward, when he wrestled in pain for the meaning of Brahman, when every piece of knowledge he gained only kindled new thirst in him, then again, in the midst of the thirst, in the midst of the pain, he had felt this same thing: “Onward!",
+      "glosses": [
+        {
+          "text": "emporfliehende",
+          "lemma": "emporfliehen",
+          "pos": "verb",
+          "meaning": "fleeing upward",
+          "note": "Hesse’s word: empor (upward) + fliehen (flee), as a present participle."
+        },
+        {
+          "text": "Gleichstrebender",
+          "lemma": "Gleichstrebende",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Gleichstrebenden",
+          "meaning": "of those striving for the same goal",
+          "note": "Participle used as a noun; genitive plural."
+        },
+        {
+          "text": "heraus- und hinangerissen",
+          "lemma": "herausreißen, hinanreißen",
+          "pos": "phrase",
+          "meaning": "torn out and drawn upward",
+          "note": "The hyphen means both verbs share -gerissen. hinan = upward (old)."
+        },
+        {
+          "text": "Brahman",
+          "lemma": "Brahman",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "the world-soul",
+          "note": "Not the same as Brahmane (Brahmin, priest)."
+        }
+      ]
+    },
+    {
+      "id": "c7.076",
+      "en": "Onward!",
+      "glosses": []
+    },
+    {
+      "id": "c7.077",
+      "en": "You are called!”",
+      "glosses": []
+    },
+    {
+      "id": "c7.078",
+      "en": "This voice he had heard when he had left his home and chosen the life of the Samana, and again when he had gone away from the Samanas to that Perfected One, and away from him too into the unknown.",
+      "glosses": [
+        {
+          "text": "vernommen",
+          "lemma": "vernehmen",
+          "pos": "verb",
+          "meaning": "heard, perceived",
+          "note": "Literary."
+        },
+        {
+          "text": "Vollendeten",
+          "lemma": "Vollendete",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Vollendeten",
+          "meaning": "the Perfected One",
+          "note": "A title of the Buddha."
+        },
+        {
+          "text": "ins Ungewisse",
+          "lemma": "das Ungewisse",
+          "pos": "phrase",
+          "meaning": "into the unknown, into uncertainty"
+        }
+      ]
+    },
+    {
+      "id": "c7.079",
+      "en": "How long it was since he had heard this voice, how long since he had reached any height, how level and dreary his path had run on, for many long years, without a high goal, without thirst, without elevation, content with small pleasures and yet never satisfied!",
+      "glosses": [
+        {
+          "text": "eben",
+          "lemma": "eben",
+          "pos": "adj",
+          "meaning": "level, flat",
+          "note": "Not the adverb eben (just) here."
+        },
+        {
+          "text": "begnügt",
+          "lemma": "sich begnügen",
+          "pos": "verb",
+          "meaning": "contented, satisfied",
+          "note": "Participle of sich begnügen (to content oneself with), used like an adjective."
+        }
+      ]
+    },
+    {
+      "id": "c7.080",
+      "en": "All these years, without knowing it himself, he had striven and longed to become a person like these many, like these children, and all the while his life had been much more wretched and poorer than theirs, for their goals were not his, nor their worries, this whole world of the Kamaswami people had after all only been a game to him, a dance that one watches, a comedy.",
+      "glosses": [
+        {
+          "text": "danach gesehnt",
+          "lemma": "sich sehnen nach",
+          "pos": "phrase",
+          "meaning": "longed for it",
+          "note": "danach points ahead to the zu-infinitive. sich is shared with bemüht."
+        },
+        {
+          "text": "noch ihre Sorgen",
+          "lemma": "noch",
+          "pos": "phrase",
+          "meaning": "nor their worries",
+          "note": "After a negative, noch means ‘nor’."
+        }
+      ]
+    },
+    {
+      "id": "c7.081",
+      "en": "Kamala alone had been dear to him, had been precious to him – but was she still?",
+      "glosses": [
+        {
+          "text": "war sie es noch",
+          "lemma": "es",
+          "pos": "phrase",
+          "meaning": "was she still (so)",
+          "note": "es stands in for the adjectives lieb and wertvoll."
+        }
+      ]
+    },
+    {
+      "id": "c7.082",
+      "en": "Did he still need her, or she him?",
+      "glosses": []
+    },
+    {
+      "id": "c7.083",
+      "en": "Were they not playing a game without end?",
+      "glosses": []
+    },
+    {
+      "id": "c7.084",
+      "en": "Was it necessary to live for that?",
+      "glosses": []
+    },
+    {
+      "id": "c7.085",
+      "en": "No, it was not necessary!",
+      "glosses": []
+    },
+    {
+      "id": "c7.086",
+      "en": "This game was called Sansara, a game for children, a game perhaps lovely to play, once, twice, ten times – but over and over again?",
+      "glosses": [
+        {
+          "text": "Sansara",
+          "lemma": "Sansara",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "the endless cycle of worldly life, birth and death",
+          "note": "Hesse’s spelling of Samsara; he uses it without an article."
+        },
+        {
+          "text": "hold",
+          "lemma": "hold",
+          "pos": "adj",
+          "meaning": "lovely, sweet",
+          "note": "Poetic."
+        }
+      ]
+    },
+    {
+      "id": "c7.087",
+      "en": "Then Siddhartha knew that the game was over, that he could not play it anymore.",
+      "glosses": [
+        {
+          "text": "könne",
+          "lemma": "können",
+          "pos": "verb",
+          "meaning": "could",
+          "note": "Subjunctive I: what he knew is reported."
+        }
+      ]
+    },
+    {
+      "id": "c7.088",
+      "en": "A shudder ran over his body; inside him, so he felt, something had died.",
+      "glosses": [
+        {
+          "text": "Schauder",
+          "lemma": "Schauder",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schauder",
+          "meaning": "shudder, shiver"
+        },
+        {
+          "text": "Leib",
+          "lemma": "Leib",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Leiber",
+          "meaning": "body",
+          "note": "Literary; the everyday word is Körper."
+        }
+      ]
+    },
+    {
+      "id": "c7.089",
+      "en": "That whole day he sat under the mango tree, thinking of his father, thinking of Govinda, thinking of Gotama.",
+      "glosses": [
+        {
+          "text": "gedenkend",
+          "lemma": "gedenken",
+          "pos": "verb",
+          "meaning": "thinking of, remembering",
+          "note": "Takes the genitive: seines Vaters gedenken."
+        }
+      ]
+    },
+    {
+      "id": "c7.090",
+      "en": "Had he had to leave these behind in order to become a Kamaswami?",
+      "glosses": [
+        {
+          "text": "verlassen müssen",
+          "lemma": "müssen",
+          "pos": "phrase",
+          "meaning": "had to leave",
+          "note": "With hatte: had had to leave. The infinitive müssen replaces gemusst."
+        }
+      ]
+    },
+    {
+      "id": "c7.091",
+      "en": "He was still sitting there when night had fallen.",
+      "glosses": [
+        {
+          "text": "angebrochen",
+          "lemma": "anbrechen",
+          "pos": "verb",
+          "meaning": "fallen, begun",
+          "note": "Of day or night: to begin. Die Nacht bricht an = night falls."
+        }
+      ]
+    },
+    {
+      "id": "c7.092",
+      "en": "When, looking up, he caught sight of the stars, he thought: “Here I sit under my mango tree, in my pleasure garden.”",
+      "glosses": [
+        {
+          "text": "erblickte",
+          "lemma": "erblicken",
+          "pos": "verb",
+          "meaning": "caught sight of"
+        }
+      ]
+    },
+    {
+      "id": "c7.093",
+      "en": "He smiled a little – was it really necessary, was it right, was it not a foolish game, that he owned a mango tree, that he owned a garden?",
+      "glosses": [
+        {
+          "text": "törichtes",
+          "lemma": "töricht",
+          "pos": "adj",
+          "meaning": "foolish"
+        }
+      ]
+    },
+    {
+      "id": "c7.094",
+      "en": "With this too he was finished, this too died in him.",
+      "glosses": [
+        {
+          "text": "schloß er ab",
+          "lemma": "abschließen mit",
+          "pos": "verb",
+          "meaning": "he was finished (with), he closed the book (on)",
+          "note": "schloß = modern schloss."
+        }
+      ]
+    },
+    {
+      "id": "c7.095",
+      "en": "He rose, took leave of the mango tree, leave of the pleasure garden.",
+      "glosses": [
+        {
+          "text": "erhob sich",
+          "lemma": "sich erheben",
+          "pos": "verb",
+          "meaning": "rose, got up"
+        }
+      ]
+    },
+    {
+      "id": "c7.096",
+      "en": "Since he had gone the day without food, he felt violent hunger, and thought of his house in the city, of his chamber and bed, of the table with the dishes.",
+      "glosses": [
+        {
+          "text": "gedachte an",
+          "lemma": "gedenken",
+          "pos": "verb",
+          "meaning": "thought of",
+          "note": "gedenken usually takes the genitive; here an + accusative."
+        },
+        {
+          "text": "Gemach",
+          "lemma": "Gemach",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Gemächer",
+          "meaning": "chamber, room",
+          "note": "Literary."
+        }
+      ]
+    },
+    {
+      "id": "c7.097",
+      "en": "He smiled wearily, shook himself and took leave of these things.",
+      "glosses": []
+    },
+    {
+      "id": "c7.098",
+      "en": "In the same hour of the night Siddhartha left his garden, left the city and never came back.",
+      "glosses": []
+    },
+    {
+      "id": "c7.099",
+      "en": "For a long time Kamaswami, who believed he had fallen into the hands of robbers, had people search for him.",
+      "glosses": [
+        {
+          "text": "ließ … suchen",
+          "lemma": "suchen lassen",
+          "pos": "phrase",
+          "meaning": "had (people) search",
+          "note": "lassen + infinitive = to have something done."
+        },
+        {
+          "text": "in Räuberhand gefallen glaubte",
+          "lemma": "glauben",
+          "pos": "phrase",
+          "meaning": "believed (him) fallen into robbers’ hands",
+          "note": "glauben + accusative + participle: believed him to have fallen."
+        }
+      ]
+    },
+    {
+      "id": "c7.100",
+      "en": "Kamala did not have anyone search for him.",
+      "glosses": []
+    },
+    {
+      "id": "c7.101",
+      "en": "When she learned that Siddhartha had disappeared, she was not surprised.",
+      "glosses": [
+        {
+          "text": "erfuhr",
+          "lemma": "erfahren",
+          "pos": "verb",
+          "meaning": "learned, found out"
+        }
+      ]
+    },
+    {
+      "id": "c7.102",
+      "en": "Had she not always expected it? Was he not a Samana, a homeless one, a pilgrim?",
+      "glosses": [
+        {
+          "text": "Heimloser",
+          "lemma": "Heimlose",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Heimlosen",
+          "meaning": "homeless one, wanderer",
+          "note": "Adjective heimlos used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c7.103",
+      "en": "And she had felt this most of all at their last time together, and in the midst of the pain of her loss she was glad that this last time she had drawn him so closely to her heart, had felt herself once more so wholly possessed and pervaded by him.",
+      "glosses": [
+        {
+          "text": "Zusammensein",
+          "lemma": "Zusammensein",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "being together, time together"
+        },
+        {
+          "text": "gezogen",
+          "lemma": "ziehen",
+          "pos": "verb",
+          "meaning": "drawn",
+          "note": "hatte at the end serves both clauses."
+        }
+      ]
+    },
+    {
+      "id": "c7.104",
+      "en": "When she received the first news of Siddhartha’s disappearance, she went to the window, where she kept a rare songbird captive in a golden cage.",
+      "glosses": [
+        {
+          "text": "gefangen hielt",
+          "lemma": "gefangen halten",
+          "pos": "verb",
+          "meaning": "kept captive"
+        }
+      ]
+    },
+    {
+      "id": "c7.105",
+      "en": "She opened the door of the cage, took the bird out and let it fly.",
+      "glosses": []
+    },
+    {
+      "id": "c7.106",
+      "en": "For a long time she gazed after it, the flying bird.",
+      "glosses": [
+        {
+          "text": "sah … nach",
+          "lemma": "nachsehen",
+          "pos": "verb",
+          "meaning": "gazed after, followed with her eyes",
+          "note": "Takes the dative: ihm, dem fliegenden Vogel."
+        }
+      ]
+    },
+    {
+      "id": "c7.107",
+      "en": "From that day on she received no more visitors, and kept her house locked.",
+      "glosses": [
+        {
+          "text": "empfing",
+          "lemma": "empfangen",
+          "pos": "verb",
+          "meaning": "received"
+        }
+      ]
+    },
+    {
+      "id": "c7.108",
+      "en": "But after some time she became aware that she was pregnant from the last time she was together with Siddhartha.",
+      "glosses": [
+        {
+          "text": "ward sie inne",
+          "lemma": "innewerden",
+          "pos": "verb",
+          "meaning": "she became aware",
+          "note": "ward = wurde. Old-fashioned verb, followed here by a dass-clause."
+        },
+        {
+          "text": "schwanger",
+          "lemma": "schwanger",
+          "pos": "adj",
+          "meaning": "pregnant"
+        }
+      ]
+    }
+  ]
+}

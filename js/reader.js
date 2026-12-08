@@ -128,7 +128,7 @@ export function openReader(main, { book, section, settings, focusId, onSettingsC
         h('span', { class: 'sec-num', 'aria-hidden': 'true' }, section.numeral))
     : h('h1', { class: 'sec-head' },
         h('span', { class: 'sec-title', lang: 'de' }, section.title),
-        h('span', { class: 'sec-sub' }, section.by ? `${section.titleEn} by ${section.by}` : section.titleEn));
+        section.titleEn !== section.title && h('span', { class: 'sec-sub' }, section.by ? `${section.titleEn} by ${section.by}` : section.titleEn));
 
   const article = plain
     ? h('article', { class: 'text plain', lang: book.lang, html: section.html })

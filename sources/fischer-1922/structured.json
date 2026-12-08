@@ -12,6 +12,11 @@
    "note": "Sansara: the print has \"das\" (Gutenberg: \"dass\")."
   },
   {
+   "printed": "Ich lobe dich, Siddharta,",
+   "reading": "Ich lobe dich, Siddhartha,",
+   "note": "Am Flusse: the print has \"Siddharta\"."
+  },
+  {
    "printed": "den Ekel ertragen, die Lehre, die Sinnlosigkeit",
    "reading": "den Ekel ertragen, die Leere, die Sinnlosigkeit",
    "note": "Am Flusse: the print has \"Lehre\" (teaching); the list of emptiness, Ekel and Sinnlosigkeit needs \"Leere\"."
@@ -20,6 +25,11 @@
    "printed": "Siddhartha saß und und sah",
    "reading": "Siddhartha saß und sah",
    "note": "Der Fährmann: \"und\" is printed twice across a line break."
+  },
+  {
+   "printed": "mit Grasseilen zuzammen",
+   "reading": "mit Grasseilen zusammen",
+   "note": "Der Sohn: the print has \"zu-zammen\" across a line break."
   },
   {
    "printed": "entfernt vom Flusse wohne",
@@ -913,7 +923,7 @@
     },
     {
      "type": "p",
-     "text": "„Ich kann auch die Opferlieder,“ sagte Siddhartha, „aber ich will sie nicht mehr singen. Ich kann auch Zaubersprüche, aber ich will sie nicht mehr sprechen. Ich habe die Schriften gelesen – „"
+     "text": "„Ich kann auch die Opferlieder,“ sagte Siddhartha, „aber ich will sie nicht mehr singen. Ich kann auch Zaubersprüche, aber ich will sie nicht mehr sprechen. Ich habe die Schriften gelesen –“"
     },
     {
      "type": "p",
@@ -1022,7 +1032,7 @@
     },
     {
      "type": "p",
-     "text": "„Wenn du von den Samanas kommst, wie solltest du da nicht in Not sein? Sind nicht die Samanas völlig besitzlos?“,"
+     "text": "„Wenn du von den Samanas kommst, wie solltest du da nicht in Not sein? Sind nicht die Samanas völlig besitzlos?“"
     },
     {
      "type": "p",
@@ -1259,7 +1269,7 @@
     },
     {
      "type": "p",
-     "text": "In derselben Nachtstunde verließ Siddhartha seinen Garten, verließ die Stadt und kam niemals wieder. Lange ließ Kamaswami nach ihm suchen, der ihn in Räuberhand gefallen glaubte. Kamala ließ nicht nach ihm suchen. Als sie erfuhr, daß Siddhartha verschwunden sei, wunderte sie sich nicht. Hatte sie es nicht immer erwartet? war er nicht ein Samana, ein Heimloser, ein Pilger? Und am meisten hatte sie dies beim letzten Zusammensein gefühlt, und sie freute sich mitten im Schmerz des Verlustes, daß sie ihn dieses letzte Mal noch so innig an ihr Herz gezogen sich noch einmal so ganz von ihm besessen und durchdrungen gefühlt hatte."
+     "text": "In derselben Nachtstunde verließ Siddhartha seinen Garten, verließ die Stadt und kam niemals wieder. Lange ließ Kamaswami nach ihm suchen, der ihn in Räuberhand gefallen glaubte. Kamala ließ nicht nach ihm suchen. Als sie erfuhr, daß Siddhartha verschwunden sei, wunderte sie sich nicht. Hatte sie es nicht immer erwartet? war er nicht ein Samana, ein Heimloser, ein Pilger? Und am meisten hatte sie dies beim letzten Zusammensein gefühlt, und sie freute sich mitten im Schmerz des Verlustes, daß sie ihn dieses letzte Mal noch so innig an ihr Herz gezogen, sich noch einmal so ganz von ihm besessen und durchdrungen gefühlt hatte."
     },
     {
      "type": "p",
@@ -1444,7 +1454,7 @@
     },
     {
      "type": "p",
-     "text": "Woher denn, fragte er sein Herz, woher hast du diese Fröhlichkeit? Kommt sie wohl aus diesem langen, guten Schlafe her, der mir so sehr wohlgetan hat? Oder von dem Worte Om, das ich aussprach? Oder davon, daß ich entronnen bin, daß meine Flucht vollzogen ist, daß ich endlich wieder frei bin und wie ein Kind unter dem Himmel stehe? O wie gut ist dies Geflohensein, dies Freigewordensein! Wie rein und schön ist hier die Luft, wie gut zu atmen! Dort, von wo ich entlief, dort roch alles nach Salbe, nach Gewürzen, nach Wein, nach Überfluß, nach Trägheit. Wie haßte ich diese Welt der Reichen, der Schlemmer, der Spieler! Wie habe ich mich selbst gehaßt, daß ich so lang in dieser schrecklichen Welt geblieben bin! Wie habe ich mich gehaßt, habe mich beraubt, vergiftet, gepeinigt, habe mich alt und böse gemacht! Nein, nie mehr werde ich, wie ich es einst so gerne tat, mir einbilden, daß Siddhartha weise sei! Dies aber habe ich gut gemacht, dies gefällt mir, dies muß ich loben, daß es nun ein Ende hat mit jenem Haß gegen mich selber, mit jenem törichten und öden Leben! Ich lobe dich, Siddharta, nach soviel Jahren der Torheit hast du wieder einmal einen Einfall gehabt, hast etwas getan, hast den Vogel in deiner Brust singen hören und bist ihm gefolgt!"
+     "text": "Woher denn, fragte er sein Herz, woher hast du diese Fröhlichkeit? Kommt sie wohl aus diesem langen, guten Schlafe her, der mir so sehr wohlgetan hat? Oder von dem Worte Om, das ich aussprach? Oder davon, daß ich entronnen bin, daß meine Flucht vollzogen ist, daß ich endlich wieder frei bin und wie ein Kind unter dem Himmel stehe? O wie gut ist dies Geflohensein, dies Freigewordensein! Wie rein und schön ist hier die Luft, wie gut zu atmen! Dort, von wo ich entlief, dort roch alles nach Salbe, nach Gewürzen, nach Wein, nach Überfluß, nach Trägheit. Wie haßte ich diese Welt der Reichen, der Schlemmer, der Spieler! Wie habe ich mich selbst gehaßt, daß ich so lang in dieser schrecklichen Welt geblieben bin! Wie habe ich mich gehaßt, habe mich beraubt, vergiftet, gepeinigt, habe mich alt und böse gemacht! Nein, nie mehr werde ich, wie ich es einst so gerne tat, mir einbilden, daß Siddhartha weise sei! Dies aber habe ich gut gemacht, dies gefällt mir, dies muß ich loben, daß es nun ein Ende hat mit jenem Haß gegen mich selber, mit jenem törichten und öden Leben! Ich lobe dich, Siddhartha, nach soviel Jahren der Torheit hast du wieder einmal einen Einfall gehabt, hast etwas getan, hast den Vogel in deiner Brust singen hören und bist ihm gefolgt!"
     },
     {
      "type": "p",
@@ -1456,7 +1466,7 @@
     },
     {
      "type": "p",
-     "text": "Lange sann er nach über seine Verwandlung, lauschte dem Vogel, wie er vor Freude sang. War nicht dieser Vogel in ihm gestorben, hatte er nicht seinen Tod gefühlt? Nein, etwas anderes in ihm war gestorben, etwas, das schon, lange sich nach Sterben gesehnt hatte. War es nicht das, was er einst in seinen glühenden Büßerjahren hatte abtöten wollen? War es nicht sein Ich, sein kleines, banges und stolzes Ich, mit dem er so viele Jahre gekämpft hatte, das ihn immer wieder besiegt hatte, das nach jeder Abtötung wieder da war, Freude verbot, Furcht empfand? War es nicht dies, was heute endlich seinen Tod gefunden hatte, hier im Walde an diesem lieblichen Flusse? War es nicht dieses Todes wegen, daß er jetzt wie ein Kind war, so voll Vertrauen, so ohne Furcht, so voll Freude?"
+     "text": "Lange sann er nach über seine Verwandlung, lauschte dem Vogel, wie er vor Freude sang. War nicht dieser Vogel in ihm gestorben, hatte er nicht seinen Tod gefühlt? Nein, etwas anderes in ihm war gestorben, etwas, das schon lange sich nach Sterben gesehnt hatte. War es nicht das, was er einst in seinen glühenden Büßerjahren hatte abtöten wollen? War es nicht sein Ich, sein kleines, banges und stolzes Ich, mit dem er so viele Jahre gekämpft hatte, das ihn immer wieder besiegt hatte, das nach jeder Abtötung wieder da war, Freude verbot, Furcht empfand? War es nicht dies, was heute endlich seinen Tod gefunden hatte, hier im Walde an diesem lieblichen Flusse? War es nicht dieses Todes wegen, daß er jetzt wie ein Kind war, so voll Vertrauen, so ohne Furcht, so voll Freude?"
     },
     {
      "type": "p",
@@ -1874,7 +1884,7 @@
     },
     {
      "type": "p",
-     "text": "Siddhartha antwortete nicht. Er hielt schon das Beil in Händen, und begann ein Floß aus Bambus zu machen, und Vasudeva half ihm, die Stämme mit Grasseilen zuzammen zu binden. Dann fuhren sie hinüber, wurden weit abgetrieben, zogen das Floß am jenseitigen Ufer flußauf."
+     "text": "Siddhartha antwortete nicht. Er hielt schon das Beil in Händen, und begann ein Floß aus Bambus zu machen, und Vasudeva half ihm, die Stämme mit Grasseilen zusammen zu binden. Dann fuhren sie hinüber, wurden weit abgetrieben, zogen das Floß am jenseitigen Ufer flußauf."
     },
     {
      "type": "p",

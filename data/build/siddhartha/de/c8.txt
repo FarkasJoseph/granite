@@ -216,7 +216,7 @@ c8.169 | p | Wie habe ich mich selbst gehaßt, daß ich so lang in dieser schrec
 c8.170 | p | Wie habe ich mich gehaßt, habe mich beraubt, vergiftet, gepeinigt, habe mich alt und böse gemacht!
 c8.171 | p | Nein, nie mehr werde ich, wie ich es einst so gerne tat, mir einbilden, daß Siddhartha weise sei!
 c8.172 | p | Dies aber habe ich gut gemacht, dies gefällt mir, dies muß ich loben, daß es nun ein Ende hat mit jenem Haß gegen mich selber, mit jenem törichten und öden Leben!
-c8.173 | p | Ich lobe dich, Siddharta, nach soviel Jahren der Torheit hast du wieder einmal einen Einfall gehabt, hast etwas getan, hast den Vogel in deiner Brust singen hören und bist ihm gefolgt!
+c8.173 | p | Ich lobe dich, Siddhartha, nach soviel Jahren der Torheit hast du wieder einmal einen Einfall gehabt, hast etwas getan, hast den Vogel in deiner Brust singen hören und bist ihm gefolgt!
 ## paragraph 45
 c8.174 | p | So lobte er sich, hatte Freude an sich, hörte neugierig seinem Magen zu, der vor Hunger knurrte.
 c8.175 | p | Ein Stück Leid, ein Stück Elend hatte er nun, so fühlte er, in diesen letzten Zeiten und Tagen ganz und gar durchgekostet und ausgespien, bis zur Verzweiflung und bis zum Tode ausgefressen.
@@ -232,7 +232,7 @@ c8.183 | p | Wohl mir, daß ich es weiß!“
 ## paragraph 47
 c8.184 | p | Lange sann er nach über seine Verwandlung, lauschte dem Vogel, wie er vor Freude sang.
 c8.185 | p | War nicht dieser Vogel in ihm gestorben, hatte er nicht seinen Tod gefühlt?
-c8.186 | p | Nein, etwas anderes in ihm war gestorben, etwas, das schon, lange sich nach Sterben gesehnt hatte.
+c8.186 | p | Nein, etwas anderes in ihm war gestorben, etwas, das schon lange sich nach Sterben gesehnt hatte.
 c8.187 | p | War es nicht das, was er einst in seinen glühenden Büßerjahren hatte abtöten wollen?
 c8.188 | p | War es nicht sein Ich, sein kleines, banges und stolzes Ich, mit dem er so viele Jahre gekämpft hatte, das ihn immer wieder besiegt hatte, das nach jeder Abtötung wieder da war, Freude verbot, Furcht empfand?
 c8.189 | p | War es nicht dies, was heute endlich seinen Tod gefunden hatte, hier im Walde an diesem lieblichen Flusse?

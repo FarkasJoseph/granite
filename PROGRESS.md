@@ -45,5 +45,9 @@ Screenshots of every size and theme: open `qa/contact-sheet.html` on the laptop.
       and every clip was transcribed back with Whisper and compared with the text. One take had added a word to
       "ob Sie schaffen müssen" and was redone. The other letters still use your phone's built-in voice.
 - [ ] Record the other letters: about 6 hours on this laptop (`tools/tts_render.py`, see README).
-- [ ] Next German books: your Notion list has Siddhartha (Hesse, 1922) and Beyond Good and Evil (Nietzsche,
-      1886). Both are public domain in the US.
+- [x] Siddhartha (Hesse, 1922). The German is Project Gutenberg's text, compared word by word with a scan of the
+      1922 Fischer edition: 32 transcription errors put back to the print and 7 printing errors corrected
+      (`sources/fischer-1922/README.md`). 1,848 sentences and 2,679 word notes, translated from the German and then
+      checked sentence by sentence by separate reviewers. Public domain in the US since 1998, like every book
+      published before 1923. Read aloud uses your phone's voice. Not checked on a real device yet.
+- [ ] Next German book: Beyond Good and Evil (Nietzsche, 1886), also public domain in the US.

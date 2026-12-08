@@ -51,21 +51,30 @@ CORRECTIONS = [
     ('umspannte ihn: freute', 'umspannte ihn, freute'),
     ('nicht nur seine Augen; auch', 'nicht nur seine Augen, auch'),
     ('dies ist ein Heiliger. Einzig', 'dies ist ein Heiliger! Einzig'),
+    ('völlig besitzlos?“,', 'völlig besitzlos?“'),
+    ('an ihr Herz gezogen sich', 'an ihr Herz gezogen, sich'),
+    ('das schon, lange sich', 'das schon lange sich'),
+    ('Ich lobe dich, Siddharta,', 'Ich lobe dich, Siddhartha,'),  # see EMENDATIONS
+    ('mit Grasseilen zuzammen', 'mit Grasseilen zusammen'),  # see EMENDATIONS
 ]
-# Printer's errors in the 1922 print. The reading text keeps Gutenberg's reading, which corrects them.
+# Printer's errors in the 1922 print, corrected in the reading text. Gutenberg mostly has the reading already;
+# where it kept the misprint, CORRECTIONS above fixes it.
 # (printed, reading, note); the reading must match exactly once.
 EMENDATIONS = [
     ('zu nähren, Er hatte', 'zu nähren. Er hatte', 'Der Sohn des Brahmanen: the print has a comma before "Er".'),
     ('Er merkte nur, das jene', 'Er merkte nur, daß jene', 'Sansara: the print has "das" (Gutenberg: "dass").'),
+    ('Ich lobe dich, Siddharta,', 'Ich lobe dich, Siddhartha,', 'Am Flusse: the print has "Siddharta".'),
     ('den Ekel ertragen, die Lehre, die Sinnlosigkeit', 'den Ekel ertragen, die Leere, die Sinnlosigkeit',
      'Am Flusse: the print has "Lehre" (teaching); the list of emptiness, Ekel and Sinnlosigkeit needs "Leere".'),
     ('Siddhartha saß und und sah', 'Siddhartha saß und sah', 'Der Fährmann: "und" is printed twice across a line break.'),
+    ('mit Grasseilen zuzammen', 'mit Grasseilen zusammen', 'Der Sohn: the print has "zu-zammen" across a line break.'),
     ('entfernt vom Flusse wohne', 'entfernt vom Hain am Flusse wohne',
      'Govinda: the print has "vom Flusse" (a ferryman living a day away from the river); Gutenberg has "vom Hain am Flusse".'),
 ]
 
 
 def typography(t):
+    t = re.sub(r'\s*--"$', ' –“', t)  # a dash that ends a quotation
     t = re.sub(r'\s*--\s*', ' – ', t)
     t = re.sub(r'(^|[\s(–])"', r'\1„', t)
     t = t.replace('"', '“')

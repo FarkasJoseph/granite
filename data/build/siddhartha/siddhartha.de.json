@@ -12,6 +12,11 @@
    "note": "Sansara: the print has \"das\" (Gutenberg: \"dass\")."
   },
   {
+   "printed": "Ich lobe dich, Siddharta,",
+   "reading": "Ich lobe dich, Siddhartha,",
+   "note": "Am Flusse: the print has \"Siddharta\"."
+  },
+  {
    "printed": "den Ekel ertragen, die Lehre, die Sinnlosigkeit",
    "reading": "den Ekel ertragen, die Leere, die Sinnlosigkeit",
    "note": "Am Flusse: the print has \"Lehre\" (teaching); the list of emptiness, Ekel and Sinnlosigkeit needs \"Leere\"."
@@ -20,6 +25,11 @@
    "printed": "Siddhartha saß und und sah",
    "reading": "Siddhartha saß und sah",
    "note": "Der Fährmann: \"und\" is printed twice across a line break."
+  },
+  {
+   "printed": "mit Grasseilen zuzammen",
+   "reading": "mit Grasseilen zusammen",
+   "note": "Der Sohn: the print has \"zu-zammen\" across a line break."
   },
   {
    "printed": "entfernt vom Flusse wohne",
@@ -3864,7 +3874,7 @@
       },
       {
        "id": "c5.192",
-       "de": "Ich habe die Schriften gelesen – „"
+       "de": "Ich habe die Schriften gelesen –“"
       }
      ]
     },
@@ -4324,7 +4334,7 @@
       },
       {
        "id": "c6.009",
-       "de": "Sind nicht die Samanas völlig besitzlos?“,"
+       "de": "Sind nicht die Samanas völlig besitzlos?“"
       }
      ]
     },
@@ -5616,7 +5626,7 @@
       },
       {
        "id": "c7.103",
-       "de": "Und am meisten hatte sie dies beim letzten Zusammensein gefühlt, und sie freute sich mitten im Schmerz des Verlustes, daß sie ihn dieses letzte Mal noch so innig an ihr Herz gezogen sich noch einmal so ganz von ihm besessen und durchdrungen gefühlt hatte."
+       "de": "Und am meisten hatte sie dies beim letzten Zusammensein gefühlt, und sie freute sich mitten im Schmerz des Verlustes, daß sie ihn dieses letzte Mal noch so innig an ihr Herz gezogen, sich noch einmal so ganz von ihm besessen und durchdrungen gefühlt hatte."
       }
      ]
     },
@@ -6563,7 +6573,7 @@
       },
       {
        "id": "c8.173",
-       "de": "Ich lobe dich, Siddharta, nach soviel Jahren der Torheit hast du wieder einmal einen Einfall gehabt, hast etwas getan, hast den Vogel in deiner Brust singen hören und bist ihm gefolgt!"
+       "de": "Ich lobe dich, Siddhartha, nach soviel Jahren der Torheit hast du wieder einmal einen Einfall gehabt, hast etwas getan, hast den Vogel in deiner Brust singen hören und bist ihm gefolgt!"
       }
      ]
     },
@@ -6630,7 +6640,7 @@
       },
       {
        "id": "c8.186",
-       "de": "Nein, etwas anderes in ihm war gestorben, etwas, das schon, lange sich nach Sterben gesehnt hatte."
+       "de": "Nein, etwas anderes in ihm war gestorben, etwas, das schon lange sich nach Sterben gesehnt hatte."
       },
       {
        "id": "c8.187",
@@ -8564,7 +8574,7 @@
       },
       {
        "id": "c10.118",
-       "de": "Er hielt schon das Beil in Händen, und begann ein Floß aus Bambus zu machen, und Vasudeva half ihm, die Stämme mit Grasseilen zuzammen zu binden."
+       "de": "Er hielt schon das Beil in Händen, und begann ein Floß aus Bambus zu machen, und Vasudeva half ihm, die Stämme mit Grasseilen zusammen zu binden."
       },
       {
        "id": "c10.119",

@@ -250,7 +250,7 @@ c5.189 | p | Kannst du nichts als denken, fasten, dichten?“
 ## paragraph 59
 c5.190 | p | „Ich kann auch die Opferlieder,“ sagte Siddhartha, „aber ich will sie nicht mehr singen.
 c5.191 | p | Ich kann auch Zaubersprüche, aber ich will sie nicht mehr sprechen.
-c5.192 | p | Ich habe die Schriften gelesen – „
+c5.192 | p | Ich habe die Schriften gelesen –“
 ## paragraph 60
 c5.193 | p | „Halt,“ unterbrach ihn Kamala.
 c5.194 | p | „Du kannst lesen?

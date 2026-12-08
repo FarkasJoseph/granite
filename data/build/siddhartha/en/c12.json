@@ -1,0 +1,2845 @@
+{
+  "section": "c12",
+  "sentences": [
+    {
+      "id": "c12.001",
+      "en": "With other monks Govinda was once staying, during a time of rest, in the pleasure grove which the courtesan Kamala had given to the disciples of Gotama.",
+      "glosses": [
+        {
+          "text": "weilte",
+          "lemma": "weilen",
+          "pos": "verb",
+          "meaning": "was staying, was spending time",
+          "note": "Literary for sich aufhalten."
+        },
+        {
+          "text": "Lusthain",
+          "lemma": "Lusthain",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Lusthaine",
+          "meaning": "pleasure grove",
+          "note": "Lust (pleasure) + Hain (grove)."
+        }
+      ]
+    },
+    {
+      "id": "c12.002",
+      "en": "He heard talk of an old ferryman who lived a day’s journey from the grove by the river, and who was held by many to be a wise man.",
+      "glosses": [
+        {
+          "text": "hörte … sprechen",
+          "lemma": "von jemandem sprechen hören",
+          "pos": "phrase",
+          "meaning": "heard (people) talk of",
+          "note": "hören + bare infinitive: hear someone do something."
+        },
+        {
+          "text": "Fährmanne",
+          "lemma": "Fährmann",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Fährleute",
+          "meaning": "ferryman",
+          "note": "Old dative ending -e, as in am Flusse; modern dem Fährmann, am Fluss."
+        },
+        {
+          "text": "wohne",
+          "lemma": "wohnen",
+          "pos": "verb",
+          "meaning": "lived",
+          "note": "Subjunctive I: marks what people said, not what the narrator vouches for."
+        },
+        {
+          "text": "für einen Weisen gehalten werde",
+          "lemma": "halten für",
+          "pos": "phrase",
+          "meaning": "was considered a wise man",
+          "note": "jemanden für etwas halten = consider someone to be something; passive, again Subjunctive I."
+        }
+      ]
+    },
+    {
+      "id": "c12.003",
+      "en": "When Govinda went on his way, he chose the way to the ferry, eager to see this ferryman.",
+      "glosses": [
+        {
+          "text": "des Weges weiterzog",
+          "lemma": "des Weges weiterziehen",
+          "pos": "phrase",
+          "meaning": "went on his way",
+          "note": "des Weges is an old adverbial genitive: along the way."
+        },
+        {
+          "text": "begierig",
+          "lemma": "begierig",
+          "pos": "adj",
+          "meaning": "eager, keen"
+        }
+      ]
+    },
+    {
+      "id": "c12.004",
+      "en": "For although he had lived by the rule all his life, and was also looked upon with reverence by the younger monks because of his age and his modesty, the restlessness and the seeking had still not died out in his heart.",
+      "glosses": [
+        {
+          "text": "ob … wohl",
+          "lemma": "obwohl",
+          "pos": "conj",
+          "meaning": "although",
+          "note": "Older split form: ob er wohl = obwohl er."
+        },
+        {
+          "text": "seines Alters und seiner Bescheidenheit wegen",
+          "lemma": "wegen",
+          "pos": "phrase",
+          "meaning": "because of his age and his modesty",
+          "note": "wegen can follow its genitive noun, a formal word order."
+        },
+        {
+          "text": "erloschen",
+          "lemma": "erlöschen",
+          "pos": "verb",
+          "meaning": "died out, gone out",
+          "note": "Used of a fire or light going out."
+        }
+      ]
+    },
+    {
+      "id": "c12.005",
+      "en": "He came to the river, he asked the old man for passage, and when they stepped out of the boat on the other side, he said to the old man: “You do much good to us monks and pilgrims, many of us you have already ferried across.",
+      "glosses": [
+        {
+          "text": "bat … um Überfahrt",
+          "lemma": "jemanden um etwas bitten",
+          "pos": "phrase",
+          "meaning": "asked for passage across",
+          "note": "bitten um = ask for. Überfahrt = crossing."
+        },
+        {
+          "text": "da",
+          "lemma": "da",
+          "pos": "conj",
+          "meaning": "when",
+          "note": "Older temporal da = als."
+        },
+        {
+          "text": "erweisest",
+          "lemma": "erweisen",
+          "pos": "verb",
+          "meaning": "do, show (a kindness)",
+          "note": "Older form of erweist. jemandem Gutes erweisen = do someone good."
+        },
+        {
+          "text": "übergesetzt",
+          "lemma": "übersetzen",
+          "pos": "verb",
+          "meaning": "ferried across",
+          "note": "Separable, stress on über: ferry over. The inseparable übersetzen means translate."
+        }
+      ]
+    },
+    {
+      "id": "c12.006",
+      "en": "Are you not also, ferryman, a seeker after the right path?”",
+      "glosses": [
+        {
+          "text": "Pfade",
+          "lemma": "Pfad",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Pfade",
+          "meaning": "path",
+          "note": "Old dative -e."
+        }
+      ]
+    },
+    {
+      "id": "c12.007",
+      "en": "Siddhartha said, smiling out of his old eyes: “You call yourself a seeker, O Venerable One, and yet you are already advanced in years, and wear the robe of Gotama’s monks?”",
+      "glosses": [
+        {
+          "text": "Sprach Siddhartha",
+          "lemma": "sprechen",
+          "pos": "phrase",
+          "meaning": "Siddhartha said",
+          "note": "Verb-first opening, an old narrative style; normal order is Siddhartha sprach. Siddhartha is now the ferryman."
+        },
+        {
+          "text": "Ehrwürdiger",
+          "lemma": "Ehrwürdige",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Ehrwürdigen",
+          "meaning": "Venerable One",
+          "note": "Adjective used as a noun; o Ehrwürdiger is a respectful address to a monk."
+        },
+        {
+          "text": "hoch in den Jahren",
+          "lemma": "hoch in den Jahren",
+          "pos": "phrase",
+          "meaning": "advanced in years"
+        },
+        {
+          "text": "Gewand",
+          "lemma": "Gewand",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Gewänder",
+          "meaning": "robe, garment",
+          "note": "Literary for Kleidung."
+        }
+      ]
+    },
+    {
+      "id": "c12.008",
+      "en": "“I am old indeed,” said Govinda, “but I have not stopped seeking.",
+      "glosses": [
+        {
+          "text": "Wohl",
+          "lemma": "wohl",
+          "pos": "adv",
+          "meaning": "indeed, it is true",
+          "note": "Concessive: wohl … aber = it is true that … but."
+        }
+      ]
+    },
+    {
+      "id": "c12.009",
+      "en": "Never will I stop seeking, this seems to be my destiny.",
+      "glosses": [
+        {
+          "text": "Bestimmung",
+          "lemma": "Bestimmung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Bestimmungen",
+          "meaning": "destiny, what one is meant for",
+          "note": "scheint meine Bestimmung: zu sein is left out."
+        }
+      ]
+    },
+    {
+      "id": "c12.010",
+      "en": "You too, so it seems to me, have sought.",
+      "glosses": []
+    },
+    {
+      "id": "c12.011",
+      "en": "Will you say a word to me, Revered One?”",
+      "glosses": [
+        {
+          "text": "Verehrter",
+          "lemma": "Verehrte",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Verehrten",
+          "meaning": "Revered One (address)",
+          "note": "Adjective used as a noun. ein Wort here means a saying to live by."
+        }
+      ]
+    },
+    {
+      "id": "c12.012",
+      "en": "Siddhartha said: “What could I possibly have to say to you, Venerable One?",
+      "glosses": [
+        {
+          "text": "sollte … wohl",
+          "lemma": "sollen",
+          "pos": "phrase",
+          "meaning": "could possibly",
+          "note": "wohl in a question adds doubt: I wonder what I could have to say."
+        }
+      ]
+    },
+    {
+      "id": "c12.013",
+      "en": "Perhaps this, that you seek too much?",
+      "glosses": [
+        {
+          "text": "daß",
+          "lemma": "dass",
+          "pos": "conj",
+          "meaning": "that",
+          "note": "Old spelling of dass. Before the 1996 reform ß was also written after a short vowel: mußte = musste, Fluß = Fluss."
+        },
+        {
+          "text": "allzu",
+          "lemma": "allzu",
+          "pos": "adv",
+          "meaning": "far too, all too"
+        }
+      ]
+    },
+    {
+      "id": "c12.014",
+      "en": "That for all your seeking you do not come to finding?”",
+      "glosses": [
+        {
+          "text": "vor Suchen",
+          "lemma": "vor",
+          "pos": "phrase",
+          "meaning": "because of (all the) seeking",
+          "note": "vor + dative without article gives a cause: vor Angst = out of fear."
+        },
+        {
+          "text": "zum Finden kommst",
+          "lemma": "zu etwas kommen",
+          "pos": "phrase",
+          "meaning": "get to finding, manage to find"
+        }
+      ]
+    },
+    {
+      "id": "c12.015",
+      "en": "“How so?” asked Govinda.",
+      "glosses": []
+    },
+    {
+      "id": "c12.016",
+      "en": "“When someone seeks,” said Siddhartha, “then it easily happens that his eye sees only the thing that he is seeking, that he is able to find nothing, to let nothing into himself, because he always thinks only of what he is seeking, because he has a goal, because he is possessed by the goal.",
+      "glosses": [
+        {
+          "text": "vermag",
+          "lemma": "vermögen",
+          "pos": "verb",
+          "meaning": "is able to",
+          "note": "Formal; vermögen + zu-infinitive = können."
+        },
+        {
+          "text": "einzulassen",
+          "lemma": "einlassen",
+          "pos": "verb",
+          "meaning": "to let in, to admit"
+        },
+        {
+          "text": "das Gesuchte",
+          "lemma": "Gesuchte",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "what is sought",
+          "note": "Past participle of suchen used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c12.017",
+      "en": "Seeking means: having a goal.",
+      "glosses": []
+    },
+    {
+      "id": "c12.018",
+      "en": "But finding means: being free, standing open, having no goal.",
+      "glosses": []
+    },
+    {
+      "id": "c12.019",
+      "en": "You, Venerable One, are perhaps indeed a seeker, for, striving after your goal, you do not see many things that stand close before your eyes.”",
+      "glosses": [
+        {
+          "text": "nachstrebend",
+          "lemma": "nachstreben",
+          "pos": "verb",
+          "meaning": "striving after",
+          "note": "Takes the dative: deinem Ziel nachstreben."
+        },
+        {
+          "text": "manches",
+          "lemma": "manches",
+          "pos": "pron",
+          "meaning": "many a thing, a good deal"
+        }
+      ]
+    },
+    {
+      "id": "c12.020",
+      "en": "“I do not quite understand yet,” Govinda begged, “what do you mean by that?”",
+      "glosses": [
+        {
+          "text": "bat",
+          "lemma": "bitten",
+          "pos": "verb",
+          "meaning": "begged, asked",
+          "note": "As a speech tag: said pleadingly."
+        }
+      ]
+    },
+    {
+      "id": "c12.021",
+      "en": "Siddhartha said: “Once, O Venerable One, many years ago, you were at this river once before, and you found a sleeping man by the river, and you sat down beside him to guard his sleep.",
+      "glosses": [
+        {
+          "text": "Fluß",
+          "lemma": "Fluss",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Flüsse",
+          "meaning": "river",
+          "note": "Old spelling of Fluss. Flusse earlier in the sentence is the old dative."
+        },
+        {
+          "text": "Schlafenden",
+          "lemma": "Schlafende",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schlafenden",
+          "meaning": "sleeping man, sleeper",
+          "note": "Present participle of schlafen used as a noun."
+        },
+        {
+          "text": "behüten",
+          "lemma": "behüten",
+          "pos": "verb",
+          "meaning": "guard, watch over"
+        }
+      ]
+    },
+    {
+      "id": "c12.022",
+      "en": "But you did not recognize the sleeper, O Govinda.”",
+      "glosses": [
+        {
+          "text": "Erkannt",
+          "lemma": "erkennen",
+          "pos": "verb",
+          "meaning": "recognized",
+          "note": "The participle comes first for emphasis: Erkannt … hast du … nicht."
+        }
+      ]
+    },
+    {
+      "id": "c12.023",
+      "en": "Marveling, like one enchanted, the monk looked into the ferryman’s eyes.",
+      "glosses": [
+        {
+          "text": "Bezauberter",
+          "lemma": "Bezauberte",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Bezauberten",
+          "meaning": "someone enchanted",
+          "note": "Participle of bezaubern used as a noun."
+        },
+        {
+          "text": "des Fährmanns Augen",
+          "lemma": "Fährmann",
+          "pos": "phrase",
+          "meaning": "the ferryman’s eyes",
+          "note": "Genitive placed before its noun, a literary order; usual: die Augen des Fährmanns."
+        }
+      ]
+    },
+    {
+      "id": "c12.024",
+      "en": "“Are you Siddhartha?” he asked in a timid voice.",
+      "glosses": [
+        {
+          "text": "scheuer",
+          "lemma": "scheu",
+          "pos": "adj",
+          "meaning": "shy, timid"
+        }
+      ]
+    },
+    {
+      "id": "c12.025",
+      "en": "“I would not have recognized you this time either!",
+      "glosses": [
+        {
+          "text": "diesesmal",
+          "lemma": "diesmal",
+          "pos": "adv",
+          "meaning": "this time",
+          "note": "Older form of diesmal."
+        }
+      ]
+    },
+    {
+      "id": "c12.026",
+      "en": "With all my heart I greet you, Siddhartha, with all my heart I am glad to see you once more!",
+      "glosses": []
+    },
+    {
+      "id": "c12.027",
+      "en": "You have changed a great deal, friend. –",
+      "glosses": []
+    },
+    {
+      "id": "c12.028",
+      "en": "And so now you have become a ferryman?”",
+      "glosses": [
+        {
+          "text": "also",
+          "lemma": "also",
+          "pos": "adv",
+          "meaning": "so, then",
+          "note": "False friend: also means so or therefore, not ‘also’."
+        }
+      ]
+    },
+    {
+      "id": "c12.029",
+      "en": "Siddhartha laughed kindly.",
+      "glosses": []
+    },
+    {
+      "id": "c12.030",
+      "en": "“A ferryman, yes.",
+      "glosses": []
+    },
+    {
+      "id": "c12.031",
+      "en": "Some, Govinda, have to change a great deal, have to wear all kinds of robes, I am one of them, my dear.",
+      "glosses": [
+        {
+          "text": "allerlei",
+          "lemma": "allerlei",
+          "pos": "adj",
+          "meaning": "all kinds of",
+          "note": "Does not decline."
+        },
+        {
+          "text": "ihrer einer",
+          "lemma": "einer von ihnen",
+          "pos": "phrase",
+          "meaning": "one of them",
+          "note": "ihrer is an old genitive plural; today: einer von ihnen."
+        },
+        {
+          "text": "Lieber",
+          "lemma": "Liebe",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Lieben",
+          "meaning": "my dear",
+          "note": "The adjective lieb used as a noun to address a man: der Liebe, not die Liebe (love). To a woman: Liebe."
+        }
+      ]
+    },
+    {
+      "id": "c12.032",
+      "en": "Welcome, Govinda, and stay the night in my hut.”",
+      "glosses": []
+    },
+    {
+      "id": "c12.033",
+      "en": "Govinda stayed the night in the hut and slept on the bed that had once been Vasudeva’s bed.",
+      "glosses": [
+        {
+          "text": "Lager",
+          "lemma": "Lager",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Lager",
+          "meaning": "bed, sleeping place",
+          "note": "Not ‘camp’ or ‘warehouse’ here."
+        }
+      ]
+    },
+    {
+      "id": "c12.034",
+      "en": "Many questions he put to the friend of his youth, many things Siddhartha had to tell him from his life.",
+      "glosses": [
+        {
+          "text": "richtete … an",
+          "lemma": "richten an",
+          "pos": "verb",
+          "meaning": "put (a question) to",
+          "note": "eine Frage an jemanden richten = put a question to someone."
+        }
+      ]
+    },
+    {
+      "id": "c12.035",
+      "en": "When it was time, the next morning, to set out on the day’s journey, Govinda said, not without hesitation, these words: “Before I continue on my way, Siddhartha, allow me one more question.",
+      "glosses": [
+        {
+          "text": "am andern Morgen",
+          "lemma": "am anderen Morgen",
+          "pos": "phrase",
+          "meaning": "the next morning"
+        },
+        {
+          "text": "die Tageswanderung anzutreten",
+          "lemma": "antreten",
+          "pos": "phrase",
+          "meaning": "to set out on the day’s journey",
+          "note": "eine Reise antreten = start a journey."
+        },
+        {
+          "text": "Ehe",
+          "lemma": "ehe",
+          "pos": "conj",
+          "meaning": "before",
+          "note": "Formal for bevor."
+        }
+      ]
+    },
+    {
+      "id": "c12.036",
+      "en": "Do you have a teaching?",
+      "glosses": [
+        {
+          "text": "Lehre",
+          "lemma": "Lehre",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Lehren",
+          "meaning": "teaching",
+          "note": "A body of teaching one follows, like the Buddha’s."
+        }
+      ]
+    },
+    {
+      "id": "c12.037",
+      "en": "Do you have a faith, or a knowledge, that you follow, that helps you to live and to do right?”",
+      "glosses": [
+        {
+          "text": "rechttun",
+          "lemma": "recht tun",
+          "pos": "verb",
+          "meaning": "do right",
+          "note": "Written as two words today. helfen takes an infinitive without zu: leben und rechttun hilft."
+        }
+      ]
+    },
+    {
+      "id": "c12.038",
+      "en": "Siddhartha said: “You know, my dear, that even as a young man, back when we lived with the penitents in the forest, I came to distrust teachings and teachers and to turn my back on them.",
+      "glosses": [
+        {
+          "text": "Büßern",
+          "lemma": "Büßer",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Büßer",
+          "meaning": "penitents, ascetics",
+          "note": "Here the Samanas, the wandering ascetics he and Govinda joined as young men."
+        },
+        {
+          "text": "dazu kam",
+          "lemma": "dazu kommen",
+          "pos": "phrase",
+          "meaning": "came to, reached the point of",
+          "note": "Followed by a zu-infinitive."
+        },
+        {
+          "text": "mißtrauen",
+          "lemma": "misstrauen",
+          "pos": "verb",
+          "meaning": "distrust",
+          "note": "Old spelling of misstrauen. Takes the dative: den Lehren mißtrauen."
+        }
+      ]
+    },
+    {
+      "id": "c12.039",
+      "en": "I have kept to that.",
+      "glosses": [
+        {
+          "text": "dabei geblieben",
+          "lemma": "bei etwas bleiben",
+          "pos": "phrase",
+          "meaning": "kept to it, stuck to it"
+        }
+      ]
+    },
+    {
+      "id": "c12.040",
+      "en": "Nevertheless I have had many teachers since then.",
+      "glosses": []
+    },
+    {
+      "id": "c12.041",
+      "en": "A beautiful courtesan was my teacher for a long time, and a rich merchant was my teacher, and some dice players.",
+      "glosses": [
+        {
+          "text": "Würfelspieler",
+          "lemma": "Würfelspieler",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Würfelspieler",
+          "meaning": "dice players, gamblers"
+        }
+      ]
+    },
+    {
+      "id": "c12.042",
+      "en": "Once a wandering disciple of the Buddha was my teacher too; he sat by me when I had fallen asleep in the forest, on his pilgrimage.",
+      "glosses": [
+        {
+          "text": "Jünger Buddhas",
+          "lemma": "Jünger",
+          "pos": "phrase",
+          "meaning": "disciple of the Buddha",
+          "note": "Buddhas is a genitive with no article, like a name. He means Govinda himself."
+        },
+        {
+          "text": "Pilgerschaft",
+          "lemma": "Pilgerschaft",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Pilgerschaften",
+          "meaning": "pilgrimage",
+          "note": "auf der Pilgerschaft does not say whose; it was the monk’s."
+        }
+      ]
+    },
+    {
+      "id": "c12.043",
+      "en": "From him too I have learned, to him too I am grateful, very grateful.",
+      "glosses": []
+    },
+    {
+      "id": "c12.044",
+      "en": "But most of all I have learned here from this river, and from my predecessor, the ferryman Vasudeva.",
+      "glosses": [
+        {
+          "text": "Vorgänger",
+          "lemma": "Vorgänger",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Vorgänger",
+          "meaning": "predecessor"
+        }
+      ]
+    },
+    {
+      "id": "c12.045",
+      "en": "He was a very simple man, Vasudeva, he was no thinker, but he knew what is necessary as well as Gotama did, he was a perfect man, a saint.”",
+      "glosses": [
+        {
+          "text": "Es war",
+          "lemma": "sein",
+          "pos": "phrase",
+          "meaning": "he was",
+          "note": "es as a placeholder subject pointing ahead to Vasudeva."
+        },
+        {
+          "text": "das Notwendige",
+          "lemma": "Notwendige",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "what is necessary",
+          "note": "Adjective used as a noun."
+        },
+        {
+          "text": "Vollkommener",
+          "lemma": "Vollkommene",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Vollkommenen",
+          "meaning": "a perfect one",
+          "note": "Adjective used as a noun, like ein Heiliger (a saint) after it."
+        }
+      ]
+    },
+    {
+      "id": "c12.046",
+      "en": "Govinda said: “Still, O Siddhartha, you are a little fond of mockery, it seems to me.",
+      "glosses": [
+        {
+          "text": "Spott",
+          "lemma": "Spott",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "mockery, teasing"
+        }
+      ]
+    },
+    {
+      "id": "c12.047",
+      "en": "I believe you and know that you have not followed a teacher.",
+      "glosses": [
+        {
+          "text": "gefolgt bist",
+          "lemma": "folgen",
+          "pos": "verb",
+          "meaning": "have followed",
+          "note": "folgen takes the dative and forms its perfect with sein."
+        }
+      ]
+    },
+    {
+      "id": "c12.048",
+      "en": "But have you yourself not found, if not a teaching, then at least certain thoughts, certain insights, which are your own and which help you to live?",
+      "glosses": [
+        {
+          "text": "wenn auch nicht … so doch",
+          "lemma": "wenn auch nicht … so doch",
+          "pos": "phrase",
+          "meaning": "if not … then at least"
+        },
+        {
+          "text": "Erkenntnisse",
+          "lemma": "Erkenntnis",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Erkenntnisse",
+          "meaning": "insights"
+        },
+        {
+          "text": "dein eigen",
+          "lemma": "eigen",
+          "pos": "phrase",
+          "meaning": "your own",
+          "note": "Old-fashioned predicate use: etwas ist mein eigen = it is my own."
+        }
+      ]
+    },
+    {
+      "id": "c12.049",
+      "en": "If you would tell me something of these, you would gladden my heart.”",
+      "glosses": [
+        {
+          "text": "mir das Herz erfreuen",
+          "lemma": "erfreuen",
+          "pos": "phrase",
+          "meaning": "gladden my heart",
+          "note": "mir is a dative of possession: my heart."
+        }
+      ]
+    },
+    {
+      "id": "c12.050",
+      "en": "Siddhartha said: “I have had thoughts, yes, and insights, now and then.",
+      "glosses": [
+        {
+          "text": "je und je",
+          "lemma": "je und je",
+          "pos": "phrase",
+          "meaning": "now and then, from time to time",
+          "note": "Old-fashioned."
+        }
+      ]
+    },
+    {
+      "id": "c12.051",
+      "en": "I have sometimes, for an hour or for a day, felt knowledge within me, just as one feels life in one’s heart.",
+      "glosses": []
+    },
+    {
+      "id": "c12.052",
+      "en": "There were a number of thoughts, but it would be hard for me to communicate them to you.",
+      "glosses": [
+        {
+          "text": "Manche Gedanken waren es",
+          "lemma": "es sein",
+          "pos": "phrase",
+          "meaning": "there were a number of thoughts",
+          "note": "es waren + plural noun: there were."
+        },
+        {
+          "text": "mitzuteilen",
+          "lemma": "mitteilen",
+          "pos": "verb",
+          "meaning": "to communicate, to pass on"
+        }
+      ]
+    },
+    {
+      "id": "c12.053",
+      "en": "Look, my Govinda, this is one of my thoughts that I have found: Wisdom is not communicable.",
+      "glosses": [
+        {
+          "text": "mitteilbar",
+          "lemma": "mitteilbar",
+          "pos": "adj",
+          "meaning": "communicable, able to be passed on",
+          "note": "-bar = -able."
+        }
+      ]
+    },
+    {
+      "id": "c12.054",
+      "en": "Wisdom that a wise man tries to communicate always sounds like foolishness.”",
+      "glosses": [
+        {
+          "text": "Narrheit",
+          "lemma": "Narrheit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Narrheiten",
+          "meaning": "foolishness, folly",
+          "note": "From Narr, fool."
+        }
+      ]
+    },
+    {
+      "id": "c12.055",
+      "en": "“Are you joking?” asked Govinda.",
+      "glosses": [
+        {
+          "text": "Scherzest",
+          "lemma": "scherzen",
+          "pos": "verb",
+          "meaning": "are (you) joking"
+        }
+      ]
+    },
+    {
+      "id": "c12.056",
+      "en": "“I am not joking.",
+      "glosses": []
+    },
+    {
+      "id": "c12.057",
+      "en": "I am saying what I have found.",
+      "glosses": []
+    },
+    {
+      "id": "c12.058",
+      "en": "Knowledge can be communicated, but wisdom cannot.",
+      "glosses": []
+    },
+    {
+      "id": "c12.059",
+      "en": "One can find it, one can live it, one can be carried by it, one can work wonders with it, but one cannot say it or teach it.",
+      "glosses": [
+        {
+          "text": "Wunder tun",
+          "lemma": "Wunder tun",
+          "pos": "phrase",
+          "meaning": "work wonders, do miracles"
+        }
+      ]
+    },
+    {
+      "id": "c12.060",
+      "en": "This was what I sometimes sensed even as a young man, what drove me away from the teachers.",
+      "glosses": [
+        {
+          "text": "ahnte",
+          "lemma": "ahnen",
+          "pos": "verb",
+          "meaning": "sensed, had an inkling of"
+        }
+      ]
+    },
+    {
+      "id": "c12.061",
+      "en": "I have found a thought, Govinda, which you will again take for a joke or for foolishness, but which is my best thought.",
+      "glosses": []
+    },
+    {
+      "id": "c12.062",
+      "en": "It goes: Of every truth, the opposite is just as true!",
+      "glosses": [
+        {
+          "text": "heißt",
+          "lemma": "heißen",
+          "pos": "verb",
+          "meaning": "goes, runs (of a saying)",
+          "note": "Er heißt: the thought (der Gedanke) reads as follows."
+        },
+        {
+          "text": "Gegenteil",
+          "lemma": "Gegenteil",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Gegenteile",
+          "meaning": "opposite"
+        }
+      ]
+    },
+    {
+      "id": "c12.063",
+      "en": "That is to say: a truth can only ever be spoken and wrapped in words if it is one-sided.",
+      "glosses": [
+        {
+          "text": "läßt sich … aussprechen",
+          "lemma": "sich aussprechen lassen",
+          "pos": "phrase",
+          "meaning": "can be spoken",
+          "note": "sich lassen + infinitive = can be done. läßt is the old spelling of lässt."
+        },
+        {
+          "text": "hüllen",
+          "lemma": "hüllen",
+          "pos": "verb",
+          "meaning": "wrap, clothe"
+        },
+        {
+          "text": "einseitig",
+          "lemma": "einseitig",
+          "pos": "adj",
+          "meaning": "one-sided"
+        }
+      ]
+    },
+    {
+      "id": "c12.064",
+      "en": "One-sided is everything that can be thought with thoughts and said with words, everything one-sided, everything half, everything lacks wholeness, roundness, unity.",
+      "glosses": [
+        {
+          "text": "entbehrt",
+          "lemma": "entbehren",
+          "pos": "verb",
+          "meaning": "lacks",
+          "note": "Formal; takes the genitive here: der Ganzheit, des Runden, der Einheit."
+        },
+        {
+          "text": "des Runden",
+          "lemma": "Runde",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "roundness, the rounded whole",
+          "note": "Adjective rund used as a noun, in the genitive."
+        }
+      ]
+    },
+    {
+      "id": "c12.065",
+      "en": "When the exalted Gotama, in his teaching, spoke of the world, he had to divide it into Sansara and Nirvana, into illusion and truth, into suffering and deliverance.",
+      "glosses": [
+        {
+          "text": "Sansara",
+          "lemma": "Sansara",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "the cycle of birth and death, the world of change",
+          "note": "Hesse’s spelling of samsara."
+        },
+        {
+          "text": "Nirvana",
+          "lemma": "Nirwana",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "release from the cycle of rebirth, the end of craving",
+          "note": "Hesse spells it both Nirvana and Nirwana; the English is always Nirvana."
+        },
+        {
+          "text": "Täuschung",
+          "lemma": "Täuschung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Täuschungen",
+          "meaning": "illusion, deception"
+        }
+      ]
+    },
+    {
+      "id": "c12.066",
+      "en": "One cannot do otherwise, there is no other way for one who wants to teach.",
+      "glosses": [
+        {
+          "text": "Man kann nicht anders",
+          "lemma": "nicht anders können",
+          "pos": "phrase",
+          "meaning": "one has no choice, one cannot do otherwise"
+        }
+      ]
+    },
+    {
+      "id": "c12.067",
+      "en": "But the world itself, what exists around us and within us, is never one-sided.",
+      "glosses": [
+        {
+          "text": "das Seiende",
+          "lemma": "Seiende",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "what exists, that which is",
+          "note": "Present participle of sein used as a noun; a philosophical word."
+        },
+        {
+          "text": "um uns her",
+          "lemma": "um … her",
+          "pos": "phrase",
+          "meaning": "around us",
+          "note": "her strengthens um; likewise in uns innen = inside us."
+        }
+      ]
+    },
+    {
+      "id": "c12.068",
+      "en": "Never is a person, or a deed, entirely Sansara or entirely Nirvana, never is a person entirely holy or entirely sinful.",
+      "glosses": []
+    },
+    {
+      "id": "c12.069",
+      "en": "It does seem so, because we are subject to the illusion that time is something real.",
+      "glosses": [
+        {
+          "text": "ja",
+          "lemma": "ja",
+          "pos": "particle",
+          "meaning": "of course, admittedly",
+          "note": "Unstressed ja marks something as obvious or granted."
+        },
+        {
+          "text": "unterworfen",
+          "lemma": "unterwerfen",
+          "pos": "verb",
+          "meaning": "subject (to)",
+          "note": "einer Sache unterworfen sein = be subject to something; takes the dative."
+        },
+        {
+          "text": "sei",
+          "lemma": "sein",
+          "pos": "verb",
+          "meaning": "is",
+          "note": "Subjunctive I: the content of the illusion, not a fact."
+        }
+      ]
+    },
+    {
+      "id": "c12.070",
+      "en": "Time is not real, Govinda, I have experienced this again and again.",
+      "glosses": [
+        {
+          "text": "oft und oft",
+          "lemma": "oft und oft",
+          "pos": "phrase",
+          "meaning": "again and again, over and over"
+        }
+      ]
+    },
+    {
+      "id": "c12.071",
+      "en": "And if time is not real, then the span that seems to lie between world and eternity, between suffering and bliss, between evil and good, is also an illusion.”",
+      "glosses": [
+        {
+          "text": "Spanne",
+          "lemma": "Spanne",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Spannen",
+          "meaning": "span, gap"
+        },
+        {
+          "text": "Seligkeit",
+          "lemma": "Seligkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Seligkeiten",
+          "meaning": "bliss, blessedness"
+        }
+      ]
+    },
+    {
+      "id": "c12.072",
+      "en": "“How is that?” asked Govinda anxiously.",
+      "glosses": []
+    },
+    {
+      "id": "c12.073",
+      "en": "“Listen well, my dear, listen well!",
+      "glosses": []
+    },
+    {
+      "id": "c12.074",
+      "en": "The sinner that I am and that you are, he is a sinner, but one day he will be Brahma again, one day he will reach Nirvana, will be Buddha – and now look: this “one day” is illusion, is only a parable!",
+      "glosses": [
+        {
+          "text": "einst",
+          "lemma": "einst",
+          "pos": "adv",
+          "meaning": "one day (in the future)",
+          "note": "einst can point to the past (once) or the future (one day); here the future."
+        },
+        {
+          "text": "Brahma",
+          "lemma": "Brahma",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "Brahma, the creator god",
+          "note": "Here the divine whole that all beings come from and return to."
+        },
+        {
+          "text": "Gleichnis",
+          "lemma": "Gleichnis",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Gleichnisse",
+          "meaning": "parable, figure, image"
+        }
+      ]
+    },
+    {
+      "id": "c12.075",
+      "en": "The sinner is not traveling along the road to Buddhahood, he is not in the midst of a development, although our thinking does not know how to picture things any other way.",
+      "glosses": [
+        {
+          "text": "Buddhaschaft",
+          "lemma": "Buddhaschaft",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "Buddhahood, being a Buddha"
+        },
+        {
+          "text": "in einer Entwickelung begriffen",
+          "lemma": "in etwas begriffen sein",
+          "pos": "phrase",
+          "meaning": "in the midst of a development",
+          "note": "begriffen sein in = be in the process of. Entwickelung is an older form of Entwicklung."
+        },
+        {
+          "text": "vorzustellen weiß",
+          "lemma": "wissen",
+          "pos": "phrase",
+          "meaning": "knows how to picture",
+          "note": "wissen + zu-infinitive = know how to. sich etwas vorstellen = imagine something."
+        }
+      ]
+    },
+    {
+      "id": "c12.076",
+      "en": "No, in the sinner is, is now and today already, the future Buddha, his future is all already there, you must revere in him, in yourself, in everyone the emerging, the possible, the hidden Buddha.",
+      "glosses": [
+        {
+          "text": "hast … zu verehren",
+          "lemma": "haben zu",
+          "pos": "phrase",
+          "meaning": "must revere",
+          "note": "haben + zu-infinitive = have to, must."
+        },
+        {
+          "text": "werdenden",
+          "lemma": "werdend",
+          "pos": "adj",
+          "meaning": "emerging, coming into being",
+          "note": "Present participle of werden (become)."
+        },
+        {
+          "text": "verborgenen",
+          "lemma": "verborgen",
+          "pos": "adj",
+          "meaning": "hidden"
+        }
+      ]
+    },
+    {
+      "id": "c12.077",
+      "en": "The world, friend Govinda, is not imperfect, or on a slow path toward perfection: no, it is perfect in every moment, all sin already carries grace within it, all small children already have the old man within them, all infants death, all the dying eternal life.",
+      "glosses": [
+        {
+          "text": "Gnade",
+          "lemma": "Gnade",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Gnaden",
+          "meaning": "grace"
+        },
+        {
+          "text": "Greis",
+          "lemma": "Greis",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Greise",
+          "meaning": "old man"
+        },
+        {
+          "text": "Säuglinge",
+          "lemma": "Säugling",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Säuglinge",
+          "meaning": "infants, babies"
+        }
+      ]
+    },
+    {
+      "id": "c12.078",
+      "en": "It is not possible for any person to see in another how far along his way he is; in the robber and dice player Buddha is waiting, in the Brahmin the robber is waiting.",
+      "glosses": [
+        {
+          "text": "Räuber",
+          "lemma": "Räuber",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Räuber",
+          "meaning": "robber"
+        },
+        {
+          "text": "Brahmanen",
+          "lemma": "Brahmane",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Brahmanen",
+          "meaning": "Brahmin",
+          "note": "A member of the priest caste. Dative singular with -n."
+        }
+      ]
+    },
+    {
+      "id": "c12.079",
+      "en": "There is, in deep meditation, the possibility of abolishing time, of seeing all life that has been, that is and that will be as simultaneous, and there everything is good, everything perfect, everything is Brahman.",
+      "glosses": [
+        {
+          "text": "aufzuheben",
+          "lemma": "aufheben",
+          "pos": "verb",
+          "meaning": "to abolish, to cancel out",
+          "note": "aufheben also means pick up or keep; here: do away with."
+        },
+        {
+          "text": "gewesene, seiende und sein werdende",
+          "lemma": "sein",
+          "pos": "phrase",
+          "meaning": "past, present and future",
+          "note": "Participles of sein: that has been, that is, that will be."
+        },
+        {
+          "text": "Brahman",
+          "lemma": "Brahman",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "the world-soul",
+          "note": "The one reality behind everything. Not the same as Brahmane (Brahmin)."
+        }
+      ]
+    },
+    {
+      "id": "c12.080",
+      "en": "That is why what is seems good to me, death seems good to me as well as life, sin as well as holiness, cleverness as well as folly, everything must be so, everything needs only my assent, only my willingness, my loving agreement, then it is good for me, can only further me, can never harm me.",
+      "glosses": [
+        {
+          "text": "Tod wie Leben",
+          "lemma": "wie",
+          "pos": "phrase",
+          "meaning": "death (seems good) as well as life",
+          "note": "X wie Y = X as well as Y. gut from the first clause is understood: death seems good, as life does."
+        },
+        {
+          "text": "bedarf … meiner Zustimmung",
+          "lemma": "bedürfen",
+          "pos": "phrase",
+          "meaning": "needs my assent",
+          "note": "bedürfen is formal for brauchen and takes the genitive."
+        },
+        {
+          "text": "Einverständnisses",
+          "lemma": "Einverständnis",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Einverständnisse",
+          "meaning": "agreement, consent"
+        },
+        {
+          "text": "fördern",
+          "lemma": "fördern",
+          "pos": "verb",
+          "meaning": "further, help along"
+        }
+      ]
+    },
+    {
+      "id": "c12.081",
+      "en": "I have learned, in my body and in my soul, that I very much needed sin, I needed sensual pleasure, the striving for possessions, vanity, and needed the most shameful despair, in order to learn to give up resistance, in order to learn to love the world, in order no longer to compare it with some world wished for by me, imagined by me, a kind of perfection devised by me, but to leave it as it is, and to love it, and to be glad to belong to it. –",
+      "glosses": [
+        {
+          "text": "Leibe",
+          "lemma": "Leib",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Leiber",
+          "meaning": "body",
+          "note": "Literary for Körper; old dative -e."
+        },
+        {
+          "text": "Wollust",
+          "lemma": "Wollust",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Wollüste",
+          "meaning": "sensual pleasure, lust",
+          "note": "Genitive after bedurfte, like the nouns that follow."
+        },
+        {
+          "text": "schmählichsten",
+          "lemma": "schmählich",
+          "pos": "adj",
+          "meaning": "most shameful, most disgraceful"
+        },
+        {
+          "text": "Widerstreben",
+          "lemma": "Widerstreben",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "resistance, reluctance"
+        }
+      ]
+    },
+    {
+      "id": "c12.082",
+      "en": "These, O Govinda, are some of the thoughts that have come into my mind.”",
+      "glosses": [
+        {
+          "text": "in den Sinn gekommen",
+          "lemma": "in den Sinn kommen",
+          "pos": "phrase",
+          "meaning": "come into my mind"
+        }
+      ]
+    },
+    {
+      "id": "c12.083",
+      "en": "Siddhartha bent down, picked up a stone from the ground and weighed it in his hand.",
+      "glosses": [
+        {
+          "text": "bückte sich",
+          "lemma": "sich bücken",
+          "pos": "verb",
+          "meaning": "bent down, stooped"
+        },
+        {
+          "text": "hob … auf",
+          "lemma": "aufheben",
+          "pos": "verb",
+          "meaning": "picked up"
+        },
+        {
+          "text": "wog",
+          "lemma": "wiegen",
+          "pos": "verb",
+          "meaning": "weighed",
+          "note": "Strong past: wiegen, wog, gewogen."
+        }
+      ]
+    },
+    {
+      "id": "c12.084",
+      "en": "“This here,” he said playfully, “is a stone, and after a certain time it will perhaps be earth, and from earth it will become plant, or animal or man.",
+      "glosses": [
+        {
+          "text": "spielend",
+          "lemma": "spielen",
+          "pos": "adv",
+          "meaning": "playfully",
+          "note": "Present participle used as an adverb."
+        }
+      ]
+    },
+    {
+      "id": "c12.085",
+      "en": "Formerly I would have said: This stone is merely a stone, it is worthless, it belongs to the world of Maya; but because in the cycle of transformations it can perhaps also become man and spirit, for that reason I grant worth to it as well.",
+      "glosses": [
+        {
+          "text": "gehört … an",
+          "lemma": "angehören",
+          "pos": "verb",
+          "meaning": "belongs to",
+          "note": "Takes the dative: der Welt angehören."
+        },
+        {
+          "text": "Maja",
+          "lemma": "Maja",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "Maya",
+          "note": "Illusion: the world of appearances that hides the one reality."
+        },
+        {
+          "text": "Verwandlungen",
+          "lemma": "Verwandlung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Verwandlungen",
+          "meaning": "transformations"
+        },
+        {
+          "text": "Geltung",
+          "lemma": "Geltung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "worth, standing",
+          "note": "jemandem Geltung schenken = grant someone recognition or value."
+        }
+      ]
+    },
+    {
+      "id": "c12.086",
+      "en": "That is how I would perhaps have thought before.",
+      "glosses": []
+    },
+    {
+      "id": "c12.087",
+      "en": "But today I think: This stone is stone, it is also animal, it is also God, it is also Buddha, I do not revere and love it because it might one day become this or that, but because it has long been and always is everything – and precisely this, that it is stone, that it appears to me now and today as stone, precisely for that I love it, and see worth and meaning in each of its veins and hollows, in the yellow, in the gray, in the hardness, in the sound it gives off when I tap on it, in the dryness or dampness of its surface.",
+      "glosses": [
+        {
+          "text": "einstmals",
+          "lemma": "einstmals",
+          "pos": "adv",
+          "meaning": "one day, at some time",
+          "note": "Literary form of einst."
+        },
+        {
+          "text": "längst",
+          "lemma": "längst",
+          "pos": "adv",
+          "meaning": "long since, for a long time"
+        },
+        {
+          "text": "Höhlungen",
+          "lemma": "Höhlung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Höhlungen",
+          "meaning": "hollows, cavities"
+        },
+        {
+          "text": "beklopfe",
+          "lemma": "beklopfen",
+          "pos": "verb",
+          "meaning": "tap on, knock on"
+        }
+      ]
+    },
+    {
+      "id": "c12.088",
+      "en": "There are stones that feel like oil or like soap, and others like leaves, others like sand, and each is special and prays the Om in its own way, each is Brahman, but at the same time and just as much it is stone, is oily or juicy, and precisely that pleases me and seems to me wonderful and worthy of worship. –",
+      "glosses": [
+        {
+          "text": "fühlen sich … an",
+          "lemma": "sich anfühlen",
+          "pos": "verb",
+          "meaning": "feel (to the touch)",
+          "note": "die fühlen sich: die is a demonstrative, so the verb comes second, as in a main clause."
+        },
+        {
+          "text": "Om",
+          "lemma": "Om",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "the sacred syllable",
+          "note": "The sacred syllable of Hindu prayer and meditation."
+        },
+        {
+          "text": "ebensosehr",
+          "lemma": "ebenso sehr",
+          "pos": "adv",
+          "meaning": "just as much",
+          "note": "Written as two words today."
+        },
+        {
+          "text": "der Anbetung würdig",
+          "lemma": "würdig",
+          "pos": "phrase",
+          "meaning": "worthy of worship",
+          "note": "würdig takes the genitive and can follow it."
+        }
+      ]
+    },
+    {
+      "id": "c12.089",
+      "en": "But let me say no more about it.",
+      "glosses": [
+        {
+          "text": "laß",
+          "lemma": "lassen",
+          "pos": "verb",
+          "meaning": "let",
+          "note": "Imperative; old spelling of lass."
+        }
+      ]
+    },
+    {
+      "id": "c12.090",
+      "en": "Words do not do the secret meaning any good, everything always becomes a little different at once when one speaks it aloud, a little falsified, a little foolish – yes, and that too is very good and pleases me very much, with that too I am very much in agreement, that what is one man’s treasure and wisdom always sounds like foolishness to another.”",
+      "glosses": [
+        {
+          "text": "tun … gut",
+          "lemma": "jemandem guttun",
+          "pos": "phrase",
+          "meaning": "do good, be good for",
+          "note": "Takes the dative: dem geheimen Sinn."
+        },
+        {
+          "text": "gleich",
+          "lemma": "gleich",
+          "pos": "adv",
+          "meaning": "at once, immediately",
+          "note": "Not ‘same’ here."
+        },
+        {
+          "text": "verfälscht",
+          "lemma": "verfälschen",
+          "pos": "verb",
+          "meaning": "falsified, distorted"
+        },
+        {
+          "text": "einverstanden",
+          "lemma": "einverstanden",
+          "pos": "adj",
+          "meaning": "in agreement",
+          "note": "mit etwas einverstanden sein = agree with something."
+        }
+      ]
+    },
+    {
+      "id": "c12.091",
+      "en": "Govinda listened in silence.",
+      "glosses": [
+        {
+          "text": "lauschte",
+          "lemma": "lauschen",
+          "pos": "verb",
+          "meaning": "listened",
+          "note": "Listening closely and quietly; more intent than hören."
+        }
+      ]
+    },
+    {
+      "id": "c12.092",
+      "en": "“Why did you tell me that about the stone?” he asked hesitantly after a pause.",
+      "glosses": []
+    },
+    {
+      "id": "c12.093",
+      "en": "“It happened without intent.",
+      "glosses": []
+    },
+    {
+      "id": "c12.094",
+      "en": "Or perhaps it was meant in this way: that I simply love the stone, and the river, and all these things that we contemplate and from which we can learn.",
+      "glosses": [
+        {
+          "text": "eben",
+          "lemma": "eben",
+          "pos": "particle",
+          "meaning": "simply, just",
+          "note": "Unstressed eben presents something as plain fact."
+        }
+      ]
+    },
+    {
+      "id": "c12.095",
+      "en": "A stone I can love, Govinda, and also a tree or a piece of bark.",
+      "glosses": [
+        {
+          "text": "Rinde",
+          "lemma": "Rinde",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Rinden",
+          "meaning": "bark (of a tree)"
+        }
+      ]
+    },
+    {
+      "id": "c12.096",
+      "en": "These are things, and things one can love.",
+      "glosses": []
+    },
+    {
+      "id": "c12.097",
+      "en": "But words I cannot love.",
+      "glosses": []
+    },
+    {
+      "id": "c12.098",
+      "en": "That is why teachings are nothing for me, they have no hardness, no softness, no colors, no edges, no smell, no taste, they have nothing but words.",
+      "glosses": [
+        {
+          "text": "Weiche",
+          "lemma": "Weiche",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "softness",
+          "note": "Rare noun from weich; today Weichheit."
+        },
+        {
+          "text": "Kanten",
+          "lemma": "Kante",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Kanten",
+          "meaning": "edges"
+        }
+      ]
+    },
+    {
+      "id": "c12.099",
+      "en": "Perhaps it is this that keeps you from finding peace, perhaps it is the many words.",
+      "glosses": [
+        {
+          "text": "hindert",
+          "lemma": "hindern",
+          "pos": "verb",
+          "meaning": "prevents, keeps (you) from"
+        }
+      ]
+    },
+    {
+      "id": "c12.100",
+      "en": "For deliverance and virtue too, Sansara and Nirvana too, are mere words, Govinda.",
+      "glosses": [
+        {
+          "text": "Tugend",
+          "lemma": "Tugend",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Tugenden",
+          "meaning": "virtue"
+        },
+        {
+          "text": "bloße",
+          "lemma": "bloß",
+          "pos": "adj",
+          "meaning": "mere"
+        }
+      ]
+    },
+    {
+      "id": "c12.101",
+      "en": "There is no thing that would be Nirvana; there is only the word Nirvana.”",
+      "glosses": []
+    },
+    {
+      "id": "c12.102",
+      "en": "Govinda said: “Nirvana is not only a word, friend.",
+      "glosses": []
+    },
+    {
+      "id": "c12.103",
+      "en": "It is a thought.”",
+      "glosses": []
+    },
+    {
+      "id": "c12.104",
+      "en": "Siddhartha went on: “A thought, that may be so.",
+      "glosses": [
+        {
+          "text": "fuhr fort",
+          "lemma": "fortfahren",
+          "pos": "verb",
+          "meaning": "went on, continued"
+        }
+      ]
+    },
+    {
+      "id": "c12.105",
+      "en": "I must confess to you, my dear: I do not distinguish much between thoughts and words.",
+      "glosses": [
+        {
+          "text": "gestehen",
+          "lemma": "gestehen",
+          "pos": "verb",
+          "meaning": "confess, admit"
+        }
+      ]
+    },
+    {
+      "id": "c12.106",
+      "en": "To be frank, I do not think much of thoughts either.",
+      "glosses": [
+        {
+          "text": "halte … von … nicht viel",
+          "lemma": "von etwas viel halten",
+          "pos": "phrase",
+          "meaning": "do not think much of",
+          "note": "von etwas viel halten = think highly of something."
+        }
+      ]
+    },
+    {
+      "id": "c12.107",
+      "en": "I think more of things.",
+      "glosses": []
+    },
+    {
+      "id": "c12.108",
+      "en": "Here on this ferryboat, for instance, a man was my predecessor and teacher, a holy man, he simply believed in the river for many years, in nothing else.",
+      "glosses": [
+        {
+          "text": "der hat",
+          "lemma": "der",
+          "pos": "pron",
+          "meaning": "he has",
+          "note": "der is a demonstrative (he), not a relative pronoun: the verb comes second, as in a main clause."
+        }
+      ]
+    },
+    {
+      "id": "c12.109",
+      "en": "He had noticed that the river’s voice spoke to him, from it he learned, it brought him up and taught him, the river seemed to him a god, for many years he did not know that every wind, every cloud, every bird, every beetle is just as divine and knows just as much and can teach just as much as the revered river.",
+      "glosses": [
+        {
+          "text": "erzog",
+          "lemma": "erziehen",
+          "pos": "verb",
+          "meaning": "brought up, educated"
+        },
+        {
+          "text": "Käfer",
+          "lemma": "Käfer",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Käfer",
+          "meaning": "beetle"
+        },
+        {
+          "text": "ebensoviel",
+          "lemma": "ebenso viel",
+          "pos": "adv",
+          "meaning": "just as much",
+          "note": "Written as two words today."
+        }
+      ]
+    },
+    {
+      "id": "c12.110",
+      "en": "But when this saint went into the forests, he knew everything, knew more than you and I, without teachers, without books, only because he had believed in the river.”",
+      "glosses": [
+        {
+          "text": "in die Wälder ging",
+          "lemma": "in den Wald gehen",
+          "pos": "phrase",
+          "meaning": "went into the forests",
+          "note": "Here: withdrew to die, as old holy men did."
+        }
+      ]
+    },
+    {
+      "id": "c12.111",
+      "en": "Govinda said: “But is what you call ‘things’ actually something real, something substantial?",
+      "glosses": [
+        {
+          "text": "denn",
+          "lemma": "denn",
+          "pos": "particle",
+          "meaning": "actually, then",
+          "note": "In a question, denn adds doubt or challenge; it does not mean ‘because’ here."
+        },
+        {
+          "text": "Wesenhaftes",
+          "lemma": "wesenhaft",
+          "pos": "adj",
+          "meaning": "substantial, having true being",
+          "note": "From Wesen (essence). etwas Wesenhaftes = something substantial."
+        }
+      ]
+    },
+    {
+      "id": "c12.112",
+      "en": "Is that not only the deception of Maya, only image and appearance?",
+      "glosses": [
+        {
+          "text": "Trug",
+          "lemma": "Trug",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "deception, delusion",
+          "note": "Literary; compare betrügen (deceive)."
+        },
+        {
+          "text": "Schein",
+          "lemma": "Schein",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "appearance, semblance",
+          "note": "What only seems to be; also light or glow in other contexts."
+        }
+      ]
+    },
+    {
+      "id": "c12.113",
+      "en": "Your stone, your tree, your river – are they really realities?”",
+      "glosses": []
+    },
+    {
+      "id": "c12.114",
+      "en": "“This too,” said Siddhartha, “does not trouble me much.",
+      "glosses": [
+        {
+          "text": "bekümmert",
+          "lemma": "bekümmern",
+          "pos": "verb",
+          "meaning": "troubles, worries"
+        }
+      ]
+    },
+    {
+      "id": "c12.115",
+      "en": "Whether things are appearance or not, I too am then appearance, after all, and so they are always of my kind.",
+      "glosses": [
+        {
+          "text": "Mögen … sein oder nicht",
+          "lemma": "mögen",
+          "pos": "phrase",
+          "meaning": "whether (they) are … or not",
+          "note": "mögen with the verb first gives a concession: let them be … or not."
+        },
+        {
+          "text": "alsdann",
+          "lemma": "alsdann",
+          "pos": "adv",
+          "meaning": "then, in that case",
+          "note": "Old-fashioned."
+        },
+        {
+          "text": "meinesgleichen",
+          "lemma": "meinesgleichen",
+          "pos": "pron",
+          "meaning": "my kind, like me",
+          "note": "Does not decline."
+        }
+      ]
+    },
+    {
+      "id": "c12.116",
+      "en": "That is what makes them so dear to me and worthy of reverence: they are of my kind.",
+      "glosses": [
+        {
+          "text": "verehrenswert",
+          "lemma": "verehrenswert",
+          "pos": "adj",
+          "meaning": "worthy of reverence",
+          "note": "-wert = worthy of: verehren (revere) + wert."
+        }
+      ]
+    },
+    {
+      "id": "c12.117",
+      "en": "That is why I can love them.",
+      "glosses": []
+    },
+    {
+      "id": "c12.118",
+      "en": "And this now is a teaching that you will laugh at: love, O Govinda, seems to me to be the most important thing of all.",
+      "glosses": [
+        {
+          "text": "Hauptsache",
+          "lemma": "Hauptsache",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Hauptsachen",
+          "meaning": "main thing, what matters most"
+        }
+      ]
+    },
+    {
+      "id": "c12.119",
+      "en": "To see through the world, to explain it, to despise it, may be the business of great thinkers.",
+      "glosses": [
+        {
+          "text": "durchschauen",
+          "lemma": "durchschauen",
+          "pos": "verb",
+          "meaning": "see through",
+          "note": "Inseparable: er durchschaut die Welt."
+        },
+        {
+          "text": "großer Denker Sache",
+          "lemma": "Sache",
+          "pos": "phrase",
+          "meaning": "the business of great thinkers",
+          "note": "Genitive plural placed before its noun: großer Denker Sache = die Sache großer Denker."
+        }
+      ]
+    },
+    {
+      "id": "c12.120",
+      "en": "But the only thing that matters to me is to be able to love the world, not to despise it, not to hate it and myself, to be able to regard it and myself and all beings with love and admiration and reverence.”",
+      "glosses": [
+        {
+          "text": "liegt einzig daran",
+          "lemma": "jemandem an etwas liegen",
+          "pos": "phrase",
+          "meaning": "the only thing that matters (to me)",
+          "note": "Mir liegt an etwas = something matters to me; daran points ahead to the zu-infinitives."
+        },
+        {
+          "text": "Wesen",
+          "lemma": "Wesen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Wesen",
+          "meaning": "beings, creatures"
+        }
+      ]
+    },
+    {
+      "id": "c12.121",
+      "en": "“This I understand,” said Govinda.",
+      "glosses": []
+    },
+    {
+      "id": "c12.122",
+      "en": "“But it is precisely this that he, the Exalted One, recognized as deception.",
+      "glosses": [
+        {
+          "text": "Erhabene",
+          "lemma": "Erhabene",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Erhabenen",
+          "meaning": "the Exalted One",
+          "note": "Adjective used as a noun; a title of the Buddha."
+        }
+      ]
+    },
+    {
+      "id": "c12.123",
+      "en": "He commands goodwill, forbearance, compassion, tolerance, but not love; he forbade us to bind our hearts in love to earthly things.”",
+      "glosses": [
+        {
+          "text": "gebietet",
+          "lemma": "gebieten",
+          "pos": "verb",
+          "meaning": "commands, enjoins",
+          "note": "Formal; compare verbieten (forbid) later in the sentence."
+        },
+        {
+          "text": "Schonung",
+          "lemma": "Schonung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "forbearance, sparing others",
+          "note": "From schonen, to spare or treat gently."
+        },
+        {
+          "text": "Duldung",
+          "lemma": "Duldung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "tolerance, patient endurance"
+        },
+        {
+          "text": "Irdisches",
+          "lemma": "Irdische",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "earthly things",
+          "note": "Adjective irdisch (earthly) used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c12.124",
+      "en": "“I know it,” said Siddhartha; his smile shone golden.",
+      "glosses": [
+        {
+          "text": "strahlte",
+          "lemma": "strahlen",
+          "pos": "verb",
+          "meaning": "shone, beamed"
+        }
+      ]
+    },
+    {
+      "id": "c12.125",
+      "en": "“I know it, Govinda.",
+      "glosses": []
+    },
+    {
+      "id": "c12.126",
+      "en": "And look, here we are right in the middle of the thicket of opinions, in the quarrel over words.",
+      "glosses": [
+        {
+          "text": "mitten … drin",
+          "lemma": "mitten drin",
+          "pos": "phrase",
+          "meaning": "right in the middle of",
+          "note": "drin (= darin) after the noun strengthens mitten."
+        },
+        {
+          "text": "Dickicht",
+          "lemma": "Dickicht",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Dickichte",
+          "meaning": "thicket"
+        }
+      ]
+    },
+    {
+      "id": "c12.127",
+      "en": "For I cannot deny that my words about love stand in contradiction, in apparent contradiction, to Gotama’s words.",
+      "glosses": [
+        {
+          "text": "leugnen",
+          "lemma": "leugnen",
+          "pos": "verb",
+          "meaning": "deny"
+        },
+        {
+          "text": "Widerspruch",
+          "lemma": "Widerspruch",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Widersprüche",
+          "meaning": "contradiction"
+        },
+        {
+          "text": "scheinbaren",
+          "lemma": "scheinbar",
+          "pos": "adj",
+          "meaning": "apparent (but not real)",
+          "note": "scheinbar = only seeming; anscheinend = apparently, probably true."
+        }
+      ]
+    },
+    {
+      "id": "c12.128",
+      "en": "That is exactly why I distrust words so much, for I know this contradiction is illusion.",
+      "glosses": [
+        {
+          "text": "Eben darum",
+          "lemma": "eben darum",
+          "pos": "phrase",
+          "meaning": "precisely for this reason"
+        }
+      ]
+    },
+    {
+      "id": "c12.129",
+      "en": "I know that I am at one with Gotama.",
+      "glosses": [
+        {
+          "text": "einig",
+          "lemma": "einig",
+          "pos": "adj",
+          "meaning": "at one, in agreement"
+        }
+      ]
+    },
+    {
+      "id": "c12.130",
+      "en": "How indeed could He not know love, He who has recognized all human existence in its transience, in its nothingness, and yet loved people so much that he spent a long, laborious life solely on helping them, on teaching them!",
+      "glosses": [
+        {
+          "text": "Er",
+          "lemma": "er",
+          "pos": "pron",
+          "meaning": "He (the Buddha)",
+          "note": "Capitalized out of reverence; the later er is lower case again."
+        },
+        {
+          "text": "Menschensein",
+          "lemma": "Menschensein",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "human existence, being human"
+        },
+        {
+          "text": "Vergänglichkeit",
+          "lemma": "Vergänglichkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "transience",
+          "note": "From vergehen, to pass away."
+        },
+        {
+          "text": "verwendet",
+          "lemma": "verwenden",
+          "pos": "verb",
+          "meaning": "spent, devoted",
+          "note": "etwas auf etwas verwenden = spend something on something; darauf points ahead."
+        }
+      ]
+    },
+    {
+      "id": "c12.131",
+      "en": "With him too, with your great teacher too, the thing is dearer to me than the words, his doing and living more important than his speaking, the gesture of his hand more important than his opinions.",
+      "glosses": [
+        {
+          "text": "ist mir … lieber",
+          "lemma": "lieber sein",
+          "pos": "phrase",
+          "meaning": "is dearer to me, I prefer",
+          "note": "mir ist X lieber als Y = I prefer X to Y."
+        },
+        {
+          "text": "Gebärde",
+          "lemma": "Gebärde",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Gebärden",
+          "meaning": "gesture"
+        }
+      ]
+    },
+    {
+      "id": "c12.132",
+      "en": "Not in speaking, not in thinking do I see his greatness, only in doing, in living.”",
+      "glosses": []
+    },
+    {
+      "id": "c12.133",
+      "en": "For a long time the two old men were silent.",
+      "glosses": [
+        {
+          "text": "schwiegen",
+          "lemma": "schweigen",
+          "pos": "verb",
+          "meaning": "were silent",
+          "note": "Strong verb: schweigen, schwieg, geschwiegen."
+        }
+      ]
+    },
+    {
+      "id": "c12.134",
+      "en": "Then Govinda said, bowing in farewell: “I thank you, Siddhartha, for having told me something of your thoughts.",
+      "glosses": [
+        {
+          "text": "indem",
+          "lemma": "indem",
+          "pos": "conj",
+          "meaning": "as, while (doing)",
+          "note": "Often best rendered with an -ing form."
+        },
+        {
+          "text": "verneigte",
+          "lemma": "sich verneigen",
+          "pos": "verb",
+          "meaning": "bowed"
+        }
+      ]
+    },
+    {
+      "id": "c12.135",
+      "en": "They are, in part, strange thoughts, not all of them became clear to me at once.",
+      "glosses": []
+    },
+    {
+      "id": "c12.136",
+      "en": "Be that as it may, I thank you, and I wish you peaceful days.”",
+      "glosses": [
+        {
+          "text": "Dies möge sein, wie es wolle",
+          "lemma": "es sei, wie es wolle",
+          "pos": "phrase",
+          "meaning": "be that as it may",
+          "note": "Both verbs are Subjunctive I, expressing a wish or concession."
+        }
+      ]
+    },
+    {
+      "id": "c12.137",
+      "en": "(But secretly, to himself, he thought: This Siddhartha is a peculiar man, he utters peculiar thoughts, his teaching sounds foolish.",
+      "glosses": [
+        {
+          "text": "Heimlich bei sich",
+          "lemma": "bei sich",
+          "pos": "phrase",
+          "meaning": "secretly, to himself"
+        },
+        {
+          "text": "wunderlicher",
+          "lemma": "wunderlich",
+          "pos": "adj",
+          "meaning": "peculiar, odd",
+          "note": "Not wunderbar (wonderful)."
+        },
+        {
+          "text": "spricht … aus",
+          "lemma": "aussprechen",
+          "pos": "verb",
+          "meaning": "utters, expresses"
+        }
+      ]
+    },
+    {
+      "id": "c12.138",
+      "en": "The Exalted One’s pure teaching sounds different, clearer, purer, more comprehensible, nothing strange, foolish or ridiculous is contained in it.",
+      "glosses": [
+        {
+          "text": "nichts Seltsames, Närrisches oder Lächerliches",
+          "lemma": "nichts",
+          "pos": "phrase",
+          "meaning": "nothing strange, foolish or ridiculous",
+          "note": "After nichts, an adjective becomes a capitalized neuter noun: nichts Neues."
+        }
+      ]
+    },
+    {
+      "id": "c12.139",
+      "en": "But Siddhartha’s hands and feet, his eyes, his brow, his breathing, his smile, his greeting, his walk seem to me different from his thoughts.",
+      "glosses": [
+        {
+          "text": "Stirn",
+          "lemma": "Stirn",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Stirnen",
+          "meaning": "brow, forehead"
+        },
+        {
+          "text": "Gang",
+          "lemma": "Gang",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Gänge",
+          "meaning": "walk, gait"
+        }
+      ]
+    },
+    {
+      "id": "c12.140",
+      "en": "Never again, since our exalted Gotama entered into Nirvana, never again have I met a person of whom I felt: This is a saint!",
+      "glosses": [
+        {
+          "text": "einging",
+          "lemma": "eingehen",
+          "pos": "verb",
+          "meaning": "entered",
+          "note": "in Nirvana eingehen: of the Buddha’s death, his final passing."
+        },
+        {
+          "text": "angetroffen",
+          "lemma": "antreffen",
+          "pos": "verb",
+          "meaning": "met, come across"
+        }
+      ]
+    },
+    {
+      "id": "c12.141",
+      "en": "Him alone, this Siddhartha, have I found to be so.",
+      "glosses": []
+    },
+    {
+      "id": "c12.142",
+      "en": "His teaching may be strange, his words may sound foolish, his gaze and his hand, his skin and his hair, everything about him radiates a purity, radiates a calm, radiates a serenity and gentleness and holiness that I have seen in no other person since the final death of our exalted teacher.)",
+      "glosses": [
+        {
+          "text": "strahlt … aus",
+          "lemma": "ausstrahlen",
+          "pos": "verb",
+          "meaning": "radiates",
+          "note": "strahlt is repeated three times; the prefix aus comes only once, at the very end."
+        },
+        {
+          "text": "Heiterkeit",
+          "lemma": "Heiterkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "serenity, cheerfulness"
+        },
+        {
+          "text": "letzten Tode",
+          "lemma": "Tod",
+          "pos": "phrase",
+          "meaning": "final death",
+          "note": "The Buddha’s death, after which there is no rebirth. Tode is the old dative."
+        }
+      ]
+    },
+    {
+      "id": "c12.143",
+      "en": "As Govinda thought this, and there was a conflict in his heart, he bent once more toward Siddhartha, drawn by love.",
+      "glosses": [
+        {
+          "text": "also",
+          "lemma": "also",
+          "pos": "adv",
+          "meaning": "thus, in this way",
+          "note": "Older sense of also; today usually so."
+        },
+        {
+          "text": "Widerstreit",
+          "lemma": "Widerstreit",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Widerstreite",
+          "meaning": "conflict, inner struggle"
+        },
+        {
+          "text": "neigte er sich",
+          "lemma": "sich neigen",
+          "pos": "verb",
+          "meaning": "he bent, leaned",
+          "note": "sich neigen = bend or incline; sich verneigen = bow."
+        }
+      ]
+    },
+    {
+      "id": "c12.144",
+      "en": "Deeply he bowed before the man sitting there calmly.",
+      "glosses": [
+        {
+          "text": "dem ruhig Sitzenden",
+          "lemma": "Sitzender",
+          "pos": "phrase",
+          "meaning": "the man sitting calmly",
+          "note": "Present participle of sitzen used as a noun, with an adverb in front."
+        }
+      ]
+    },
+    {
+      "id": "c12.145",
+      "en": "“Siddhartha,” he said, “we have become old men.",
+      "glosses": []
+    },
+    {
+      "id": "c12.146",
+      "en": "It is unlikely that either of us will see the other again in this form.",
+      "glosses": [
+        {
+          "text": "Schwerlich",
+          "lemma": "schwerlich",
+          "pos": "adv",
+          "meaning": "hardly, scarcely (likely)"
+        },
+        {
+          "text": "Gestalt",
+          "lemma": "Gestalt",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Gestalten",
+          "meaning": "form, shape",
+          "note": "Here: this bodily form, this life."
+        }
+      ]
+    },
+    {
+      "id": "c12.147",
+      "en": "I see, beloved, that you have found peace.",
+      "glosses": [
+        {
+          "text": "Geliebter",
+          "lemma": "Geliebte",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Geliebten",
+          "meaning": "beloved (address)",
+          "note": "Participle of lieben used as a noun."
+        }
+      ]
+    },
+    {
+      "id": "c12.148",
+      "en": "I confess that I have not found it.",
+      "glosses": [
+        {
+          "text": "bekenne",
+          "lemma": "bekennen",
+          "pos": "verb",
+          "meaning": "confess, admit",
+          "note": "ihn refers back to den Frieden (peace)."
+        }
+      ]
+    },
+    {
+      "id": "c12.149",
+      "en": "Tell me, Revered One, one more word, give me something to take with me that I can grasp, that I can understand!",
+      "glosses": [
+        {
+          "text": "gib … mit",
+          "lemma": "mitgeben",
+          "pos": "verb",
+          "meaning": "give (someone something) to take along"
+        },
+        {
+          "text": "fassen",
+          "lemma": "fassen",
+          "pos": "verb",
+          "meaning": "grasp, take hold of"
+        }
+      ]
+    },
+    {
+      "id": "c12.150",
+      "en": "Give me something to take with me on my way.",
+      "glosses": []
+    },
+    {
+      "id": "c12.151",
+      "en": "It is often arduous, my way, often dark, Siddhartha.”",
+      "glosses": [
+        {
+          "text": "beschwerlich",
+          "lemma": "beschwerlich",
+          "pos": "adj",
+          "meaning": "arduous, hard going"
+        },
+        {
+          "text": "finster",
+          "lemma": "finster",
+          "pos": "adj",
+          "meaning": "dark, gloomy"
+        }
+      ]
+    },
+    {
+      "id": "c12.152",
+      "en": "Siddhartha was silent and looked at him with the same quiet smile as always.",
+      "glosses": [
+        {
+          "text": "blickte … an",
+          "lemma": "anblicken",
+          "pos": "verb",
+          "meaning": "looked at"
+        }
+      ]
+    },
+    {
+      "id": "c12.153",
+      "en": "Govinda gazed fixedly into his face, with fear, with longing; suffering and eternal seeking were written in his gaze, eternal not-finding.",
+      "glosses": [
+        {
+          "text": "Starr",
+          "lemma": "starr",
+          "pos": "adv",
+          "meaning": "fixedly, rigidly"
+        },
+        {
+          "text": "Sehnsucht",
+          "lemma": "Sehnsucht",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Sehnsüchte",
+          "meaning": "longing, yearning"
+        },
+        {
+          "text": "Nichtfinden",
+          "lemma": "Nichtfinden",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "not-finding",
+          "note": "Hesse’s coinage from nicht + finden, the opposite of Suchen. Leid und ewiges Suchen is the subject of stand."
+        }
+      ]
+    },
+    {
+      "id": "c12.154",
+      "en": "Siddhartha saw it, and smiled.",
+      "glosses": []
+    },
+    {
+      "id": "c12.155",
+      "en": "“Bend down to me!” he whispered softly into Govinda’s ear.",
+      "glosses": []
+    },
+    {
+      "id": "c12.156",
+      "en": "“Bend down here to me!",
+      "glosses": [
+        {
+          "text": "her",
+          "lemma": "her",
+          "pos": "adv",
+          "meaning": "here, toward me",
+          "note": "her marks movement toward the speaker; hin marks movement away."
+        }
+      ]
+    },
+    {
+      "id": "c12.157",
+      "en": "Like that, closer still!",
+      "glosses": []
+    },
+    {
+      "id": "c12.158",
+      "en": "Very close!",
+      "glosses": []
+    },
+    {
+      "id": "c12.159",
+      "en": "Kiss me on the brow, Govinda!”",
+      "glosses": []
+    },
+    {
+      "id": "c12.160",
+      "en": "But while Govinda, astonished, and yet drawn by great love and presentiment, obeyed his words, bent close to him and touched his brow with his lips, something wonderful happened to him.",
+      "glosses": [
+        {
+          "text": "verwundert",
+          "lemma": "verwundert",
+          "pos": "adj",
+          "meaning": "astonished, puzzled"
+        },
+        {
+          "text": "Ahnung",
+          "lemma": "Ahnung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Ahnungen",
+          "meaning": "presentiment, intuition"
+        },
+        {
+          "text": "gehorchte",
+          "lemma": "gehorchen",
+          "pos": "verb",
+          "meaning": "obeyed",
+          "note": "Takes the dative: seinen Worten gehorchen."
+        }
+      ]
+    },
+    {
+      "id": "c12.161",
+      "en": "While his thoughts still lingered on Siddhartha’s peculiar words, while he still strove, in vain and with reluctance, to think time away, to imagine Nirvana and Sansara as one, while even a certain contempt for his friend’s words was struggling within him against an immense love and reverence, this happened to him:",
+      "glosses": [
+        {
+          "text": "verweilten",
+          "lemma": "verweilen",
+          "pos": "verb",
+          "meaning": "lingered, dwelt"
+        },
+        {
+          "text": "hinwegzudenken",
+          "lemma": "hinwegdenken",
+          "pos": "verb",
+          "meaning": "to think away, to imagine (it) gone",
+          "note": "sich etwas hinwegdenken = imagine something not being there."
+        },
+        {
+          "text": "ungeheuren",
+          "lemma": "ungeheuer",
+          "pos": "adj",
+          "meaning": "immense, enormous"
+        },
+        {
+          "text": "stritt",
+          "lemma": "streiten",
+          "pos": "verb",
+          "meaning": "struggled, fought",
+          "note": "Strong verb: streiten, stritt, gestritten. mit etwas streiten = fight against it."
+        }
+      ]
+    },
+    {
+      "id": "c12.162",
+      "en": "He no longer saw the face of his friend Siddhartha, instead he saw other faces, many, a long row, a streaming river of faces, of hundreds, of thousands, which all came and passed away, and yet all seemed to be there at the same time, which all constantly changed and renewed themselves, and which yet were all Siddhartha.",
+      "glosses": [
+        {
+          "text": "seines Freundes Siddhartha Gesicht",
+          "lemma": "Gesicht",
+          "pos": "phrase",
+          "meaning": "the face of his friend Siddhartha",
+          "note": "Genitive placed before its noun, a literary order."
+        },
+        {
+          "text": "statt dessen",
+          "lemma": "stattdessen",
+          "pos": "adv",
+          "meaning": "instead",
+          "note": "Written as one word today."
+        },
+        {
+          "text": "vergingen",
+          "lemma": "vergehen",
+          "pos": "verb",
+          "meaning": "passed away, faded"
+        },
+        {
+          "text": "dazusein",
+          "lemma": "da sein",
+          "pos": "verb",
+          "meaning": "to be there, to be present",
+          "note": "Old spelling as one word; today da zu sein."
+        }
+      ]
+    },
+    {
+      "id": "c12.163",
+      "en": "He saw the face of a fish, a carp, with its mouth opened in infinite pain, a dying fish, with glazing eyes – he saw the face of a newborn child, red and full of wrinkles, screwed up for crying – he saw the face of a murderer, saw him plunge a knife into a person’s body – he saw, in the same second, this criminal kneeling in chains and his head being cut off by the executioner with one stroke of the sword – he saw the bodies of men and women naked in the positions and struggles of frenzied love – he saw corpses stretched out, still, cold, empty – he saw animal heads, of boars, of crocodiles, of elephants, of bulls, of birds – he saw gods, saw Krishna, saw Agni – he saw all these figures and faces in a thousand relationships to one another, each helping the other, loving it, hating it, destroying it, giving birth to it anew, each was a will to die, a passionately painful confession of transience, and yet none died, each was only transformed, was always born anew, always received a new face, without any time having lain between one face and the other – and all these figures and faces rested, flowed, generated themselves, swam along and streamed into one another, and over them all there was constantly drawn something thin, insubstantial, yet existing, like thin glass or ice, like a transparent skin, a shell or form or mask of water, and this mask smiled, and this mask was Siddhartha’s smiling face, which he, Govinda, at this very same moment touched with his lips.",
+      "glosses": [
+        {
+          "text": "brechenden Augen",
+          "lemma": "brechen",
+          "pos": "phrase",
+          "meaning": "glazing eyes, eyes going dim in death",
+          "note": "Die Augen brechen: said of eyes losing their light as someone dies."
+        },
+        {
+          "text": "Krischna",
+          "lemma": "Krischna",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "-",
+          "meaning": "Krishna",
+          "note": "A major Hindu god, a form of Vishnu. Agni, named next, is the Vedic god of fire."
+        },
+        {
+          "text": "Sterbenwollen",
+          "lemma": "Sterbenwollen",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "-",
+          "meaning": "a will to die",
+          "note": "Two infinitives, sterben + wollen, joined into one noun."
+        },
+        {
+          "text": "Wesenloses",
+          "lemma": "wesenlos",
+          "pos": "adj",
+          "meaning": "insubstantial, without essence",
+          "note": "After etwas, adjectives are capitalized: etwas Dünnes, Wesenloses."
+        }
+      ]
+    },
+    {
+      "id": "c12.164",
+      "en": "And, so Govinda saw, this smile of the mask, this smile of unity above the streaming forms, this smile of simultaneity above the thousand births and deaths, this smile of Siddhartha’s was exactly the same, was exactly the same quiet, delicate, impenetrable, perhaps kind, perhaps mocking, wise, thousandfold smile of Gotama, the Buddha, as he himself had seen it a hundred times with reverence.",
+      "glosses": [
+        {
+          "text": "Gestaltungen",
+          "lemma": "Gestaltung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Gestaltungen",
+          "meaning": "forms, shapes taken on"
+        },
+        {
+          "text": "Gleichzeitigkeit",
+          "lemma": "Gleichzeitigkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "simultaneity"
+        },
+        {
+          "text": "Toten",
+          "lemma": "Tote",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Toten",
+          "meaning": "deaths (literally: the dead)",
+          "note": "die Toten normally means dead people; paired with Geburten it reads as deaths (standard plural Tode)."
+        },
+        {
+          "text": "undurchdringliche",
+          "lemma": "undurchdringlich",
+          "pos": "adj",
+          "meaning": "impenetrable, inscrutable"
+        }
+      ]
+    },
+    {
+      "id": "c12.165",
+      "en": "That, Govinda knew, was how the Perfected Ones smiled.",
+      "glosses": [
+        {
+          "text": "Vollendeten",
+          "lemma": "Vollendete",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Vollendeten",
+          "meaning": "the Perfected Ones",
+          "note": "Adjective used as a noun: those who have reached enlightenment."
+        }
+      ]
+    },
+    {
+      "id": "c12.166",
+      "en": "No longer knowing whether there was time, whether this vision had lasted a second or a hundred years, no longer knowing whether there was a Siddhartha, whether there was a Gotama, whether there was an I and a You, wounded in his innermost being as if by a divine arrow whose wound tastes sweet, enchanted and dissolved in his innermost being, Govinda stood a little while longer, bent over Siddhartha’s still face, which he had just kissed, which had just been the scene of all forms, all becoming, all being.",
+      "glosses": [
+        {
+          "text": "Schauung",
+          "lemma": "Schauung",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "Schauungen",
+          "meaning": "vision",
+          "note": "Rare, mystical word from schauen; usual words are Vision or Schau."
+        },
+        {
+          "text": "gewährt habe",
+          "lemma": "währen",
+          "pos": "verb",
+          "meaning": "had lasted",
+          "note": "From währen (last), not gewähren (grant). Subjunctive I in an indirect question."
+        },
+        {
+          "text": "im Innersten",
+          "lemma": "das Innerste",
+          "pos": "phrase",
+          "meaning": "in his innermost being"
+        },
+        {
+          "text": "Schauplatz",
+          "lemma": "Schauplatz",
+          "pos": "noun",
+          "gender": "m",
+          "plural": "Schauplätze",
+          "meaning": "scene, stage (of events)"
+        }
+      ]
+    },
+    {
+      "id": "c12.167",
+      "en": "The countenance was unchanged, after the depth of the thousandfold had closed again beneath its surface, he smiled quietly, smiled softly and gently, perhaps very kindly, perhaps very mockingly, exactly as he had smiled, the Exalted One.",
+      "glosses": [
+        {
+          "text": "Antlitz",
+          "lemma": "Antlitz",
+          "pos": "noun",
+          "gender": "n",
+          "plural": "Antlitze",
+          "meaning": "face, countenance",
+          "note": "Literary and solemn for Gesicht."
+        },
+        {
+          "text": "Tausendfältigkeit",
+          "lemma": "Tausendfältigkeit",
+          "pos": "noun",
+          "gender": "f",
+          "plural": "-",
+          "meaning": "thousandfold multiplicity",
+          "note": "Hesse’s noun from tausendfältig (thousandfold)."
+        }
+      ]
+    },
+    {
+      "id": "c12.168",
+      "en": "Deeply Govinda bowed, tears of which he knew nothing ran down his old face, like a fire the feeling of the most heartfelt love, of the humblest veneration burned in his heart.",
+      "glosses": [
+        {
+          "text": "innigsten",
+          "lemma": "innig",
+          "pos": "adj",
+          "meaning": "most heartfelt, deepest"
+        },
+        {
+          "text": "demütigsten",
+          "lemma": "demütig",
+          "pos": "adj",
+          "meaning": "humblest"
+        }
+      ]
+    },
+    {
+      "id": "c12.169",
+      "en": "Deeply he bowed, down to the ground, before the man sitting there motionless, whose smile reminded him of everything he had ever loved in his life, of everything that had ever in his life been precious and holy to him.",
+      "glosses": [
+        {
+          "text": "regungslos",
+          "lemma": "regungslos",
+          "pos": "adv",
+          "meaning": "motionless"
+        },
+        {
+          "text": "an … erinnerte",
+          "lemma": "erinnern an",
+          "pos": "verb",
+          "meaning": "reminded (him) of",
+          "note": "jemanden an etwas erinnern = remind someone of something."
+        },
+        {
+          "text": "wert",
+          "lemma": "wert",
+          "pos": "adj",
+          "meaning": "dear, precious",
+          "note": "jemandem wert sein = be dear to someone."
+        }
+      ]
+    }
+  ]
+}
