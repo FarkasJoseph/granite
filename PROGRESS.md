@@ -41,10 +41,13 @@ Screenshots of every size and theme: open `qa/contact-sheet.html` on the laptop.
       Comedy, Karamazov, Monte Cristo and the rest), converted by `tools/import_epub.py`. Same reader, contents
       and saved place, no translation or word notes. Footnote numbers open the note in a popover.
 - [x] Renamed to Granite (site title, Home Screen name, repo).
-- [x] Read aloud with a recorded voice, Letter I only. Qwen3-TTS (an open speech model) ran on this laptop's GPU,
-      and every clip was transcribed back with Whisper and compared with the text. One take had added a word to
-      "ob Sie schaffen müssen" and was redone. The other letters still use your phone's built-in voice.
-- [ ] Record the other letters: about 6 hours on this laptop (`tools/tts_render.py`, see README).
+- [x] Read aloud with a recorded voice for all of Rilke: the introduction and the ten letters, 70 minutes.
+      Qwen3-TTS (an open speech model) recorded it on this laptop's GPU in 684 clips, and Whisper (speech to
+      text) transcribed every clip back to compare with the text. 23 clips were recorded again, most because
+      Whisper heard an added, dropped or changed word. Three needed a reading hint instead: "was Not tut" and
+      "Altahn" so the voice says the right word, and a cut inside "Welt zu werden, Welt zu werden" because the
+      voice kept dropping the repeat. Not verified: old short forms like "hab", "unserm" and "aufstehn" may be
+      read as the full modern forms, since Whisper writes both the same way. Siddhartha uses your phone's voice.
 - [x] Siddhartha (Hesse, 1922). The German is Project Gutenberg's text, compared word by word with a scan of the
       1922 Fischer edition: 32 transcription errors put back to the print and 7 printing errors corrected
       (`sources/fischer-1922/README.md`). 1,848 sentences and 2,679 word notes, translated from the German and then

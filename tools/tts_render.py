@@ -29,7 +29,7 @@ SR = 24000
 MAX_CHARS = 180
 ONLY = set(filter(None, os.environ.get('SECTIONS', '').split(',')))
 
-# How numbers, dates and abbreviations should be read out.
+# How numbers, dates, abbreviations and a few words the voice gets wrong should be read out.
 SPOKEN = {
     'intro.001': ('1902', 'neunzehnhundertzwei'),
     'intro.017': ('1908', 'neunzehnhundertacht'),
@@ -48,10 +48,14 @@ SPOKEN = {
     'l7.001': ('am 14. Mai 1904', 'am vierzehnten Mai neunzehnhundertvier'),
     'l7.028': ('d. h.', 'das heißt'),
     'l7.029': ('d. h.', 'das heißt'),
+    # the model drops a phrase said twice in a row, so cut the clip between the two
+    'l7.020': ('Welt zu werden, Welt zu werden für sich', 'Welt zu werden; Welt zu werden für sich'),
     'l8.001': ('am 12. August 1904', 'am zwölften August neunzehnhundertvier'),
     'l9.001': ('am 4. November 1904', 'am vierten November neunzehnhundertvier'),
     'l10.001': ('1908', 'neunzehnhundertacht'),
     'l10.013': ('R. M. Rilke', 'Er Em Rilke'),
+    'l10.008': ('was not tut', 'was Not tut'),  # lower case, the voice reads it as English "not"
+    'l5.011': ('alten Altan', 'alten Altahn'),  # otherwise it says Altar
 }
 
 

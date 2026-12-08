@@ -1,7 +1,7 @@
 // Precaches the app shell, fonts and the German books so the reader works offline. English books, covers and
 // recordings are saved the first time they're opened, in a cache that survives deploys.
 // tools/stamp_sw.py rewrites VERSION and ASSETS before each deploy.
-const VERSION = 'd4b0e2e572';
+const VERSION = '474955eee0';
 const ASSETS = [
   './',
   'css/app.css',

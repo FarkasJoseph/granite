@@ -39,8 +39,10 @@ Then open http://localhost:8642. The service worker only registers on localhost 
   their endnotes.
 - `tools/tts_render.py`: records the German with Qwen3-TTS (an open voice model, Apache-2.0) for Read aloud.
   It needs a separate Python 3.12 env with CUDA PyTorch, `qwen-tts` and `faster-whisper`, and a GPU. Whisper
-  transcribes every clip back and any clip that doesn't match the text is recorded again. So far only Letter I
-  is recorded. For more: `SECTIONS=l2,l3 python tools/tts_render.py render 2`, then `check` and `assemble` the
-  same way, then `python tools/build_book.py`. Read the clips Whisper scores above zero: one added word only
-  costs a few percent, under the automatic limit.
+  transcribes every clip back and any clip that doesn't match the text is recorded again. All of Rilke is
+  recorded. To redo part of it: delete those clips, `SECTIONS=l2,l3 python tools/tts_render.py render 2`, then
+  `check` and `assemble` the same way, then `python tools/build_book.py`. Read the clips Whisper scores above
+  zero: one added word only costs a few percent, under the automatic limit. The voice sometimes keeps talking
+  past a clip that ends on a comma, or drops a phrase said twice in a row; `SPOKEN` in the script can move the
+  cut or respell a word.
 - `tools/stamp_sw.py`: run before deploying so installed copies pick up changes.
